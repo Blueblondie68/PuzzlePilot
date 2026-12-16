@@ -21,8 +21,39 @@ module.exports = [
             "Film: Despicable Me",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Vector",
+            "Character: Gru",
+            "Great Pyramid of Giza",
+            "Egypt",
+            "Moon",
+            "Fictional thefts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me",
+                "2010",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Vector",
+                "Character: Gru",
+                "Great Pyramid of Giza",
+                "Egypt",
+                "Moon",
+                "Fictional thefts"
+            ]
+        }
     },
     {
         "id": "film_14079",
@@ -43,8 +74,35 @@ module.exports = [
             "Film: Despicable Me",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Gru",
+            "Shrink ray",
+            "Moon",
+            "Fictional inventions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me",
+                "2010",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Gru",
+                "Shrink ray",
+                "Moon",
+                "Fictional inventions"
+            ]
+        }
     },
     {
         "id": "film_14080",
@@ -65,8 +123,39 @@ module.exports = [
             "Film: Despicable Me",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Gru",
+            "Character: Margo",
+            "Character: Edith",
+            "Character: Agnes",
+            "Adoption",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me",
+                "2010",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Gru",
+                "Character: Margo",
+                "Character: Edith",
+                "Character: Agnes",
+                "Adoption",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_14081",
@@ -87,8 +176,38 @@ module.exports = [
             "Film: Despicable Me",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Margo",
+            "Character: Edith",
+            "Character: Agnes",
+            "Character: Vector",
+            "Cookies",
+            "Fortresses"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me",
+                "2010",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Margo",
+                "Character: Edith",
+                "Character: Agnes",
+                "Character: Vector",
+                "Fortresses"
+            ]
+        }
     },
     {
         "id": "film_14082",
@@ -109,8 +228,41 @@ module.exports = [
             "Film: Despicable Me",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Gru",
+            "Character: Margo",
+            "Character: Edith",
+            "Character: Agnes",
+            "Ballet",
+            "Recitals",
+            "Moon"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me",
+                "2010",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Gru",
+                "Character: Margo",
+                "Character: Edith",
+                "Character: Agnes",
+                "Ballet",
+                "Recitals",
+                "Moon"
+            ]
+        }
     },
     {
         "id": "film_14083",
@@ -130,9 +282,31 @@ module.exports = [
             "Despicable Me / Minions franchise",
             "Film: Despicable Me",
             "2010",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Gru",
+            "Actor: Steve Carell"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me",
+                "2010",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Gru"
+            ]
+        }
     },
     {
         "id": "film_14084",
@@ -152,9 +326,31 @@ module.exports = [
             "Despicable Me / Minions franchise",
             "Film: Despicable Me",
             "2010",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Vector",
+            "Actor: Jason Segel"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me",
+                "2010",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Vector"
+            ]
+        }
     },
     {
         "id": "film_14085",
@@ -174,8 +370,33 @@ module.exports = [
             "Despicable Me / Minions franchise",
             "Film: Despicable Me",
             "2010",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)"
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Dr Nefario",
+            "Actor: Russell Brand"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me",
+                "2010",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Dr Nefario"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14698"
         ]
     },
     {
@@ -197,8 +418,37 @@ module.exports = [
             "Film: Despicable Me 2",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Gru",
+            "Jam",
+            "Jelly",
+            "Businesses",
+            "Retirement"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 2",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Gru",
+                "Jam",
+                "Jelly",
+                "Businesses",
+                "Retirement"
+            ]
+        }
     },
     {
         "id": "film_14087",
@@ -219,8 +469,35 @@ module.exports = [
             "Film: Despicable Me 2",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Gru",
+            "Character: Lucy Wilde",
+            "Cupcake shops",
+            "Undercover investigations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 2",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Gru",
+                "Character: Lucy Wilde",
+                "Cupcake shops",
+                "Undercover investigations"
+            ]
+        }
     },
     {
         "id": "film_14088",
@@ -241,8 +518,32 @@ module.exports = [
             "Film: Despicable Me 2",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Eduardo Pérez",
+            "Alias: El Macho",
+            "Secret identities"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 2",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Eduardo Pérez",
+                "Secret identities"
+            ]
+        }
     },
     {
         "id": "film_14089",
@@ -263,8 +564,34 @@ module.exports = [
             "Film: Despicable Me 2",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Minions",
+            "PX-41",
+            "Purple",
+            "Mutations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 2",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Minions",
+                "PX-41",
+                "Mutations"
+            ]
+        }
     },
     {
         "id": "film_14090",
@@ -284,8 +611,35 @@ module.exports = [
             "Despicable Me / Minions franchise",
             "Film: Despicable Me 2",
             "2013",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_2"
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_2",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Lucy Wilde",
+            "Actor: Kristen Wiig",
+            "Anti-Villain League"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 2",
+                "2013",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Lucy Wilde",
+                "Anti-Villain League"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14700"
         ]
     },
     {
@@ -306,9 +660,31 @@ module.exports = [
             "Despicable Me / Minions franchise",
             "Film: Despicable Me 2",
             "2013",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_2",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: El Macho",
+            "Actor: Benjamin Bratt"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 2",
+                "2013",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: El Macho"
+            ]
+        }
     },
     {
         "id": "film_14092",
@@ -329,8 +705,42 @@ module.exports = [
             "Film: Despicable Me 2",
             "2013",
             "Awards",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Artist: Pharrell Williams",
+            "Song: Happy",
+            "Academy Awards",
+            "Best Original Song",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 2",
+                "2013",
+                "Awards",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Artist: Pharrell Williams",
+                "Academy Awards",
+                "Best Original Song",
+                "Nominations"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s",
+                "Artist: Pharrell Williams"
+            ]
+        }
     },
     {
         "id": "film_14093",
@@ -351,8 +761,34 @@ module.exports = [
             "Film: Despicable Me 3",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_3",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Gru",
+            "Character: Dru",
+            "Twins",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 3",
+                "2017",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Gru",
+                "Twins",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_14094",
@@ -373,8 +809,34 @@ module.exports = [
             "Film: Despicable Me 3",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_3",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Gru",
+            "Character: Dru",
+            "Location: Freedonia",
+            "Journeys"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 3",
+                "2017",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Gru",
+                "Character: Dru",
+                "Journeys"
+            ]
+        }
     },
     {
         "id": "film_14095",
@@ -395,8 +857,33 @@ module.exports = [
             "Film: Despicable Me 3",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_3",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Balthazar Bratt",
+            "Child television stars",
+            "Fictional television programmes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 3",
+                "2017",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Balthazar Bratt",
+                "Child television stars",
+                "Fictional television programmes"
+            ]
+        }
     },
     {
         "id": "film_14096",
@@ -417,8 +904,35 @@ module.exports = [
             "Film: Despicable Me 3",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_3",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Agnes",
+            "Goats",
+            "Unicorns",
+            "Mistaken identity"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 3",
+                "2017",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Agnes",
+                "Goats",
+                "Unicorns",
+                "Mistaken identity"
+            ]
+        }
     },
     {
         "id": "film_14097",
@@ -439,8 +953,36 @@ module.exports = [
             "Film: Despicable Me 3",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_3",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Balthazar Bratt",
+            "Hollywood",
+            "California",
+            "Giant robots",
+            "Bubblegum"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 3",
+                "2017",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Balthazar Bratt",
+                "California",
+                "Giant robots",
+                "Bubblegum"
+            ]
+        }
     },
     {
         "id": "film_14098",
@@ -460,9 +1002,31 @@ module.exports = [
             "Despicable Me / Minions franchise",
             "Film: Despicable Me 3",
             "2017",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_3",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Balthazar Bratt",
+            "Actor: Trey Parker"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 3",
+                "2017",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Balthazar Bratt"
+            ]
+        }
     },
     {
         "id": "film_14099",
@@ -483,8 +1047,36 @@ module.exports = [
             "Film: Despicable Me 4",
             "2024",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_4"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_4",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Family: Gru",
+            "Anti-Villain League",
+            "Location: Mayflower",
+            "Relocation",
+            "Aliases"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 4",
+                "2024",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Family: Gru",
+                "Anti-Villain League",
+                "Relocation",
+                "Aliases"
+            ]
+        }
     },
     {
         "id": "film_14100",
@@ -505,8 +1097,35 @@ module.exports = [
             "Film: Despicable Me 4",
             "2024",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_4"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_4",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Character: Maxime Le Mal",
+            "Character: Gru Jr.",
+            "Cockroaches",
+            "Transformation"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 4",
+                "2024",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Character: Maxime Le Mal",
+                "Character: Gru Jr.",
+                "Cockroaches",
+                "Transformation"
+            ]
+        }
     },
     {
         "id": "film_14101",
@@ -527,8 +1146,35 @@ module.exports = [
             "Film: Despicable Me 4",
             "2024",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_4"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_4",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Character: Poppy Prescott",
+            "Animal character: Lenny",
+            "Honey badgers",
+            "School mascots"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 4",
+                "2024",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Character: Poppy Prescott",
+                "Animal character: Lenny",
+                "Honey badgers",
+                "School mascots"
+            ]
+        }
     },
     {
         "id": "film_14102",
@@ -549,8 +1195,34 @@ module.exports = [
             "Film: Despicable Me 4",
             "2024",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_4"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_4",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Character: Silas Ramsbottom",
+            "Mega Minions",
+            "Superpowers",
+            "Anti-Villain League"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 4",
+                "2024",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Character: Silas Ramsbottom",
+                "Superpowers",
+                "Anti-Villain League"
+            ]
+        }
     },
     {
         "id": "film_14103",
@@ -570,9 +1242,31 @@ module.exports = [
             "Despicable Me / Minions franchise",
             "Film: Despicable Me 4",
             "2024",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_4"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_4",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Character: Maxime Le Mal",
+            "Actor: Will Ferrell"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 4",
+                "2024",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Character: Maxime Le Mal"
+            ]
+        }
     },
     {
         "id": "film_14104",
@@ -592,9 +1286,33 @@ module.exports = [
             "Despicable Me / Minions franchise",
             "Film: Despicable Me 4",
             "2024",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_4"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_4",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Character: Valentina",
+            "Character: Maxime Le Mal",
+            "Actor: Sofía Vergara"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 4",
+                "2024",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Character: Valentina",
+                "Character: Maxime Le Mal"
+            ]
+        }
     },
     {
         "id": "film_14105",
@@ -615,8 +1333,46 @@ module.exports = [
             "Film: Despicable Me 4",
             "2024",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_4"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_4",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Character: Gru",
+            "Character: Maxime Le Mal",
+            "Song: Everybody Wants to Rule the World",
+            "Artist: Tears for Fears",
+            "On-screen singing",
+            "Prisons",
+            "Endings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 4",
+                "2024",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Character: Gru",
+                "Character: Maxime Le Mal",
+                "Artist: Tears for Fears",
+                "On-screen singing",
+                "Prisons",
+                "Endings"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2020s",
+                "Artist: Tears for Fears"
+            ]
+        }
     },
     {
         "id": "film_14106",
@@ -637,8 +1393,37 @@ module.exports = [
             "Film: Minions",
             "2015",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Minions_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Minions_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Kevin",
+            "Character: Stuart",
+            "Character: Bob",
+            "Journeys",
+            "Bosses"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions",
+                "2015",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Kevin",
+                "Character: Stuart",
+                "Character: Bob",
+                "Journeys",
+                "Bosses"
+            ]
+        }
     },
     {
         "id": "film_14107",
@@ -659,8 +1444,32 @@ module.exports = [
             "Film: Minions",
             "2015",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Minions_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Minions_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Scarlet Overkill",
+            "Villain-Con",
+            "Conventions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions",
+                "2015",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Scarlet Overkill",
+                "Conventions"
+            ]
+        }
     },
     {
         "id": "film_14108",
@@ -681,8 +1490,35 @@ module.exports = [
             "Film: Minions",
             "2015",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Minions_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Minions_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Bob",
+            "Sword in the stone",
+            "Monarchy",
+            "Arthurian references"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions",
+                "2015",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Bob",
+                "Sword in the stone",
+                "Monarchy",
+                "Arthurian references"
+            ]
+        }
     },
     {
         "id": "film_14109",
@@ -703,8 +1539,32 @@ module.exports = [
             "Film: Minions",
             "2015",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Minions_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Minions_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Bob",
+            "Toy: Tim",
+            "Teddy bears"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions",
+                "2015",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Bob",
+                "Teddy bears"
+            ]
+        }
     },
     {
         "id": "film_14110",
@@ -724,9 +1584,31 @@ module.exports = [
             "Despicable Me / Minions franchise",
             "Film: Minions",
             "2015",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Minions_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Minions_(film)",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Scarlet Overkill",
+            "Actor: Sandra Bullock"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions",
+                "2015",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Scarlet Overkill"
+            ]
+        }
     },
     {
         "id": "film_14111",
@@ -746,9 +1628,35 @@ module.exports = [
             "Despicable Me / Minions franchise",
             "Film: Minions",
             "2015",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Minions_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Minions_(film)",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Herb Overkill",
+            "Character: Scarlet Overkill",
+            "Actor: Jon Hamm",
+            "Inventors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions",
+                "2015",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Herb Overkill",
+                "Character: Scarlet Overkill",
+                "Inventors"
+            ]
+        }
     },
     {
         "id": "film_14112",
@@ -769,8 +1677,35 @@ module.exports = [
             "Film: Minions: The Rise of Gru",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Minions:_The_Rise_of_Gru"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Minions:_The_Rise_of_Gru",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Character: Gru",
+            "Team: Vicious 6",
+            "Villains",
+            "Recruitment"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions: The Rise of Gru",
+                "2022",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Character: Gru",
+                "Team: Vicious 6",
+                "Villains",
+                "Recruitment"
+            ]
+        }
     },
     {
         "id": "film_14113",
@@ -791,8 +1726,35 @@ module.exports = [
             "Film: Minions: The Rise of Gru",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Minions:_The_Rise_of_Gru"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Minions:_The_Rise_of_Gru",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Character: Otto",
+            "Zodiac Stone",
+            "Pet rocks",
+            "Trades"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions: The Rise of Gru",
+                "2022",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Character: Otto",
+                "Zodiac Stone",
+                "Pet rocks",
+                "Trades"
+            ]
+        }
     },
     {
         "id": "film_14114",
@@ -813,8 +1775,34 @@ module.exports = [
             "Film: Minions: The Rise of Gru",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Minions:_The_Rise_of_Gru"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Minions:_The_Rise_of_Gru",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Character: Wild Knuckles",
+            "Character: Gru",
+            "San Francisco",
+            "California"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions: The Rise of Gru",
+                "2022",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Character: Wild Knuckles",
+                "Character: Gru",
+                "California"
+            ]
+        }
     },
     {
         "id": "film_14115",
@@ -835,8 +1823,38 @@ module.exports = [
             "Film: Minions: The Rise of Gru",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Minions:_The_Rise_of_Gru"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Minions:_The_Rise_of_Gru",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Character: Master Chow",
+            "Character: Kevin",
+            "Character: Stuart",
+            "Character: Bob",
+            "Kung fu",
+            "Training"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions: The Rise of Gru",
+                "2022",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Character: Kevin",
+                "Character: Stuart",
+                "Character: Bob",
+                "Kung fu",
+                "Training"
+            ]
+        }
     },
     {
         "id": "film_14116",
@@ -857,8 +1875,37 @@ module.exports = [
             "Film: Minions: The Rise of Gru",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Minions:_The_Rise_of_Gru"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Minions:_The_Rise_of_Gru",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Chinese New Year",
+            "Chinatown",
+            "Parades",
+            "Villains",
+            "Minions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions: The Rise of Gru",
+                "2022",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Chinese New Year",
+                "Chinatown",
+                "Parades",
+                "Villains",
+                "Minions"
+            ]
+        }
     },
     {
         "id": "film_14117",
@@ -878,9 +1925,31 @@ module.exports = [
             "Despicable Me / Minions franchise",
             "Film: Minions: The Rise of Gru",
             "2022",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Minions:_The_Rise_of_Gru"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Minions:_The_Rise_of_Gru",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Character: Wild Knuckles",
+            "Actor: Alan Arkin"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions: The Rise of Gru",
+                "2022",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Character: Wild Knuckles"
+            ]
+        }
     },
     {
         "id": "film_14118",
@@ -900,9 +1969,31 @@ module.exports = [
             "Despicable Me / Minions franchise",
             "Film: Minions: The Rise of Gru",
             "2022",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Minions:_The_Rise_of_Gru"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Minions:_The_Rise_of_Gru",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Character: Master Chow",
+            "Actor: Michelle Yeoh"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions: The Rise of Gru",
+                "2022",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Character: Master Chow"
+            ]
+        }
     },
     {
         "id": "film_14119",
@@ -923,7 +2014,39 @@ module.exports = [
             "Film: Minions & Monsters",
             "2026",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Minions_%26_Monsters"
+            "Source: https://en.wikipedia.org/wiki/Minions_%26_Monsters",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Character: James",
+            "Character: Henry",
+            "1920s",
+            "Hollywood",
+            "Film industry"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions & Monsters",
+                "2026",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Character: James",
+                "Character: Henry",
+                "1920s",
+                "Hollywood",
+                "Film industry"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14730"
         ]
     },
     {
@@ -945,8 +2068,35 @@ module.exports = [
             "Film: Minions & Monsters",
             "2026",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Minions_%26_Monsters"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Minions_%26_Monsters",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Minionese",
+            "Talking pictures",
+            "Screenplays",
+            "Film industry"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions & Monsters",
+                "2026",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Minionese",
+                "Talking pictures",
+                "Screenplays",
+                "Film industry"
+            ]
+        }
     },
     {
         "id": "film_14121",
@@ -967,8 +2117,37 @@ module.exports = [
             "Film: Minions & Monsters",
             "2026",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Minions_%26_Monsters"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Minions_%26_Monsters",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Character: James",
+            "Character: Henry",
+            "Spellbooks",
+            "Monsters",
+            "Fictional filmmaking"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions & Monsters",
+                "2026",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Character: James",
+                "Character: Henry",
+                "Spellbooks",
+                "Monsters",
+                "Fictional filmmaking"
+            ]
+        }
     },
     {
         "id": "film_14122",
@@ -988,9 +2167,31 @@ module.exports = [
             "Despicable Me / Minions franchise",
             "Film: Minions & Monsters",
             "2026",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Minions_%26_Monsters"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Minions_%26_Monsters",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Character: Goomi",
+            "Actor: Trey Parker"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions & Monsters",
+                "2026",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Character: Goomi"
+            ]
+        }
     },
     {
         "id": "film_14123",
@@ -1011,7 +2212,37 @@ module.exports = [
             "Film: Minions & Monsters",
             "2026",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Minions_%26_Monsters"
+            "Source: https://en.wikipedia.org/wiki/Minions_%26_Monsters",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Director: Pierre Coffin",
+            "Actor: Pierre Coffin",
+            "Minions",
+            "Direction",
+            "Voice cast"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions & Monsters",
+                "2026",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Minions",
+                "Direction",
+                "Voice cast"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14731"
         ]
     },
     {
@@ -1033,8 +2264,37 @@ module.exports = [
             "Film: Home Makeover",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Short films",
+            "Family: Gru",
+            "Social workers",
+            "Home renovation",
+            "Adoption"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Home Makeover",
+                "2010",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Short films",
+                "Family: Gru",
+                "Social workers",
+                "Home renovation",
+                "Adoption"
+            ]
+        }
     },
     {
         "id": "film_14125",
@@ -1055,8 +2315,35 @@ module.exports = [
             "Film: Orientation Day",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Short films",
+            "Minions",
+            "Laboratories",
+            "Inductions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Orientation Day",
+                "2010",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Short films",
+                "Minions",
+                "Laboratories",
+                "Inductions"
+            ]
+        }
     },
     {
         "id": "film_14126",
@@ -1077,8 +2364,37 @@ module.exports = [
             "Film: Banana",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Short films",
+            "Minions",
+            "Bananas",
+            "Lunch bags",
+            "Chases"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Banana",
+                "2010",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Short films",
+                "Minions",
+                "Bananas",
+                "Lunch bags",
+                "Chases"
+            ]
+        }
     },
     {
         "id": "film_14127",
@@ -1099,8 +2415,34 @@ module.exports = [
             "Film: Panic in the Mailroom",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Short films",
+            "PX-41",
+            "Mailrooms",
+            "Workplace accidents"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Panic in the Mailroom",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Short films",
+                "Mailrooms",
+                "Workplace accidents"
+            ]
+        }
     },
     {
         "id": "film_14128",
@@ -1121,8 +2463,35 @@ module.exports = [
             "Film: Puppy",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Short films",
+            "Minions",
+            "Aliens",
+            "Pets"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Puppy",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Short films",
+                "Minions",
+                "Aliens",
+                "Pets"
+            ]
+        }
     },
     {
         "id": "film_14129",
@@ -1143,8 +2512,37 @@ module.exports = [
             "Film: Training Wheels",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Short films",
+            "Character: Agnes",
+            "Minions",
+            "Bicycles",
+            "Ice cream vans"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Training Wheels",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Short films",
+                "Character: Agnes",
+                "Minions",
+                "Bicycles",
+                "Ice cream vans"
+            ]
+        }
     },
     {
         "id": "film_14130",
@@ -1165,8 +2563,35 @@ module.exports = [
             "Film: Cro Minion",
             "2015",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Short films",
+            "Minions",
+            "Babysitting",
+            "Prehistoric fantasy"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Cro Minion",
+                "2015",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Short films",
+                "Minions",
+                "Babysitting",
+                "Prehistoric fantasy"
+            ]
+        }
     },
     {
         "id": "film_14131",
@@ -1187,8 +2612,37 @@ module.exports = [
             "Film: Competition",
             "2015",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Short films",
+            "Minions",
+            "Conveyor belts",
+            "Laboratories",
+            "Rivalries"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Competition",
+                "2015",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Short films",
+                "Minions",
+                "Conveyor belts",
+                "Laboratories",
+                "Rivalries"
+            ]
+        }
     },
     {
         "id": "film_14132",
@@ -1209,8 +2663,35 @@ module.exports = [
             "Film: Binky Nelson Unpacified",
             "2015",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Short films",
+            "Character: Binky Nelson",
+            "Dummies",
+            "Museums"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Binky Nelson Unpacified",
+                "2015",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Short films",
+                "Character: Binky Nelson",
+                "Dummies",
+                "Museums"
+            ]
+        }
     },
     {
         "id": "film_14133",
@@ -1231,8 +2712,37 @@ module.exports = [
             "Film: Mower Minions",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Short films",
+            "Minions",
+            "Lawn mowing",
+            "Blenders",
+            "Fundraising"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Mower Minions",
+                "2016",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Short films",
+                "Minions",
+                "Lawn mowing",
+                "Blenders",
+                "Fundraising"
+            ]
+        }
     },
     {
         "id": "film_14134",
@@ -1253,8 +2763,34 @@ module.exports = [
             "Film: The Secret Life of Kyle",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Short films",
+            "Animal character: Kyle",
+            "Family: Gru",
+            "Pets"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: The Secret Life of Kyle",
+                "2017",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Short films",
+                "Family: Gru",
+                "Pets"
+            ]
+        }
     },
     {
         "id": "film_14135",
@@ -1274,9 +2810,33 @@ module.exports = [
             "Despicable Me / Minions franchise",
             "Film: Yellow Is the New Black",
             "2018",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films",
+            "Release",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Short films",
+            "Related film: The Grinch",
+            "Theatrical screenings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Yellow Is the New Black",
+                "2018",
+                "Release",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Short films",
+                "Theatrical screenings"
+            ]
+        }
     },
     {
         "id": "film_14136",
@@ -1297,8 +2857,39 @@ module.exports = [
             "Film: Santa’s Little Helpers",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Short films",
+            "Character: Kevin",
+            "Character: Stuart",
+            "Character: Bob",
+            "North Pole",
+            "Christmas"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Santa’s Little Helpers",
+                "2019",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Short films",
+                "Character: Kevin",
+                "Character: Stuart",
+                "Character: Bob",
+                "North Pole",
+                "Christmas"
+            ]
+        }
     },
     {
         "id": "film_14137",
@@ -1319,8 +2910,37 @@ module.exports = [
             "Film: Minion Scouts",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Short films",
+            "Minions",
+            "Scouting",
+            "Merit badges",
+            "Family: Gru"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minion Scouts",
+                "2019",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Short films",
+                "Minions",
+                "Scouting",
+                "Merit badges",
+                "Family: Gru"
+            ]
+        }
     },
     {
         "id": "film_14138",
@@ -1341,8 +2961,35 @@ module.exports = [
             "Film: Minions & Monsters (short)",
             "2021",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Short films",
+            "Minions",
+            "Tabletop role-playing games",
+            "Games"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions & Monsters (short)",
+                "2021",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Short films",
+                "Minions",
+                "Tabletop role-playing games",
+                "Games"
+            ]
+        }
     },
     {
         "id": "film_14139",
@@ -1363,8 +3010,35 @@ module.exports = [
             "Film: Post Modern Minion",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Short films",
+            "Minions",
+            "Art galleries",
+            "Celebrity"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Post Modern Minion",
+                "2022",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Short films",
+                "Minions",
+                "Art galleries",
+                "Celebrity"
+            ]
+        }
     },
     {
         "id": "film_14140",
@@ -1385,8 +3059,36 @@ module.exports = [
             "Film: Mooned",
             "2023",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Short films",
+            "Character: Vector",
+            "Moon",
+            "Earth",
+            "Space travel"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Mooned",
+                "2023",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Short films",
+                "Moon",
+                "Earth",
+                "Space travel"
+            ]
+        }
     },
     {
         "id": "film_14141",
@@ -1407,8 +3109,36 @@ module.exports = [
             "Film: Midnight Mission",
             "2024",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Short films",
+            "Character: Agnes",
+            "Minions",
+            "Fear of the dark",
+            "Night"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Midnight Mission",
+                "2024",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Short films",
+                "Character: Agnes",
+                "Minions",
+                "Night"
+            ]
+        }
     },
     {
         "id": "film_14142",
@@ -1429,8 +3159,36 @@ module.exports = [
             "Film: Game Over and Over",
             "2024",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Short films",
+            "Character: Stuart",
+            "Character: Kevin",
+            "Video games",
+            "Game controllers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Game Over and Over",
+                "2024",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Short films",
+                "Character: Stuart",
+                "Video games",
+                "Game controllers"
+            ]
+        }
     },
     {
         "id": "film_14143",
@@ -1451,8 +3209,35 @@ module.exports = [
             "Film: Benny’s Birthday",
             "2024",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Short films",
+            "Character: Benny",
+            "Birthdays",
+            "Time loops"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Benny’s Birthday",
+                "2024",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Short films",
+                "Character: Benny",
+                "Birthdays",
+                "Time loops"
+            ]
+        }
     },
     {
         "id": "film_14695",
@@ -1473,8 +3258,34 @@ module.exports = [
             "Film: Despicable Me",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Gru",
+            "Bank of Evil",
+            "Loans",
+            "Rockets"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me",
+                "2010",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Gru",
+                "Loans",
+                "Rockets"
+            ]
+        }
     },
     {
         "id": "film_14696",
@@ -1495,8 +3306,33 @@ module.exports = [
             "Film: Despicable Me",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Vector",
+            "Character: Mr Perkins",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me",
+                "2010",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Vector",
+                "Character: Mr Perkins",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_14697",
@@ -1517,8 +3353,37 @@ module.exports = [
             "Film: Despicable Me",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Gru",
+            "Character: Agnes",
+            "Stuffed unicorns",
+            "Carnivals",
+            "Prizes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me",
+                "2010",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Gru",
+                "Character: Agnes",
+                "Stuffed unicorns",
+                "Carnivals",
+                "Prizes"
+            ]
+        }
     },
     {
         "id": "film_14698",
@@ -1539,7 +3404,38 @@ module.exports = [
             "Film: Despicable Me",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)"
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Dr Nefario",
+            "Character: Gru",
+            "Orphanages",
+            "Adoption",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me",
+                "2010",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Gru",
+                "Orphanages",
+                "Adoption",
+                "Family"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14085"
         ]
     },
     {
@@ -1561,8 +3457,34 @@ module.exports = [
             "Film: Despicable Me",
             "2010",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Gru",
+            "Actor: Julie Andrews",
+            "Mothers",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me",
+                "2010",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Gru",
+                "Mothers",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_14700",
@@ -1583,7 +3505,34 @@ module.exports = [
             "Film: Despicable Me",
             "2010",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)"
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Miss Hattie",
+            "Actor: Kristen Wiig",
+            "Orphanages"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me",
+                "2010",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Miss Hattie",
+                "Orphanages"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14090"
         ]
     },
     {
@@ -1605,8 +3554,32 @@ module.exports = [
             "Film: Despicable Me",
             "2010",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Mr Perkins",
+            "Actor: Will Arnett",
+            "Bankers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me",
+                "2010",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Mr Perkins",
+                "Bankers"
+            ]
+        }
     },
     {
         "id": "film_14702",
@@ -1627,8 +3600,32 @@ module.exports = [
             "Film: Despicable Me",
             "2010",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Margo",
+            "Actor: Miranda Cosgrove",
+            "Siblings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me",
+                "2010",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Margo",
+                "Siblings"
+            ]
+        }
     },
     {
         "id": "film_14703",
@@ -1649,8 +3646,34 @@ module.exports = [
             "Film: Despicable Me",
             "2010",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Director: Chris Renaud",
+            "Director: Pierre Coffin",
+            "Co-directors",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me",
+                "2010",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Director: Pierre Coffin",
+                "Co-directors",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_14704",
@@ -1671,8 +3694,36 @@ module.exports = [
             "Film: Despicable Me 2",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Gru",
+            "Character: Lucy Wilde",
+            "Location: Paradise Mall",
+            "Shopping centres",
+            "Investigations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 2",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Gru",
+                "Character: Lucy Wilde",
+                "Shopping centres",
+                "Investigations"
+            ]
+        }
     },
     {
         "id": "film_14705",
@@ -1693,8 +3744,39 @@ module.exports = [
             "Film: Despicable Me 2",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Gru",
+            "Minions",
+            "PX-41",
+            "Antidotes",
+            "Jelly",
+            "Mutations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 2",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Gru",
+                "Minions",
+                "PX-41",
+                "Antidotes",
+                "Jelly",
+                "Mutations"
+            ]
+        }
     },
     {
         "id": "film_14706",
@@ -1715,8 +3797,37 @@ module.exports = [
             "Film: Despicable Me 2",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Antonio",
+            "Character: Margo",
+            "Character: Eduardo Pérez",
+            "Family",
+            "Relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 2",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Antonio",
+                "Character: Margo",
+                "Character: Eduardo Pérez",
+                "Family",
+                "Relationships"
+            ]
+        }
     },
     {
         "id": "film_14707",
@@ -1737,8 +3848,32 @@ module.exports = [
             "Film: Despicable Me 2",
             "2013",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Silas Ramsbottom",
+            "Actor: Steve Coogan",
+            "Anti-Villain League"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 2",
+                "2013",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Silas Ramsbottom",
+                "Anti-Villain League"
+            ]
+        }
     },
     {
         "id": "film_14708",
@@ -1759,8 +3894,32 @@ module.exports = [
             "Film: Despicable Me 2",
             "2013",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Floyd Eagle-san",
+            "Actor: Ken Jeong",
+            "Wig shops"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 2",
+                "2013",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Floyd Eagle-san",
+                "Wig shops"
+            ]
+        }
     },
     {
         "id": "film_14709",
@@ -1781,8 +3940,32 @@ module.exports = [
             "Film: Despicable Me 2",
             "2013",
             "Awards",
-            "Source: https://www.imdb.com/title/tt1690953/awards/"
-        ]
+            "Source: https://www.imdb.com/title/tt1690953/awards/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Academy Awards",
+            "Animated Feature Film",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 2",
+                "2013",
+                "Awards",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Academy Awards",
+                "Nominations"
+            ]
+        }
     },
     {
         "id": "film_14710",
@@ -1803,8 +3986,36 @@ module.exports = [
             "Film: Despicable Me 3",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_3",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Mel",
+            "Character: Gru",
+            "Minions",
+            "Walkouts",
+            "Villainy"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 3",
+                "2017",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Gru",
+                "Minions",
+                "Walkouts",
+                "Villainy"
+            ]
+        }
     },
     {
         "id": "film_14711",
@@ -1825,8 +4036,35 @@ module.exports = [
             "Film: Despicable Me 3",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_3",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Gru",
+            "Character: Dru",
+            "Character: Balthazar Bratt",
+            "Diamonds"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 3",
+                "2017",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Gru",
+                "Character: Dru",
+                "Character: Balthazar Bratt",
+                "Diamonds"
+            ]
+        }
     },
     {
         "id": "film_14712",
@@ -1847,8 +4085,37 @@ module.exports = [
             "Film: Despicable Me 3",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_3",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Gru",
+            "Character: Balthazar Bratt",
+            "Giant robots",
+            "Dance-offs",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 3",
+                "2017",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Gru",
+                "Character: Balthazar Bratt",
+                "Giant robots",
+                "Dance-offs",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_14713",
@@ -1869,8 +4136,34 @@ module.exports = [
             "Film: Despicable Me 3",
             "2017",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_3",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Clive",
+            "Character: Balthazar Bratt",
+            "Actor: Andy Nyman",
+            "Robots"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 3",
+                "2017",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Clive",
+                "Character: Balthazar Bratt",
+                "Robots"
+            ]
+        }
     },
     {
         "id": "film_14714",
@@ -1891,8 +4184,40 @@ module.exports = [
             "Film: Despicable Me 3",
             "2017",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_3_(soundtrack)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_3_(soundtrack)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Artist: Pharrell Williams",
+            "Song: Yellow Light",
+            "Soundtrack albums",
+            "Opening tracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 3",
+                "2017",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Artist: Pharrell Williams",
+                "Soundtrack albums",
+                "Opening tracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s",
+                "Artist: Pharrell Williams"
+            ]
+        }
     },
     {
         "id": "film_14715",
@@ -1913,8 +4238,36 @@ module.exports = [
             "Film: Despicable Me 4",
             "2024",
             "Storyline",
-            "Source: https://themoviespoiler.com/movies/despicable-me-4/"
-        ]
+            "Source: https://themoviespoiler.com/movies/despicable-me-4/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Character: Gru",
+            "Character: Maxime Le Mal",
+            "Location: Lycée Pas Bon",
+            "School reunions",
+            "Villain schools"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 4",
+                "2024",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Character: Gru",
+                "Character: Maxime Le Mal",
+                "School reunions",
+                "Villain schools"
+            ]
+        }
     },
     {
         "id": "film_14716",
@@ -1935,8 +4288,35 @@ module.exports = [
             "Film: Despicable Me 4",
             "2024",
             "Storyline",
-            "Source: https://themoviespoiler.com/movies/despicable-me-4/"
-        ]
+            "Source: https://themoviespoiler.com/movies/despicable-me-4/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Character: Gru",
+            "Solar panels",
+            "Sales jobs",
+            "Undercover identities"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 4",
+                "2024",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Character: Gru",
+                "Solar panels",
+                "Sales jobs",
+                "Undercover identities"
+            ]
+        }
     },
     {
         "id": "film_14717",
@@ -1957,8 +4337,34 @@ module.exports = [
             "Film: Despicable Me 4",
             "2024",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_4"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_4",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Character: Poppy Prescott",
+            "Character: Gru",
+            "School mascots",
+            "Blackmail"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 4",
+                "2024",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Character: Gru",
+                "School mascots",
+                "Blackmail"
+            ]
+        }
     },
     {
         "id": "film_14718",
@@ -1979,8 +4385,30 @@ module.exports = [
             "Film: Despicable Me 4",
             "2024",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_4"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_4",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Character: Poppy Prescott",
+            "Actor: Joey King"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 4",
+                "2024",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Character: Poppy Prescott"
+            ]
+        }
     },
     {
         "id": "film_14719",
@@ -2001,8 +4429,33 @@ module.exports = [
             "Film: Despicable Me 4",
             "2024",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me_4"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_4",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Character: Principal Übelschlecht",
+            "Actor: Chris Renaud",
+            "Director: Chris Renaud",
+            "Returning crew"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Despicable Me 4",
+                "2024",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Character: Principal Übelschlecht",
+                "Returning crew"
+            ]
+        }
     },
     {
         "id": "film_14720",
@@ -2023,8 +4476,35 @@ module.exports = [
             "Film: Minions",
             "2015",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Minions_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Minions_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Family: Nelson",
+            "Villain-Con",
+            "Road trips",
+            "Minions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions",
+                "2015",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Family: Nelson",
+                "Villain-Con",
+                "Road trips",
+                "Minions"
+            ]
+        }
     },
     {
         "id": "film_14721",
@@ -2045,8 +4525,37 @@ module.exports = [
             "Film: Minions",
             "2015",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Minions_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Minions_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Scarlet Overkill",
+            "Minions",
+            "Royal crowns",
+            "Monarchy",
+            "Fictional thefts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions",
+                "2015",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Scarlet Overkill",
+                "Minions",
+                "Royal crowns",
+                "Monarchy",
+                "Fictional thefts"
+            ]
+        }
     },
     {
         "id": "film_14722",
@@ -2067,8 +4576,37 @@ module.exports = [
             "Film: Minions",
             "2015",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Minions_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Minions_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Gru",
+            "Character: Scarlet Overkill",
+            "Character: Herb Overkill",
+            "Royal crowns",
+            "Childhood"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions",
+                "2015",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Gru",
+                "Character: Scarlet Overkill",
+                "Character: Herb Overkill",
+                "Royal crowns",
+                "Childhood"
+            ]
+        }
     },
     {
         "id": "film_14723",
@@ -2089,8 +4627,32 @@ module.exports = [
             "Film: Minions",
             "2015",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Minions_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Minions_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Character: Queen Elizabeth II",
+            "Actor: Jennifer Saunders",
+            "Fictionalised royalty"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions",
+                "2015",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Character: Queen Elizabeth II",
+                "Fictionalised royalty"
+            ]
+        }
     },
     {
         "id": "film_14724",
@@ -2111,8 +4673,30 @@ module.exports = [
             "Film: Minions",
             "2015",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Minions_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Minions_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Actor: Geoffrey Rush",
+            "Narration"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions",
+                "2015",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Narration"
+            ]
+        }
     },
     {
         "id": "film_14725",
@@ -2133,8 +4717,34 @@ module.exports = [
             "Film: Minions",
             "2015",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Minions_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Minions_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Director: Kyle Balda",
+            "Director: Pierre Coffin",
+            "Co-directors",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions",
+                "2015",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Director: Pierre Coffin",
+                "Co-directors",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_14726",
@@ -2155,8 +4765,33 @@ module.exports = [
             "Film: Minions: The Rise of Gru",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Minions:_The_Rise_of_Gru"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Minions:_The_Rise_of_Gru",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Team: Vicious 6",
+            "Record shops",
+            "Secret headquarters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions: The Rise of Gru",
+                "2022",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Team: Vicious 6",
+                "Record shops",
+                "Secret headquarters"
+            ]
+        }
     },
     {
         "id": "film_14727",
@@ -2177,8 +4812,32 @@ module.exports = [
             "Film: Minions: The Rise of Gru",
             "2022",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Minions:_The_Rise_of_Gru"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Minions:_The_Rise_of_Gru",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Character: Belle Bottom",
+            "Actor: Taraji P. Henson",
+            "Team: Vicious 6"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions: The Rise of Gru",
+                "2022",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Character: Belle Bottom",
+                "Team: Vicious 6"
+            ]
+        }
     },
     {
         "id": "film_14728",
@@ -2199,8 +4858,32 @@ module.exports = [
             "Film: Minions: The Rise of Gru",
             "2022",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Minions:_The_Rise_of_Gru"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Minions:_The_Rise_of_Gru",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Character: Jean Clawed",
+            "Actor: Jean-Claude Van Damme",
+            "Team: Vicious 6"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions: The Rise of Gru",
+                "2022",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Character: Jean Clawed",
+                "Team: Vicious 6"
+            ]
+        }
     },
     {
         "id": "film_14729",
@@ -2221,8 +4904,43 @@ module.exports = [
             "Film: Minions: The Rise of Gru",
             "2022",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Minions:_The_Rise_of_Gru"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Minions:_The_Rise_of_Gru",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Artist: Diana Ross",
+            "Artist: Tame Impala",
+            "Song: Turn Up the Sunshine",
+            "Collaborations",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions: The Rise of Gru",
+                "2022",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Artist: Tame Impala",
+                "Song: Turn Up the Sunshine",
+                "Collaborations",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2020s",
+                "Artist: Tame Impala",
+                "Song: Turn Up the Sunshine"
+            ]
+        }
     },
     {
         "id": "film_14730",
@@ -2243,7 +4961,38 @@ module.exports = [
             "Film: Minions & Monsters",
             "2026",
             "Storyline",
-            "Source: https://www.illumination.com/movie/minions-monsters/"
+            "Source: https://www.illumination.com/movie/minions-monsters/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Character: James",
+            "Character: Henry",
+            "Film sets",
+            "Stunt work",
+            "Film industry"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions & Monsters",
+                "2026",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Character: James",
+                "Character: Henry",
+                "Film sets",
+                "Film industry"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14119"
         ]
     },
     {
@@ -2265,7 +5014,36 @@ module.exports = [
             "Film: Minions & Monsters",
             "2026",
             "Production",
-            "Source: https://www.rottentomatoes.com/m/minions_and_monsters/cast-and-crew"
+            "Source: https://www.rottentomatoes.com/m/minions_and_monsters/cast-and-crew",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Screenwriter: Brian Lynch",
+            "Screenwriter: Pierre Coffin",
+            "Screenplays",
+            "Co-writers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions & Monsters",
+                "2026",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Screenwriter: Pierre Coffin",
+                "Screenplays",
+                "Co-writers"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14123"
         ]
     },
     {
@@ -2287,8 +5065,37 @@ module.exports = [
             "Film: Minions & Monsters",
             "2026",
             "Music",
-            "Source: https://www.rottentomatoes.com/m/minions_and_monsters/cast-and-crew"
-        ]
+            "Source: https://www.rottentomatoes.com/m/minions_and_monsters/cast-and-crew",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Composer: John Powell",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minions & Monsters",
+                "2026",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2020s"
+            ]
+        }
     },
     {
         "id": "film_14733",
@@ -2309,8 +5116,34 @@ module.exports = [
             "Film: Orientation Day",
             "2010",
             "Release",
-            "Source: https://despicableme.fandom.com/wiki/Orientation_Day"
-        ]
+            "Source: https://despicableme.fandom.com/wiki/Orientation_Day",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Short films",
+            "Compilation: Minion Madness",
+            "Home video",
+            "Bonus shorts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Orientation Day",
+                "2010",
+                "Release",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Short films",
+                "Home video",
+                "Bonus shorts"
+            ]
+        }
     },
     {
         "id": "film_14734",
@@ -2331,8 +5164,37 @@ module.exports = [
             "Film: Cro Minion",
             "2015",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Short films",
+            "Minions",
+            "Bulls",
+            "Babysitting",
+            "Prehistoric fantasy"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Cro Minion",
+                "2015",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Short films",
+                "Minions",
+                "Bulls",
+                "Babysitting",
+                "Prehistoric fantasy"
+            ]
+        }
     },
     {
         "id": "film_14735",
@@ -2352,9 +5214,33 @@ module.exports = [
             "Despicable Me / Minions franchise",
             "Film: Binky Nelson Unpacified",
             "2015",
-            "Production",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films",
+            "Release",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Short films",
+            "Family: Nelson",
+            "Home video",
+            "Bonus shorts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "2015",
+                "Release",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Short films",
+                "Family: Nelson",
+                "Home video",
+                "Bonus shorts"
+            ]
+        }
     },
     {
         "id": "film_14736",
@@ -2375,8 +5261,32 @@ module.exports = [
             "Film: Mower Minions",
             "2016",
             "Release",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Short films",
+            "Related film: The Secret Life of Pets",
+            "Theatrical screenings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Mower Minions",
+                "2016",
+                "Release",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Short films",
+                "Theatrical screenings"
+            ]
+        }
     },
     {
         "id": "film_14737",
@@ -2397,8 +5307,35 @@ module.exports = [
             "Film: Yellow Is the New Black",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Short films",
+            "Minions",
+            "Prisons",
+            "Escapes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Yellow Is the New Black",
+                "2018",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Short films",
+                "Minions",
+                "Prisons",
+                "Escapes"
+            ]
+        }
     },
     {
         "id": "film_14738",
@@ -2419,8 +5356,41 @@ module.exports = [
             "Film: Santa’s Little Helpers",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Short films",
+            "Character: Kevin",
+            "Character: Stuart",
+            "Character: Bob",
+            "Santa Claus",
+            "Elves",
+            "Christmas"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Santa’s Little Helpers",
+                "2019",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Short films",
+                "Character: Kevin",
+                "Character: Stuart",
+                "Character: Bob",
+                "Santa Claus",
+                "Elves",
+                "Christmas"
+            ]
+        }
     },
     {
         "id": "film_14739",
@@ -2441,8 +5411,36 @@ module.exports = [
             "Film: Minion Scouts",
             "2019",
             "Release",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2010s",
+            "Short films",
+            "Related film: The Secret Life of Pets 2",
+            "DVD",
+            "Blu-ray",
+            "Bonus shorts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Minion Scouts",
+                "2019",
+                "Release",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2010s",
+                "Short films",
+                "DVD",
+                "Blu-ray",
+                "Bonus shorts"
+            ]
+        }
     },
     {
         "id": "film_14740",
@@ -2463,8 +5461,37 @@ module.exports = [
             "Film: Post Modern Minion",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Short films",
+            "Minions",
+            "Art critics",
+            "Celebrity",
+            "Art galleries"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Post Modern Minion",
+                "2022",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Short films",
+                "Minions",
+                "Art critics",
+                "Celebrity",
+                "Art galleries"
+            ]
+        }
     },
     {
         "id": "film_14741",
@@ -2485,7 +5512,31 @@ module.exports = [
             "Film: Mooned",
             "2023",
             "Release",
-            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Illumination",
+            "2020s",
+            "Short films",
+            "Related film: Migration",
+            "Theatrical screenings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Despicable Me / Minions",
+                "Despicable Me / Minions franchise",
+                "Film: Mooned",
+                "2023",
+                "Release",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Illumination",
+                "2020s",
+                "Short films",
+                "Theatrical screenings"
+            ]
+        }
     }
 ];
