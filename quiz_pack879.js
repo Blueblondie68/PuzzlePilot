@@ -21,8 +21,33 @@ module.exports = [
             "Film: Captain America (1944 serial)",
             "1944",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1940s",
+            "Film serials",
+            "Character: Grant Gardner",
+            "District attorneys",
+            "Legal professions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1944 serial)",
+                "1944",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1940s",
+                "Film serials",
+                "Character: Grant Gardner",
+                "District attorneys",
+                "Legal professions"
+            ]
+        }
     },
     {
         "id": "film_13629",
@@ -43,8 +68,30 @@ module.exports = [
             "Film: Captain America (1944 serial)",
             "1944",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1940s",
+            "Film serials",
+            "Character: Grant Gardner",
+            "Actor: Dick Purcell"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1944 serial)",
+                "1944",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1940s",
+                "Film serials",
+                "Character: Grant Gardner"
+            ]
+        }
     },
     {
         "id": "film_13630",
@@ -65,8 +112,34 @@ module.exports = [
             "Film: Captain America (1944 serial)",
             "1944",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1940s",
+            "Film serials",
+            "Character: Cyrus Maldor",
+            "Character: The Scarab",
+            "Museum curators",
+            "Secret identities"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1944 serial)",
+                "1944",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1940s",
+                "Film serials",
+                "Character: The Scarab",
+                "Museum curators",
+                "Secret identities"
+            ]
+        }
     },
     {
         "id": "film_13631",
@@ -87,8 +160,30 @@ module.exports = [
             "Film: Captain America (1944 serial)",
             "1944",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1940s",
+            "Film serials",
+            "Character: The Scarab",
+            "Actor: Lionel Atwill"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1944 serial)",
+                "1944",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1940s",
+                "Film serials",
+                "Character: The Scarab"
+            ]
+        }
     },
     {
         "id": "film_13632",
@@ -109,8 +204,34 @@ module.exports = [
             "Film: Captain America (1944 serial)",
             "1944",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1940s",
+            "Film serials",
+            "Character: Gail Richards",
+            "Character: Grant Gardner",
+            "Actor: Lorna Gray",
+            "Secretaries"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1944 serial)",
+                "1944",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1940s",
+                "Film serials",
+                "Character: Gail Richards",
+                "Character: Grant Gardner",
+                "Secretaries"
+            ]
+        }
     },
     {
         "id": "film_13633",
@@ -131,8 +252,32 @@ module.exports = [
             "Film: Captain America (1944 serial)",
             "1944",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1940s",
+            "Film serials",
+            "Chapter: The Purple Death",
+            "Opening chapters",
+            "Serial chapters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1944 serial)",
+                "1944",
+                "Production",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1940s",
+                "Film serials",
+                "Opening chapters",
+                "Serial chapters"
+            ]
+        }
     },
     {
         "id": "film_13634",
@@ -153,8 +298,36 @@ module.exports = [
             "Film: Captain America (1944 serial)",
             "1944",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1940s",
+            "Film serials",
+            "Title: Return of Captain America",
+            "1953",
+            "1950s",
+            "Reissues",
+            "Alternate titles"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1944 serial)",
+                "1944",
+                "Production",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1940s",
+                "Film serials",
+                "1953",
+                "1950s",
+                "Reissues",
+                "Alternate titles"
+            ]
+        }
     },
     {
         "id": "film_13635",
@@ -174,9 +347,35 @@ module.exports = [
             "Captain America franchise",
             "Film: Captain America (1944 serial)",
             "1944",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)",
+            "Production",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1940s",
+            "Film serials",
+            "Director: Elmer Clifton",
+            "Director: John English",
+            "Co-directors",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1944 serial)",
+                "1944",
+                "Production",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1940s",
+                "Film serials",
+                "Director: Elmer Clifton",
+                "Co-directors",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_13636",
@@ -197,8 +396,34 @@ module.exports = [
             "Film: Captain America (1944 serial)",
             "1944",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1940s",
+            "Film serials",
+            "Composer: Mort Glickman",
+            "Film scores"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1944 serial)",
+                "1944",
+                "Music",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1940s",
+                "Film serials",
+                "Film scores"
+            ],
+            "Music": [
+                "Film music",
+                "1940s"
+            ]
+        }
     },
     {
         "id": "film_13637",
@@ -219,8 +444,46 @@ module.exports = [
             "Film: Captain America (1979 television film)",
             "1979",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(1979_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1979_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: Steve Rogers",
+            "US Marines",
+            "Artists",
+            "Employment"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1979 television film)",
+                "1979",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: Steve Rogers",
+                "US Marines",
+                "Artists",
+                "Employment"
+            ],
+            "Television": [
+                "Television films",
+                "1979",
+                "Storyline",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Character: Steve Rogers",
+                "US Marines",
+                "Artists",
+                "Employment"
+            ]
+        }
     },
     {
         "id": "film_13638",
@@ -241,8 +504,46 @@ module.exports = [
             "Film: Captain America (1979 television film)",
             "1979",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(1979_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1979_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: Steve Rogers",
+            "FLAG formula",
+            "Acronyms",
+            "Super-soldier serum"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1979 television film)",
+                "1979",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: Steve Rogers",
+                "FLAG formula",
+                "Acronyms",
+                "Super-soldier serum"
+            ],
+            "Television": [
+                "Television films",
+                "1979",
+                "Storyline",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Character: Steve Rogers",
+                "FLAG formula",
+                "Acronyms",
+                "Super-soldier serum"
+            ]
+        }
     },
     {
         "id": "film_13639",
@@ -263,8 +564,46 @@ module.exports = [
             "Film: Captain America (1979 television film)",
             "1979",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(1979_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1979_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: Simon Mills",
+            "Character: Steve Rogers",
+            "Costumes",
+            "Drawings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1979 television film)",
+                "1979",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: Simon Mills",
+                "Character: Steve Rogers",
+                "Costumes",
+                "Drawings"
+            ],
+            "Television": [
+                "Television films",
+                "1979",
+                "Storyline",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Character: Simon Mills",
+                "Character: Steve Rogers",
+                "Costumes",
+                "Drawings"
+            ]
+        }
     },
     {
         "id": "film_13640",
@@ -285,8 +624,46 @@ module.exports = [
             "Film: Captain America (1979 television film)",
             "1979",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(1979_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1979_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: Steve Rogers",
+            "Character: Simon Mills",
+            "Climax",
+            "Villains"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1979 television film)",
+                "1979",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: Steve Rogers",
+                "Character: Simon Mills",
+                "Climax",
+                "Villains"
+            ],
+            "Television": [
+                "Television films",
+                "1979",
+                "Storyline",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Character: Steve Rogers",
+                "Character: Simon Mills",
+                "Climax",
+                "Villains"
+            ]
+        }
     },
     {
         "id": "film_13641",
@@ -307,8 +684,41 @@ module.exports = [
             "Film: Captain America (1979 television film)",
             "1979",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(1979_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1979_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: Steve Rogers",
+            "Actor: Reb Brown",
+            "US Marines"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1979 television film)",
+                "1979",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: Steve Rogers",
+                "US Marines"
+            ],
+            "Television": [
+                "Television films",
+                "1979",
+                "Cast",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Character: Steve Rogers",
+                "US Marines"
+            ]
+        }
     },
     {
         "id": "film_13642",
@@ -329,8 +739,38 @@ module.exports = [
             "Film: Captain America (1979 television film)",
             "1979",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(1979_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1979_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: Wendy Day",
+            "Actor: Heather Menzies"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1979 television film)",
+                "1979",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: Wendy Day"
+            ],
+            "Television": [
+                "Television films",
+                "1979",
+                "Cast",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Character: Wendy Day"
+            ]
+        }
     },
     {
         "id": "film_13643",
@@ -351,8 +791,38 @@ module.exports = [
             "Film: Captain America (1979 television film)",
             "1979",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(1979_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1979_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Director: Rod Holcomb",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1979 television film)",
+                "1979",
+                "Production",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Direction"
+            ],
+            "Television": [
+                "Television films",
+                "1979",
+                "Production",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_13644",
@@ -373,8 +843,50 @@ module.exports = [
             "Film: Captain America (1979 television film)",
             "1979",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(1979_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1979_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Composer: Mike Post",
+            "Composer: Pete Carpenter",
+            "Theme music",
+            "Television music"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1979 television film)",
+                "1979",
+                "Music",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Composer: Mike Post",
+                "Theme music",
+                "Television music"
+            ],
+            "Television": [
+                "Television films",
+                "1979",
+                "Music",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Composer: Mike Post",
+                "Theme music",
+                "Television music"
+            ],
+            "Music": [
+                "Film music",
+                "Television music",
+                "Composer: Mike Post",
+                "1970s"
+            ]
+        }
     },
     {
         "id": "film_13645",
@@ -395,8 +907,46 @@ module.exports = [
             "Film: Captain America II: Death Too Soon",
             "1979",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_II:_Death_Too_Soon"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_II:_Death_Too_Soon",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: Steve Rogers",
+            "Character: Mrs Shaw",
+            "Portraits",
+            "Pensioners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America II: Death Too Soon",
+                "1979",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: Steve Rogers",
+                "Character: Mrs Shaw",
+                "Portraits",
+                "Pensioners"
+            ],
+            "Television": [
+                "Television films",
+                "1979",
+                "Storyline",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Character: Steve Rogers",
+                "Character: Mrs Shaw",
+                "Portraits",
+                "Pensioners"
+            ]
+        }
     },
     {
         "id": "film_13646",
@@ -417,8 +967,43 @@ module.exports = [
             "Film: Captain America II: Death Too Soon",
             "1979",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_II:_Death_Too_Soon"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_II:_Death_Too_Soon",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: General Miguel",
+            "Prisons",
+            "Disguises"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America II: Death Too Soon",
+                "1979",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: General Miguel",
+                "Prisons",
+                "Disguises"
+            ],
+            "Television": [
+                "Television films",
+                "1979",
+                "Storyline",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Character: General Miguel",
+                "Prisons",
+                "Disguises"
+            ]
+        }
     },
     {
         "id": "film_13647",
@@ -439,8 +1024,46 @@ module.exports = [
             "Film: Captain America II: Death Too Soon",
             "1979",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_II:_Death_Too_Soon"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_II:_Death_Too_Soon",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: General Miguel",
+            "Portland",
+            "Ransom",
+            "Fictional threats"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America II: Death Too Soon",
+                "1979",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: General Miguel",
+                "Portland",
+                "Ransom",
+                "Fictional threats"
+            ],
+            "Television": [
+                "Television films",
+                "1979",
+                "Storyline",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Character: General Miguel",
+                "Portland",
+                "Ransom",
+                "Fictional threats"
+            ]
+        }
     },
     {
         "id": "film_13648",
@@ -461,8 +1084,43 @@ module.exports = [
             "Film: Captain America II: Death Too Soon",
             "1979",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_II:_Death_Too_Soon"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_II:_Death_Too_Soon",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: General Miguel",
+            "Accelerated ageing",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America II: Death Too Soon",
+                "1979",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: General Miguel",
+                "Accelerated ageing",
+                "Climax"
+            ],
+            "Television": [
+                "Television films",
+                "1979",
+                "Storyline",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Character: General Miguel",
+                "Accelerated ageing",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_13649",
@@ -483,8 +1141,38 @@ module.exports = [
             "Film: Captain America II: Death Too Soon",
             "1979",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_II:_Death_Too_Soon"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_II:_Death_Too_Soon",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: General Miguel",
+            "Actor: Christopher Lee"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America II: Death Too Soon",
+                "1979",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: General Miguel"
+            ],
+            "Television": [
+                "Television films",
+                "1979",
+                "Cast",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Character: General Miguel"
+            ]
+        }
     },
     {
         "id": "film_13650",
@@ -505,8 +1193,41 @@ module.exports = [
             "Film: Captain America II: Death Too Soon",
             "1979",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_II:_Death_Too_Soon"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_II:_Death_Too_Soon",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: Wendy Day",
+            "Actor: Connie Sellecca",
+            "Recasting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America II: Death Too Soon",
+                "1979",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: Wendy Day",
+                "Recasting"
+            ],
+            "Television": [
+                "Television films",
+                "1979",
+                "Cast",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Character: Wendy Day",
+                "Recasting"
+            ]
+        }
     },
     {
         "id": "film_13651",
@@ -527,8 +1248,38 @@ module.exports = [
             "Film: Captain America II: Death Too Soon",
             "1979",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_II:_Death_Too_Soon"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_II:_Death_Too_Soon",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Director: Ivan Nagy",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America II: Death Too Soon",
+                "1979",
+                "Production",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Direction"
+            ],
+            "Television": [
+                "Television films",
+                "1979",
+                "Production",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_13652",
@@ -549,8 +1300,31 @@ module.exports = [
             "Film: Captain America (1990)",
             "1990",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1990s",
+            "Character: Steve Rogers",
+            "Polio",
+            "Super-soldier programme"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1990)",
+                "1990",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1990s",
+                "Character: Steve Rogers",
+                "Polio",
+                "Super-soldier programme"
+            ]
+        }
     },
     {
         "id": "film_13653",
@@ -571,8 +1345,35 @@ module.exports = [
             "Film: Captain America (1990)",
             "1990",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1990s",
+            "Character: Maria Vaselli",
+            "Italy",
+            "United States",
+            "Defection",
+            "Super-soldier programme"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1990)",
+                "1990",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1990s",
+                "Character: Maria Vaselli",
+                "Italy",
+                "United States",
+                "Defection",
+                "Super-soldier programme"
+            ]
+        }
     },
     {
         "id": "film_13654",
@@ -593,8 +1394,33 @@ module.exports = [
             "Film: Captain America (1990)",
             "1990",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1990s",
+            "Character: Tom Kimball",
+            "Character: Steve Rogers",
+            "Washington, DC",
+            "Photography"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1990)",
+                "1990",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1990s",
+                "Character: Tom Kimball",
+                "Character: Steve Rogers",
+                "Washington, DC",
+                "Photography"
+            ]
+        }
     },
     {
         "id": "film_13655",
@@ -615,8 +1441,32 @@ module.exports = [
             "Film: Captain America (1990)",
             "1990",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1990s",
+            "Character: Steve Rogers",
+            "Character: Bernice",
+            "Character: Sharon Cooperman",
+            "Reunions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1990)",
+                "1990",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1990s",
+                "Character: Steve Rogers",
+                "Character: Bernice",
+                "Reunions"
+            ]
+        }
     },
     {
         "id": "film_13656",
@@ -637,8 +1487,35 @@ module.exports = [
             "Film: Captain America (1990)",
             "1990",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1990s",
+            "Character: Steve Rogers",
+            "Character: Red Skull",
+            "Castles",
+            "Recordings",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1990)",
+                "1990",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1990s",
+                "Character: Steve Rogers",
+                "Character: Red Skull",
+                "Castles",
+                "Recordings",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_13657",
@@ -659,8 +1536,28 @@ module.exports = [
             "Film: Captain America (1990)",
             "1990",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1990s",
+            "Character: Steve Rogers",
+            "Actor: Matt Salinger"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1990)",
+                "1990",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1990s",
+                "Character: Steve Rogers"
+            ]
+        }
     },
     {
         "id": "film_13658",
@@ -681,8 +1578,28 @@ module.exports = [
             "Film: Captain America (1990)",
             "1990",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1990s",
+            "Character: Red Skull",
+            "Actor: Scott Paulin"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1990)",
+                "1990",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1990s",
+                "Character: Red Skull"
+            ]
+        }
     },
     {
         "id": "film_13659",
@@ -702,9 +1619,33 @@ module.exports = [
             "Captain America franchise",
             "Film: Captain America (1990)",
             "1990",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)",
+            "Cast",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1990s",
+            "Character: Bernice",
+            "Character: Sharon Cooperman",
+            "Actor: Kim Gillingham",
+            "Dual roles"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1990)",
+                "1990",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1990s",
+                "Character: Bernice",
+                "Character: Sharon Cooperman",
+                "Dual roles"
+            ]
+        }
     },
     {
         "id": "film_13660",
@@ -725,8 +1666,28 @@ module.exports = [
             "Film: Captain America (1990)",
             "1990",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1990s",
+            "Director: Albert Pyun",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1990)",
+                "1990",
+                "Production",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1990s",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_13661",
@@ -747,8 +1708,32 @@ module.exports = [
             "Film: Captain America (1990)",
             "1990",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1990s",
+            "Composer: Barry Goldberg",
+            "Film scores"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1990)",
+                "1990",
+                "Music",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1990s",
+                "Film scores"
+            ],
+            "Music": [
+                "Film music",
+                "1990s"
+            ]
+        }
     },
     {
         "id": "film_13662",
@@ -769,8 +1754,37 @@ module.exports = [
             "Film: Captain America: The First Avenger",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Johann Schmidt",
+            "Character: Red Skull",
+            "Tesseract",
+            "Tønsberg",
+            "Norway"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The First Avenger",
+                "2011",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Johann Schmidt",
+                "Character: Red Skull",
+                "Tesseract",
+                "Tønsberg",
+                "Norway"
+            ]
+        }
     },
     {
         "id": "film_13663",
@@ -791,8 +1805,35 @@ module.exports = [
             "Film: Captain America: The First Avenger",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Steve Rogers",
+            "Courage",
+            "Military training",
+            "Super-soldier programme"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The First Avenger",
+                "2011",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Steve Rogers",
+                "Courage",
+                "Military training",
+                "Super-soldier programme"
+            ]
+        }
     },
     {
         "id": "film_13664",
@@ -813,8 +1854,36 @@ module.exports = [
             "Film: Captain America: The First Avenger",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Abraham Erskine",
+            "Character: Heinz Kruger",
+            "Character: Steve Rogers",
+            "Assassination",
+            "Super-soldier programme"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The First Avenger",
+                "2011",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Abraham Erskine",
+                "Character: Steve Rogers",
+                "Assassination",
+                "Super-soldier programme"
+            ]
+        }
     },
     {
         "id": "film_13665",
@@ -835,8 +1904,35 @@ module.exports = [
             "Film: Captain America: The First Avenger",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Senator Brandt",
+            "Character: Steve Rogers",
+            "War bonds",
+            "Propaganda"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The First Avenger",
+                "2011",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Senator Brandt",
+                "Character: Steve Rogers",
+                "War bonds",
+                "Propaganda"
+            ]
+        }
     },
     {
         "id": "film_13666",
@@ -857,8 +1953,32 @@ module.exports = [
             "Film: Captain America: The First Avenger",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Steve Rogers",
+            "Team: Howling Commandos",
+            "Rescued soldiers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The First Avenger",
+                "2011",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Steve Rogers",
+                "Rescued soldiers"
+            ]
+        }
     },
     {
         "id": "film_13667",
@@ -879,8 +1999,35 @@ module.exports = [
             "Film: Captain America: The First Avenger",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Bucky Barnes",
+            "Character: Arnim Zola",
+            "Trains",
+            "Presumed deaths"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The First Avenger",
+                "2011",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Bucky Barnes",
+                "Character: Arnim Zola",
+                "Trains",
+                "Presumed deaths"
+            ]
+        }
     },
     {
         "id": "film_13668",
@@ -901,8 +2048,35 @@ module.exports = [
             "Film: Captain America: The First Avenger",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Steve Rogers",
+            "Baseball broadcasts",
+            "Hospital rooms",
+            "Deception"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The First Avenger",
+                "2011",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Steve Rogers",
+                "Baseball broadcasts",
+                "Hospital rooms",
+                "Deception"
+            ]
+        }
     },
     {
         "id": "film_13669",
@@ -923,8 +2097,30 @@ module.exports = [
             "Film: Captain America: The First Avenger",
             "2011",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Abraham Erskine",
+            "Actor: Stanley Tucci"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The First Avenger",
+                "2011",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Abraham Erskine"
+            ]
+        }
     },
     {
         "id": "film_13670",
@@ -945,8 +2141,30 @@ module.exports = [
             "Film: Captain America: The First Avenger",
             "2011",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Chester Phillips",
+            "Actor: Tommy Lee Jones"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The First Avenger",
+                "2011",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Chester Phillips"
+            ]
+        }
     },
     {
         "id": "film_13671",
@@ -967,8 +2185,30 @@ module.exports = [
             "Film: Captain America: The First Avenger",
             "2011",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Director: Joe Johnston",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The First Avenger",
+                "2011",
+                "Production",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_13672",
@@ -989,8 +2229,34 @@ module.exports = [
             "Film: Captain America: The First Avenger",
             "2011",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Composer: Alan Silvestri",
+            "Film scores"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The First Avenger",
+                "2011",
+                "Music",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Film scores"
+            ],
+            "Music": [
+                "Film music",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_13673",
@@ -1011,8 +2277,39 @@ module.exports = [
             "Film: Captain America: The First Avenger",
             "2011",
             "Music",
-            "Source: https://www.prnewswire.com/news-releases/buena-vista-records-presents-captain-america-the-first-avenger-soundtrack-available-on-july-19th-125798338.html"
-        ]
+            "Source: https://www.prnewswire.com/news-releases/buena-vista-records-presents-captain-america-the-first-avenger-soundtrack-available-on-july-19th-125798338.html",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Composer: Alan Menken",
+            "Song: Star Spangled Man",
+            "Film songs",
+            "Songwriting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The First Avenger",
+                "2011",
+                "Music",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Song: Star Spangled Man",
+                "Film songs",
+                "Songwriting"
+            ],
+            "Music": [
+                "Film music",
+                "Song: Star Spangled Man",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_13674",
@@ -1033,8 +2330,35 @@ module.exports = [
             "Film: Captain America: The Winter Soldier",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Natasha Romanoff",
+            "Black Widow",
+            "Hostage rescues",
+            "Computer data"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The Winter Soldier",
+                "2014",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Natasha Romanoff",
+                "Black Widow",
+                "Hostage rescues",
+                "Computer data"
+            ]
+        }
     },
     {
         "id": "film_13675",
@@ -1055,8 +2379,35 @@ module.exports = [
             "Film: Captain America: The Winter Soldier",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Organisation: S.H.I.E.L.D.",
+            "Location: Triskelion",
+            "Project Insight",
+            "Headquarters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The Winter Soldier",
+                "2014",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Organisation: S.H.I.E.L.D.",
+                "Location: Triskelion",
+                "Project Insight",
+                "Headquarters"
+            ]
+        }
     },
     {
         "id": "film_13676",
@@ -1077,8 +2428,37 @@ module.exports = [
             "Film: Captain America: The Winter Soldier",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Arnim Zola",
+            "Organisation: Hydra",
+            "Organisation: S.H.I.E.L.D.",
+            "Artificial intelligence",
+            "Infiltration"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The Winter Soldier",
+                "2014",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Arnim Zola",
+                "Organisation: Hydra",
+                "Organisation: S.H.I.E.L.D.",
+                "Artificial intelligence",
+                "Infiltration"
+            ]
+        }
     },
     {
         "id": "film_13677",
@@ -1099,8 +2479,35 @@ module.exports = [
             "Film: Captain America: The Winter Soldier",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Arnim Zola",
+            "Project Insight",
+            "Organisation: Hydra",
+            "Algorithms"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The Winter Soldier",
+                "2014",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Arnim Zola",
+                "Project Insight",
+                "Organisation: Hydra",
+                "Algorithms"
+            ]
+        }
     },
     {
         "id": "film_13678",
@@ -1121,8 +2528,35 @@ module.exports = [
             "Film: Captain America: The Winter Soldier",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Steve Rogers",
+            "Helicarriers",
+            "Project Insight",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The Winter Soldier",
+                "2014",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Steve Rogers",
+                "Helicarriers",
+                "Project Insight",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_13679",
@@ -1143,8 +2577,34 @@ module.exports = [
             "Film: Captain America: The Winter Soldier",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Nick Fury",
+            "Character: Alexander Pierce",
+            "Location: Triskelion",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The Winter Soldier",
+                "2014",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Alexander Pierce",
+                "Location: Triskelion",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_13680",
@@ -1165,8 +2625,34 @@ module.exports = [
             "Film: Captain America: The Winter Soldier",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Steve Rogers",
+            "Character: Bucky Barnes",
+            "Rescues",
+            "Helicarriers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The Winter Soldier",
+                "2014",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Steve Rogers",
+                "Rescues",
+                "Helicarriers"
+            ]
+        }
     },
     {
         "id": "film_13681",
@@ -1187,8 +2673,30 @@ module.exports = [
             "Film: Captain America: The Winter Soldier",
             "2014",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Alexander Pierce",
+            "Actor: Robert Redford"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The Winter Soldier",
+                "2014",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Alexander Pierce"
+            ]
+        }
     },
     {
         "id": "film_13682",
@@ -1208,9 +2716,33 @@ module.exports = [
             "Captain America franchise",
             "Film: Captain America: The Winter Soldier",
             "2014",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier",
+            "Cast",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Georges Batroc",
+            "Actor: Georges St-Pierre",
+            "Mixed martial arts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The Winter Soldier",
+                "2014",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Georges Batroc",
+                "Mixed martial arts"
+            ]
+        }
     },
     {
         "id": "film_13683",
@@ -1231,8 +2763,34 @@ module.exports = [
             "Film: Captain America: The Winter Soldier",
             "2014",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Composer: Henry Jackman",
+            "Film scores"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The Winter Soldier",
+                "2014",
+                "Music",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Film scores"
+            ],
+            "Music": [
+                "Film music",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_13684",
@@ -1253,8 +2811,35 @@ module.exports = [
             "Film: Captain America: The Winter Soldier",
             "2014",
             "Awards",
-            "Source: https://www.oscars.org/oscars/ceremonies/2015"
-        ]
+            "Source: https://www.oscars.org/oscars/ceremonies/2015",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Academy Awards",
+            "2015",
+            "Visual effects",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The Winter Soldier",
+                "2014",
+                "Awards",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Academy Awards",
+                "2015",
+                "Visual effects",
+                "Nominations"
+            ]
+        }
     },
     {
         "id": "film_13685",
@@ -1275,8 +2860,36 @@ module.exports = [
             "Film: Captain America: Civil War",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Brock Rumlow",
+            "Crossbones",
+            "Lagos",
+            "Nigeria",
+            "Opening scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Civil War",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Crossbones",
+                "Lagos",
+                "Nigeria",
+                "Opening scenes"
+            ]
+        }
     },
     {
         "id": "film_13686",
@@ -1297,8 +2910,35 @@ module.exports = [
             "Film: Captain America: Civil War",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: T’Chaka",
+            "Sokovia Accords",
+            "United Nations",
+            "Wakanda"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Civil War",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: T’Chaka",
+                "Sokovia Accords",
+                "United Nations",
+                "Wakanda"
+            ]
+        }
     },
     {
         "id": "film_13687",
@@ -1319,8 +2959,34 @@ module.exports = [
             "Film: Captain America: Civil War",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Helmut Zemo",
+            "Character: Bucky Barnes",
+            "Psychiatrists",
+            "Disguises"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Civil War",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Bucky Barnes",
+                "Psychiatrists",
+                "Disguises"
+            ]
+        }
     },
     {
         "id": "film_13688",
@@ -1341,8 +3007,38 @@ module.exports = [
             "Film: Captain America: Civil War",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Tony Stark",
+            "Character: Peter Parker",
+            "Spider-Man",
+            "Queens",
+            "New York",
+            "Recruitment"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Civil War",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Tony Stark",
+                "Spider-Man",
+                "Queens",
+                "New York",
+                "Recruitment"
+            ]
+        }
     },
     {
         "id": "film_13689",
@@ -1363,8 +3059,37 @@ module.exports = [
             "Film: Captain America: Civil War",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Vision",
+            "Character: James Rhodes",
+            "War Machine",
+            "Airport confrontation",
+            "Injuries"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Civil War",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Vision",
+                "Character: James Rhodes",
+                "War Machine",
+                "Airport confrontation",
+                "Injuries"
+            ]
+        }
     },
     {
         "id": "film_13690",
@@ -1385,8 +3110,34 @@ module.exports = [
             "Film: Captain America: Civil War",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Steve Rogers",
+            "Location: The Raft",
+            "Imprisonment",
+            "Airport confrontation"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Civil War",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Steve Rogers",
+                "Imprisonment",
+                "Airport confrontation"
+            ]
+        }
     },
     {
         "id": "film_13691",
@@ -1407,8 +3158,41 @@ module.exports = [
             "Film: Captain America: Civil War",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Helmut Zemo",
+            "Character: Tony Stark",
+            "Character: Bucky Barnes",
+            "1991",
+            "1990s",
+            "Recordings",
+            "Family revelations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Civil War",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Helmut Zemo",
+                "Character: Tony Stark",
+                "Character: Bucky Barnes",
+                "1991",
+                "1990s",
+                "Recordings",
+                "Family revelations"
+            ]
+        }
     },
     {
         "id": "film_13692",
@@ -1429,8 +3213,36 @@ module.exports = [
             "Film: Captain America: Civil War",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Helmut Zemo",
+            "Character: T’Challa",
+            "Siberia",
+            "Rescues",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Civil War",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Helmut Zemo",
+                "Siberia",
+                "Rescues",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_13693",
@@ -1451,8 +3263,35 @@ module.exports = [
             "Film: Captain America: Civil War",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Bucky Barnes",
+            "Wakanda",
+            "Cryogenic sleep",
+            "Mid-credits scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Civil War",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Bucky Barnes",
+                "Wakanda",
+                "Cryogenic sleep",
+                "Mid-credits scenes"
+            ]
+        }
     },
     {
         "id": "film_13694",
@@ -1473,8 +3312,30 @@ module.exports = [
             "Film: Captain America: Civil War",
             "2016",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Helmut Zemo",
+            "Actor: Daniel Brühl"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Civil War",
+                "2016",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Helmut Zemo"
+            ]
+        }
     },
     {
         "id": "film_13695",
@@ -1495,8 +3356,30 @@ module.exports = [
             "Film: Captain America: Civil War",
             "2016",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Everett Ross",
+            "Actor: Martin Freeman"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Civil War",
+                "2016",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Everett Ross"
+            ]
+        }
     },
     {
         "id": "film_13696",
@@ -1517,8 +3400,35 @@ module.exports = [
             "Film: Captain America: Civil War",
             "2016",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Director: Anthony Russo",
+            "Director: Joe Russo",
+            "Co-directors",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Civil War",
+                "2016",
+                "Production",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Director: Anthony Russo",
+                "Director: Joe Russo",
+                "Co-directors",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_13697",
@@ -1539,8 +3449,34 @@ module.exports = [
             "Film: Captain America: Civil War",
             "2016",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Composer: Henry Jackman",
+            "Film scores"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Civil War",
+                "2016",
+                "Music",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Film scores"
+            ],
+            "Music": [
+                "Film music",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_13698",
@@ -1561,8 +3497,36 @@ module.exports = [
             "Film: Iron Man & Captain America: Heroes United",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Heroes_United"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Heroes_United",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Animated films",
+            "Marvel Animation",
+            "Character: Red Skull",
+            "Character: Taskmaster",
+            "Character: Steve Rogers",
+            "Kidnappings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Iron Man & Captain America: Heroes United",
+                "2014",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Animated films",
+                "Marvel Animation",
+                "Character: Red Skull",
+                "Character: Steve Rogers",
+                "Kidnappings"
+            ]
+        }
     },
     {
         "id": "film_13699",
@@ -1583,8 +3547,37 @@ module.exports = [
             "Film: Iron Man & Captain America: Heroes United",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Heroes_United"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Heroes_United",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Animated films",
+            "Marvel Animation",
+            "Character: Red Skull",
+            "Character: Steve Rogers",
+            "Blood",
+            "Super-soldier programme"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Iron Man & Captain America: Heroes United",
+                "2014",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Animated films",
+                "Marvel Animation",
+                "Character: Red Skull",
+                "Character: Steve Rogers",
+                "Blood",
+                "Super-soldier programme"
+            ]
+        }
     },
     {
         "id": "film_13700",
@@ -1605,8 +3598,36 @@ module.exports = [
             "Film: Iron Man & Captain America: Heroes United",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Heroes_United"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Heroes_United",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Animated films",
+            "Marvel Animation",
+            "Character: Iron Man",
+            "Character: Hulk",
+            "Character: Iron Master",
+            "Team-ups"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Iron Man & Captain America: Heroes United",
+                "2014",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Animated films",
+                "Marvel Animation",
+                "Character: Iron Man",
+                "Character: Iron Master",
+                "Team-ups"
+            ]
+        }
     },
     {
         "id": "film_13701",
@@ -1627,8 +3648,34 @@ module.exports = [
             "Film: Iron Man & Captain America: Heroes United",
             "2014",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Heroes_United"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Heroes_United",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Animated films",
+            "Marvel Animation",
+            "Character: Captain America",
+            "Actor: Roger Craig Smith",
+            "Voice cast"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Iron Man & Captain America: Heroes United",
+                "2014",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Animated films",
+                "Marvel Animation",
+                "Character: Captain America",
+                "Voice cast"
+            ]
+        }
     },
     {
         "id": "film_13702",
@@ -1649,8 +3696,34 @@ module.exports = [
             "Film: Iron Man & Captain America: Heroes United",
             "2014",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Heroes_United"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Heroes_United",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Animated films",
+            "Marvel Animation",
+            "Character: Taskmaster",
+            "Actor: Clancy Brown",
+            "Voice cast"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Iron Man & Captain America: Heroes United",
+                "2014",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Animated films",
+                "Marvel Animation",
+                "Character: Taskmaster",
+                "Voice cast"
+            ]
+        }
     },
     {
         "id": "film_13703",
@@ -1671,8 +3744,34 @@ module.exports = [
             "Film: Iron Man & Captain America: Heroes United",
             "2014",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Heroes_United"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Heroes_United",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Animated films",
+            "Marvel Animation",
+            "Director: Leo Riley",
+            "Animation",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Iron Man & Captain America: Heroes United",
+                "2014",
+                "Production",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Animated films",
+                "Marvel Animation",
+                "Animation",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_13704",
@@ -1693,8 +3792,39 @@ module.exports = [
             "Film: Captain America: Brave New World",
             "2025",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Sam Wilson",
+            "Character: Joaquin Torres",
+            "Character: Sidewinder",
+            "Oaxaca",
+            "Mexico",
+            "Opening scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Brave New World",
+                "2025",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Sam Wilson",
+                "Character: Joaquin Torres",
+                "Character: Sidewinder",
+                "Oaxaca",
+                "Mexico",
+                "Opening scenes"
+            ]
+        }
     },
     {
         "id": "film_13705",
@@ -1715,8 +3845,35 @@ module.exports = [
             "Film: Captain America: Brave New World",
             "2025",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Adamantium",
+            "Treaties",
+            "International negotiations",
+            "Fictional metals"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Brave New World",
+                "2025",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Adamantium",
+                "Treaties",
+                "International negotiations",
+                "Fictional metals"
+            ]
+        }
     },
     {
         "id": "film_13706",
@@ -1737,8 +3894,38 @@ module.exports = [
             "Film: Captain America: Brave New World",
             "2025",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Song: Mr. Blue",
+            "White House",
+            "Mind control",
+            "Soundtrack cues"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Brave New World",
+                "2025",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "White House",
+                "Mind control",
+                "Soundtrack cues"
+            ],
+            "Music": [
+                "Film music",
+                "2020s"
+            ]
+        }
     },
     {
         "id": "film_13707",
@@ -1759,8 +3946,34 @@ module.exports = [
             "Film: Captain America: Brave New World",
             "2025",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Isaiah Bradley",
+            "Super-soldiers",
+            "White House",
+            "Summits"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Brave New World",
+                "2025",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Super-soldiers",
+                "White House",
+                "Summits"
+            ]
+        }
     },
     {
         "id": "film_13708",
@@ -1781,8 +3994,34 @@ module.exports = [
             "Film: Captain America: Brave New World",
             "2025",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Thaddeus Ross",
+            "Character: Samuel Sterns",
+            "Location: Camp Echo One",
+            "Imprisonment"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Brave New World",
+                "2025",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Thaddeus Ross",
+                "Character: Samuel Sterns",
+                "Imprisonment"
+            ]
+        }
     },
     {
         "id": "film_13709",
@@ -1803,8 +4042,37 @@ module.exports = [
             "Film: Captain America: Brave New World",
             "2025",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Japan",
+            "United States",
+            "Naval confrontation",
+            "Mind control",
+            "Pilots"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Brave New World",
+                "2025",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Japan",
+                "United States",
+                "Naval confrontation",
+                "Mind control",
+                "Pilots"
+            ]
+        }
     },
     {
         "id": "film_13710",
@@ -1825,8 +4093,35 @@ module.exports = [
             "Film: Captain America: Brave New World",
             "2025",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Thaddeus Ross",
+            "Gamma radiation",
+            "Medication",
+            "Transformation"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Brave New World",
+                "2025",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Thaddeus Ross",
+                "Gamma radiation",
+                "Medication",
+                "Transformation"
+            ]
+        }
     },
     {
         "id": "film_13711",
@@ -1847,8 +4142,37 @@ module.exports = [
             "Film: Captain America: Brave New World",
             "2025",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Thaddeus Ross",
+            "Character: Betty Ross",
+            "Washington, DC",
+            "Cherry blossoms",
+            "Family memories"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Brave New World",
+                "2025",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Thaddeus Ross",
+                "Character: Betty Ross",
+                "Washington, DC",
+                "Cherry blossoms",
+                "Family memories"
+            ]
+        }
     },
     {
         "id": "film_13712",
@@ -1869,8 +4193,34 @@ module.exports = [
             "Film: Captain America: Brave New World",
             "2025",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Thaddeus Ross",
+            "Location: The Raft",
+            "Resignations",
+            "Imprisonment"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Brave New World",
+                "2025",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Thaddeus Ross",
+                "Resignations",
+                "Imprisonment"
+            ]
+        }
     },
     {
         "id": "film_13713",
@@ -1891,8 +4241,30 @@ module.exports = [
             "Film: Captain America: Brave New World",
             "2025",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Thaddeus Ross",
+            "Actor: Harrison Ford"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Brave New World",
+                "2025",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Thaddeus Ross"
+            ]
+        }
     },
     {
         "id": "film_13714",
@@ -1913,8 +4285,30 @@ module.exports = [
             "Film: Captain America: Brave New World",
             "2025",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Ruth Bat-Seraph",
+            "Actor: Shira Haas"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Brave New World",
+                "2025",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Ruth Bat-Seraph"
+            ]
+        }
     },
     {
         "id": "film_13715",
@@ -1935,8 +4329,32 @@ module.exports = [
             "Film: Captain America: Brave New World",
             "2025",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Joaquin Torres",
+            "Falcon",
+            "Actor: Danny Ramirez"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Brave New World",
+                "2025",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Joaquin Torres",
+                "Falcon"
+            ]
+        }
     },
     {
         "id": "film_13716",
@@ -1957,8 +4375,30 @@ module.exports = [
             "Film: Captain America: Brave New World",
             "2025",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Director: Julius Onah",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Brave New World",
+                "2025",
+                "Production",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_13717",
@@ -1979,8 +4419,34 @@ module.exports = [
             "Film: Captain America: Brave New World",
             "2025",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Composer: Laura Karpman",
+            "Film scores"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Brave New World",
+                "2025",
+                "Music",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Film scores"
+            ],
+            "Music": [
+                "Film music",
+                "2020s"
+            ]
+        }
     },
     {
         "id": "film_13718",
@@ -2001,8 +4467,35 @@ module.exports = [
             "Film: Captain America: Brave New World",
             "2025",
             "Awards",
-            "Source: https://www.imdb.com/title/tt14513804/awards/"
-        ]
+            "Source: https://www.imdb.com/title/tt14513804/awards/",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Saturn Awards",
+            "2026",
+            "Best Cinematic Adaptation",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Brave New World",
+                "2025",
+                "Awards",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Saturn Awards",
+                "2026",
+                "Best Cinematic Adaptation",
+                "Nominations"
+            ]
+        }
     },
     {
         "id": "film_14410",
@@ -2023,8 +4516,33 @@ module.exports = [
             "Film: Captain America (1944 serial)",
             "1944",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1940s",
+            "Film serials",
+            "Character: The Scarab",
+            "Fictional inventions",
+            "Dynamic Vibrator"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1944 serial)",
+                "1944",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1940s",
+                "Film serials",
+                "Character: The Scarab",
+                "Fictional inventions",
+                "Dynamic Vibrator"
+            ]
+        }
     },
     {
         "id": "film_14411",
@@ -2045,8 +4563,33 @@ module.exports = [
             "Film: Captain America (1944 serial)",
             "1944",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1940s",
+            "Film serials",
+            "Character: The Scarab",
+            "Fictional inventions",
+            "Electronic Firebolt"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1944 serial)",
+                "1944",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1940s",
+                "Film serials",
+                "Character: The Scarab",
+                "Fictional inventions",
+                "Electronic Firebolt"
+            ]
+        }
     },
     {
         "id": "film_14412",
@@ -2067,8 +4610,32 @@ module.exports = [
             "Film: Captain America (1944 serial)",
             "1944",
             "Cast",
-            "Source: https://marvel.fandom.com/wiki/Captain_America_(1944_film_serial)"
-        ]
+            "Source: https://marvel.fandom.com/wiki/Captain_America_(1944_film_serial)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1940s",
+            "Film serials",
+            "Character: Professor Lyman",
+            "Actor: Frank Reicher",
+            "Opening chapters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1944 serial)",
+                "1944",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1940s",
+                "Film serials",
+                "Character: Professor Lyman",
+                "Opening chapters"
+            ]
+        }
     },
     {
         "id": "film_14413",
@@ -2089,8 +4656,30 @@ module.exports = [
             "Film: Captain America (1944 serial)",
             "1944",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1940s",
+            "Film serials",
+            "Studio: Republic Pictures",
+            "Studios"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1944 serial)",
+                "1944",
+                "Production",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1940s",
+                "Film serials",
+                "Studios"
+            ]
+        }
     },
     {
         "id": "film_14414",
@@ -2111,8 +4700,29 @@ module.exports = [
             "Film: Captain America (1944 serial)",
             "1944",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1940s",
+            "Film serials",
+            "Chapter counts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1944 serial)",
+                "1944",
+                "Production",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1940s",
+                "Film serials",
+                "Chapter counts"
+            ]
+        }
     },
     {
         "id": "film_14415",
@@ -2132,9 +4742,33 @@ module.exports = [
             "Captain America franchise",
             "Film: Captain America (1944 serial)",
             "1944",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)",
+            "Production",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1940s",
+            "Film serials",
+            "Chapter: The Toll of Doom",
+            "Final chapters",
+            "Serial chapters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1944 serial)",
+                "1944",
+                "Production",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1940s",
+                "Film serials",
+                "Final chapters",
+                "Serial chapters"
+            ]
+        }
     },
     {
         "id": "film_14416",
@@ -2155,8 +4789,43 @@ module.exports = [
             "Film: Captain America (1979 television film)",
             "1979",
             "Storyline",
-            "Source: https://psychodrivein.com/jamming-it-down-their-throats-captain-america-captain-america-2-1979/"
-        ]
+            "Source: https://psychodrivein.com/jamming-it-down-their-throats-captain-america-captain-america-2-1979/",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: Lou Brackett",
+            "Fictional weapons",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1979 television film)",
+                "1979",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: Lou Brackett",
+                "Fictional weapons",
+                "Climax"
+            ],
+            "Television": [
+                "Television films",
+                "1979",
+                "Storyline",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Character: Lou Brackett",
+                "Fictional weapons",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_14417",
@@ -2177,8 +4846,46 @@ module.exports = [
             "Film: Captain America (1979 television film)",
             "1979",
             "Storyline",
-            "Source: https://psychodrivein.com/jamming-it-down-their-throats-captain-america-captain-america-2-1979/"
-        ]
+            "Source: https://psychodrivein.com/jamming-it-down-their-throats-captain-america-captain-america-2-1979/",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: Steve Rogers",
+            "Character: Lou Brackett",
+            "Lorries",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1979 television film)",
+                "1979",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: Steve Rogers",
+                "Character: Lou Brackett",
+                "Lorries",
+                "Climax"
+            ],
+            "Television": [
+                "Television films",
+                "1979",
+                "Storyline",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Character: Steve Rogers",
+                "Character: Lou Brackett",
+                "Lorries",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_14418",
@@ -2199,8 +4906,46 @@ module.exports = [
             "Film: Captain America (1979 television film)",
             "1979",
             "Storyline",
-            "Source: https://psychodrivein.com/jamming-it-down-their-throats-captain-america-captain-america-2-1979/"
-        ]
+            "Source: https://psychodrivein.com/jamming-it-down-their-throats-captain-america-captain-america-2-1979/",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: Simon Mills",
+            "Character: Steve Rogers",
+            "Motorcycles",
+            "Fictional vehicles"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1979 television film)",
+                "1979",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: Simon Mills",
+                "Character: Steve Rogers",
+                "Motorcycles",
+                "Fictional vehicles"
+            ],
+            "Television": [
+                "Television films",
+                "1979",
+                "Storyline",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Character: Simon Mills",
+                "Character: Steve Rogers",
+                "Motorcycles",
+                "Fictional vehicles"
+            ]
+        }
     },
     {
         "id": "film_14419",
@@ -2221,8 +4966,41 @@ module.exports = [
             "Film: Captain America (1979 television film)",
             "1979",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(1979_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1979_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: Lou Brackett",
+            "Actor: Steve Forrest",
+            "Oil industry"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1979 television film)",
+                "1979",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: Lou Brackett",
+                "Oil industry"
+            ],
+            "Television": [
+                "Television films",
+                "1979",
+                "Cast",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Character: Lou Brackett",
+                "Oil industry"
+            ]
+        }
     },
     {
         "id": "film_14420",
@@ -2243,8 +5021,41 @@ module.exports = [
             "Film: Captain America (1979 television film)",
             "1979",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(1979_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1979_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Network: CBS",
+            "US television",
+            "Television broadcasts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1979 television film)",
+                "1979",
+                "Production",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "US television",
+                "Television broadcasts"
+            ],
+            "Television": [
+                "Television films",
+                "1979",
+                "Production",
+                "Marvel Comics adaptations",
+                "1970s",
+                "US television",
+                "Television broadcasts"
+            ]
+        }
     },
     {
         "id": "film_14421",
@@ -2265,8 +5076,44 @@ module.exports = [
             "Film: Captain America II: Death Too Soon",
             "1979",
             "Storyline",
-            "Source: https://psychodrivein.com/jamming-it-down-their-throats-captain-america-captain-america-2-1979/"
-        ]
+            "Source: https://psychodrivein.com/jamming-it-down-their-throats-captain-america-captain-america-2-1979/",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: Steve Rogers",
+            "Animal character: Heathcliff",
+            "Cats",
+            "Pets"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America II: Death Too Soon",
+                "1979",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: Steve Rogers",
+                "Cats",
+                "Pets"
+            ],
+            "Television": [
+                "Television films",
+                "1979",
+                "Storyline",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Character: Steve Rogers",
+                "Cats",
+                "Pets"
+            ]
+        }
     },
     {
         "id": "film_14422",
@@ -2287,8 +5134,46 @@ module.exports = [
             "Film: Captain America II: Death Too Soon",
             "1979",
             "Storyline",
-            "Source: https://psychodrivein.com/jamming-it-down-their-throats-captain-america-captain-america-2-1979/"
-        ]
+            "Source: https://psychodrivein.com/jamming-it-down-their-throats-captain-america-captain-america-2-1979/",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: Steve Rogers",
+            "Police",
+            "Prisons",
+            "Superhuman strength"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America II: Death Too Soon",
+                "1979",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: Steve Rogers",
+                "Police",
+                "Prisons",
+                "Superhuman strength"
+            ],
+            "Television": [
+                "Television films",
+                "1979",
+                "Storyline",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Character: Steve Rogers",
+                "Police",
+                "Prisons",
+                "Superhuman strength"
+            ]
+        }
     },
     {
         "id": "film_14423",
@@ -2309,8 +5194,49 @@ module.exports = [
             "Film: Captain America II: Death Too Soon",
             "1979",
             "Storyline",
-            "Source: https://psychodrivein.com/jamming-it-down-their-throats-captain-america-captain-america-2-1979/"
-        ]
+            "Source: https://psychodrivein.com/jamming-it-down-their-throats-captain-america-captain-america-2-1979/",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: Steve Rogers",
+            "Character: Pete",
+            "Lambs",
+            "Puppies",
+            "Endings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America II: Death Too Soon",
+                "1979",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: Steve Rogers",
+                "Character: Pete",
+                "Lambs",
+                "Puppies",
+                "Endings"
+            ],
+            "Television": [
+                "Television films",
+                "1979",
+                "Storyline",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Character: Steve Rogers",
+                "Character: Pete",
+                "Lambs",
+                "Puppies",
+                "Endings"
+            ]
+        }
     },
     {
         "id": "film_14424",
@@ -2331,8 +5257,49 @@ module.exports = [
             "Film: Captain America II: Death Too Soon",
             "1979",
             "Storyline",
-            "Source: https://psychodrivein.com/jamming-it-down-their-throats-captain-america-captain-america-2-1979/"
-        ]
+            "Source: https://psychodrivein.com/jamming-it-down-their-throats-captain-america-captain-america-2-1979/",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: Steve Rogers",
+            "Character: General Miguel",
+            "Motorcycles",
+            "Hang gliders",
+            "Chase scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America II: Death Too Soon",
+                "1979",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: Steve Rogers",
+                "Character: General Miguel",
+                "Motorcycles",
+                "Hang gliders",
+                "Chase scenes"
+            ],
+            "Television": [
+                "Television films",
+                "1979",
+                "Storyline",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Character: Steve Rogers",
+                "Character: General Miguel",
+                "Motorcycles",
+                "Hang gliders",
+                "Chase scenes"
+            ]
+        }
     },
     {
         "id": "film_14425",
@@ -2353,8 +5320,44 @@ module.exports = [
             "Film: Captain America II: Death Too Soon",
             "1979",
             "Cast",
-            "Source: https://www.tvguide.com/movies/captain-america-ii-death-too-soon/cast/2030125373/"
-        ]
+            "Source: https://www.tvguide.com/movies/captain-america-ii-death-too-soon/cast/2030125373/",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: Helen Moore",
+            "Character: Pete",
+            "Actor: Katherine Justice",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America II: Death Too Soon",
+                "1979",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: Helen Moore",
+                "Character: Pete",
+                "Family"
+            ],
+            "Television": [
+                "Television films",
+                "1979",
+                "Cast",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Character: Helen Moore",
+                "Character: Pete",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_14426",
@@ -2375,8 +5378,33 @@ module.exports = [
             "Film: Captain America (1990)",
             "1990",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1990s",
+            "Character: Steve Rogers",
+            "Washington, DC",
+            "Alaska",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1990)",
+                "1990",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1990s",
+                "Character: Steve Rogers",
+                "Washington, DC",
+                "Alaska",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_14427",
@@ -2397,8 +5425,33 @@ module.exports = [
             "Film: Captain America (1990)",
             "1990",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1990s",
+            "Character: Tom Kimball",
+            "Character: Red Skull",
+            "Environmental protection",
+            "US presidents"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1990)",
+                "1990",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1990s",
+                "Character: Tom Kimball",
+                "Character: Red Skull",
+                "Environmental protection",
+                "US presidents"
+            ]
+        }
     },
     {
         "id": "film_14428",
@@ -2419,8 +5472,37 @@ module.exports = [
             "Film: Captain America (1990)",
             "1990",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1990s",
+            "Character: Steve Rogers",
+            "Character: Sharon Cooperman",
+            "Character: Maria Vaselli",
+            "Character: Red Skull",
+            "Diaries",
+            "Identity"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1990)",
+                "1990",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1990s",
+                "Character: Steve Rogers",
+                "Character: Sharon Cooperman",
+                "Character: Maria Vaselli",
+                "Character: Red Skull",
+                "Diaries",
+                "Identity"
+            ]
+        }
     },
     {
         "id": "film_14429",
@@ -2441,8 +5523,30 @@ module.exports = [
             "Film: Captain America (1990)",
             "1990",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1990s",
+            "Character: Tom Kimball",
+            "Actor: Ronny Cox",
+            "US presidents"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1990)",
+                "1990",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1990s",
+                "Character: Tom Kimball",
+                "US presidents"
+            ]
+        }
     },
     {
         "id": "film_14430",
@@ -2463,8 +5567,30 @@ module.exports = [
             "Film: Captain America (1990)",
             "1990",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1990s",
+            "Character: Sam Kolawetz",
+            "Actor: Ned Beatty",
+            "Journalists"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1990)",
+                "1990",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1990s",
+                "Character: Sam Kolawetz",
+                "Journalists"
+            ]
+        }
     },
     {
         "id": "film_14431",
@@ -2485,8 +5611,32 @@ module.exports = [
             "Film: Captain America (1990)",
             "1990",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1990s",
+            "Character: Valentina",
+            "Character: Red Skull",
+            "Actor: Francesca Neri",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1990)",
+                "1990",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1990s",
+                "Character: Valentina",
+                "Character: Red Skull",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_14432",
@@ -2507,8 +5657,31 @@ module.exports = [
             "Film: Captain America (1990)",
             "1990",
             "Filming locations",
-            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1990s",
+            "Yugoslavia",
+            "Italy",
+            "Location doubles"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America (1990)",
+                "1990",
+                "Filming locations",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1990s",
+                "Yugoslavia",
+                "Italy",
+                "Location doubles"
+            ]
+        }
     },
     {
         "id": "film_14433",
@@ -2529,8 +5702,35 @@ module.exports = [
             "Film: Captain America: The First Avenger",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Steve Rogers",
+            "Character: Bucky Barnes",
+            "World Exposition of Tomorrow",
+            "World fairs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The First Avenger",
+                "2011",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Steve Rogers",
+                "Character: Bucky Barnes",
+                "World Exposition of Tomorrow",
+                "World fairs"
+            ]
+        }
     },
     {
         "id": "film_14434",
@@ -2551,8 +5751,37 @@ module.exports = [
             "Film: Captain America: The First Avenger",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Steve Rogers",
+            "107th Infantry Regiment",
+            "Organisation: Hydra",
+            "Rescues",
+            "Second World War"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The First Avenger",
+                "2011",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Steve Rogers",
+                "107th Infantry Regiment",
+                "Organisation: Hydra",
+                "Rescues",
+                "Second World War"
+            ]
+        }
     },
     {
         "id": "film_14435",
@@ -2573,8 +5802,37 @@ module.exports = [
             "Film: Captain America: The First Avenger",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Steve Rogers",
+            "Organisation: Hydra",
+            "Aircraft: Valkyrie",
+            "Arctic",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The First Avenger",
+                "2011",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Steve Rogers",
+                "Organisation: Hydra",
+                "Aircraft: Valkyrie",
+                "Arctic",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_14436",
@@ -2595,8 +5853,37 @@ module.exports = [
             "Film: Captain America: The First Avenger",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Howard Stark",
+            "Character: Steve Rogers",
+            "Vibranium",
+            "Shields",
+            "Fictional metals"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The First Avenger",
+                "2011",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Howard Stark",
+                "Character: Steve Rogers",
+                "Vibranium",
+                "Shields",
+                "Fictional metals"
+            ]
+        }
     },
     {
         "id": "film_14437",
@@ -2617,8 +5904,32 @@ module.exports = [
             "Film: Captain America: The First Avenger",
             "2011",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Heinz Kruger",
+            "Actor: Richard Armitage",
+            "Organisation: Hydra"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The First Avenger",
+                "2011",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Heinz Kruger",
+                "Organisation: Hydra"
+            ]
+        }
     },
     {
         "id": "film_14438",
@@ -2639,8 +5950,34 @@ module.exports = [
             "Film: Captain America: The First Avenger",
             "2011",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Dum Dum Dugan",
+            "Team: Howling Commandos",
+            "Actor: Neal McDonough",
+            "Bowler hats"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The First Avenger",
+                "2011",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Dum Dum Dugan",
+                "Team: Howling Commandos",
+                "Bowler hats"
+            ]
+        }
     },
     {
         "id": "film_14439",
@@ -2661,8 +5998,32 @@ module.exports = [
             "Film: Captain America: The First Avenger",
             "2011",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Gabe Jones",
+            "Team: Howling Commandos",
+            "Actor: Derek Luke"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The First Avenger",
+                "2011",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Gabe Jones",
+                "Team: Howling Commandos"
+            ]
+        }
     },
     {
         "id": "film_14440",
@@ -2683,8 +6044,39 @@ module.exports = [
             "Film: Captain America: The First Avenger",
             "2011",
             "Filming locations",
-            "Source: https://www.visitmanchester.com/things-to-see-and-do/tours-sightseeing/walking-tours/manchester-film-tv-map/"
-        ]
+            "Source: https://www.visitmanchester.com/things-to-see-and-do/tours-sightseeing/walking-tours/manchester-film-tv-map/",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Manchester",
+            "England",
+            "United Kingdom",
+            "New York",
+            "1940s",
+            "Location doubles"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The First Avenger",
+                "2011",
+                "Filming locations",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Manchester",
+                "England",
+                "United Kingdom",
+                "New York",
+                "1940s",
+                "Location doubles"
+            ]
+        }
     },
     {
         "id": "film_14441",
@@ -2705,8 +6097,40 @@ module.exports = [
             "Film: Captain America: The First Avenger",
             "2011",
             "Music",
-            "Source: https://www.movienco.co.uk/films/captain-america-the-first-avenger/soundtracks/"
-        ]
+            "Source: https://www.movienco.co.uk/films/captain-america-the-first-avenger/soundtracks/",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Composer: Alan Menken",
+            "Lyricist: David Zippel",
+            "Song: Star Spangled Man",
+            "Songwriting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The First Avenger",
+                "2011",
+                "Music",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Composer: Alan Menken",
+                "Song: Star Spangled Man",
+                "Songwriting"
+            ],
+            "Music": [
+                "Film music",
+                "Composer: Alan Menken",
+                "Song: Star Spangled Man",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_14442",
@@ -2727,8 +6151,35 @@ module.exports = [
             "Film: Captain America: The Winter Soldier",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Organisation: S.H.I.E.L.D.",
+            "Character: Georges Batroc",
+            "Ship: Lemurian Star",
+            "Opening scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The Winter Soldier",
+                "2014",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Organisation: S.H.I.E.L.D.",
+                "Character: Georges Batroc",
+                "Ship: Lemurian Star",
+                "Opening scenes"
+            ]
+        }
     },
     {
         "id": "film_14443",
@@ -2749,8 +6200,34 @@ module.exports = [
             "Film: Captain America: The Winter Soldier",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Sharon Carter",
+            "Character: Steve Rogers",
+            "Alias: Kate",
+            "Undercover identities"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The Winter Soldier",
+                "2014",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Sharon Carter",
+                "Character: Steve Rogers",
+                "Undercover identities"
+            ]
+        }
     },
     {
         "id": "film_14444",
@@ -2771,8 +6248,37 @@ module.exports = [
             "Film: Captain America: The Winter Soldier",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Bucky Barnes",
+            "Smithsonian Institution",
+            "Museums",
+            "Post-credits scenes",
+            "Identity"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The Winter Soldier",
+                "2014",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Bucky Barnes",
+                "Smithsonian Institution",
+                "Museums",
+                "Post-credits scenes",
+                "Identity"
+            ]
+        }
     },
     {
         "id": "film_14445",
@@ -2793,8 +6299,39 @@ module.exports = [
             "Film: Captain America: The Winter Soldier",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Natasha Romanoff",
+            "Black Widow",
+            "Organisation: Hydra",
+            "Organisation: S.H.I.E.L.D.",
+            "Classified files",
+            "Revelations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The Winter Soldier",
+                "2014",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Natasha Romanoff",
+                "Black Widow",
+                "Organisation: Hydra",
+                "Organisation: S.H.I.E.L.D.",
+                "Classified files",
+                "Revelations"
+            ]
+        }
     },
     {
         "id": "film_14446",
@@ -2815,8 +6352,34 @@ module.exports = [
             "Film: Captain America: The Winter Soldier",
             "2014",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Jasper Sitwell",
+            "Actor: Maximiliano Hernández",
+            "Organisation: S.H.I.E.L.D.",
+            "Organisation: Hydra"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The Winter Soldier",
+                "2014",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Jasper Sitwell",
+                "Organisation: S.H.I.E.L.D.",
+                "Organisation: Hydra"
+            ]
+        }
     },
     {
         "id": "film_14447",
@@ -2837,8 +6400,35 @@ module.exports = [
             "Film: Captain America: The Winter Soldier",
             "2014",
             "Filming locations",
-            "Source: https://www.clevelandfilm.com/film-news/news/2023/05/17/today-in-history-the-winter-soldier-comes-to-cleveland-axios-cleveland"
-        ]
+            "Source: https://www.clevelandfilm.com/film-news/news/2023/05/17/today-in-history-the-winter-soldier-comes-to-cleveland-axios-cleveland",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Cleveland",
+            "Ohio",
+            "Washington, DC",
+            "Location doubles"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The Winter Soldier",
+                "2014",
+                "Filming locations",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Cleveland",
+                "Ohio",
+                "Washington, DC",
+                "Location doubles"
+            ]
+        }
     },
     {
         "id": "film_14448",
@@ -2859,8 +6449,41 @@ module.exports = [
             "Film: Captain America: The Winter Soldier",
             "2014",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Artist: Marvin Gaye",
+            "Album: Trouble Man",
+            "Character: Sam Wilson",
+            "Character: Steve Rogers",
+            "Music recommendations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: The Winter Soldier",
+                "2014",
+                "Music",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Artist: Marvin Gaye",
+                "Character: Sam Wilson",
+                "Character: Steve Rogers",
+                "Music recommendations"
+            ],
+            "Music": [
+                "Film music",
+                "Artist: Marvin Gaye",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_14449",
@@ -2881,8 +6504,35 @@ module.exports = [
             "Film: Captain America: Civil War",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Bucky Barnes",
+            "Character: Steve Rogers",
+            "Bucharest",
+            "Romania"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Civil War",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Bucky Barnes",
+                "Character: Steve Rogers",
+                "Bucharest",
+                "Romania"
+            ]
+        }
     },
     {
         "id": "film_14450",
@@ -2903,8 +6553,37 @@ module.exports = [
             "Film: Captain America: Civil War",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Tony Stark",
+            "MIT",
+            "Sokovia",
+            "Civilian casualties",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Civil War",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Tony Stark",
+                "MIT",
+                "Sokovia",
+                "Civilian casualties",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_14451",
@@ -2925,8 +6604,36 @@ module.exports = [
             "Film: Captain America: Civil War",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Scott Lang",
+            "Ant-Man",
+            "Character: Steve Rogers",
+            "Airport confrontation",
+            "Size changing"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Civil War",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Ant-Man",
+                "Character: Steve Rogers",
+                "Airport confrontation",
+                "Size changing"
+            ]
+        }
     },
     {
         "id": "film_14452",
@@ -2947,8 +6654,37 @@ module.exports = [
             "Film: Captain America: Civil War",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Steve Rogers",
+            "Character: Tony Stark",
+            "Character: Howard Stark",
+            "Shields",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Civil War",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Steve Rogers",
+                "Character: Tony Stark",
+                "Character: Howard Stark",
+                "Shields",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_14453",
@@ -2969,8 +6705,35 @@ module.exports = [
             "Film: Captain America: Civil War",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Peter Parker",
+            "Spider-Man",
+            "Web-shooters",
+            "Post-credits scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Civil War",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Peter Parker",
+                "Spider-Man",
+                "Web-shooters",
+                "Post-credits scenes"
+            ]
+        }
     },
     {
         "id": "film_14454",
@@ -2991,8 +6754,32 @@ module.exports = [
             "Film: Captain America: Civil War",
             "2016",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Thaddeus Ross",
+            "Actor: William Hurt",
+            "US Secretary of State"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Civil War",
+                "2016",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Thaddeus Ross",
+                "US Secretary of State"
+            ]
+        }
     },
     {
         "id": "film_14455",
@@ -3013,8 +6800,33 @@ module.exports = [
             "Film: Captain America: Civil War",
             "2016",
             "Filming locations",
-            "Source: https://www.imdb.com/title/tt3498820/locations"
-        ]
+            "Source: https://www.imdb.com/title/tt3498820/locations",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Leipzig/Halle Airport",
+            "Germany",
+            "Second-unit filming"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Civil War",
+                "2016",
+                "Filming locations",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Leipzig/Halle Airport",
+                "Germany",
+                "Second-unit filming"
+            ]
+        }
     },
     {
         "id": "film_14456",
@@ -3035,8 +6847,37 @@ module.exports = [
             "Film: Captain America: Civil War",
             "2016",
             "Awards",
-            "Source: https://www.imdb.com/title/tt3498820/awards/"
-        ]
+            "Source: https://www.imdb.com/title/tt3498820/awards/",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Saturn Awards",
+            "2017",
+            "Best Comic-to-Film Motion Picture",
+            "Comic adaptations",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Civil War",
+                "2016",
+                "Awards",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Saturn Awards",
+                "2017",
+                "Best Comic-to-Film Motion Picture",
+                "Comic adaptations",
+                "Nominations"
+            ]
+        }
     },
     {
         "id": "film_14457",
@@ -3057,8 +6898,37 @@ module.exports = [
             "Film: Iron Man & Captain America: Heroes United",
             "2014",
             "Storyline",
-            "Source: https://www.disneyplus.com/en-gb/browse/entity-591a6d39-3ab5-4e56-92b9-2a8ea9ed2344"
-        ]
+            "Source: https://www.disneyplus.com/en-gb/browse/entity-591a6d39-3ab5-4e56-92b9-2a8ea9ed2344",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Animated films",
+            "Marvel Animation",
+            "Character: Red Skull",
+            "Organisation: Hydra",
+            "Hydra Brutes",
+            "Fictional armies"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Iron Man & Captain America: Heroes United",
+                "2014",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Animated films",
+                "Marvel Animation",
+                "Character: Red Skull",
+                "Organisation: Hydra",
+                "Hydra Brutes",
+                "Fictional armies"
+            ]
+        }
     },
     {
         "id": "film_14458",
@@ -3079,8 +6949,32 @@ module.exports = [
             "Film: Iron Man & Captain America: Heroes United",
             "2014",
             "Voice cast",
-            "Source: https://www.imdb.com/title/tt3911200/"
-        ]
+            "Source: https://www.imdb.com/title/tt3911200/",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Animated films",
+            "Marvel Animation",
+            "Character: Iron Man",
+            "Actor: Adrian Pasdar"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Iron Man & Captain America: Heroes United",
+                "2014",
+                "Voice cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Animated films",
+                "Marvel Animation",
+                "Character: Iron Man"
+            ]
+        }
     },
     {
         "id": "film_14459",
@@ -3101,8 +6995,32 @@ module.exports = [
             "Film: Iron Man & Captain America: Heroes United",
             "2014",
             "Voice cast",
-            "Source: https://www.imdb.com/title/tt3911200/"
-        ]
+            "Source: https://www.imdb.com/title/tt3911200/",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Animated films",
+            "Marvel Animation",
+            "Character: Red Skull",
+            "Actor: Liam O’Brien"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Iron Man & Captain America: Heroes United",
+                "2014",
+                "Voice cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Animated films",
+                "Marvel Animation",
+                "Character: Red Skull"
+            ]
+        }
     },
     {
         "id": "film_14460",
@@ -3123,8 +7041,37 @@ module.exports = [
             "Film: Captain America: Brave New World",
             "2025",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "United States",
+            "Japan",
+            "Celestial Island",
+            "Mind control",
+            "International disputes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Brave New World",
+                "2025",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "United States",
+                "Japan",
+                "Celestial Island",
+                "Mind control",
+                "International disputes"
+            ]
+        }
     },
     {
         "id": "film_14461",
@@ -3145,8 +7092,38 @@ module.exports = [
             "Film: Captain America: Brave New World",
             "2025",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Thaddeus Ross",
+            "Character: Sam Wilson",
+            "Character: Betty Ross",
+            "Location: The Raft",
+            "Family",
+            "Endings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Brave New World",
+                "2025",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Thaddeus Ross",
+                "Character: Sam Wilson",
+                "Location: The Raft",
+                "Family",
+                "Endings"
+            ]
+        }
     },
     {
         "id": "film_14462",
@@ -3167,8 +7144,30 @@ module.exports = [
             "Film: Captain America: Brave New World",
             "2025",
             "Cast",
-            "Source: https://marvel.fandom.com/wiki/Captain_America:_Brave_New_World"
-        ]
+            "Source: https://marvel.fandom.com/wiki/Captain_America:_Brave_New_World",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Leila Taylor",
+            "Actor: Xosha Roquemore"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Brave New World",
+                "2025",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Leila Taylor"
+            ]
+        }
     },
     {
         "id": "film_14463",
@@ -3189,8 +7188,30 @@ module.exports = [
             "Film: Captain America: Brave New World",
             "2025",
             "Cast",
-            "Source: https://marvel.fandom.com/wiki/Captain_America:_Brave_New_World"
-        ]
+            "Source: https://marvel.fandom.com/wiki/Captain_America:_Brave_New_World",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Sidewinder",
+            "Actor: Giancarlo Esposito"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Brave New World",
+                "2025",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Sidewinder"
+            ]
+        }
     },
     {
         "id": "film_14464",
@@ -3211,8 +7232,36 @@ module.exports = [
             "Film: Captain America: Brave New World",
             "2025",
             "Cast",
-            "Source: https://marvel.fandom.com/wiki/Captain_America:_Brave_New_World"
-        ]
+            "Source: https://marvel.fandom.com/wiki/Captain_America:_Brave_New_World",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Samuel Sterns",
+            "Actor: Tim Blake Nelson",
+            "Film: The Incredible Hulk",
+            "Returning cast",
+            "Shared continuity"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Brave New World",
+                "2025",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Samuel Sterns",
+                "Film: The Incredible Hulk",
+                "Returning cast",
+                "Shared continuity"
+            ]
+        }
     },
     {
         "id": "film_14465",
@@ -3233,7 +7282,32 @@ module.exports = [
             "Film: Captain America: Brave New World",
             "2025",
             "Filming locations",
-            "Source: https://www.imdb.com/title/tt14513804/locations/"
-        ]
+            "Source: https://www.imdb.com/title/tt14513804/locations/",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Atlanta",
+            "Georgia",
+            "United States"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Captain America",
+                "Captain America franchise",
+                "Film: Captain America: Brave New World",
+                "2025",
+                "Filming locations",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Atlanta",
+                "Georgia",
+                "United States"
+            ]
+        }
     }
 ];
