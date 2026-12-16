@@ -21,8 +21,34 @@ module.exports = [
             "Film: The Conjuring",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "Family: Perron",
+            "Rhode Island",
+            "Farmhouses",
+            "Hauntings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring",
+                "2013",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "Family: Perron",
+                "Farmhouses",
+                "Hauntings"
+            ]
+        }
     },
     {
         "id": "film_13930",
@@ -43,8 +69,35 @@ module.exports = [
             "Film: The Conjuring",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "Family: Perron",
+            "Clocks",
+            "Supernatural phenomena",
+            "Farmhouses"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring",
+                "2013",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "Family: Perron",
+                "Clocks",
+                "Supernatural phenomena",
+                "Farmhouses"
+            ]
+        }
     },
     {
         "id": "film_13931",
@@ -65,8 +118,34 @@ module.exports = [
             "Film: The Conjuring",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "Family: Perron",
+            "Animal character: Sadie",
+            "Dogs",
+            "Hauntings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring",
+                "2013",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "Family: Perron",
+                "Dogs",
+                "Hauntings"
+            ]
+        }
     },
     {
         "id": "film_13932",
@@ -87,8 +166,34 @@ module.exports = [
             "Film: The Conjuring",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "Character: Bathsheba Sherman",
+            "Character: Carolyn Perron",
+            "Possession",
+            "Hauntings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring",
+                "2013",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "Character: Carolyn Perron",
+                "Possession",
+                "Hauntings"
+            ]
+        }
     },
     {
         "id": "film_13933",
@@ -109,8 +214,37 @@ module.exports = [
             "Film: The Conjuring",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "Character: Carolyn Perron",
+            "Character: April Perron",
+            "Character: Lorraine Warren",
+            "Exorcisms",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring",
+                "2013",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "Character: Carolyn Perron",
+                "Character: April Perron",
+                "Character: Lorraine Warren",
+                "Exorcisms",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_13934",
@@ -131,8 +265,37 @@ module.exports = [
             "Film: The Conjuring",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "Character: Ed Warren",
+            "Family: Perron",
+            "Music boxes",
+            "Haunted artefacts",
+            "Collections"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring",
+                "2013",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "Character: Ed Warren",
+                "Family: Perron",
+                "Music boxes",
+                "Haunted artefacts",
+                "Collections"
+            ]
+        }
     },
     {
         "id": "film_13935",
@@ -152,9 +315,31 @@ module.exports = [
             "The Conjuring franchise",
             "Film: The Conjuring",
             "2013",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring",
+            "Cast",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "Character: Carolyn Perron",
+            "Actor: Lili Taylor"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring",
+                "2013",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "Character: Carolyn Perron"
+            ]
+        }
     },
     {
         "id": "film_13936",
@@ -174,9 +359,31 @@ module.exports = [
             "The Conjuring franchise",
             "Film: The Conjuring",
             "2013",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring",
+            "Cast",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "Character: Roger Perron",
+            "Actor: Ron Livingston"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring",
+                "2013",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "Character: Roger Perron"
+            ]
+        }
     },
     {
         "id": "film_13937",
@@ -197,8 +404,37 @@ module.exports = [
             "Film: The Conjuring",
             "2013",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "Composer: Joseph Bishara",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring",
+                "2013",
+                "Music",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_13938",
@@ -219,8 +455,38 @@ module.exports = [
             "Film: The Conjuring 2",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring_2",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "Family: Hodgson",
+            "Enfield",
+            "London",
+            "England",
+            "United Kingdom",
+            "Hauntings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring 2",
+                "2016",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "Family: Hodgson",
+                "London",
+                "England",
+                "United Kingdom",
+                "Hauntings"
+            ]
+        }
     },
     {
         "id": "film_13939",
@@ -241,8 +507,34 @@ module.exports = [
             "Film: The Conjuring 2",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring_2",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "Character: Bill Wilkins",
+            "Character: Janet Hodgson",
+            "Spirits",
+            "Possession"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring 2",
+                "2016",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "Character: Janet Hodgson",
+                "Spirits",
+                "Possession"
+            ]
+        }
     },
     {
         "id": "film_13940",
@@ -263,8 +555,37 @@ module.exports = [
             "Film: The Conjuring 2",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring_2",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "Character: Anita Gregory",
+            "Character: Janet Hodgson",
+            "Family: Warren",
+            "Video evidence",
+            "Scepticism"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring 2",
+                "2016",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "Character: Anita Gregory",
+                "Character: Janet Hodgson",
+                "Family: Warren",
+                "Video evidence",
+                "Scepticism"
+            ]
+        }
     },
     {
         "id": "film_13941",
@@ -285,8 +606,35 @@ module.exports = [
             "Film: The Conjuring 2",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring_2",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "Character: Lorraine Warren",
+            "Bible",
+            "Trances",
+            "Demonic names"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring 2",
+                "2016",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "Character: Lorraine Warren",
+                "Bible",
+                "Trances",
+                "Demonic names"
+            ]
+        }
     },
     {
         "id": "film_13942",
@@ -307,8 +655,39 @@ module.exports = [
             "Film: The Conjuring 2",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring_2",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "Family: Hodgson",
+            "Crooked Man",
+            "Zoetropes",
+            "Haunted artefacts",
+            "Collections",
+            "Endings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring 2",
+                "2016",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "Family: Hodgson",
+                "Crooked Man",
+                "Zoetropes",
+                "Haunted artefacts",
+                "Collections",
+                "Endings"
+            ]
+        }
     },
     {
         "id": "film_13943",
@@ -328,9 +707,31 @@ module.exports = [
             "The Conjuring franchise",
             "Film: The Conjuring 2",
             "2016",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring_2",
+            "Cast",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "Character: Janet Hodgson",
+            "Actor: Madison Wolfe"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring 2",
+                "2016",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "Character: Janet Hodgson"
+            ]
+        }
     },
     {
         "id": "film_13944",
@@ -350,9 +751,33 @@ module.exports = [
             "The Conjuring franchise",
             "Film: The Conjuring 2",
             "2016",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring_2",
+            "Cast",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "Character: Maurice Grosse",
+            "Actor: Simon McBurney",
+            "Paranormal investigators"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring 2",
+                "2016",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "Character: Maurice Grosse",
+                "Paranormal investigators"
+            ]
+        }
     },
     {
         "id": "film_13945",
@@ -373,8 +798,39 @@ module.exports = [
             "Film: The Nun",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "The Nun franchise",
+            "Character: Father Burke",
+            "Character: Sister Irene",
+            "Romania",
+            "Abbeys",
+            "Investigations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Nun",
+                "The Conjuring franchise",
+                "Film: The Nun",
+                "2018",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "The Nun franchise",
+                "Character: Father Burke",
+                "Character: Sister Irene",
+                "Abbeys",
+                "Investigations"
+            ]
+        }
     },
     {
         "id": "film_13946",
@@ -395,7 +851,39 @@ module.exports = [
             "Film: The Nun",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)"
+            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "The Nun franchise",
+            "Character: Frenchie",
+            "Character: Sister Victoria",
+            "Abbeys",
+            "Villagers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Nun",
+                "The Conjuring franchise",
+                "Film: The Nun",
+                "2018",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "The Nun franchise",
+                "Character: Sister Victoria",
+                "Abbeys",
+                "Villagers"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_13949"
         ]
     },
     {
@@ -417,8 +905,38 @@ module.exports = [
             "Film: The Nun",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "The Nun franchise",
+            "Character: Valak",
+            "Abbeys",
+            "Supernatural rifts",
+            "War damage"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Nun",
+                "The Conjuring franchise",
+                "Film: The Nun",
+                "2018",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "The Nun franchise",
+                "Character: Valak",
+                "Abbeys",
+                "Supernatural rifts",
+                "War damage"
+            ]
+        }
     },
     {
         "id": "film_13948",
@@ -439,8 +957,40 @@ module.exports = [
             "Film: The Nun",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "The Nun franchise",
+            "Character: Sister Victoria",
+            "Relics",
+            "Blood of Christ",
+            "Vials",
+            "Keys"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Nun",
+                "The Conjuring franchise",
+                "Film: The Nun",
+                "2018",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "The Nun franchise",
+                "Character: Sister Victoria",
+                "Relics",
+                "Blood of Christ",
+                "Vials",
+                "Keys"
+            ]
+        }
     },
     {
         "id": "film_13949",
@@ -461,7 +1011,39 @@ module.exports = [
             "Film: The Nun",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)"
+            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "The Nun franchise",
+            "Character: Frenchie",
+            "Alias: Maurice",
+            "Names",
+            "Identities"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Nun",
+                "The Conjuring franchise",
+                "Film: The Nun",
+                "2018",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "The Nun franchise",
+                "Character: Frenchie",
+                "Names",
+                "Identities"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_13946"
         ]
     },
     {
@@ -482,9 +1064,34 @@ module.exports = [
             "The Conjuring franchise",
             "Film: The Nun",
             "2018",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)",
+            "Cast",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "The Nun franchise",
+            "Character: Sister Irene",
+            "Actor: Taissa Farmiga"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Nun",
+                "The Conjuring franchise",
+                "Film: The Nun",
+                "2018",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "The Nun franchise",
+                "Character: Sister Irene"
+            ]
+        }
     },
     {
         "id": "film_13951",
@@ -504,9 +1111,34 @@ module.exports = [
             "The Conjuring franchise",
             "Film: The Nun",
             "2018",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)",
+            "Cast",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "The Nun franchise",
+            "Character: Father Burke",
+            "Actor: Demián Bichir"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Nun",
+                "The Conjuring franchise",
+                "Film: The Nun",
+                "2018",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "The Nun franchise",
+                "Character: Father Burke"
+            ]
+        }
     },
     {
         "id": "film_13952",
@@ -527,8 +1159,33 @@ module.exports = [
             "Film: The Nun",
             "2018",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "The Nun franchise",
+            "Director: Corin Hardy",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Nun",
+                "The Conjuring franchise",
+                "Film: The Nun",
+                "2018",
+                "Production",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "The Nun franchise",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_13953",
@@ -549,8 +1206,40 @@ module.exports = [
             "Film: The Nun",
             "2018",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "The Nun franchise",
+            "Composer: Abel Korzeniowski",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Nun",
+                "The Conjuring franchise",
+                "Film: The Nun",
+                "2018",
+                "Music",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "The Nun franchise",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_13954",
@@ -571,8 +1260,35 @@ module.exports = [
             "Film: The Conjuring: The Devil Made Me Do It",
             "2021",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_The_Devil_Made_Me_Do_It"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_The_Devil_Made_Me_Do_It",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "Character: David Glatzel",
+            "Character: Arne Cheyenne Johnson",
+            "Exorcisms",
+            "Possession"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring: The Devil Made Me Do It",
+                "2021",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "Character: David Glatzel",
+                "Character: Arne Cheyenne Johnson",
+                "Exorcisms",
+                "Possession"
+            ]
+        }
     },
     {
         "id": "film_13955",
@@ -593,8 +1309,37 @@ module.exports = [
             "Film: The Conjuring: The Devil Made Me Do It",
             "2021",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_The_Devil_Made_Me_Do_It"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_The_Devil_Made_Me_Do_It",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "Family: Glatzel",
+            "Character: Katie Lincoln",
+            "Witchcraft",
+            "Totems",
+            "Investigations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring: The Devil Made Me Do It",
+                "2021",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "Family: Glatzel",
+                "Character: Katie Lincoln",
+                "Witchcraft",
+                "Totems",
+                "Investigations"
+            ]
+        }
     },
     {
         "id": "film_13956",
@@ -615,8 +1360,37 @@ module.exports = [
             "Film: The Conjuring: The Devil Made Me Do It",
             "2021",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_The_Devil_Made_Me_Do_It"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_The_Devil_Made_Me_Do_It",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "Character: Kastner",
+            "Family: Warren",
+            "Disciples of the Ram",
+            "Cults",
+            "Occult investigations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring: The Devil Made Me Do It",
+                "2021",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "Character: Kastner",
+                "Family: Warren",
+                "Disciples of the Ram",
+                "Cults",
+                "Occult investigations"
+            ]
+        }
     },
     {
         "id": "film_13957",
@@ -637,8 +1411,35 @@ module.exports = [
             "Film: The Conjuring: The Devil Made Me Do It",
             "2021",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_The_Devil_Made_Me_Do_It"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_The_Devil_Made_Me_Do_It",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "Character: Isla",
+            "Character: Kastner",
+            "Family relationships",
+            "Occultists"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring: The Devil Made Me Do It",
+                "2021",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "Character: Isla",
+                "Character: Kastner",
+                "Family relationships",
+                "Occultists"
+            ]
+        }
     },
     {
         "id": "film_13958",
@@ -659,8 +1460,37 @@ module.exports = [
             "Film: The Conjuring: The Devil Made Me Do It",
             "2021",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_The_Devil_Made_Me_Do_It"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_The_Devil_Made_Me_Do_It",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "Character: Ed Warren",
+            "Character: Isla",
+            "Altars",
+            "Curses",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring: The Devil Made Me Do It",
+                "2021",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "Character: Ed Warren",
+                "Character: Isla",
+                "Altars",
+                "Curses",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_13959",
@@ -681,8 +1511,36 @@ module.exports = [
             "Film: The Conjuring: The Devil Made Me Do It",
             "2021",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_The_Devil_Made_Me_Do_It"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_The_Devil_Made_Me_Do_It",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "Character: Arne Cheyenne Johnson",
+            "Manslaughter",
+            "Court cases",
+            "Convictions",
+            "Endings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring: The Devil Made Me Do It",
+                "2021",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "Character: Arne Cheyenne Johnson",
+                "Court cases",
+                "Convictions",
+                "Endings"
+            ]
+        }
     },
     {
         "id": "film_13960",
@@ -702,9 +1560,31 @@ module.exports = [
             "The Conjuring franchise",
             "Film: The Conjuring: The Devil Made Me Do It",
             "2021",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_The_Devil_Made_Me_Do_It"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_The_Devil_Made_Me_Do_It",
+            "Cast",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "Character: Arne Cheyenne Johnson",
+            "Actor: Ruairi O’Connor"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring: The Devil Made Me Do It",
+                "2021",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "Character: Arne Cheyenne Johnson"
+            ]
+        }
     },
     {
         "id": "film_13961",
@@ -724,9 +1604,31 @@ module.exports = [
             "The Conjuring franchise",
             "Film: The Conjuring: The Devil Made Me Do It",
             "2021",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_The_Devil_Made_Me_Do_It"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_The_Devil_Made_Me_Do_It",
+            "Cast",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "Character: Kastner",
+            "Actor: John Noble"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring: The Devil Made Me Do It",
+                "2021",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "Character: Kastner"
+            ]
+        }
     },
     {
         "id": "film_13962",
@@ -747,8 +1649,37 @@ module.exports = [
             "Film: The Nun II",
             "2023",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Nun_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Nun_II",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "The Nun franchise",
+            "Character: Father Noiret",
+            "Tarascon",
+            "France",
+            "Opening scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Nun",
+                "The Conjuring franchise",
+                "Film: The Nun II",
+                "2023",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "The Nun franchise",
+                "Character: Father Noiret",
+                "France",
+                "Opening scenes"
+            ]
+        }
     },
     {
         "id": "film_13963",
@@ -769,8 +1700,36 @@ module.exports = [
             "Film: The Nun II",
             "2023",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Nun_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Nun_II",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "The Nun franchise",
+            "Character: Maurice",
+            "Boarding schools",
+            "Employment"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Nun",
+                "The Conjuring franchise",
+                "Film: The Nun II",
+                "2023",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "The Nun franchise",
+                "Character: Maurice",
+                "Boarding schools",
+                "Employment"
+            ]
+        }
     },
     {
         "id": "film_13964",
@@ -791,8 +1750,38 @@ module.exports = [
             "Film: The Nun II",
             "2023",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Nun_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Nun_II",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "The Nun franchise",
+            "Goats",
+            "Stained glass",
+            "Chapels",
+            "Supernatural imagery"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Nun",
+                "The Conjuring franchise",
+                "Film: The Nun II",
+                "2023",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "The Nun franchise",
+                "Goats",
+                "Stained glass",
+                "Chapels",
+                "Supernatural imagery"
+            ]
+        }
     },
     {
         "id": "film_13965",
@@ -813,8 +1802,40 @@ module.exports = [
             "Film: The Nun II",
             "2023",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Nun_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Nun_II",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "The Nun franchise",
+            "Character: Valak",
+            "Saint Lucy",
+            "Relics",
+            "Nuns",
+            "Quests"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Nun",
+                "The Conjuring franchise",
+                "Film: The Nun II",
+                "2023",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "The Nun franchise",
+                "Character: Valak",
+                "Saint Lucy",
+                "Relics",
+                "Nuns",
+                "Quests"
+            ]
+        }
     },
     {
         "id": "film_13966",
@@ -835,8 +1856,38 @@ module.exports = [
             "Film: The Nun II",
             "2023",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Nun_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Nun_II",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "The Nun franchise",
+            "Blood of Christ",
+            "Wine",
+            "Barrels",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Nun",
+                "The Conjuring franchise",
+                "Film: The Nun II",
+                "2023",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "The Nun franchise",
+                "Blood of Christ",
+                "Wine",
+                "Barrels",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_13967",
@@ -856,9 +1907,36 @@ module.exports = [
             "The Conjuring franchise",
             "Film: The Nun II",
             "2023",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Nun_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Nun_II",
+            "Cast",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "The Nun franchise",
+            "Character: Sister Debra",
+            "Character: Sister Irene",
+            "Actor: Storm Reid"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Nun",
+                "The Conjuring franchise",
+                "Film: The Nun II",
+                "2023",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "The Nun franchise",
+                "Character: Sister Debra",
+                "Character: Sister Irene"
+            ]
+        }
     },
     {
         "id": "film_13968",
@@ -879,8 +1957,40 @@ module.exports = [
             "Film: The Nun II",
             "2023",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/The_Nun_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Nun_II",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "The Nun franchise",
+            "Composer: Marco Beltrami",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Nun",
+                "The Conjuring franchise",
+                "Film: The Nun II",
+                "2023",
+                "Music",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "The Nun franchise",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2020s"
+            ]
+        }
     },
     {
         "id": "film_13969",
@@ -901,8 +2011,39 @@ module.exports = [
             "Film: The Conjuring: Last Rites",
             "2025",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_Last_Rites"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_Last_Rites",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "Family: Warren",
+            "Family: Smurl",
+            "1964",
+            "1960s",
+            "Antique mirrors",
+            "Haunted artefacts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring: Last Rites",
+                "2025",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "Family: Warren",
+                "Family: Smurl",
+                "1964",
+                "1960s",
+                "Antique mirrors",
+                "Haunted artefacts"
+            ]
+        }
     },
     {
         "id": "film_13970",
@@ -923,8 +2064,36 @@ module.exports = [
             "Film: The Conjuring: Last Rites",
             "2025",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_Last_Rites"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_Last_Rites",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "Family: Smurl",
+            "West Pittston",
+            "Pennsylvania",
+            "United States",
+            "Hauntings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring: Last Rites",
+                "2025",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "Family: Smurl",
+                "Pennsylvania",
+                "United States",
+                "Hauntings"
+            ]
+        }
     },
     {
         "id": "film_13971",
@@ -945,8 +2114,35 @@ module.exports = [
             "Film: The Conjuring: Last Rites",
             "2025",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_Last_Rites"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_Last_Rites",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "Character: Heather Smurl",
+            "Character: John",
+            "Family relationships",
+            "Haunted artefacts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring: Last Rites",
+                "2025",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "Character: Heather Smurl",
+                "Character: John",
+                "Family relationships",
+                "Haunted artefacts"
+            ]
+        }
     },
     {
         "id": "film_13972",
@@ -967,8 +2163,36 @@ module.exports = [
             "Film: The Conjuring: Last Rites",
             "2025",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_Last_Rites"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_Last_Rites",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "Character: Father Gordon",
+            "Family: Warren",
+            "Family: Smurl",
+            "Clergy",
+            "Investigations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring: Last Rites",
+                "2025",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "Family: Warren",
+                "Family: Smurl",
+                "Clergy",
+                "Investigations"
+            ]
+        }
     },
     {
         "id": "film_13973",
@@ -988,9 +2212,31 @@ module.exports = [
             "The Conjuring franchise",
             "Film: The Conjuring: Last Rites",
             "2025",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_Last_Rites"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_Last_Rites",
+            "Cast",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "Character: Judy Warren",
+            "Actor: Mia Tomlinson"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring: Last Rites",
+                "2025",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "Character: Judy Warren"
+            ]
+        }
     },
     {
         "id": "film_13974",
@@ -1010,9 +2256,35 @@ module.exports = [
             "The Conjuring franchise",
             "Film: The Conjuring: Last Rites",
             "2025",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_Last_Rites"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_Last_Rites",
+            "Cast",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "Character: Tony Spera",
+            "Character: Judy Warren",
+            "Actor: Ben Hardy",
+            "Relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring: Last Rites",
+                "2025",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "Character: Tony Spera",
+                "Character: Judy Warren",
+                "Relationships"
+            ]
+        }
     },
     {
         "id": "film_13975",
@@ -1033,8 +2305,37 @@ module.exports = [
             "Film: The Conjuring: Last Rites",
             "2025",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_Last_Rites"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_Last_Rites",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "Composer: Benjamin Wallfisch",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring: Last Rites",
+                "2025",
+                "Music",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2020s"
+            ]
+        }
     },
     {
         "id": "film_14613",
@@ -1055,8 +2356,36 @@ module.exports = [
             "Film: The Conjuring",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "Character: Carolyn Perron",
+            "Hide and Clap",
+            "Games",
+            "Blindfolds",
+            "Hauntings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring",
+                "2013",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "Character: Carolyn Perron",
+                "Games",
+                "Blindfolds",
+                "Hauntings"
+            ]
+        }
     },
     {
         "id": "film_14614",
@@ -1077,8 +2406,35 @@ module.exports = [
             "Film: The Conjuring",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "Character: Lorraine Warren",
+            "Character: Carolyn Perron",
+            "Family memories",
+            "Exorcisms"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring",
+                "2013",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "Character: Lorraine Warren",
+                "Character: Carolyn Perron",
+                "Family memories",
+                "Exorcisms"
+            ]
+        }
     },
     {
         "id": "film_14615",
@@ -1099,8 +2455,32 @@ module.exports = [
             "Film: The Conjuring",
             "2013",
             "Cast",
-            "Source: https://www.rottentomatoes.com/m/the_conjuring/cast-and-crew"
-        ]
+            "Source: https://www.rottentomatoes.com/m/the_conjuring/cast-and-crew",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "Character: Andrea Perron",
+            "Actor: Shanley Caswell",
+            "Family: Perron"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring",
+                "2013",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "Character: Andrea Perron",
+                "Family: Perron"
+            ]
+        }
     },
     {
         "id": "film_14616",
@@ -1121,8 +2501,34 @@ module.exports = [
             "Film: The Conjuring",
             "2013",
             "Cast",
-            "Source: https://www.rottentomatoes.com/m/the_conjuring/cast-and-crew"
-        ]
+            "Source: https://www.rottentomatoes.com/m/the_conjuring/cast-and-crew",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "Character: Christine Perron",
+            "Actor: Joey King",
+            "Family: Perron",
+            "Hauntings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring",
+                "2013",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "Character: Christine Perron",
+                "Family: Perron",
+                "Hauntings"
+            ]
+        }
     },
     {
         "id": "film_14617",
@@ -1143,8 +2549,34 @@ module.exports = [
             "Film: The Conjuring",
             "2013",
             "Filming locations",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "Wilmington",
+            "North Carolina",
+            "United States",
+            "Production bases"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring",
+                "2013",
+                "Filming locations",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "North Carolina",
+                "United States",
+                "Production bases"
+            ]
+        }
     },
     {
         "id": "film_14618",
@@ -1165,8 +2597,34 @@ module.exports = [
             "Film: The Conjuring",
             "2013",
             "Awards",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "Saturn Awards",
+            "2014",
+            "Best Horror Film",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring",
+                "2013",
+                "Awards",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "Saturn Awards",
+                "2014",
+                "Award winners"
+            ]
+        }
     },
     {
         "id": "film_14619",
@@ -1187,8 +2645,35 @@ module.exports = [
             "Film: The Conjuring 2",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring_2",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "Character: Lorraine Warren",
+            "Character: Ed Warren",
+            "Visions",
+            "Premonitions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring 2",
+                "2016",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "Character: Lorraine Warren",
+                "Character: Ed Warren",
+                "Visions",
+                "Premonitions"
+            ]
+        }
     },
     {
         "id": "film_14620",
@@ -1209,8 +2694,37 @@ module.exports = [
             "Film: The Conjuring 2",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring_2",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "Family: Warren",
+            "Amityville murders",
+            "Opening scenes",
+            "Paranormal investigations",
+            "Dramatisation"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring 2",
+                "2016",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "Family: Warren",
+                "Amityville murders",
+                "Opening scenes",
+                "Paranormal investigations",
+                "Dramatisation"
+            ]
+        }
     },
     {
         "id": "film_14621",
@@ -1231,8 +2745,34 @@ module.exports = [
             "Film: The Conjuring 2",
             "2016",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring_2",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "Character: Peggy Hodgson",
+            "Character: Janet Hodgson",
+            "Actor: Frances O’Connor",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring 2",
+                "2016",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "Character: Peggy Hodgson",
+                "Character: Janet Hodgson",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_14622",
@@ -1253,8 +2793,32 @@ module.exports = [
             "Film: The Conjuring 2",
             "2016",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring_2",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "Character: Crooked Man",
+            "Actor: Javier Botet",
+            "Creature performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring 2",
+                "2016",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "Character: Crooked Man",
+                "Creature performances"
+            ]
+        }
     },
     {
         "id": "film_14623",
@@ -1275,8 +2839,41 @@ module.exports = [
             "Film: The Conjuring 2",
             "2016",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring_2",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "Character: Ed Warren",
+            "Family: Hodgson",
+            "Song: Can’t Help Falling in Love",
+            "Guitars",
+            "On-screen singing"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring 2",
+                "2016",
+                "Music",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "Character: Ed Warren",
+                "Family: Hodgson",
+                "Guitars",
+                "On-screen singing"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_14624",
@@ -1297,8 +2894,37 @@ module.exports = [
             "Film: The Nun",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "The Nun franchise",
+            "Character: Father Burke",
+            "Character: Daniel",
+            "Character: Valak",
+            "Hauntings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Nun",
+                "The Conjuring franchise",
+                "Film: The Nun",
+                "2018",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "The Nun franchise",
+                "Character: Father Burke",
+                "Character: Valak",
+                "Hauntings"
+            ]
+        }
     },
     {
         "id": "film_14625",
@@ -1319,8 +2945,38 @@ module.exports = [
             "Film: The Nun",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "The Nun franchise",
+            "Character: Father Burke",
+            "Character: Sister Irene",
+            "Coffins",
+            "Rescues"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Nun",
+                "The Conjuring franchise",
+                "Film: The Nun",
+                "2018",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "The Nun franchise",
+                "Character: Father Burke",
+                "Character: Sister Irene",
+                "Coffins",
+                "Rescues"
+            ]
+        }
     },
     {
         "id": "film_14626",
@@ -1341,8 +2997,37 @@ module.exports = [
             "Film: The Nun",
             "2018",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "The Nun franchise",
+            "Character: Valak",
+            "Actor: Bonnie Aarons",
+            "Film: The Conjuring 2",
+            "Returning cast"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Nun",
+                "The Conjuring franchise",
+                "Film: The Nun",
+                "2018",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "The Nun franchise",
+                "Character: Valak",
+                "Film: The Conjuring 2",
+                "Returning cast"
+            ]
+        }
     },
     {
         "id": "film_14627",
@@ -1363,8 +3048,33 @@ module.exports = [
             "Film: The Nun",
             "2018",
             "Filming locations",
-            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2010s",
+            "The Nun franchise",
+            "Corvin Castle",
+            "Romania"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Nun",
+                "The Conjuring franchise",
+                "Film: The Nun",
+                "2018",
+                "Filming locations",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2010s",
+                "The Nun franchise",
+                "Romania"
+            ]
+        }
     },
     {
         "id": "film_14628",
@@ -1385,8 +3095,35 @@ module.exports = [
             "Film: The Conjuring: The Devil Made Me Do It",
             "2021",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_The_Devil_Made_Me_Do_It"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_The_Devil_Made_Me_Do_It",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "Character: David Glatzel",
+            "Family: Glatzel",
+            "Waterbeds",
+            "Hauntings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring: The Devil Made Me Do It",
+                "2021",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "Character: David Glatzel",
+                "Family: Glatzel",
+                "Waterbeds",
+                "Hauntings"
+            ]
+        }
     },
     {
         "id": "film_14629",
@@ -1407,8 +3144,36 @@ module.exports = [
             "Film: The Conjuring: The Devil Made Me Do It",
             "2021",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_The_Devil_Made_Me_Do_It"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_The_Devil_Made_Me_Do_It",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "Character: Arne Cheyenne Johnson",
+            "Character: Bruno Sauls",
+            "Kennels",
+            "Character deaths",
+            "Dramatisation"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring: The Devil Made Me Do It",
+                "2021",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "Character: Arne Cheyenne Johnson",
+                "Kennels",
+                "Character deaths",
+                "Dramatisation"
+            ]
+        }
     },
     {
         "id": "film_14630",
@@ -1429,8 +3194,30 @@ module.exports = [
             "Film: The Conjuring: The Devil Made Me Do It",
             "2021",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_The_Devil_Made_Me_Do_It"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_The_Devil_Made_Me_Do_It",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "Character: Debbie Glatzel",
+            "Actor: Sarah Catherine Hook"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring: The Devil Made Me Do It",
+                "2021",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "Character: Debbie Glatzel"
+            ]
+        }
     },
     {
         "id": "film_14631",
@@ -1451,8 +3238,32 @@ module.exports = [
             "Film: The Conjuring: The Devil Made Me Do It",
             "2021",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_The_Devil_Made_Me_Do_It"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_The_Devil_Made_Me_Do_It",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "Character: Isla",
+            "Actor: Eugenie Bondurant",
+            "Occultists"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring: The Devil Made Me Do It",
+                "2021",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "Character: Isla",
+                "Occultists"
+            ]
+        }
     },
     {
         "id": "film_14632",
@@ -1473,8 +3284,32 @@ module.exports = [
             "Film: The Conjuring: The Devil Made Me Do It",
             "2021",
             "Filming locations",
-            "Source: https://horror-explorer.com/2022/05/09/the-conjuring-the-devil-made-me-do-it-2021/"
-        ]
+            "Source: https://horror-explorer.com/2022/05/09/the-conjuring-the-devil-made-me-do-it-2021/",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "Georgia",
+            "United States",
+            "Family: Glatzel"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring: The Devil Made Me Do It",
+                "2021",
+                "Filming locations",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "United States",
+                "Family: Glatzel"
+            ]
+        }
     },
     {
         "id": "film_14633",
@@ -1495,8 +3330,38 @@ module.exports = [
             "Film: The Nun II",
             "2023",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Nun_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Nun_II",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "The Nun franchise",
+            "Character: Sister Irene",
+            "Saint Lucy",
+            "Ancestry",
+            "Relics"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Nun",
+                "The Conjuring franchise",
+                "Film: The Nun II",
+                "2023",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "The Nun franchise",
+                "Character: Sister Irene",
+                "Saint Lucy",
+                "Ancestry",
+                "Relics"
+            ]
+        }
     },
     {
         "id": "film_14634",
@@ -1517,8 +3382,37 @@ module.exports = [
             "Film: The Nun II",
             "2023",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Nun_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Nun_II",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "The Nun franchise",
+            "Character: Sophie",
+            "Character: Maurice",
+            "Actor: Katelyn Rose Downey",
+            "Boarding schools"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Nun",
+                "The Conjuring franchise",
+                "Film: The Nun II",
+                "2023",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "The Nun franchise",
+                "Character: Sophie",
+                "Character: Maurice",
+                "Boarding schools"
+            ]
+        }
     },
     {
         "id": "film_14635",
@@ -1539,8 +3433,37 @@ module.exports = [
             "Film: The Nun II",
             "2023",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Nun_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Nun_II",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "The Nun franchise",
+            "Character: Kate",
+            "Character: Sophie",
+            "Actor: Anna Popplewell",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Nun",
+                "The Conjuring franchise",
+                "Film: The Nun II",
+                "2023",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "The Nun franchise",
+                "Character: Kate",
+                "Character: Sophie",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_14636",
@@ -1561,8 +3484,37 @@ module.exports = [
             "Film: The Nun II",
             "2023",
             "Filming locations",
-            "Source: https://www.imdb.com/title/tt10160976/locations/"
-        ]
+            "Source: https://www.imdb.com/title/tt10160976/locations/",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "The Nun franchise",
+            "Aix-en-Provence",
+            "France",
+            "Convents",
+            "Boarding schools"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Nun",
+                "The Conjuring franchise",
+                "Film: The Nun II",
+                "2023",
+                "Filming locations",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "The Nun franchise",
+                "France",
+                "Convents",
+                "Boarding schools"
+            ]
+        }
     },
     {
         "id": "film_14637",
@@ -1583,8 +3535,37 @@ module.exports = [
             "Film: The Conjuring: Last Rites",
             "2025",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_Last_Rites"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_Last_Rites",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "Character: Judy Warren",
+            "Character: Tony Spera",
+            "Family: Warren",
+            "Weddings",
+            "Endings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring: Last Rites",
+                "2025",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "Character: Judy Warren",
+                "Character: Tony Spera",
+                "Family: Warren",
+                "Weddings",
+                "Endings"
+            ]
+        }
     },
     {
         "id": "film_14638",
@@ -1605,8 +3586,30 @@ module.exports = [
             "Film: The Conjuring: Last Rites",
             "2025",
             "Cast",
-            "Source: https://www.rottentomatoes.com/m/the_conjuring_last_rites/cast-and-crew"
-        ]
+            "Source: https://www.rottentomatoes.com/m/the_conjuring_last_rites/cast-and-crew",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "Character: Janet Smurl",
+            "Actor: Rebecca Calder"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring: Last Rites",
+                "2025",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "Character: Janet Smurl"
+            ]
+        }
     },
     {
         "id": "film_14639",
@@ -1627,7 +3630,29 @@ module.exports = [
             "Film: The Conjuring: Last Rites",
             "2025",
             "Cast",
-            "Source: https://www.rottentomatoes.com/m/the_conjuring_last_rites/cast-and-crew"
-        ]
+            "Source: https://www.rottentomatoes.com/m/the_conjuring_last_rites/cast-and-crew",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "The Conjuring Universe",
+            "2020s",
+            "Character: Jack Smurl",
+            "Actor: Elliot Cowan"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Conjuring",
+                "The Conjuring franchise",
+                "Film: The Conjuring: Last Rites",
+                "2025",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "The Conjuring Universe",
+                "2020s",
+                "Character: Jack Smurl"
+            ]
+        }
     }
 ];
