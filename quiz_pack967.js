@@ -21,8 +21,43 @@ module.exports = [
             "Film: How to Train Your Dragon",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(film)",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated feature films",
+            "Film: How to Train Your Dragon (2010)",
+            "Character: Hiccup",
+            "Berk",
+            "Islands",
+            "Vikings",
+            "Fictional places"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon (2010)",
+                "How to Train Your Dragon franchise",
+                "2010",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated feature films",
+                "Film: How to Train Your Dragon (2010)",
+                "Character: Hiccup",
+                "Islands",
+                "Vikings",
+                "Fictional places"
+            ]
+        }
     },
     {
         "id": "film_15854",
@@ -43,8 +78,44 @@ module.exports = [
             "Film: How to Train Your Dragon",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(film)",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated feature films",
+            "Film: How to Train Your Dragon (2010)",
+            "Character: Hiccup",
+            "Character: Red Death",
+            "Dragons",
+            "Amputation",
+            "Leg injuries",
+            "Disability"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon (2010)",
+                "How to Train Your Dragon franchise",
+                "2010",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated feature films",
+                "Film: How to Train Your Dragon (2010)",
+                "Character: Hiccup",
+                "Character: Red Death",
+                "Dragons",
+                "Disability"
+            ]
+        }
     },
     {
         "id": "film_15855",
@@ -65,7 +136,45 @@ module.exports = [
             "Film: How to Train Your Dragon",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(film)"
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(film)",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated feature films",
+            "Film: How to Train Your Dragon (2010)",
+            "Character: Hiccup",
+            "Character: Toothless",
+            "Dragon species: Night Fury",
+            "Dragons",
+            "Friendship"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon (2010)",
+                "How to Train Your Dragon franchise",
+                "2010",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated feature films",
+                "Film: How to Train Your Dragon (2010)",
+                "Character: Hiccup",
+                "Character: Toothless",
+                "Dragons",
+                "Friendship"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15865"
         ]
     },
     {
@@ -87,8 +196,41 @@ module.exports = [
             "Film: How to Train Your Dragon",
             "2010",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(film)",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated feature films",
+            "Film: How to Train Your Dragon (2010)",
+            "Character: Hiccup",
+            "Actor: Jay Baruchel",
+            "Vikings",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon (2010)",
+                "How to Train Your Dragon franchise",
+                "2010",
+                "Voice cast",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated feature films",
+                "Film: How to Train Your Dragon (2010)",
+                "Character: Hiccup",
+                "Vikings",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15857",
@@ -109,8 +251,41 @@ module.exports = [
             "Film: How to Train Your Dragon",
             "2010",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(film)",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated feature films",
+            "Film: How to Train Your Dragon (2010)",
+            "Character: Astrid",
+            "Actor: America Ferrera",
+            "Vikings",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon (2010)",
+                "How to Train Your Dragon franchise",
+                "2010",
+                "Voice cast",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated feature films",
+                "Film: How to Train Your Dragon (2010)",
+                "Character: Astrid",
+                "Vikings",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15858",
@@ -131,7 +306,43 @@ module.exports = [
             "Film: How to Train Your Dragon",
             "2010",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(film)"
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(film)",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated feature films",
+            "Film: How to Train Your Dragon (2010)",
+            "Character: Gobber",
+            "Actor: Craig Ferguson",
+            "Vikings",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon (2010)",
+                "How to Train Your Dragon franchise",
+                "2010",
+                "Voice cast",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated feature films",
+                "Film: How to Train Your Dragon (2010)",
+                "Character: Gobber",
+                "Vikings",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15873"
         ]
     },
     {
@@ -153,8 +364,55 @@ module.exports = [
             "Film: How to Train Your Dragon",
             "2010",
             "Awards",
-            "Source: https://www.oscars.org/oscars/ceremonies/2011"
-        ]
+            "Source: https://www.oscars.org/oscars/ceremonies/2011",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated feature films",
+            "Film: How to Train Your Dragon (2010)",
+            "Composer: John Powell",
+            "Academy Awards",
+            "2011",
+            "Best Original Score",
+            "Film music",
+            "Film scores",
+            "Soundtracks",
+            "Award nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon (2010)",
+                "How to Train Your Dragon franchise",
+                "2010",
+                "Awards",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated feature films",
+                "Film: How to Train Your Dragon (2010)",
+                "Academy Awards",
+                "2011",
+                "Best Original Score",
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "Award nominations"
+            ],
+            "Music": [
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_15860",
@@ -175,7 +433,47 @@ module.exports = [
             "Film: How to Train Your Dragon 2",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_2"
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_2",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Valka",
+            "Character: Hiccup",
+            "Mother–son relationships",
+            "Family reunions",
+            "Identity revelations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon 2",
+                "How to Train Your Dragon franchise",
+                "Film: How to Train Your Dragon 2",
+                "2014",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Hiccup",
+                "Mother–son relationships",
+                "Family reunions",
+                "Identity revelations"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15863",
+            "film_15962"
         ]
     },
     {
@@ -197,8 +495,46 @@ module.exports = [
             "Film: How to Train Your Dragon 2",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_2",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Drago Bludvist",
+            "Character: Toothless",
+            "Character: Hiccup",
+            "Dragon species: Bewilderbeast",
+            "Mind control",
+            "Dragons"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon 2",
+                "How to Train Your Dragon franchise",
+                "Film: How to Train Your Dragon 2",
+                "2014",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Drago Bludvist",
+                "Character: Toothless",
+                "Character: Hiccup",
+                "Mind control",
+                "Dragons"
+            ]
+        }
     },
     {
         "id": "film_15862",
@@ -219,7 +555,44 @@ module.exports = [
             "Film: How to Train Your Dragon 2",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_2"
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_2",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Eret",
+            "Dragon trappers",
+            "Alliances",
+            "Character development"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon 2",
+                "How to Train Your Dragon franchise",
+                "Film: How to Train Your Dragon 2",
+                "2014",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated feature films",
+                "Film sequels",
+                "Dragon trappers",
+                "Alliances",
+                "Character development"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15963"
         ]
     },
     {
@@ -241,7 +614,44 @@ module.exports = [
             "Film: How to Train Your Dragon 2",
             "2014",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_2"
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_2",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Valka",
+            "Actor: Cate Blanchett",
+            "Voice performances",
+            "Vikings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon 2",
+                "How to Train Your Dragon franchise",
+                "Film: How to Train Your Dragon 2",
+                "2014",
+                "Voice cast",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Valka",
+                "Voice performances",
+                "Vikings"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15860"
         ]
     },
     {
@@ -263,8 +673,42 @@ module.exports = [
             "Film: How to Train Your Dragon 2",
             "2014",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_2",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Drago Bludvist",
+            "Actor: Djimon Hounsou",
+            "Voice performances",
+            "Villains"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon 2",
+                "How to Train Your Dragon franchise",
+                "Film: How to Train Your Dragon 2",
+                "2014",
+                "Voice cast",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Drago Bludvist",
+                "Voice performances",
+                "Villains"
+            ]
+        }
     },
     {
         "id": "film_15865",
@@ -285,7 +729,46 @@ module.exports = [
             "Film: How to Train Your Dragon: The Hidden World",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon:_The_Hidden_World"
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon:_The_Hidden_World",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Grimmel",
+            "Dragon species: Night Fury",
+            "Dragon hunters",
+            "Villains"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon: The Hidden World",
+                "How to Train Your Dragon franchise",
+                "Film: How to Train Your Dragon: The Hidden World",
+                "2019",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated feature films",
+                "Film sequels",
+                "Dragon species: Night Fury",
+                "Dragon hunters",
+                "Villains"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15855",
+            "film_15868",
+            "film_15965"
         ]
     },
     {
@@ -307,7 +790,46 @@ module.exports = [
             "Film: How to Train Your Dragon: The Hidden World",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon:_The_Hidden_World"
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon:_The_Hidden_World",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Astrid",
+            "Character: Toothless",
+            "Dragon species: Light Fury",
+            "Dragons",
+            "Naming"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon: The Hidden World",
+                "How to Train Your Dragon franchise",
+                "Film: How to Train Your Dragon: The Hidden World",
+                "2019",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Astrid",
+                "Character: Toothless",
+                "Dragons",
+                "Naming"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15960"
         ]
     },
     {
@@ -329,8 +851,44 @@ module.exports = [
             "Film: How to Train Your Dragon: The Hidden World",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon:_The_Hidden_World"
-        ]
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon:_The_Hidden_World",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Hiccup",
+            "Character: Grimmel",
+            "Hidden World",
+            "Dragon riders",
+            "Farewells",
+            "Freedom"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon: The Hidden World",
+                "How to Train Your Dragon franchise",
+                "Film: How to Train Your Dragon: The Hidden World",
+                "2019",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Hiccup",
+                "Character: Grimmel",
+                "Dragon riders"
+            ]
+        }
     },
     {
         "id": "film_15868",
@@ -351,7 +909,44 @@ module.exports = [
             "Film: How to Train Your Dragon: The Hidden World",
             "2019",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon:_The_Hidden_World"
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon:_The_Hidden_World",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Grimmel",
+            "Actor: F. Murray Abraham",
+            "Voice performances",
+            "Villains"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon: The Hidden World",
+                "How to Train Your Dragon franchise",
+                "Film: How to Train Your Dragon: The Hidden World",
+                "2019",
+                "Voice cast",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Grimmel",
+                "Voice performances",
+                "Villains"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15865"
         ]
     },
     {
@@ -373,8 +968,41 @@ module.exports = [
             "Film: How to Train Your Dragon",
             "2025",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(2025_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(2025_film)",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2020s",
+            "Live-action films",
+            "Live-action remakes",
+            "Film: How to Train Your Dragon (2025)",
+            "Character: Hiccup",
+            "Actor: Mason Thames",
+            "Vikings",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon (2025)",
+                "How to Train Your Dragon franchise",
+                "2025",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2020s",
+                "Live-action films",
+                "Live-action remakes",
+                "Film: How to Train Your Dragon (2025)",
+                "Character: Hiccup",
+                "Vikings",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_15870",
@@ -395,8 +1023,41 @@ module.exports = [
             "Film: How to Train Your Dragon",
             "2025",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(2025_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(2025_film)",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2020s",
+            "Live-action films",
+            "Live-action remakes",
+            "Film: How to Train Your Dragon (2025)",
+            "Character: Astrid",
+            "Actor: Nico Parker",
+            "Vikings",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon (2025)",
+                "How to Train Your Dragon franchise",
+                "2025",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2020s",
+                "Live-action films",
+                "Live-action remakes",
+                "Film: How to Train Your Dragon (2025)",
+                "Character: Astrid",
+                "Vikings",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_15871",
@@ -417,8 +1078,44 @@ module.exports = [
             "Film: How to Train Your Dragon",
             "2025",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(2025_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(2025_film)",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2020s",
+            "Live-action films",
+            "Live-action remakes",
+            "Film: How to Train Your Dragon (2025)",
+            "Character: Stoick",
+            "Actor: Gerard Butler",
+            "Returning cast",
+            "Voice performances",
+            "Screen performances",
+            "Film: How to Train Your Dragon (2010)"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon (2025)",
+                "How to Train Your Dragon franchise",
+                "2025",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2020s",
+                "Live-action films",
+                "Live-action remakes",
+                "Film: How to Train Your Dragon (2025)",
+                "Character: Stoick",
+                "Returning cast",
+                "Voice performances",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_15872",
@@ -439,7 +1136,41 @@ module.exports = [
             "Film: How to Train Your Dragon",
             "2025",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(2025_film)"
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(2025_film)",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2020s",
+            "Live-action films",
+            "Live-action remakes",
+            "Film: How to Train Your Dragon (2025)",
+            "Director: Dean DeBlois",
+            "Film direction",
+            "Filmmakers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon (2025)",
+                "How to Train Your Dragon franchise",
+                "2025",
+                "Production",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2020s",
+                "Live-action films",
+                "Live-action remakes",
+                "Film: How to Train Your Dragon (2025)",
+                "Film direction",
+                "Filmmakers"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15961"
         ]
     },
     {
@@ -461,7 +1192,43 @@ module.exports = [
             "Film: Legend of the Boneknapper Dragon",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Legend_of_the_Boneknapper_Dragon"
+            "Source: https://en.wikipedia.org/wiki/Legend_of_the_Boneknapper_Dragon",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated short films",
+            "Character: Gobber",
+            "Dragon species: Boneknapper",
+            "Vikings",
+            "Dragon hunts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Legend of the Boneknapper Dragon",
+                "How to Train Your Dragon franchise",
+                "Film: Legend of the Boneknapper Dragon",
+                "2010",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated short films",
+                "Dragon species: Boneknapper",
+                "Vikings",
+                "Dragon hunts"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15858",
+            "film_15967"
         ]
     },
     {
@@ -483,8 +1250,42 @@ module.exports = [
             "Film: Book of Dragons",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Book_of_Dragons"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Book_of_Dragons",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated short films",
+            "Character: Bork the Bold",
+            "Books",
+            "Dragon encyclopaedias",
+            "Historical vignettes",
+            "Vikings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Book of Dragons",
+                "How to Train Your Dragon franchise",
+                "Film: Book of Dragons",
+                "2011",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated short films",
+                "Books",
+                "Dragon encyclopaedias",
+                "Historical vignettes",
+                "Vikings"
+            ]
+        }
     },
     {
         "id": "film_15875",
@@ -505,7 +1306,44 @@ module.exports = [
             "Film: Gift of the Night Fury",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Gift_of_the_Night_Fury"
+            "Source: https://en.wikipedia.org/wiki/Gift_of_the_Night_Fury",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated short films",
+            "Snoggletog",
+            "Winter holidays",
+            "Festivals",
+            "Vikings",
+            "Christmas specials"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gift of the Night Fury",
+                "How to Train Your Dragon franchise",
+                "Film: Gift of the Night Fury",
+                "2011",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated short films",
+                "Winter holidays",
+                "Festivals",
+                "Vikings",
+                "Christmas specials"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15970"
         ]
     },
     {
@@ -527,8 +1365,42 @@ module.exports = [
             "Film: Dawn of the Dragon Racers",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dawn_of_the_Dragon_Racers"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dawn_of_the_Dragon_Racers",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated short films",
+            "Sheep",
+            "Farm animals",
+            "Dragon racing",
+            "Vikings",
+            "Races"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dawn of the Dragon Racers",
+                "How to Train Your Dragon franchise",
+                "Film: Dawn of the Dragon Racers",
+                "2014",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated short films",
+                "Farm animals",
+                "Dragon racing",
+                "Vikings",
+                "Races"
+            ]
+        }
     },
     {
         "id": "film_15877",
@@ -549,8 +1421,44 @@ module.exports = [
             "Film: How to Train Your Dragon: Homecoming",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon:_Homecoming"
-        ]
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon:_Homecoming",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated short films",
+            "Character: Hiccup",
+            "Pageants",
+            "Vikings",
+            "Dragons",
+            "Traditions",
+            "Snoggletog"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon: Homecoming",
+                "How to Train Your Dragon franchise",
+                "Film: How to Train Your Dragon: Homecoming",
+                "2019",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated short films",
+                "Character: Hiccup",
+                "Vikings",
+                "Dragons",
+                "Traditions",
+                "Snoggletog"
+            ]
+        }
     },
     {
         "id": "film_15960",
@@ -571,7 +1479,43 @@ module.exports = [
             "Film: How to Train Your Dragon",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(film)"
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(film)",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated feature films",
+            "Film: How to Train Your Dragon (2010)",
+            "Character: Astrid",
+            "Character: Stormfly",
+            "Dragon species: Deadly Nadder",
+            "Dragon riders"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon (2010)",
+                "How to Train Your Dragon franchise",
+                "2010",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated feature films",
+                "Film: How to Train Your Dragon (2010)",
+                "Character: Astrid",
+                "Character: Stormfly",
+                "Dragon riders"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15866"
         ]
     },
     {
@@ -593,7 +1537,42 @@ module.exports = [
             "Film: How to Train Your Dragon",
             "2010",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(film)"
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(film)",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated feature films",
+            "Film: How to Train Your Dragon (2010)",
+            "Director: Chris Sanders",
+            "Director: Dean DeBlois",
+            "Film direction",
+            "Co-directors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon (2010)",
+                "How to Train Your Dragon franchise",
+                "2010",
+                "Production",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated feature films",
+                "Film: How to Train Your Dragon (2010)",
+                "Film direction",
+                "Co-directors"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15872"
         ]
     },
     {
@@ -615,7 +1594,44 @@ module.exports = [
             "Film: How to Train Your Dragon 2",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_2"
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_2",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Valka",
+            "Character: Cloudjumper",
+            "Dragon species: Stormcutter",
+            "Dragon riders"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon 2",
+                "How to Train Your Dragon franchise",
+                "Film: How to Train Your Dragon 2",
+                "2014",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Valka",
+                "Dragon species: Stormcutter",
+                "Dragon riders"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15860"
         ]
     },
     {
@@ -637,7 +1653,44 @@ module.exports = [
             "Film: How to Train Your Dragon 2",
             "2014",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_2"
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_2",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Eret",
+            "Actor: Kit Harington",
+            "Dragon trappers",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon 2",
+                "How to Train Your Dragon franchise",
+                "Film: How to Train Your Dragon 2",
+                "2014",
+                "Voice cast",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Eret",
+                "Dragon trappers",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15862"
         ]
     },
     {
@@ -659,8 +1712,45 @@ module.exports = [
             "Film: How to Train Your Dragon 2",
             "2014",
             "Awards",
-            "Source: https://goldenglobes.com/film/how-to-train-your-dragon-2/"
-        ]
+            "Source: https://goldenglobes.com/film/how-to-train-your-dragon-2/",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated feature films",
+            "Film sequels",
+            "Golden Globe Awards",
+            "2015",
+            "Best Animated Feature Film",
+            "Film awards",
+            "Animation awards",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon 2",
+                "How to Train Your Dragon franchise",
+                "Film: How to Train Your Dragon 2",
+                "2014",
+                "Awards",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Film sequels",
+                "Golden Globe Awards",
+                "2015",
+                "Film awards",
+                "Animation awards",
+                "Award winners"
+            ]
+        }
     },
     {
         "id": "film_15965",
@@ -681,7 +1771,44 @@ module.exports = [
             "Film: How to Train Your Dragon: The Hidden World",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon:_The_Hidden_World"
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon:_The_Hidden_World",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Grimmel",
+            "Dragon species: Deathgripper",
+            "Venomous dragons",
+            "Dragon hunters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon: The Hidden World",
+                "How to Train Your Dragon franchise",
+                "Film: How to Train Your Dragon: The Hidden World",
+                "2019",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Grimmel",
+                "Venomous dragons",
+                "Dragon hunters"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15865"
         ]
     },
     {
@@ -703,8 +1830,45 @@ module.exports = [
             "Film: How to Train Your Dragon: The Hidden World",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon:_The_Hidden_World"
-        ]
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon:_The_Hidden_World",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Hiccup",
+            "Character: Astrid",
+            "Character: Toothless",
+            "Family relationships",
+            "Epilogues",
+            "Reunions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon: The Hidden World",
+                "How to Train Your Dragon franchise",
+                "Film: How to Train Your Dragon: The Hidden World",
+                "2019",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Toothless",
+                "Family relationships",
+                "Epilogues",
+                "Reunions"
+            ]
+        }
     },
     {
         "id": "film_15967",
@@ -725,7 +1889,43 @@ module.exports = [
             "Film: How to Train Your Dragon",
             "2025",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(2025_film)"
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(2025_film)",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2020s",
+            "Live-action films",
+            "Live-action remakes",
+            "Film: How to Train Your Dragon (2025)",
+            "Character: Gobber",
+            "Actor: Nick Frost",
+            "Vikings",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon (2025)",
+                "How to Train Your Dragon franchise",
+                "2025",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2020s",
+                "Live-action films",
+                "Live-action remakes",
+                "Film: How to Train Your Dragon (2025)",
+                "Character: Gobber",
+                "Vikings",
+                "Screen performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15873"
         ]
     },
     {
@@ -747,8 +1947,47 @@ module.exports = [
             "Film: How to Train Your Dragon",
             "2025",
             "Filming locations",
-            "Source: https://www.sceen-it.com/sceen/7919/How-to-Train-Your-Dragon/Titanic-Studios"
-        ]
+            "Source: https://www.sceen-it.com/sceen/7919/How-to-Train-Your-Dragon/Titanic-Studios",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2020s",
+            "Live-action films",
+            "Live-action remakes",
+            "Film: How to Train Your Dragon (2025)",
+            "Titanic Studios",
+            "Belfast",
+            "Northern Ireland",
+            "United Kingdom",
+            "Film studios",
+            "Location shooting",
+            "UK filming locations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon (2025)",
+                "How to Train Your Dragon franchise",
+                "2025",
+                "Filming locations",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2020s",
+                "Live-action films",
+                "Live-action remakes",
+                "Film: How to Train Your Dragon (2025)",
+                "Titanic Studios",
+                "Northern Ireland",
+                "United Kingdom",
+                "Film studios",
+                "Location shooting",
+                "UK filming locations"
+            ]
+        }
     },
     {
         "id": "film_15969",
@@ -769,8 +2008,41 @@ module.exports = [
             "Film: Gift of the Night Fury",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Gift_of_the_Night_Fury"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Gift_of_the_Night_Fury",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated short films",
+            "Character: Toothless",
+            "Character: Hiccup",
+            "Helmets",
+            "Lost possessions",
+            "Friendship"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gift of the Night Fury",
+                "How to Train Your Dragon franchise",
+                "Film: Gift of the Night Fury",
+                "2011",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated short films",
+                "Character: Toothless",
+                "Character: Hiccup",
+                "Friendship"
+            ]
+        }
     },
     {
         "id": "film_15970",
@@ -791,7 +2063,45 @@ module.exports = [
             "Film: How to Train Your Dragon: Snoggletog Log",
             "2019",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon"
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated short films",
+            "Fireplaces",
+            "Ambient videos",
+            "Yule logs",
+            "Snoggletog",
+            "Winter holidays",
+            "Christmas specials"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon: Snoggletog Log",
+                "How to Train Your Dragon franchise",
+                "Film: How to Train Your Dragon: Snoggletog Log",
+                "2019",
+                "Production",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated short films",
+                "Ambient videos",
+                "Snoggletog",
+                "Winter holidays",
+                "Christmas specials"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15875"
         ]
     },
     {
@@ -813,8 +2123,41 @@ module.exports = [
             "Film: Dragons: Rescue Riders: Hunt for the Golden Dragon",
             "2020",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/DreamWorks_Dragons:_Rescue_Riders"
-        ]
+            "Source: https://en.wikipedia.org/wiki/DreamWorks_Dragons:_Rescue_Riders",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2020s",
+            "Animation",
+            "Animated streaming specials",
+            "Dragons: Rescue Riders",
+            "Golden Dragon",
+            "Dragon eggs",
+            "Pirates",
+            "Treasure hunts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dragons: Rescue Riders: Hunt for the Golden Dragon",
+                "How to Train Your Dragon franchise",
+                "Film: Dragons: Rescue Riders: Hunt for the Golden Dragon",
+                "2020",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2020s",
+                "Animation",
+                "Animated streaming specials",
+                "Dragons: Rescue Riders",
+                "Pirates",
+                "Treasure hunts"
+            ]
+        }
     },
     {
         "id": "film_15972",
@@ -835,7 +2178,407 @@ module.exports = [
             "Film: Dragons: Rescue Riders: Secrets of the Songwing",
             "2020",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/DreamWorks_Dragons:_Rescue_Riders"
+            "Source: https://en.wikipedia.org/wiki/DreamWorks_Dragons:_Rescue_Riders",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2020s",
+            "Animation",
+            "Animated streaming specials",
+            "Dragons: Rescue Riders",
+            "Huttsgalor",
+            "Dragon species: Songwing",
+            "Singing",
+            "Hypnosis",
+            "Mind control"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dragons: Rescue Riders: Secrets of the Songwing",
+                "How to Train Your Dragon franchise",
+                "Film: Dragons: Rescue Riders: Secrets of the Songwing",
+                "2020",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2020s",
+                "Animation",
+                "Animated streaming specials",
+                "Dragons: Rescue Riders",
+                "Huttsgalor",
+                "Dragon species: Songwing",
+                "Singing"
+            ]
+        }
+    },
+    {
+        "id": "film_16404",
+        "question": "Which Viking holiday is threatened by wild weather in Dragons: Rescue Riders: Huttsgalor Holiday?",
+        "answers": [
+            "Odinyule",
+            "The Feast of Thor",
+            "Snoggletog",
+            "Berk’s Thawfest"
+        ],
+        "correctAnswer": "Odinyule",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Dragons: Rescue Riders: Huttsgalor Holiday",
+        "category": "Film",
+        "tags": [
+            "How to Train Your Dragon franchise",
+            "Film: Dragons: Rescue Riders: Huttsgalor Holiday",
+            "2020",
+            "Storyline",
+            "Source: https://www.netflix.com/gb/title/81046958",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2020s",
+            "Animation",
+            "Animated streaming specials",
+            "Dragons: Rescue Riders",
+            "Huttsgalor",
+            "Odinyule",
+            "Winter holidays",
+            "Festivals",
+            "Weather",
+            "Netflix specials"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dragons: Rescue Riders: Huttsgalor Holiday",
+                "How to Train Your Dragon franchise",
+                "Film: Dragons: Rescue Riders: Huttsgalor Holiday",
+                "2020",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2020s",
+                "Animation",
+                "Animated streaming specials",
+                "Dragons: Rescue Riders",
+                "Huttsgalor",
+                "Winter holidays",
+                "Festivals",
+                "Weather",
+                "Netflix specials"
+            ]
+        }
+    },
+    {
+        "id": "film_16405",
+        "question": "Who directed the DreamWorks short Book of Dragons?",
+        "answers": [
+            "Elaine Bogan",
+            "Steve Hickner",
+            "Tom Owens",
+            "John Sanford"
+        ],
+        "correctAnswer": "Steve Hickner",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Book of Dragons",
+        "category": "Film",
+        "tags": [
+            "How to Train Your Dragon franchise",
+            "Film: Book of Dragons",
+            "2011",
+            "Production",
+            "Source: https://content.tiff.net.s3.amazonaws.com/content/pdf/FILMOGRAPHY_JBaruchel.pdf#page=2",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated short films",
+            "Director: Steve Hickner",
+            "Film direction",
+            "Animation direction",
+            "Source: https://librarysearch.melbourne.vic.gov.au/cgi-bin/spydus.exe/ENQ/OPAC/BIBENQ?BRN=831419&CF=BIB&SETLVL="
+        ],
+        "quizSelection": {
+            "Film": [
+                "Book of Dragons",
+                "How to Train Your Dragon franchise",
+                "Film: Book of Dragons",
+                "2011",
+                "Production",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated short films",
+                "Film direction",
+                "Animation direction"
+            ]
+        }
+    },
+    {
+        "id": "film_16406",
+        "question": "Who directed the DreamWorks short Gift of the Night Fury?",
+        "answers": [
+            "Tom Owens",
+            "John Sanford",
+            "Elaine Bogan",
+            "Steve Hickner"
+        ],
+        "correctAnswer": "Tom Owens",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Gift of the Night Fury",
+        "category": "Film",
+        "tags": [
+            "How to Train Your Dragon franchise",
+            "Film: Gift of the Night Fury",
+            "2011",
+            "Production",
+            "Source: https://content.tiff.net.s3.amazonaws.com/content/pdf/FILMOGRAPHY_JBaruchel.pdf#page=2",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated short films",
+            "Director: Tom Owens",
+            "Film direction",
+            "Animation direction",
+            "Source: https://www.universalpicturesathome.com/movies/dragons-gift-of-the-night-fury"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gift of the Night Fury",
+                "How to Train Your Dragon franchise",
+                "Film: Gift of the Night Fury",
+                "2011",
+                "Production",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated short films",
+                "Film direction",
+                "Animation direction"
+            ]
+        }
+    },
+    {
+        "id": "film_16407",
+        "question": "Who won the 2011 Annie Award for character animation in a feature production for How to Train Your Dragon?",
+        "answers": [
+            "Nicolas Marlet",
+            "Kathy Altieri",
+            "Alessandro Carloni",
+            "Gabe Hordos"
+        ],
+        "correctAnswer": "Gabe Hordos",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "How to Train Your Dragon",
+        "category": "Film",
+        "tags": [
+            "How to Train Your Dragon franchise",
+            "Film: How to Train Your Dragon",
+            "2010",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt0892769/awards",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated feature films",
+            "Film: How to Train Your Dragon (2010)",
+            "Animator: Gabe Hordos",
+            "Annie Awards",
+            "38th Annie Awards",
+            "2011",
+            "Character animation",
+            "Animation awards",
+            "Award winners",
+            "Source: https://www.cartoonbrew.com/events/dragon-sweeps-annie-awards-35879.html"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon (2010)",
+                "How to Train Your Dragon franchise",
+                "2010",
+                "Awards",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated feature films",
+                "Film: How to Train Your Dragon (2010)",
+                "Annie Awards",
+                "38th Annie Awards",
+                "2011",
+                "Character animation",
+                "Animation awards",
+                "Award winners"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16468"
         ]
+    },
+    {
+        "id": "film_16468",
+        "question": "Which craft earned Fabio Lignini an Annie Award for How to Train Your Dragon 2?",
+        "answers": [
+            "Editing",
+            "Storyboarding",
+            "Character animation",
+            "Production design"
+        ],
+        "correctAnswer": "Character animation",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "How to Train Your Dragon 2",
+        "category": "Film",
+        "tags": [
+            "How to Train Your Dragon franchise",
+            "Film: How to Train Your Dragon 2",
+            "2014",
+            "Animation awards",
+            "Source: https://www.awn.com/news/how-train-your-dragon-2-tops-42nd-annual-annie-awards",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated feature films",
+            "Film sequels",
+            "Animator: Fabio Lignini",
+            "Annie Awards",
+            "42nd Annie Awards",
+            "2015",
+            "Character animation",
+            "Award winners",
+            "Source: https://www.cgw.com/Press-Center/News/2015/How-to-Train-Your-Dragon-2-Wins-Big-at-Annies.aspx"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon 2",
+                "How to Train Your Dragon franchise",
+                "Film: How to Train Your Dragon 2",
+                "2014",
+                "Animation awards",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated feature films",
+                "Film sequels",
+                "Annie Awards",
+                "42nd Annie Awards",
+                "2015",
+                "Award winners"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16407"
+        ]
+    },
+    {
+        "id": "film_16469",
+        "question": "Which release in the How to Train Your Dragon franchise won the International Film Music Critics Association’s animated feature score award for 2019?",
+        "answers": [
+            "How to Train Your Dragon 2",
+            "How to Train Your Dragon",
+            "The Homecoming special",
+            "The Hidden World"
+        ],
+        "correctAnswer": "The Hidden World",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "How to Train Your Dragon: The Hidden World",
+        "category": "Film",
+        "tags": [
+            "How to Train Your Dragon franchise",
+            "Film: How to Train Your Dragon: The Hidden World",
+            "2019",
+            "Music awards",
+            "Source: https://filmmusiccritics.org/2020/02/ifmca-award-winners-2019/",
+            "Film",
+            "Fantasy films",
+            "Family films",
+            "Adventure films",
+            "DreamWorks",
+            "2010s",
+            "Animation",
+            "Animated feature films",
+            "Film sequels",
+            "Composer: John Powell",
+            "International Film Music Critics Association",
+            "IFMCA Awards",
+            "2020",
+            "Film scores",
+            "Film music",
+            "Soundtracks",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "How to Train Your Dragon franchise",
+                "2019",
+                "Music awards",
+                "Film",
+                "Fantasy films",
+                "Family films",
+                "Adventure films",
+                "DreamWorks",
+                "2010s",
+                "Animation",
+                "Animated feature films",
+                "Film sequels",
+                "Composer: John Powell",
+                "International Film Music Critics Association",
+                "IFMCA Awards",
+                "2020",
+                "Film scores",
+                "Film music",
+                "Soundtracks",
+                "Award winners"
+            ],
+            "Music": [
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "2010s",
+                "Composer: John Powell",
+                "Music awards"
+            ]
+        }
     }
 ];
