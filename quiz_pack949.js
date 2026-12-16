@@ -14,15 +14,43 @@ module.exports = [
         "correctAnswer": "Russell Nash",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Highlander",
+        "topic": "Highlander (1986 film)",
         "category": "Film",
         "tags": [
             "Highlander franchise",
-            "Film: Highlander",
             "1986",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Highlander_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Highlander_(film)",
+            "Film: Highlander (1986 film)",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1980s",
+            "Live-action films",
+            "Character: Connor MacLeod",
+            "Alias: Russell Nash",
+            "New York",
+            "Antiques dealers",
+            "Secret identities"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander (1986 film)",
+                "Highlander franchise",
+                "1986",
+                "Storyline",
+                "Film: Highlander (1986 film)",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1980s",
+                "Live-action films",
+                "Character: Connor MacLeod",
+                "New York",
+                "Antiques dealers",
+                "Secret identities"
+            ]
+        }
     },
     {
         "id": "film_15532",
@@ -36,15 +64,39 @@ module.exports = [
         "correctAnswer": "Forensic metallurgist",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Highlander",
+        "topic": "Highlander (1986 film)",
         "category": "Film",
         "tags": [
             "Highlander franchise",
-            "Film: Highlander",
             "1986",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Highlander_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Highlander_(film)",
+            "Film: Highlander (1986 film)",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1980s",
+            "Live-action films",
+            "Character: Brenda Wyatt",
+            "Forensic metallurgy",
+            "Occupations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander (1986 film)",
+                "Highlander franchise",
+                "1986",
+                "Storyline",
+                "Film: Highlander (1986 film)",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1980s",
+                "Live-action films",
+                "Character: Brenda Wyatt",
+                "Occupations"
+            ]
+        }
     },
     {
         "id": "film_15533",
@@ -58,15 +110,39 @@ module.exports = [
         "correctAnswer": "The Gathering",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Highlander",
+        "topic": "Highlander (1986 film)",
         "category": "Film",
         "tags": [
             "Highlander franchise",
-            "Film: Highlander",
             "1986",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Highlander_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Highlander_(film)",
+            "Film: Highlander (1986 film)",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1980s",
+            "Live-action films",
+            "Immortals",
+            "The Gathering",
+            "Supernatural mythology"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander (1986 film)",
+                "Highlander franchise",
+                "1986",
+                "Storyline",
+                "Film: Highlander (1986 film)",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1980s",
+                "Live-action films",
+                "Immortals",
+                "Supernatural mythology"
+            ]
+        }
     },
     {
         "id": "film_15534",
@@ -80,15 +156,42 @@ module.exports = [
         "correctAnswer": "A car park beneath Madison Square Garden",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Highlander",
+        "topic": "Highlander (1986 film)",
         "category": "Film",
         "tags": [
             "Highlander franchise",
-            "Film: Highlander",
             "1986",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Highlander_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Highlander_(film)",
+            "Film: Highlander (1986 film)",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1980s",
+            "Live-action films",
+            "Character: Connor MacLeod",
+            "Madison Square Garden",
+            "New York",
+            "Car parks",
+            "Opening scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander (1986 film)",
+                "Highlander franchise",
+                "1986",
+                "Storyline",
+                "Film: Highlander (1986 film)",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1980s",
+                "Live-action films",
+                "Character: Connor MacLeod",
+                "New York",
+                "Opening scenes"
+            ]
+        }
     },
     {
         "id": "film_15535",
@@ -102,15 +205,37 @@ module.exports = [
         "correctAnswer": "Christopher Lambert",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Highlander",
+        "topic": "Highlander (1986 film)",
         "category": "Film",
         "tags": [
             "Highlander franchise",
-            "Film: Highlander",
             "1986",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Highlander_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Highlander_(film)",
+            "Film: Highlander (1986 film)",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1980s",
+            "Live-action films",
+            "Character: Connor MacLeod",
+            "Actor: Christopher Lambert"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander (1986 film)",
+                "Highlander franchise",
+                "1986",
+                "Cast",
+                "Film: Highlander (1986 film)",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1980s",
+                "Live-action films",
+                "Character: Connor MacLeod"
+            ]
+        }
     },
     {
         "id": "film_15536",
@@ -124,15 +249,37 @@ module.exports = [
         "correctAnswer": "Clancy Brown",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Highlander",
+        "topic": "Highlander (1986 film)",
         "category": "Film",
         "tags": [
             "Highlander franchise",
-            "Film: Highlander",
             "1986",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Highlander_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Highlander_(film)",
+            "Film: Highlander (1986 film)",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1980s",
+            "Live-action films",
+            "Character: Kurgan",
+            "Actor: Clancy Brown"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander (1986 film)",
+                "Highlander franchise",
+                "1986",
+                "Cast",
+                "Film: Highlander (1986 film)",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1980s",
+                "Live-action films",
+                "Character: Kurgan"
+            ]
+        }
     },
     {
         "id": "film_15537",
@@ -146,15 +293,41 @@ module.exports = [
         "correctAnswer": "Sean Connery",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Highlander",
+        "topic": "Highlander (1986 film)",
         "category": "Film",
         "tags": [
             "Highlander franchise",
-            "Film: Highlander",
             "1986",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Highlander_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Highlander_(film)",
+            "Film: Highlander (1986 film)",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1980s",
+            "Live-action films",
+            "Character: Ramírez",
+            "Character: Connor MacLeod",
+            "Actor: Sean Connery",
+            "Mentors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander (1986 film)",
+                "Highlander franchise",
+                "1986",
+                "Cast",
+                "Film: Highlander (1986 film)",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1980s",
+                "Live-action films",
+                "Character: Ramírez",
+                "Character: Connor MacLeod",
+                "Mentors"
+            ]
+        }
     },
     {
         "id": "film_15538",
@@ -168,15 +341,39 @@ module.exports = [
         "correctAnswer": "Sheila Gish",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Highlander",
+        "topic": "Highlander (1986 film)",
         "category": "Film",
         "tags": [
             "Highlander franchise",
-            "Film: Highlander",
             "1986",
             "Cast",
-            "Source: https://www.imdb.com/title/tt0091203/fullcredits/"
-        ]
+            "Source: https://www.imdb.com/title/tt0091203/fullcredits/",
+            "Film: Highlander (1986 film)",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1980s",
+            "Live-action films",
+            "Character: Rachel Ellenstein",
+            "Character: Connor MacLeod",
+            "Actor: Sheila Gish"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander (1986 film)",
+                "Highlander franchise",
+                "1986",
+                "Cast",
+                "Film: Highlander (1986 film)",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1980s",
+                "Live-action films",
+                "Character: Rachel Ellenstein",
+                "Character: Connor MacLeod"
+            ]
+        }
     },
     {
         "id": "film_15539",
@@ -190,15 +387,43 @@ module.exports = [
         "correctAnswer": "Eilean Donan Castle",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Highlander",
+        "topic": "Highlander (1986 film)",
         "category": "Film",
         "tags": [
             "Highlander franchise",
-            "Film: Highlander",
             "1986",
             "Filming locations",
-            "Source: https://static.visitscotland.com/pdf/highlands-movie-map.pdf"
-        ]
+            "Source: https://static.visitscotland.com/pdf/highlands-movie-map.pdf",
+            "Film: Highlander (1986 film)",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1980s",
+            "Live-action films",
+            "Eilean Donan Castle",
+            "Dornie",
+            "Scotland",
+            "United Kingdom",
+            "Castles"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander (1986 film)",
+                "Highlander franchise",
+                "1986",
+                "Filming locations",
+                "Film: Highlander (1986 film)",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1980s",
+                "Live-action films",
+                "Dornie",
+                "Scotland",
+                "United Kingdom",
+                "Castles"
+            ]
+        }
     },
     {
         "id": "film_15540",
@@ -212,15 +437,47 @@ module.exports = [
         "correctAnswer": "Queen",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Highlander",
+        "topic": "Highlander (1986 film)",
         "category": "Film",
         "tags": [
             "Highlander franchise",
-            "Film: Highlander",
             "1986",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Highlander_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Highlander_(film)",
+            "Film: Highlander (1986 film)",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1980s",
+            "Live-action films",
+            "Artist: Queen",
+            "Song: Princes of the Universe",
+            "Film songs",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander (1986 film)",
+                "Highlander franchise",
+                "1986",
+                "Music",
+                "Film: Highlander (1986 film)",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1980s",
+                "Live-action films",
+                "Song: Princes of the Universe",
+                "Film songs",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1980s",
+                "Song: Princes of the Universe"
+            ]
+        }
     },
     {
         "id": "film_15541",
@@ -234,15 +491,44 @@ module.exports = [
         "correctAnswer": "Michael Kamen",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Highlander",
+        "topic": "Highlander (1986 film)",
         "category": "Film",
         "tags": [
             "Highlander franchise",
-            "Film: Highlander",
             "1986",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Highlander_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Highlander_(film)",
+            "Film: Highlander (1986 film)",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1980s",
+            "Live-action films",
+            "Composer: Michael Kamen",
+            "Orchestral scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander (1986 film)",
+                "Highlander franchise",
+                "1986",
+                "Music",
+                "Film: Highlander (1986 film)",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1980s",
+                "Live-action films",
+                "Orchestral scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1980s"
+            ]
+        }
     },
     {
         "id": "film_15542",
@@ -263,7 +549,37 @@ module.exports = [
             "Film: Highlander II: The Quickening",
             "1991",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Highlander_II:_The_Quickening"
+            "Source: https://en.wikipedia.org/wiki/Highlander_II:_The_Quickening",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1990s",
+            "Live-action films",
+            "Science fiction films",
+            "Shield",
+            "Solar radiation",
+            "Fictional technology",
+            "Planet Earth"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander II: The Quickening",
+                "Highlander franchise",
+                "Film: Highlander II: The Quickening",
+                "1991",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1990s",
+                "Live-action films",
+                "Science fiction films",
+                "Shield",
+                "Fictional technology"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15599"
         ]
     },
     {
@@ -285,7 +601,38 @@ module.exports = [
             "Film: Highlander II: The Quickening",
             "1991",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Highlander_II:_The_Quickening"
+            "Source: https://en.wikipedia.org/wiki/Highlander_II:_The_Quickening",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1990s",
+            "Live-action films",
+            "Science fiction films",
+            "Location: Zeist",
+            "Immortals",
+            "Fictional planets",
+            "Theatrical versions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander II: The Quickening",
+                "Highlander franchise",
+                "Film: Highlander II: The Quickening",
+                "1991",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1990s",
+                "Live-action films",
+                "Science fiction films",
+                "Immortals",
+                "Fictional planets",
+                "Theatrical versions"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15600"
         ]
     },
     {
@@ -307,8 +654,32 @@ module.exports = [
             "Film: Highlander II: The Quickening",
             "1991",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Highlander_II:_The_Quickening"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Highlander_II:_The_Quickening",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1990s",
+            "Live-action films",
+            "Science fiction films",
+            "Character: General Katana",
+            "Actor: Michael Ironside"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander II: The Quickening",
+                "Highlander franchise",
+                "Film: Highlander II: The Quickening",
+                "1991",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1990s",
+                "Live-action films",
+                "Science fiction films",
+                "Character: General Katana"
+            ]
+        }
     },
     {
         "id": "film_15545",
@@ -329,8 +700,34 @@ module.exports = [
             "Film: Highlander II: The Quickening",
             "1991",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Highlander_II:_The_Quickening"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Highlander_II:_The_Quickening",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1990s",
+            "Live-action films",
+            "Science fiction films",
+            "Character: Louise Marcus",
+            "Actor: Virginia Madsen",
+            "Environmental activists"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander II: The Quickening",
+                "Highlander franchise",
+                "Film: Highlander II: The Quickening",
+                "1991",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1990s",
+                "Live-action films",
+                "Science fiction films",
+                "Character: Louise Marcus",
+                "Environmental activists"
+            ]
+        }
     },
     {
         "id": "film_15546",
@@ -351,8 +748,32 @@ module.exports = [
             "Film: Highlander II: The Quickening",
             "1991",
             "Filming locations",
-            "Source: https://en.wikipedia.org/wiki/Highlander_II:_The_Quickening"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Highlander_II:_The_Quickening",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1990s",
+            "Live-action films",
+            "Science fiction films",
+            "Argentina",
+            "South America"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander II: The Quickening",
+                "Highlander franchise",
+                "Film: Highlander II: The Quickening",
+                "1991",
+                "Filming locations",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1990s",
+                "Live-action films",
+                "Science fiction films",
+                "South America"
+            ]
+        }
     },
     {
         "id": "film_15547",
@@ -373,7 +794,36 @@ module.exports = [
             "Film: Highlander III: The Sorcerer",
             "1994",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Highlander_III:_The_Sorcerer"
+            "Source: https://en.wikipedia.org/wiki/Highlander_III:_The_Sorcerer",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1990s",
+            "Live-action films",
+            "Character: Connor MacLeod",
+            "Character: Nakano",
+            "Japan",
+            "Mentors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander III: The Sorcerer",
+                "Highlander franchise",
+                "Film: Highlander III: The Sorcerer",
+                "1994",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1990s",
+                "Live-action films",
+                "Character: Connor MacLeod",
+                "Character: Nakano",
+                "Mentors"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15604"
         ]
     },
     {
@@ -395,8 +845,34 @@ module.exports = [
             "Film: Highlander III: The Sorcerer",
             "1994",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Highlander_III:_The_Sorcerer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Highlander_III:_The_Sorcerer",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1990s",
+            "Live-action films",
+            "Character: Kane",
+            "Caves",
+            "Archaeological excavations",
+            "Release from captivity"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander III: The Sorcerer",
+                "Highlander franchise",
+                "Film: Highlander III: The Sorcerer",
+                "1994",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1990s",
+                "Live-action films",
+                "Character: Kane",
+                "Caves",
+                "Release from captivity"
+            ]
+        }
     },
     {
         "id": "film_15549",
@@ -417,8 +893,30 @@ module.exports = [
             "Film: Highlander III: The Sorcerer",
             "1994",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Highlander_III:_The_Sorcerer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Highlander_III:_The_Sorcerer",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1990s",
+            "Live-action films",
+            "Character: Kane",
+            "Actor: Mario Van Peebles"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander III: The Sorcerer",
+                "Highlander franchise",
+                "Film: Highlander III: The Sorcerer",
+                "1994",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1990s",
+                "Live-action films",
+                "Character: Kane"
+            ]
+        }
     },
     {
         "id": "film_15550",
@@ -439,8 +937,36 @@ module.exports = [
             "Film: Highlander III: The Sorcerer",
             "1994",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Highlander_III:_The_Sorcerer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Highlander_III:_The_Sorcerer",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1990s",
+            "Live-action films",
+            "Character: Sarah",
+            "Character: Alex Johnson",
+            "Actor: Deborah Kara Unger",
+            "Dual roles",
+            "Archaeologists"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander III: The Sorcerer",
+                "Highlander franchise",
+                "Film: Highlander III: The Sorcerer",
+                "1994",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1990s",
+                "Live-action films",
+                "Character: Sarah",
+                "Character: Alex Johnson",
+                "Dual roles",
+                "Archaeologists"
+            ]
+        }
     },
     {
         "id": "film_15551",
@@ -461,8 +987,30 @@ module.exports = [
             "Film: Highlander III: The Sorcerer",
             "1994",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Highlander_III:_The_Sorcerer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Highlander_III:_The_Sorcerer",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1990s",
+            "Live-action films",
+            "Director: Andrew Morahan",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander III: The Sorcerer",
+                "Highlander franchise",
+                "Film: Highlander III: The Sorcerer",
+                "1994",
+                "Production",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1990s",
+                "Live-action films",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_15552",
@@ -483,7 +1031,34 @@ module.exports = [
             "Film: Highlander: Endgame",
             "2000",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Highlander:_Endgame"
+            "Source: https://en.wikipedia.org/wiki/Highlander:_Endgame",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "2000s",
+            "Live-action films",
+            "Character: Jacob Kell",
+            "Location: Sanctuary",
+            "Immortals"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander: Endgame",
+                "Highlander franchise",
+                "Film: Highlander: Endgame",
+                "2000",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "2000s",
+                "Live-action films",
+                "Location: Sanctuary",
+                "Immortals"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15554"
         ]
     },
     {
@@ -505,8 +1080,36 @@ module.exports = [
             "Film: Highlander: Endgame",
             "2000",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Highlander:_Endgame"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Highlander:_Endgame",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "2000s",
+            "Live-action films",
+            "Character: Connor MacLeod",
+            "Character: Duncan MacLeod",
+            "Character: Jacob Kell",
+            "Sacrifice",
+            "Supernatural powers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander: Endgame",
+                "Highlander franchise",
+                "Film: Highlander: Endgame",
+                "2000",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "2000s",
+                "Live-action films",
+                "Character: Duncan MacLeod",
+                "Character: Jacob Kell",
+                "Sacrifice",
+                "Supernatural powers"
+            ]
+        }
     },
     {
         "id": "film_15554",
@@ -527,7 +1130,32 @@ module.exports = [
             "Film: Highlander: Endgame",
             "2000",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Highlander:_Endgame"
+            "Source: https://en.wikipedia.org/wiki/Highlander:_Endgame",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "2000s",
+            "Live-action films",
+            "Character: Jacob Kell",
+            "Actor: Bruce Payne"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander: Endgame",
+                "Highlander franchise",
+                "Film: Highlander: Endgame",
+                "2000",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "2000s",
+                "Live-action films",
+                "Character: Jacob Kell"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15552"
         ]
     },
     {
@@ -549,8 +1177,34 @@ module.exports = [
             "Film: Highlander: Endgame",
             "2000",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Highlander:_Endgame"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Highlander:_Endgame",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "2000s",
+            "Live-action films",
+            "Character: Jin Ke",
+            "Character: Jacob Kell",
+            "Actor: Donnie Yen",
+            "Martial arts performers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander: Endgame",
+                "Highlander franchise",
+                "Film: Highlander: Endgame",
+                "2000",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "2000s",
+                "Live-action films",
+                "Character: Jin Ke",
+                "Character: Jacob Kell",
+                "Martial arts performers"
+            ]
+        }
     },
     {
         "id": "film_15556",
@@ -571,7 +1225,43 @@ module.exports = [
             "Film: Highlander: The Source",
             "2007",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Highlander:_The_Source"
+            "Source: https://en.wikipedia.org/wiki/Highlander:_The_Source",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "2000s",
+            "Live-action films",
+            "Television films",
+            "Character: Duncan MacLeod",
+            "Character: Anna Teshemka",
+            "Marriage",
+            "Estrangement"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander: The Source",
+                "Highlander franchise",
+                "Film: Highlander: The Source",
+                "2007",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "2000s",
+                "Live-action films",
+                "Television films",
+                "Character: Duncan MacLeod",
+                "Marriage",
+                "Estrangement"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Highlander: The Source",
+                "2000s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15607"
         ]
     },
     {
@@ -593,7 +1283,43 @@ module.exports = [
             "Film: Highlander: The Source",
             "2007",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Highlander:_The_Source"
+            "Source: https://en.wikipedia.org/wiki/Highlander:_The_Source",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "2000s",
+            "Live-action films",
+            "Television films",
+            "Character: Guardian",
+            "Immortals",
+            "The Source",
+            "Supernatural mythology"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander: The Source",
+                "Highlander franchise",
+                "Film: Highlander: The Source",
+                "2007",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "2000s",
+                "Live-action films",
+                "Television films",
+                "Immortals",
+                "The Source",
+                "Supernatural mythology"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Highlander: The Source",
+                "2000s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15608"
         ]
     },
     {
@@ -615,8 +1341,39 @@ module.exports = [
             "Film: Highlander: The Source",
             "2007",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Highlander:_The_Source"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Highlander:_The_Source",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "2000s",
+            "Live-action films",
+            "Television films",
+            "Character: Duncan MacLeod",
+            "Actor: Adrian Paul",
+            "Returning cast"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander: The Source",
+                "Highlander franchise",
+                "Film: Highlander: The Source",
+                "2007",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "2000s",
+                "Live-action films",
+                "Television films",
+                "Character: Duncan MacLeod",
+                "Returning cast"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Highlander: The Source",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_15559",
@@ -637,8 +1394,37 @@ module.exports = [
             "Film: Highlander: The Source",
             "2007",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Highlander:_The_Source"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Highlander:_The_Source",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "2000s",
+            "Live-action films",
+            "Television films",
+            "Director: Brett Leonard",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander: The Source",
+                "Highlander franchise",
+                "Film: Highlander: The Source",
+                "2007",
+                "Production",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "2000s",
+                "Live-action films",
+                "Television films",
+                "Direction"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Highlander: The Source",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_15560",
@@ -659,7 +1445,40 @@ module.exports = [
             "Film: Highlander: The Search for Vengeance",
             "2007",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Highlander:_The_Search_for_Vengeance"
+            "Source: https://en.wikipedia.org/wiki/Highlander:_The_Search_for_Vengeance",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "2000s",
+            "Animation",
+            "Anime",
+            "Animated feature films",
+            "Character: Colin MacLeod",
+            "Character: Marcus Octavius",
+            "Immortals",
+            "Revenge"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander: The Search for Vengeance",
+                "Highlander franchise",
+                "Film: Highlander: The Search for Vengeance",
+                "2007",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "2000s",
+                "Animation",
+                "Anime",
+                "Animated feature films",
+                "Character: Colin MacLeod",
+                "Immortals",
+                "Revenge"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15612"
         ]
     },
     {
@@ -681,8 +1500,38 @@ module.exports = [
             "Film: Highlander: The Search for Vengeance",
             "2007",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Highlander:_The_Search_for_Vengeance"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Highlander:_The_Search_for_Vengeance",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "2000s",
+            "Animation",
+            "Anime",
+            "Animated feature films",
+            "Character: Amergan",
+            "Character: Colin MacLeod",
+            "Druids",
+            "Mentors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander: The Search for Vengeance",
+                "Highlander franchise",
+                "Film: Highlander: The Search for Vengeance",
+                "2007",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "2000s",
+                "Animation",
+                "Anime",
+                "Animated feature films",
+                "Character: Colin MacLeod",
+                "Druids",
+                "Mentors"
+            ]
+        }
     },
     {
         "id": "film_15562",
@@ -703,8 +1552,34 @@ module.exports = [
             "Film: Highlander: The Search for Vengeance",
             "2007",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Highlander:_The_Search_for_Vengeance"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Highlander:_The_Search_for_Vengeance",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "2000s",
+            "Animation",
+            "Anime",
+            "Animated feature films",
+            "Director: Yoshiaki Kawajiri",
+            "Animation direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander: The Search for Vengeance",
+                "Highlander franchise",
+                "Film: Highlander: The Search for Vengeance",
+                "2007",
+                "Production",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "2000s",
+                "Animation",
+                "Anime",
+                "Animated feature films",
+                "Animation direction"
+            ]
+        }
     },
     {
         "id": "film_15595",
@@ -718,15 +1593,45 @@ module.exports = [
         "correctAnswer": "The Second World War",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Highlander",
+        "topic": "Highlander (1986 film)",
         "category": "Film",
         "tags": [
             "Highlander franchise",
-            "Film: Highlander",
             "1986",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Highlander_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Highlander_(film)",
+            "Film: Highlander (1986 film)",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1980s",
+            "Live-action films",
+            "Character: Connor MacLeod",
+            "Character: Rachel Ellenstein",
+            "Second World War",
+            "Childhood",
+            "Rescues",
+            "Historical settings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander (1986 film)",
+                "Highlander franchise",
+                "1986",
+                "Storyline",
+                "Film: Highlander (1986 film)",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1980s",
+                "Live-action films",
+                "Character: Connor MacLeod",
+                "Character: Rachel Ellenstein",
+                "Childhood",
+                "Rescues",
+                "Historical settings"
+            ]
+        }
     },
     {
         "id": "film_15596",
@@ -740,15 +1645,43 @@ module.exports = [
         "correctAnswer": "Holy ground",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Highlander",
+        "topic": "Highlander (1986 film)",
         "category": "Film",
         "tags": [
             "Highlander franchise",
-            "Film: Highlander",
             "1986",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Highlander_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Highlander_(film)",
+            "Film: Highlander (1986 film)",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1980s",
+            "Live-action films",
+            "Character: Ramírez",
+            "Character: Connor MacLeod",
+            "Immortals",
+            "Holy ground",
+            "Supernatural rules"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander (1986 film)",
+                "Highlander franchise",
+                "1986",
+                "Storyline",
+                "Film: Highlander (1986 film)",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1980s",
+                "Live-action films",
+                "Character: Ramírez",
+                "Character: Connor MacLeod",
+                "Immortals",
+                "Supernatural rules"
+            ]
+        }
     },
     {
         "id": "film_15597",
@@ -762,15 +1695,41 @@ module.exports = [
         "correctAnswer": "Beatie Edney",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Highlander",
+        "topic": "Highlander (1986 film)",
         "category": "Film",
         "tags": [
             "Highlander franchise",
-            "Film: Highlander",
             "1986",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Highlander_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Highlander_(film)",
+            "Film: Highlander (1986 film)",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1980s",
+            "Live-action films",
+            "Character: Heather MacLeod",
+            "Character: Connor MacLeod",
+            "Actor: Beatie Edney",
+            "Marriage"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander (1986 film)",
+                "Highlander franchise",
+                "1986",
+                "Cast",
+                "Film: Highlander (1986 film)",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1980s",
+                "Live-action films",
+                "Character: Heather MacLeod",
+                "Character: Connor MacLeod",
+                "Marriage"
+            ]
+        }
     },
     {
         "id": "film_15598",
@@ -784,15 +1743,39 @@ module.exports = [
         "correctAnswer": "Hugh Quarshie",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Highlander",
+        "topic": "Highlander (1986 film)",
         "category": "Film",
         "tags": [
             "Highlander franchise",
-            "Film: Highlander",
             "1986",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Highlander_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Highlander_(film)",
+            "Film: Highlander (1986 film)",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1980s",
+            "Live-action films",
+            "Character: Sunda Kastagir",
+            "Actor: Hugh Quarshie",
+            "Immortals"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander (1986 film)",
+                "Highlander franchise",
+                "1986",
+                "Cast",
+                "Film: Highlander (1986 film)",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1980s",
+                "Live-action films",
+                "Character: Sunda Kastagir",
+                "Immortals"
+            ]
+        }
     },
     {
         "id": "film_15599",
@@ -813,7 +1796,37 @@ module.exports = [
             "Film: Highlander II: The Quickening",
             "1991",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Highlander_II:_The_Quickening"
+            "Source: https://en.wikipedia.org/wiki/Highlander_II:_The_Quickening",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1990s",
+            "Live-action films",
+            "Science fiction films",
+            "Shield",
+            "Ozone layer",
+            "Environmental recovery",
+            "Fictional technology"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander II: The Quickening",
+                "Highlander franchise",
+                "Film: Highlander II: The Quickening",
+                "1991",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1990s",
+                "Live-action films",
+                "Science fiction films",
+                "Shield",
+                "Fictional technology"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15542"
         ]
     },
     {
@@ -835,7 +1848,43 @@ module.exports = [
             "Film: Highlander II: The Quickening",
             "1991",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Highlander_II:_The_Quickening"
+            "Source: https://en.wikipedia.org/wiki/Highlander_II:_The_Quickening",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1990s",
+            "Live-action films",
+            "Science fiction films",
+            "Character: Connor MacLeod",
+            "Character: Ramírez",
+            "Immortals",
+            "Renegade Version",
+            "Alternate editions",
+            "Origin stories"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander II: The Quickening",
+                "Highlander franchise",
+                "Film: Highlander II: The Quickening",
+                "1991",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1990s",
+                "Live-action films",
+                "Science fiction films",
+                "Character: Connor MacLeod",
+                "Character: Ramírez",
+                "Immortals",
+                "Renegade Version",
+                "Alternate editions",
+                "Origin stories"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15543"
         ]
     },
     {
@@ -857,8 +1906,36 @@ module.exports = [
             "Film: Highlander II: The Quickening",
             "1991",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Highlander_II:_The_Quickening"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Highlander_II:_The_Quickening",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1990s",
+            "Live-action films",
+            "Science fiction films",
+            "Character: David Blake",
+            "Actor: John C. McGinley",
+            "Company: Shield Corporation",
+            "Executives"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander II: The Quickening",
+                "Highlander franchise",
+                "Film: Highlander II: The Quickening",
+                "1991",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1990s",
+                "Live-action films",
+                "Science fiction films",
+                "Character: David Blake",
+                "Company: Shield Corporation",
+                "Executives"
+            ]
+        }
     },
     {
         "id": "film_15602",
@@ -879,8 +1956,44 @@ module.exports = [
             "Film: Highlander II: The Quickening",
             "1991",
             "Music",
-            "Source: https://www.michaelkamen.com/highlander-soundtrack"
-        ]
+            "Source: https://www.michaelkamen.com/highlander-soundtrack",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1990s",
+            "Live-action films",
+            "Science fiction films",
+            "Composer: Stewart Copeland",
+            "Artist: The Police",
+            "Drummers",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander II: The Quickening",
+                "Highlander franchise",
+                "Film: Highlander II: The Quickening",
+                "1991",
+                "Music",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1990s",
+                "Live-action films",
+                "Science fiction films",
+                "Artist: The Police",
+                "Drummers",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1990s",
+                "Artist: The Police"
+            ]
+        }
     },
     {
         "id": "film_15603",
@@ -901,8 +2014,34 @@ module.exports = [
             "Film: Highlander III: The Sorcerer",
             "1994",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Highlander_III:_The_Sorcerer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Highlander_III:_The_Sorcerer",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1990s",
+            "Live-action films",
+            "Character: Connor MacLeod",
+            "Character: John",
+            "Adoption",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander III: The Sorcerer",
+                "Highlander franchise",
+                "Film: Highlander III: The Sorcerer",
+                "1994",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1990s",
+                "Live-action films",
+                "Character: Connor MacLeod",
+                "Adoption",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_15604",
@@ -923,7 +2062,34 @@ module.exports = [
             "Film: Highlander III: The Sorcerer",
             "1994",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Highlander_III:_The_Sorcerer"
+            "Source: https://en.wikipedia.org/wiki/Highlander_III:_The_Sorcerer",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "1990s",
+            "Live-action films",
+            "Character: Nakano",
+            "Actor: Mako",
+            "Sorcerers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander III: The Sorcerer",
+                "Highlander franchise",
+                "Film: Highlander III: The Sorcerer",
+                "1994",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "1990s",
+                "Live-action films",
+                "Character: Nakano",
+                "Sorcerers"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15547"
         ]
     },
     {
@@ -945,7 +2111,38 @@ module.exports = [
             "Film: Highlander: Endgame",
             "2000",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Highlander:_Endgame"
+            "Source: https://en.wikipedia.org/wiki/Highlander:_Endgame",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "2000s",
+            "Live-action films",
+            "Character: Duncan MacLeod",
+            "Character: Kate MacLeod",
+            "Alias: Faith",
+            "Secret identities",
+            "Marriage"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander: Endgame",
+                "Highlander franchise",
+                "Film: Highlander: Endgame",
+                "2000",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "2000s",
+                "Live-action films",
+                "Character: Duncan MacLeod",
+                "Character: Kate MacLeod",
+                "Secret identities",
+                "Marriage"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15606"
         ]
     },
     {
@@ -967,7 +2164,32 @@ module.exports = [
             "Film: Highlander: Endgame",
             "2000",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Highlander:_Endgame"
+            "Source: https://en.wikipedia.org/wiki/Highlander:_Endgame",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "2000s",
+            "Live-action films",
+            "Character: Kate MacLeod",
+            "Actor: Lisa Barbuscia"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander: Endgame",
+                "Highlander franchise",
+                "Film: Highlander: Endgame",
+                "2000",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "2000s",
+                "Live-action films",
+                "Character: Kate MacLeod"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15605"
         ]
     },
     {
@@ -989,7 +2211,39 @@ module.exports = [
             "Film: Highlander: The Source",
             "2007",
             "Cast",
-            "Source: https://www.rottentomatoes.com/m/highlander_the_source/cast-and-crew"
+            "Source: https://www.rottentomatoes.com/m/highlander_the_source/cast-and-crew",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "2000s",
+            "Live-action films",
+            "Television films",
+            "Character: Anna Teshemka",
+            "Actor: Thekla Reuten"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander: The Source",
+                "Highlander franchise",
+                "Film: Highlander: The Source",
+                "2007",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "2000s",
+                "Live-action films",
+                "Television films",
+                "Character: Anna Teshemka"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Highlander: The Source",
+                "2000s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15556"
         ]
     },
     {
@@ -1011,7 +2265,39 @@ module.exports = [
             "Film: Highlander: The Source",
             "2007",
             "Cast",
-            "Source: https://www.rottentomatoes.com/m/highlander_the_source/cast-and-crew"
+            "Source: https://www.rottentomatoes.com/m/highlander_the_source/cast-and-crew",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "2000s",
+            "Live-action films",
+            "Television films",
+            "Character: Guardian",
+            "Actor: Cristian Solimeno"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander: The Source",
+                "Highlander franchise",
+                "Film: Highlander: The Source",
+                "2007",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "2000s",
+                "Live-action films",
+                "Television films",
+                "Character: Guardian"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Highlander: The Source",
+                "2000s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15557"
         ]
     },
     {
@@ -1033,8 +2319,37 @@ module.exports = [
             "Film: Highlander: The Source",
             "2007",
             "Cast",
-            "Source: https://www.rottentomatoes.com/m/highlander_the_source/cast-and-crew"
-        ]
+            "Source: https://www.rottentomatoes.com/m/highlander_the_source/cast-and-crew",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "2000s",
+            "Live-action films",
+            "Television films",
+            "Character: Cardinal Giovanni",
+            "Actor: Thom Fell"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander: The Source",
+                "Highlander franchise",
+                "Film: Highlander: The Source",
+                "2007",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "2000s",
+                "Live-action films",
+                "Television films",
+                "Character: Cardinal Giovanni"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Highlander: The Source",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_15610",
@@ -1055,8 +2370,38 @@ module.exports = [
             "Film: Highlander: The Search for Vengeance",
             "2007",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Highlander:_The_Search_for_Vengeance"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Highlander:_The_Search_for_Vengeance",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "2000s",
+            "Animation",
+            "Anime",
+            "Animated feature films",
+            "Character: Marcus Octavius",
+            "New York",
+            "Dystopian futures",
+            "Fictional settings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander: The Search for Vengeance",
+                "Highlander franchise",
+                "Film: Highlander: The Search for Vengeance",
+                "2007",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "2000s",
+                "Animation",
+                "Anime",
+                "Animated feature films",
+                "Character: Marcus Octavius",
+                "Dystopian futures",
+                "Fictional settings"
+            ]
+        }
     },
     {
         "id": "film_15611",
@@ -1077,8 +2422,36 @@ module.exports = [
             "Film: Highlander: The Search for Vengeance",
             "2007",
             "Voice cast",
-            "Source: https://manhwaindex.com/anime/highlander-the-search-for-vengeance"
-        ]
+            "Source: https://manhwaindex.com/anime/highlander-the-search-for-vengeance",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "2000s",
+            "Animation",
+            "Anime",
+            "Animated feature films",
+            "Character: Colin MacLeod",
+            "Actor: Alistair Abell",
+            "English-language voice cast"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander: The Search for Vengeance",
+                "Highlander franchise",
+                "Film: Highlander: The Search for Vengeance",
+                "2007",
+                "Voice cast",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "2000s",
+                "Animation",
+                "Anime",
+                "Animated feature films",
+                "Character: Colin MacLeod",
+                "English-language voice cast"
+            ]
+        }
     },
     {
         "id": "film_15612",
@@ -1099,7 +2472,141 @@ module.exports = [
             "Film: Highlander: The Search for Vengeance",
             "2007",
             "Voice cast",
-            "Source: https://manhwaindex.com/anime/highlander-the-search-for-vengeance"
+            "Source: https://manhwaindex.com/anime/highlander-the-search-for-vengeance",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "2000s",
+            "Animation",
+            "Anime",
+            "Animated feature films",
+            "Character: Marcus Octavius",
+            "Actor: Nolan North",
+            "English-language voice cast"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander: The Search for Vengeance",
+                "Highlander franchise",
+                "Film: Highlander: The Search for Vengeance",
+                "2007",
+                "Voice cast",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "2000s",
+                "Animation",
+                "Anime",
+                "Animated feature films",
+                "Character: Marcus Octavius",
+                "English-language voice cast"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15560"
         ]
+    },
+    {
+        "id": "film_16378",
+        "question": "Which Japanese studio handled animation production for Highlander: The Search for Vengeance?",
+        "answers": [
+            "Production I.G",
+            "Studio Bones",
+            "Madhouse",
+            "Gonzo"
+        ],
+        "correctAnswer": "Madhouse",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Highlander: The Search for Vengeance",
+        "category": "Film",
+        "tags": [
+            "Highlander franchise",
+            "Film: Highlander: The Search for Vengeance",
+            "2007",
+            "Production",
+            "Source: https://www.imdb.com/title/tt0465657/companycredits/",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "2000s",
+            "Animation",
+            "Anime",
+            "Animated feature films",
+            "Animation studio: Madhouse",
+            "Japan",
+            "Animation production"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander: The Search for Vengeance",
+                "Highlander franchise",
+                "Film: Highlander: The Search for Vengeance",
+                "2007",
+                "Production",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "2000s",
+                "Animation",
+                "Anime",
+                "Animated feature films",
+                "Japan",
+                "Animation production"
+            ]
+        }
+    },
+    {
+        "id": "film_16379",
+        "question": "In which country was the director’s cut of Highlander: The Search for Vengeance given a theatrical release in 2008?",
+        "answers": [
+            "United States",
+            "France",
+            "United Kingdom",
+            "Japan"
+        ],
+        "correctAnswer": "Japan",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Highlander: The Search for Vengeance",
+        "category": "Film",
+        "tags": [
+            "Highlander franchise",
+            "Film: Highlander: The Search for Vengeance",
+            "2007",
+            "Release editions",
+            "Source: https://www.imdb.com/title/tt0465657/companycredits/",
+            "Film",
+            "Fantasy films",
+            "Action films",
+            "2000s",
+            "Animation",
+            "Anime",
+            "Animated feature films",
+            "Japan",
+            "2008",
+            "Director’s cuts",
+            "Theatrical releases",
+            "Source: https://eiga.com/movie/53594/"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Highlander: The Search for Vengeance",
+                "Highlander franchise",
+                "Film: Highlander: The Search for Vengeance",
+                "2007",
+                "Release editions",
+                "Film",
+                "Fantasy films",
+                "Action films",
+                "2000s",
+                "Animation",
+                "Anime",
+                "Animated feature films",
+                "2008",
+                "Director’s cuts",
+                "Theatrical releases"
+            ]
+        }
     }
 ];
