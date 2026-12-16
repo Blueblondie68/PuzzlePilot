@@ -21,8 +21,42 @@ module.exports = [
             "Film: Jaws",
             "1975",
             "Storyline",
-            "Source: https://amblin.com/movie/jaws/"
-        ]
+            "Source: https://amblin.com/movie/jaws/",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1970s",
+            "Literary adaptations",
+            "Amity Island",
+            "Fictional islands",
+            "Coastal communities",
+            "Film settings",
+            "Sharks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws",
+                "Jaws franchise",
+                "Film: Jaws",
+                "1975",
+                "Storyline",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1970s",
+                "Literary adaptations",
+                "Fictional islands",
+                "Coastal communities",
+                "Film settings",
+                "Sharks"
+            ]
+        }
     },
     {
         "id": "film_16187",
@@ -43,8 +77,44 @@ module.exports = [
             "Film: Jaws",
             "1975",
             "Storyline",
-            "Source: https://amblin.com/movie/jaws/"
-        ]
+            "Source: https://amblin.com/movie/jaws/",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1970s",
+            "Literary adaptations",
+            "Vessel: USS Indianapolis",
+            "Character: Quint",
+            "Second World War",
+            "Naval history",
+            "Historical references",
+            "Survival"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws",
+                "Jaws franchise",
+                "Film: Jaws",
+                "1975",
+                "Storyline",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1970s",
+                "Literary adaptations",
+                "Character: Quint",
+                "Second World War",
+                "Naval history",
+                "Historical references",
+                "Survival"
+            ]
+        }
     },
     {
         "id": "film_16188",
@@ -65,8 +135,40 @@ module.exports = [
             "Film: Jaws",
             "1975",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jaws_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jaws_(film)",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1970s",
+            "Literary adaptations",
+            "Character: Martin Brody",
+            "Sharks",
+            "Film climaxes",
+            "Compressed-air cylinders"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws",
+                "Jaws franchise",
+                "Film: Jaws",
+                "1975",
+                "Storyline",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1970s",
+                "Literary adaptations",
+                "Character: Martin Brody",
+                "Sharks",
+                "Film climaxes"
+            ]
+        }
     },
     {
         "id": "film_16189",
@@ -87,8 +189,40 @@ module.exports = [
             "Film: Jaws",
             "1975",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jaws_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jaws_(film)",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1970s",
+            "Literary adaptations",
+            "Character: Quint",
+            "Boat: Orca",
+            "Fishing boats",
+            "Vessels"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws",
+                "Jaws franchise",
+                "Film: Jaws",
+                "1975",
+                "Storyline",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1970s",
+                "Literary adaptations",
+                "Character: Quint",
+                "Fishing boats",
+                "Vessels"
+            ]
+        }
     },
     {
         "id": "film_16190",
@@ -109,8 +243,40 @@ module.exports = [
             "Film: Jaws",
             "1975",
             "Cast",
-            "Source: https://amblin.com/movie/jaws/"
-        ]
+            "Source: https://amblin.com/movie/jaws/",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1970s",
+            "Literary adaptations",
+            "Character: Martin Brody",
+            "Actor: Roy Scheider",
+            "Police chiefs",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws",
+                "Jaws franchise",
+                "Film: Jaws",
+                "1975",
+                "Cast",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1970s",
+                "Literary adaptations",
+                "Character: Martin Brody",
+                "Police chiefs",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16191",
@@ -131,8 +297,40 @@ module.exports = [
             "Film: Jaws",
             "1975",
             "Cast",
-            "Source: https://amblin.com/movie/jaws/"
-        ]
+            "Source: https://amblin.com/movie/jaws/",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1970s",
+            "Literary adaptations",
+            "Character: Matt Hooper",
+            "Actor: Richard Dreyfuss",
+            "Marine biologists",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws",
+                "Jaws franchise",
+                "Film: Jaws",
+                "1975",
+                "Cast",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1970s",
+                "Literary adaptations",
+                "Character: Matt Hooper",
+                "Marine biologists",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16192",
@@ -153,8 +351,40 @@ module.exports = [
             "Film: Jaws",
             "1975",
             "Cast",
-            "Source: https://amblin.com/movie/jaws/"
-        ]
+            "Source: https://amblin.com/movie/jaws/",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1970s",
+            "Literary adaptations",
+            "Character: Larry Vaughn",
+            "Actor: Murray Hamilton",
+            "Mayors",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws",
+                "Jaws franchise",
+                "Film: Jaws",
+                "1975",
+                "Cast",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1970s",
+                "Literary adaptations",
+                "Character: Larry Vaughn",
+                "Mayors",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16193",
@@ -175,8 +405,42 @@ module.exports = [
             "Film: Jaws",
             "1975",
             "Filming locations",
-            "Source: https://en.wikipedia.org/wiki/Jaws_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jaws_(film)",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1970s",
+            "Literary adaptations",
+            "Martha’s Vineyard",
+            "Massachusetts",
+            "United States",
+            "Location shooting",
+            "American filming locations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws",
+                "Jaws franchise",
+                "Film: Jaws",
+                "1975",
+                "Filming locations",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1970s",
+                "Literary adaptations",
+                "Massachusetts",
+                "United States",
+                "Location shooting",
+                "American filming locations"
+            ]
+        }
     },
     {
         "id": "film_16194",
@@ -197,7 +461,60 @@ module.exports = [
             "Film: Jaws",
             "1975",
             "Awards",
-            "Source: https://www.oscars.org/oscars/ceremonies/1976"
+            "Source: https://www.oscars.org/oscars/ceremonies/1976",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1970s",
+            "Literary adaptations",
+            "Composer: John Williams",
+            "Academy Awards",
+            "48th Academy Awards",
+            "1976",
+            "Original Score",
+            "Film music",
+            "Film scores",
+            "Soundtracks",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws",
+                "Jaws franchise",
+                "Film: Jaws",
+                "1975",
+                "Awards",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1970s",
+                "Literary adaptations",
+                "Academy Awards",
+                "48th Academy Awards",
+                "1976",
+                "Original Score",
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "Award winners"
+            ],
+            "Music": [
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "1970s",
+                "Academy Awards",
+                "Original Score"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16254"
         ]
     },
     {
@@ -219,8 +536,40 @@ module.exports = [
             "Film: Jaws 2",
             "1978",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jaws_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jaws_2",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1970s",
+            "Film sequels",
+            "Character: Martin Brody",
+            "Sharks",
+            "Film climaxes",
+            "Underwater power cables"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws 2",
+                "Jaws franchise",
+                "Film: Jaws 2",
+                "1978",
+                "Storyline",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1970s",
+                "Film sequels",
+                "Character: Martin Brody",
+                "Sharks",
+                "Film climaxes"
+            ]
+        }
     },
     {
         "id": "film_16196",
@@ -241,8 +590,38 @@ module.exports = [
             "Film: Jaws 2",
             "1978",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Jaws_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jaws_2",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1970s",
+            "Film sequels",
+            "Director: Jeannot Szwarc",
+            "Film direction",
+            "Filmmakers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws 2",
+                "Jaws franchise",
+                "Film: Jaws 2",
+                "1978",
+                "Production",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1970s",
+                "Film sequels",
+                "Film direction",
+                "Filmmakers"
+            ]
+        }
     },
     {
         "id": "film_16197",
@@ -263,8 +642,38 @@ module.exports = [
             "Film: Jaws 2",
             "1978",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jaws_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jaws_2",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1970s",
+            "Film sequels",
+            "Character: Jackie Peters",
+            "Actor: Donna Wilkes",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws 2",
+                "Jaws franchise",
+                "Film: Jaws 2",
+                "1978",
+                "Cast",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1970s",
+                "Film sequels",
+                "Character: Jackie Peters",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16198",
@@ -285,8 +694,42 @@ module.exports = [
             "Film: Jaws 3-D",
             "1983",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jaws_3-D"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jaws_3-D",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1980s",
+            "Film sequels",
+            "SeaWorld",
+            "Florida",
+            "United States",
+            "Marine parks",
+            "Film settings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws 3-D",
+                "Jaws franchise",
+                "Film: Jaws 3-D",
+                "1983",
+                "Storyline",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1980s",
+                "Film sequels",
+                "Florida",
+                "United States",
+                "Marine parks",
+                "Film settings"
+            ]
+        }
     },
     {
         "id": "film_16199",
@@ -307,8 +750,40 @@ module.exports = [
             "Film: Jaws 3-D",
             "1983",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jaws_3-D"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jaws_3-D",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1980s",
+            "Film sequels",
+            "Character: Michael Brody",
+            "Actor: Dennis Quaid",
+            "Brody family",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws 3-D",
+                "Jaws franchise",
+                "Film: Jaws 3-D",
+                "1983",
+                "Cast",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1980s",
+                "Film sequels",
+                "Character: Michael Brody",
+                "Brody family",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16200",
@@ -329,8 +804,40 @@ module.exports = [
             "Film: Jaws 3-D",
             "1983",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jaws_3-D"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jaws_3-D",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1980s",
+            "Film sequels",
+            "Character: Kay Morgan",
+            "Actor: Bess Armstrong",
+            "Marine biologists",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws 3-D",
+                "Jaws franchise",
+                "Film: Jaws 3-D",
+                "1983",
+                "Cast",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1980s",
+                "Film sequels",
+                "Character: Kay Morgan",
+                "Marine biologists",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16201",
@@ -351,8 +858,41 @@ module.exports = [
             "Film: Jaws 3-D",
             "1983",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Jaws_3-D"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jaws_3-D",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1980s",
+            "Film sequels",
+            "Director: Joe Alves",
+            "Production designer: Joe Alves",
+            "Film direction",
+            "Returning filmmakers",
+            "Production design"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws 3-D",
+                "Jaws franchise",
+                "Film: Jaws 3-D",
+                "1983",
+                "Production",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1980s",
+                "Film sequels",
+                "Film direction",
+                "Returning filmmakers",
+                "Production design"
+            ]
+        }
     },
     {
         "id": "film_16202",
@@ -373,8 +913,45 @@ module.exports = [
             "Film: Jaws: The Revenge",
             "1987",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jaws:_The_Revenge"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jaws:_The_Revenge",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1980s",
+            "Film sequels",
+            "Character: Ellen Brody",
+            "Character: Michael Brody",
+            "Character: Sean Brody",
+            "The Bahamas",
+            "Caribbean",
+            "Film settings",
+            "Family relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws: The Revenge",
+                "Jaws franchise",
+                "Film: Jaws: The Revenge",
+                "1987",
+                "Storyline",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1980s",
+                "Film sequels",
+                "Character: Ellen Brody",
+                "Character: Michael Brody",
+                "Character: Sean Brody",
+                "Film settings",
+                "Family relationships"
+            ]
+        }
     },
     {
         "id": "film_16203",
@@ -395,8 +972,42 @@ module.exports = [
             "Film: Jaws: The Revenge",
             "1987",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jaws:_The_Revenge"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jaws:_The_Revenge",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1980s",
+            "Film sequels",
+            "Character: Ellen Brody",
+            "Actor: Lorraine Gary",
+            "Brody family",
+            "Returning cast",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws: The Revenge",
+                "Jaws franchise",
+                "Film: Jaws: The Revenge",
+                "1987",
+                "Cast",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1980s",
+                "Film sequels",
+                "Character: Ellen Brody",
+                "Brody family",
+                "Returning cast",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16204",
@@ -417,8 +1028,40 @@ module.exports = [
             "Film: Jaws: The Revenge",
             "1987",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jaws:_The_Revenge"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jaws:_The_Revenge",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1980s",
+            "Film sequels",
+            "Character: Hoagie",
+            "Actor: Michael Caine",
+            "Pilots",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws: The Revenge",
+                "Jaws franchise",
+                "Film: Jaws: The Revenge",
+                "1987",
+                "Cast",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1980s",
+                "Film sequels",
+                "Character: Hoagie",
+                "Pilots",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16205",
@@ -439,8 +1082,38 @@ module.exports = [
             "Film: Jaws: The Revenge",
             "1987",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Jaws:_The_Revenge"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jaws:_The_Revenge",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1980s",
+            "Film sequels",
+            "Director: Joseph Sargent",
+            "Film direction",
+            "Filmmakers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws: The Revenge",
+                "Jaws franchise",
+                "Film: Jaws: The Revenge",
+                "1987",
+                "Production",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1980s",
+                "Film sequels",
+                "Film direction",
+                "Filmmakers"
+            ]
+        }
     },
     {
         "id": "film_16206",
@@ -461,8 +1134,46 @@ module.exports = [
             "Film: Jaws: The Revenge",
             "1987",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Jaws:_The_Revenge"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jaws:_The_Revenge",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1980s",
+            "Film sequels",
+            "Composer: Michael Small",
+            "Film music",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws: The Revenge",
+                "Jaws franchise",
+                "Film: Jaws: The Revenge",
+                "1987",
+                "Music",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1980s",
+                "Film sequels",
+                "Film music",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "1980s"
+            ]
+        }
     },
     {
         "id": "film_16248",
@@ -483,8 +1194,40 @@ module.exports = [
             "Film: Jaws",
             "1975",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jaws_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jaws_(film)",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1970s",
+            "Literary adaptations",
+            "Character: Chrissie Watkins",
+            "Sharks",
+            "Film openings",
+            "Swimming"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws",
+                "Jaws franchise",
+                "Film: Jaws",
+                "1975",
+                "Storyline",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1970s",
+                "Literary adaptations",
+                "Sharks",
+                "Film openings",
+                "Swimming"
+            ]
+        }
     },
     {
         "id": "film_16249",
@@ -505,8 +1248,41 @@ module.exports = [
             "Film: Jaws",
             "1975",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jaws_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jaws_(film)",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1970s",
+            "Literary adaptations",
+            "Character: Mrs Kintner",
+            "Character: Alex Kintner",
+            "Rewards",
+            "Bereavement",
+            "Mother–son relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws",
+                "Jaws franchise",
+                "Film: Jaws",
+                "1975",
+                "Storyline",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1970s",
+                "Literary adaptations",
+                "Rewards",
+                "Bereavement",
+                "Mother–son relationships"
+            ]
+        }
     },
     {
         "id": "film_16250",
@@ -527,8 +1303,43 @@ module.exports = [
             "Film: Jaws",
             "1975",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Jaws_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jaws_(film)",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1970s",
+            "Literary adaptations",
+            "Author: Peter Benchley",
+            "Screenwriter: Peter Benchley",
+            "Screenwriter: Carl Gottlieb",
+            "Novel: Jaws",
+            "1974",
+            "Screenwriting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws",
+                "Jaws franchise",
+                "Film: Jaws",
+                "1975",
+                "Production",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1970s",
+                "Literary adaptations",
+                "Screenwriter: Carl Gottlieb",
+                "Novel: Jaws",
+                "1974",
+                "Screenwriting"
+            ]
+        }
     },
     {
         "id": "film_16251",
@@ -549,8 +1360,46 @@ module.exports = [
             "Film: Jaws",
             "1975",
             "Awards",
-            "Source: https://www.oscars.org/oscars/ceremonies/1976"
-        ]
+            "Source: https://www.oscars.org/oscars/ceremonies/1976",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1970s",
+            "Literary adaptations",
+            "Editor: Verna Fields",
+            "Academy Awards",
+            "48th Academy Awards",
+            "1976",
+            "Film Editing",
+            "Film awards",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws",
+                "Jaws franchise",
+                "Film: Jaws",
+                "1975",
+                "Awards",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1970s",
+                "Literary adaptations",
+                "Academy Awards",
+                "48th Academy Awards",
+                "1976",
+                "Film Editing",
+                "Film awards",
+                "Award winners"
+            ]
+        }
     },
     {
         "id": "film_16252",
@@ -571,8 +1420,40 @@ module.exports = [
             "Film: Jaws 2",
             "1978",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jaws_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jaws_2",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1970s",
+            "Film sequels",
+            "Character: Len Peterson",
+            "Actor: Joseph Mascolo",
+            "Property developers",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws 2",
+                "Jaws franchise",
+                "Film: Jaws 2",
+                "1978",
+                "Cast",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1970s",
+                "Film sequels",
+                "Character: Len Peterson",
+                "Property developers",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16253",
@@ -593,8 +1474,44 @@ module.exports = [
             "Film: Jaws 2",
             "1978",
             "Filming locations",
-            "Source: https://en.wikipedia.org/wiki/Jaws_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jaws_2",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1970s",
+            "Film sequels",
+            "Navarre Beach",
+            "Florida",
+            "United States",
+            "Location shooting",
+            "American filming locations",
+            "Coastal communities"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws 2",
+                "Jaws franchise",
+                "Film: Jaws 2",
+                "1978",
+                "Filming locations",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1970s",
+                "Film sequels",
+                "Florida",
+                "United States",
+                "Location shooting",
+                "American filming locations",
+                "Coastal communities"
+            ]
+        }
     },
     {
         "id": "film_16254",
@@ -615,7 +1532,50 @@ module.exports = [
             "Film: Jaws 2",
             "1978",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Jaws_2"
+            "Source: https://en.wikipedia.org/wiki/Jaws_2",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1970s",
+            "Film sequels",
+            "Composer: John Williams",
+            "Film music",
+            "Film scores",
+            "Soundtracks",
+            "Returning composers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws 2",
+                "Jaws franchise",
+                "Film: Jaws 2",
+                "1978",
+                "Music",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1970s",
+                "Film sequels",
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "Returning composers"
+            ],
+            "Music": [
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "1970s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16194"
         ]
     },
     {
@@ -637,8 +1597,39 @@ module.exports = [
             "Film: Jaws 3-D",
             "1983",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jaws_3-D"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jaws_3-D",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1980s",
+            "Film sequels",
+            "Character: Philip FitzRoyce",
+            "Underwater photography",
+            "Photographers",
+            "Occupations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws 3-D",
+                "Jaws franchise",
+                "Film: Jaws 3-D",
+                "1983",
+                "Storyline",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1980s",
+                "Film sequels",
+                "Character: Philip FitzRoyce",
+                "Occupations"
+            ]
+        }
     },
     {
         "id": "film_16256",
@@ -659,8 +1650,40 @@ module.exports = [
             "Film: Jaws 3-D",
             "1983",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jaws_3-D"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jaws_3-D",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1980s",
+            "Film sequels",
+            "Character: Philip FitzRoyce",
+            "Actor: Simon MacCorkindale",
+            "Screen performances",
+            "Underwater photography"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws 3-D",
+                "Jaws franchise",
+                "Film: Jaws 3-D",
+                "1983",
+                "Cast",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1980s",
+                "Film sequels",
+                "Character: Philip FitzRoyce",
+                "Screen performances",
+                "Underwater photography"
+            ]
+        }
     },
     {
         "id": "film_16257",
@@ -681,8 +1704,40 @@ module.exports = [
             "Film: Jaws 3-D",
             "1983",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jaws_3-D"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jaws_3-D",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1980s",
+            "Film sequels",
+            "Character: Calvin Bouchard",
+            "Actor: Louis Gossett Jr.",
+            "Marine parks",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws 3-D",
+                "Jaws franchise",
+                "Film: Jaws 3-D",
+                "1983",
+                "Cast",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1980s",
+                "Film sequels",
+                "Character: Calvin Bouchard",
+                "Marine parks",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16258",
@@ -703,8 +1758,46 @@ module.exports = [
             "Film: Jaws 3-D",
             "1983",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Jaws_3-D"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jaws_3-D",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1980s",
+            "Film sequels",
+            "Composer: Alan Parker",
+            "Film music",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws 3-D",
+                "Jaws franchise",
+                "Film: Jaws 3-D",
+                "1983",
+                "Music",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1980s",
+                "Film sequels",
+                "Film music",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "1980s"
+            ]
+        }
     },
     {
         "id": "film_16259",
@@ -725,7 +1818,42 @@ module.exports = [
             "Film: Jaws: The Revenge",
             "1987",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jaws:_The_Revenge"
+            "Source: https://en.wikipedia.org/wiki/Jaws:_The_Revenge",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1980s",
+            "Film sequels",
+            "Character: Jake",
+            "Actor: Mario Van Peebles",
+            "Marine biologists",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws: The Revenge",
+                "Jaws franchise",
+                "Film: Jaws: The Revenge",
+                "1987",
+                "Cast",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1980s",
+                "Film sequels",
+                "Character: Jake",
+                "Marine biologists",
+                "Screen performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16430"
         ]
     },
     {
@@ -747,8 +1875,40 @@ module.exports = [
             "Film: Jaws: The Revenge",
             "1987",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jaws:_The_Revenge"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jaws:_The_Revenge",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1980s",
+            "Film sequels",
+            "Character: Michael Brody",
+            "Actor: Lance Guest",
+            "Brody family",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws: The Revenge",
+                "Jaws franchise",
+                "Film: Jaws: The Revenge",
+                "1987",
+                "Cast",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1980s",
+                "Film sequels",
+                "Character: Michael Brody",
+                "Brody family",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16261",
@@ -769,7 +1929,163 @@ module.exports = [
             "Film: Jaws: The Revenge",
             "1987",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jaws:_The_Revenge"
+            "Source: https://en.wikipedia.org/wiki/Jaws:_The_Revenge",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1980s",
+            "Film sequels",
+            "Character: Thea Brody",
+            "Character: Michael Brody",
+            "Character: Carla Brody",
+            "Brody family",
+            "Parent–child relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws: The Revenge",
+                "Jaws franchise",
+                "Film: Jaws: The Revenge",
+                "1987",
+                "Storyline",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1980s",
+                "Film sequels",
+                "Character: Michael Brody",
+                "Character: Carla Brody",
+                "Brody family",
+                "Parent–child relationships"
+            ]
+        }
+    },
+    {
+        "id": "film_16430",
+        "question": "Which character survives in the revised home-video ending of Jaws: The Revenge after dying in the original US theatrical ending?",
+        "answers": [
+            "Michael Brody",
+            "Sean Brody",
+            "Hoagie",
+            "Jake"
+        ],
+        "correctAnswer": "Jake",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Jaws: The Revenge",
+        "category": "Film",
+        "tags": [
+            "Jaws franchise",
+            "Film: Jaws: The Revenge",
+            "1987",
+            "Release editions",
+            "Source: https://www.imdb.com/title/tt0093300/alternateversions/",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1980s",
+            "Film sequels",
+            "Character: Jake",
+            "Alternate endings",
+            "US theatrical editions",
+            "Home video editions",
+            "Survival",
+            "Film endings",
+            "Source: https://thedailyjaws.com/blog/why-the-shark-explodes-at-the-end-of-jaws-the-revenge"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws: The Revenge",
+                "Jaws franchise",
+                "Film: Jaws: The Revenge",
+                "1987",
+                "Release editions",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1980s",
+                "Film sequels",
+                "Alternate endings",
+                "US theatrical editions",
+                "Home video editions",
+                "Survival",
+                "Film endings"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16259"
         ]
+    },
+    {
+        "id": "film_16431",
+        "question": "Which craft category earned Jaws: The Revenge a Golden Raspberry award in 1988?",
+        "answers": [
+            "Worst Original Song",
+            "Worst Make-up",
+            "Worst Editing",
+            "Worst Visual Effects"
+        ],
+        "correctAnswer": "Worst Visual Effects",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Jaws: The Revenge",
+        "category": "Film",
+        "tags": [
+            "Jaws franchise",
+            "Film: Jaws: The Revenge",
+            "1987",
+            "Awards",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/57666",
+            "Film",
+            "Thriller films",
+            "American films",
+            "Shark films",
+            "Animal horror films",
+            "Theatrical films",
+            "1980s",
+            "Film sequels",
+            "Visual effects supervisor: Henry Millar",
+            "Golden Raspberry Awards",
+            "8th Golden Raspberry Awards",
+            "1988",
+            "Worst Visual Effects",
+            "Film awards",
+            "Award winners",
+            "Source: https://catalog.afi.com/Film/57666-JAWS-THEREVENGE"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jaws: The Revenge",
+                "Jaws franchise",
+                "Film: Jaws: The Revenge",
+                "1987",
+                "Awards",
+                "Film",
+                "Thriller films",
+                "American films",
+                "Shark films",
+                "Animal horror films",
+                "Theatrical films",
+                "1980s",
+                "Film sequels",
+                "Golden Raspberry Awards",
+                "8th Golden Raspberry Awards",
+                "1988",
+                "Film awards",
+                "Award winners"
+            ]
+        }
     }
 ];
