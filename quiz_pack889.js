@@ -21,8 +21,33 @@ module.exports = [
             "Film: Conan the Barbarian (1982 film)",
             "1982",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Conan",
+            "Wheel of Pain",
+            "Enslavement",
+            "Childhood"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (1982 film)",
+                "1982",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Conan",
+                "Wheel of Pain",
+                "Enslavement",
+                "Childhood"
+            ]
+        }
     },
     {
         "id": "film_13890",
@@ -43,8 +68,36 @@ module.exports = [
             "Film: Conan the Barbarian (1982 film)",
             "1982",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Conan",
+            "Character: Subotai",
+            "Hyrkanians",
+            "Archers",
+            "Thieves",
+            "Companions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (1982 film)",
+                "1982",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Conan",
+                "Hyrkanians",
+                "Archers",
+                "Thieves",
+                "Companions"
+            ]
+        }
     },
     {
         "id": "film_13891",
@@ -65,8 +118,35 @@ module.exports = [
             "Film: Conan the Barbarian (1982 film)",
             "1982",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Conan",
+            "Character: King Osric",
+            "Character: Thulsa Doom",
+            "Quests",
+            "Rescues"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (1982 film)",
+                "1982",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Conan",
+                "Character: King Osric",
+                "Character: Thulsa Doom",
+                "Quests",
+                "Rescues"
+            ]
+        }
     },
     {
         "id": "film_13892",
@@ -87,8 +167,33 @@ module.exports = [
             "Film: Conan the Barbarian (1982 film)",
             "1982",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Thulsa Doom",
+            "Serpents",
+            "Transformation",
+            "Temples"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (1982 film)",
+                "1982",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Thulsa Doom",
+                "Serpents",
+                "Transformation",
+                "Temples"
+            ]
+        }
     },
     {
         "id": "film_13893",
@@ -109,7 +214,36 @@ module.exports = [
             "Film: Conan the Barbarian (1982 film)",
             "1982",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Valeria",
+            "Character: Conan",
+            "Character: Rexor",
+            "Valkyries",
+            "Rescues"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (1982 film)",
+                "1982",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Conan",
+                "Character: Rexor",
+                "Valkyries",
+                "Rescues"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_13899"
         ]
     },
     {
@@ -131,8 +265,35 @@ module.exports = [
             "Film: Conan the Barbarian (1982 film)",
             "1982",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Conan",
+            "Character: Thulsa Doom",
+            "Family heirlooms",
+            "Swords",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (1982 film)",
+                "1982",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Conan",
+                "Character: Thulsa Doom",
+                "Family heirlooms",
+                "Swords",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_13895",
@@ -152,9 +313,29 @@ module.exports = [
             "Conan franchise",
             "Film: Conan the Barbarian (1982 film)",
             "1982",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)",
+            "Cast",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Thulsa Doom",
+            "Actor: James Earl Jones"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (1982 film)",
+                "1982",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Thulsa Doom"
+            ]
+        }
     },
     {
         "id": "film_13896",
@@ -175,8 +356,30 @@ module.exports = [
             "Film: Conan the Barbarian (1982 film)",
             "1982",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Director: John Milius",
+            "Actor: Arnold Schwarzenegger",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (1982 film)",
+                "1982",
+                "Production",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Actor: Arnold Schwarzenegger",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_13897",
@@ -197,8 +400,35 @@ module.exports = [
             "Film: Conan the Barbarian (1982 film)",
             "1982",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Composer: Basil Poledouris",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (1982 film)",
+                "1982",
+                "Music",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1980s"
+            ]
+        }
     },
     {
         "id": "film_13898",
@@ -219,8 +449,32 @@ module.exports = [
             "Film: Conan the Barbarian (1982 film)",
             "1982",
             "Awards",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Actor: Sandahl Bergman",
+            "Golden Globe Awards",
+            "New Star of the Year",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (1982 film)",
+                "1982",
+                "Awards",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Golden Globe Awards",
+                "New Star of the Year",
+                "Award winners"
+            ]
+        }
     },
     {
         "id": "film_13899",
@@ -241,7 +495,36 @@ module.exports = [
             "Film: Conan the Destroyer",
             "1984",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Destroyer"
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Destroyer",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Queen Taramis",
+            "Character: Conan",
+            "Character: Valeria",
+            "Resurrection",
+            "Quests"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Destroyer",
+                "1984",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Queen Taramis",
+                "Character: Conan",
+                "Resurrection",
+                "Quests"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_13893"
         ]
     },
     {
@@ -263,8 +546,35 @@ module.exports = [
             "Film: Conan the Destroyer",
             "1984",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Destroyer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Destroyer",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Heart of Ahriman",
+            "Character: Dagoth",
+            "Gems",
+            "Magical artefacts",
+            "Quests"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Destroyer",
+                "1984",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Heart of Ahriman",
+                "Character: Dagoth",
+                "Gems",
+                "Magical artefacts",
+                "Quests"
+            ]
+        }
     },
     {
         "id": "film_13901",
@@ -285,8 +595,32 @@ module.exports = [
             "Film: Conan the Destroyer",
             "1984",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Destroyer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Destroyer",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Akiro",
+            "Character: Conan",
+            "Wizards",
+            "Rescues"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Destroyer",
+                "1984",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Conan",
+                "Wizards",
+                "Rescues"
+            ]
+        }
     },
     {
         "id": "film_13902",
@@ -307,8 +641,32 @@ module.exports = [
             "Film: Conan the Destroyer",
             "1984",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Destroyer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Destroyer",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Bombaata",
+            "Character: Conan",
+            "Guard captains",
+            "Betrayal"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Destroyer",
+                "1984",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Conan",
+                "Guard captains",
+                "Betrayal"
+            ]
+        }
     },
     {
         "id": "film_13903",
@@ -329,8 +687,33 @@ module.exports = [
             "Film: Conan the Destroyer",
             "1984",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Destroyer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Destroyer",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Conan",
+            "Character: Dagoth",
+            "Horns",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Destroyer",
+                "1984",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Conan",
+                "Character: Dagoth",
+                "Horns",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_13904",
@@ -351,8 +734,35 @@ module.exports = [
             "Film: Conan the Destroyer",
             "1984",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Destroyer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Destroyer",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Queen Jehnna",
+            "Character: Zula",
+            "Character: Queen Taramis",
+            "Guard captains",
+            "Endings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Destroyer",
+                "1984",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Queen Jehnna",
+                "Character: Zula",
+                "Character: Queen Taramis",
+                "Guard captains",
+                "Endings"
+            ]
+        }
     },
     {
         "id": "film_13905",
@@ -372,8 +782,33 @@ module.exports = [
             "Conan franchise",
             "Film: Conan the Destroyer",
             "1984",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Destroyer"
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Destroyer",
+            "Cast",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Zula",
+            "Actor: Grace Jones",
+            "Warriors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Destroyer",
+                "1984",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Zula",
+                "Warriors"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_13908"
         ]
     },
     {
@@ -394,9 +829,33 @@ module.exports = [
             "Conan franchise",
             "Film: Conan the Destroyer",
             "1984",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Destroyer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Destroyer",
+            "Cast",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Bombaata",
+            "Actor: Wilt Chamberlain",
+            "Basketball players",
+            "Athlete acting appearances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Destroyer",
+                "1984",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Bombaata",
+                "Basketball players",
+                "Athlete acting appearances"
+            ]
+        }
     },
     {
         "id": "film_13907",
@@ -417,8 +876,28 @@ module.exports = [
             "Film: Conan the Destroyer",
             "1984",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Destroyer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Destroyer",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Director: Richard Fleischer",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Destroyer",
+                "1984",
+                "Production",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_13908",
@@ -439,7 +918,34 @@ module.exports = [
             "Film: Conan the Destroyer",
             "1984",
             "Awards",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Destroyer"
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Destroyer",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Zula",
+            "Actor: Grace Jones",
+            "Saturn Awards",
+            "Acting nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Destroyer",
+                "1984",
+                "Awards",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Zula",
+                "Saturn Awards",
+                "Acting nominations"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_13905"
         ]
     },
     {
@@ -454,15 +960,36 @@ module.exports = [
         "correctAnswer": "Kalidor",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Conan",
+        "topic": "Red Sonja (1985 film)",
         "category": "Film",
         "tags": [
-            "Conan franchise",
             "Film: Red Sonja (1985 film)",
             "1985",
             "Storyline",
-            "Source: https://catalog.afi.com/Catalog/moviedetails/58331"
-        ]
+            "Source: https://catalog.afi.com/Catalog/moviedetails/58331",
+            "Related franchise: Conan",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Kalidor",
+            "Actor: Arnold Schwarzenegger",
+            "Warriors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Red Sonja (1985 film)",
+                "Film: Red Sonja (1985 film)",
+                "1985",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Actor: Arnold Schwarzenegger",
+                "Warriors"
+            ]
+        }
     },
     {
         "id": "film_13910",
@@ -476,15 +1003,37 @@ module.exports = [
         "correctAnswer": "Gedren",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Conan",
+        "topic": "Red Sonja (1985 film)",
         "category": "Film",
         "tags": [
-            "Conan franchise",
             "Film: Red Sonja (1985 film)",
             "1985",
             "Storyline",
-            "Source: https://catalog.afi.com/Catalog/moviedetails/58331"
-        ]
+            "Source: https://catalog.afi.com/Catalog/moviedetails/58331",
+            "Related franchise: Conan",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Queen Gedren",
+            "Talisman",
+            "Magical artefacts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Red Sonja (1985 film)",
+                "Film: Red Sonja (1985 film)",
+                "1985",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Queen Gedren",
+                "Talisman",
+                "Magical artefacts"
+            ]
+        }
     },
     {
         "id": "film_13911",
@@ -498,15 +1047,37 @@ module.exports = [
         "correctAnswer": "Tarn",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Conan",
+        "topic": "Red Sonja (1985 film)",
         "category": "Film",
         "tags": [
-            "Conan franchise",
             "Film: Red Sonja (1985 film)",
             "1985",
             "Storyline",
-            "Source: https://catalog.afi.com/Catalog/moviedetails/58331"
-        ]
+            "Source: https://catalog.afi.com/Catalog/moviedetails/58331",
+            "Related franchise: Conan",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Red Sonja",
+            "Character: Prince Tarn",
+            "Quests"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Red Sonja (1985 film)",
+                "Film: Red Sonja (1985 film)",
+                "1985",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Red Sonja",
+                "Character: Prince Tarn",
+                "Quests"
+            ]
+        }
     },
     {
         "id": "film_13912",
@@ -520,15 +1091,34 @@ module.exports = [
         "correctAnswer": "Brigitte Nielsen",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Conan",
+        "topic": "Red Sonja (1985 film)",
         "category": "Film",
         "tags": [
-            "Conan franchise",
             "Film: Red Sonja (1985 film)",
             "1985",
-            "Storyline",
-            "Source: https://catalog.afi.com/Catalog/moviedetails/58331"
-        ]
+            "Source: https://catalog.afi.com/Catalog/moviedetails/58331",
+            "Cast",
+            "Related franchise: Conan",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Red Sonja",
+            "Actor: Brigitte Nielsen"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Red Sonja (1985 film)",
+                "Film: Red Sonja (1985 film)",
+                "1985",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Red Sonja"
+            ]
+        }
     },
     {
         "id": "film_13913",
@@ -542,15 +1132,34 @@ module.exports = [
         "correctAnswer": "Sandahl Bergman",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Conan",
+        "topic": "Red Sonja (1985 film)",
         "category": "Film",
         "tags": [
-            "Conan franchise",
             "Film: Red Sonja (1985 film)",
             "1985",
-            "Storyline",
-            "Source: https://catalog.afi.com/Catalog/moviedetails/58331"
-        ]
+            "Source: https://catalog.afi.com/Catalog/moviedetails/58331",
+            "Cast",
+            "Related franchise: Conan",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Queen Gedren",
+            "Actor: Sandahl Bergman"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Red Sonja (1985 film)",
+                "Film: Red Sonja (1985 film)",
+                "1985",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Queen Gedren"
+            ]
+        }
     },
     {
         "id": "film_13914",
@@ -564,15 +1173,41 @@ module.exports = [
         "correctAnswer": "Ennio Morricone",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Conan",
+        "topic": "Red Sonja (1985 film)",
         "category": "Film",
         "tags": [
-            "Conan franchise",
             "Film: Red Sonja (1985 film)",
             "1985",
             "Music",
-            "Source: https://catalog.afi.com/Catalog/moviedetails/58331"
-        ]
+            "Source: https://catalog.afi.com/Catalog/moviedetails/58331",
+            "Related franchise: Conan",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Composer: Ennio Morricone",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Red Sonja (1985 film)",
+                "Film: Red Sonja (1985 film)",
+                "1985",
+                "Music",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1980s"
+            ]
+        }
     },
     {
         "id": "film_13915",
@@ -593,8 +1228,31 @@ module.exports = [
             "Film: Conan the Barbarian (2011 film)",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)",
+            "Film",
+            "Fantasy films",
+            "2010s",
+            "Sword and sorcery",
+            "Character: Khalar Zym",
+            "Mask of Acheron",
+            "Magical artefacts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (2011 film)",
+                "2011",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "2010s",
+                "Sword and sorcery",
+                "Character: Khalar Zym",
+                "Mask of Acheron",
+                "Magical artefacts"
+            ]
+        }
     },
     {
         "id": "film_13916",
@@ -615,8 +1273,33 @@ module.exports = [
             "Film: Conan the Barbarian (2011 film)",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)",
+            "Film",
+            "Fantasy films",
+            "2010s",
+            "Sword and sorcery",
+            "Character: Khalar Zym",
+            "Character: Tamara",
+            "Mask of Acheron",
+            "Rituals"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (2011 film)",
+                "2011",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "2010s",
+                "Sword and sorcery",
+                "Character: Khalar Zym",
+                "Character: Tamara",
+                "Mask of Acheron",
+                "Rituals"
+            ]
+        }
     },
     {
         "id": "film_13917",
@@ -637,8 +1320,34 @@ module.exports = [
             "Film: Conan the Barbarian (2011 film)",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)",
+            "Film",
+            "Fantasy films",
+            "2010s",
+            "Sword and sorcery",
+            "Character: Ela-Shan",
+            "Character: Conan",
+            "Character: Khalar Zym",
+            "Thieves",
+            "Castles"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (2011 film)",
+                "2011",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "2010s",
+                "Sword and sorcery",
+                "Character: Conan",
+                "Character: Khalar Zym",
+                "Thieves",
+                "Castles"
+            ]
+        }
     },
     {
         "id": "film_13918",
@@ -659,8 +1368,33 @@ module.exports = [
             "Film: Conan the Barbarian (2011 film)",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)",
+            "Film",
+            "Fantasy films",
+            "2010s",
+            "Sword and sorcery",
+            "Character: Conan",
+            "Bridges",
+            "Rituals",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (2011 film)",
+                "2011",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "2010s",
+                "Sword and sorcery",
+                "Character: Conan",
+                "Bridges",
+                "Rituals",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_13919",
@@ -680,9 +1414,29 @@ module.exports = [
             "Conan franchise",
             "Film: Conan the Barbarian (2011 film)",
             "2011",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)",
+            "Cast",
+            "Film",
+            "Fantasy films",
+            "2010s",
+            "Sword and sorcery",
+            "Character: Conan",
+            "Actor: Jason Momoa"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (2011 film)",
+                "2011",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "2010s",
+                "Sword and sorcery",
+                "Character: Conan"
+            ]
+        }
     },
     {
         "id": "film_13920",
@@ -702,9 +1456,33 @@ module.exports = [
             "Conan franchise",
             "Film: Conan the Barbarian (2011 film)",
             "2011",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)",
+            "Cast",
+            "Film",
+            "Fantasy films",
+            "2010s",
+            "Sword and sorcery",
+            "Character: Corin",
+            "Character: Conan",
+            "Actor: Ron Perlman",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (2011 film)",
+                "2011",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "2010s",
+                "Sword and sorcery",
+                "Character: Corin",
+                "Character: Conan",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_13921",
@@ -724,9 +1502,29 @@ module.exports = [
             "Conan franchise",
             "Film: Conan the Barbarian (2011 film)",
             "2011",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)",
+            "Cast",
+            "Film",
+            "Fantasy films",
+            "2010s",
+            "Sword and sorcery",
+            "Character: Marique",
+            "Actor: Rose McGowan"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (2011 film)",
+                "2011",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "2010s",
+                "Sword and sorcery",
+                "Character: Marique"
+            ]
+        }
     },
     {
         "id": "film_13922",
@@ -747,8 +1545,28 @@ module.exports = [
             "Film: Conan the Barbarian (2011 film)",
             "2011",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)",
+            "Film",
+            "Fantasy films",
+            "2010s",
+            "Sword and sorcery",
+            "Director: Marcus Nispel",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (2011 film)",
+                "2011",
+                "Production",
+                "Film",
+                "Fantasy films",
+                "2010s",
+                "Sword and sorcery",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_13923",
@@ -769,8 +1587,35 @@ module.exports = [
             "Film: Conan the Barbarian (2011 film)",
             "2011",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)",
+            "Film",
+            "Fantasy films",
+            "2010s",
+            "Sword and sorcery",
+            "Composer: Tyler Bates",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (2011 film)",
+                "2011",
+                "Music",
+                "Film",
+                "Fantasy films",
+                "2010s",
+                "Sword and sorcery",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_13924",
@@ -784,15 +1629,38 @@ module.exports = [
         "correctAnswer": "Rainer",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Conan",
+        "topic": "She Is Conann",
         "category": "Film",
         "tags": [
-            "Conan franchise",
             "Film: She Is Conann",
             "2023",
             "Storyline",
-            "Source: https://www.quinzaine-cineastes.fr/en/film/conann"
-        ]
+            "Source: https://www.quinzaine-cineastes.fr/en/film/conann",
+            "Related franchise: Conan",
+            "Film",
+            "Fantasy films",
+            "2020s",
+            "Revisionist fantasy",
+            "Character: Rainer",
+            "Character: Conann",
+            "Narration",
+            "Incarnations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "She Is Conann",
+                "Film: She Is Conann",
+                "2023",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "2020s",
+                "Revisionist fantasy",
+                "Character: Conann",
+                "Narration",
+                "Incarnations"
+            ]
+        }
     },
     {
         "id": "film_13925",
@@ -806,15 +1674,34 @@ module.exports = [
         "correctAnswer": "Elina Löwensohn",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Conan",
+        "topic": "She Is Conann",
         "category": "Film",
         "tags": [
-            "Conan franchise",
             "Film: She Is Conann",
             "2023",
-            "Storyline",
-            "Source: https://www.quinzaine-cineastes.fr/en/film/conann"
-        ]
+            "Source: https://www.quinzaine-cineastes.fr/en/film/conann",
+            "Cast",
+            "Related franchise: Conan",
+            "Film",
+            "Fantasy films",
+            "2020s",
+            "Revisionist fantasy",
+            "Character: Rainer",
+            "Actor: Elina Löwensohn"
+        ],
+        "quizSelection": {
+            "Film": [
+                "She Is Conann",
+                "Film: She Is Conann",
+                "2023",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "2020s",
+                "Revisionist fantasy",
+                "Character: Rainer"
+            ]
+        }
     },
     {
         "id": "film_13926",
@@ -828,15 +1715,34 @@ module.exports = [
         "correctAnswer": "Julia Riedler",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Conan",
+        "topic": "She Is Conann",
         "category": "Film",
         "tags": [
-            "Conan franchise",
             "Film: She Is Conann",
             "2023",
-            "Storyline",
-            "Source: https://www.quinzaine-cineastes.fr/en/film/conann"
-        ]
+            "Source: https://www.quinzaine-cineastes.fr/en/film/conann",
+            "Cast",
+            "Related franchise: Conan",
+            "Film",
+            "Fantasy films",
+            "2020s",
+            "Revisionist fantasy",
+            "Character: Sanja",
+            "Actor: Julia Riedler"
+        ],
+        "quizSelection": {
+            "Film": [
+                "She Is Conann",
+                "Film: She Is Conann",
+                "2023",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "2020s",
+                "Revisionist fantasy",
+                "Character: Sanja"
+            ]
+        }
     },
     {
         "id": "film_13927",
@@ -850,15 +1756,36 @@ module.exports = [
         "correctAnswer": "Christa Théret",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Conan",
+        "topic": "She Is Conann",
         "category": "Film",
         "tags": [
-            "Conan franchise",
             "Film: She Is Conann",
             "2023",
-            "Storyline",
-            "Source: https://www.quinzaine-cineastes.fr/en/film/conann"
-        ]
+            "Source: https://www.quinzaine-cineastes.fr/en/film/conann",
+            "Cast",
+            "Related franchise: Conan",
+            "Film",
+            "Fantasy films",
+            "2020s",
+            "Revisionist fantasy",
+            "Character: Conann",
+            "Actor: Christa Théret",
+            "Incarnations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "She Is Conann",
+                "Film: She Is Conann",
+                "2023",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "2020s",
+                "Revisionist fantasy",
+                "Character: Conann",
+                "Incarnations"
+            ]
+        }
     },
     {
         "id": "film_13928",
@@ -872,15 +1799,37 @@ module.exports = [
         "correctAnswer": "Bertrand Mandico",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Conan",
+        "topic": "She Is Conann",
         "category": "Film",
         "tags": [
-            "Conan franchise",
             "Film: She Is Conann",
             "2023",
             "Production",
-            "Source: https://www.quinzaine-cineastes.fr/en/film/conann"
-        ]
+            "Source: https://www.quinzaine-cineastes.fr/en/film/conann",
+            "Related franchise: Conan",
+            "Film",
+            "Fantasy films",
+            "2020s",
+            "Revisionist fantasy",
+            "Director: Bertrand Mandico",
+            "Screenwriter: Bertrand Mandico",
+            "Direction",
+            "Screenplays"
+        ],
+        "quizSelection": {
+            "Film": [
+                "She Is Conann",
+                "Film: She Is Conann",
+                "2023",
+                "Production",
+                "Film",
+                "Fantasy films",
+                "2020s",
+                "Revisionist fantasy",
+                "Direction",
+                "Screenplays"
+            ]
+        }
     },
     {
         "id": "film_14590",
@@ -901,8 +1850,33 @@ module.exports = [
             "Film: Conan the Barbarian (1982 film)",
             "1982",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Conan",
+            "Atlantean sword",
+            "Tombs",
+            "Magical artefacts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (1982 film)",
+                "1982",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Conan",
+                "Atlantean sword",
+                "Tombs",
+                "Magical artefacts"
+            ]
+        }
     },
     {
         "id": "film_14591",
@@ -923,8 +1897,33 @@ module.exports = [
             "Film: Conan the Barbarian (1982 film)",
             "1982",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Thulsa Doom",
+            "Character: Conan",
+            "Tree of Woe",
+            "Captivity"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (1982 film)",
+                "1982",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Thulsa Doom",
+                "Character: Conan",
+                "Tree of Woe",
+                "Captivity"
+            ]
+        }
     },
     {
         "id": "film_14592",
@@ -945,8 +1944,33 @@ module.exports = [
             "Film: Conan the Barbarian (1982 film)",
             "1982",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Thulsa Doom",
+            "Character: Valeria",
+            "Serpents",
+            "Character deaths"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (1982 film)",
+                "1982",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Thulsa Doom",
+                "Character: Valeria",
+                "Serpents",
+                "Character deaths"
+            ]
+        }
     },
     {
         "id": "film_14593",
@@ -967,8 +1991,28 @@ module.exports = [
             "Film: Conan the Barbarian (1982 film)",
             "1982",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: King Osric",
+            "Actor: Max von Sydow"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (1982 film)",
+                "1982",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: King Osric"
+            ]
+        }
     },
     {
         "id": "film_14594",
@@ -989,8 +2033,32 @@ module.exports = [
             "Film: Conan the Barbarian (1982 film)",
             "1982",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Subotai",
+            "Actor: Gerry Lopez",
+            "Surfing",
+            "Athlete acting appearances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (1982 film)",
+                "1982",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Subotai",
+                "Surfing",
+                "Athlete acting appearances"
+            ]
+        }
     },
     {
         "id": "film_14595",
@@ -1011,8 +2079,26 @@ module.exports = [
             "Film: Conan the Barbarian (1982 film)",
             "1982",
             "Filming locations",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Spain"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (1982 film)",
+                "1982",
+                "Filming locations",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery"
+            ]
+        }
     },
     {
         "id": "film_14596",
@@ -1033,8 +2119,32 @@ module.exports = [
             "Film: Conan the Destroyer",
             "1984",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/57064-CONAN-THEDESTROYER"
-        ]
+            "Source: https://catalog.afi.com/Film/57064-CONAN-THEDESTROYER",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Conan",
+            "Heart of Ahriman",
+            "Sorcerers",
+            "Mirrors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Destroyer",
+                "1984",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Conan",
+                "Heart of Ahriman",
+                "Sorcerers"
+            ]
+        }
     },
     {
         "id": "film_14597",
@@ -1055,8 +2165,34 @@ module.exports = [
             "Film: Conan the Destroyer",
             "1984",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/57064-CONAN-THEDESTROYER"
-        ]
+            "Source: https://catalog.afi.com/Film/57064-CONAN-THEDESTROYER",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Malak",
+            "Character: Conan",
+            "Thieves",
+            "Companions",
+            "Opening scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Destroyer",
+                "1984",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Conan",
+                "Thieves",
+                "Companions",
+                "Opening scenes"
+            ]
+        }
     },
     {
         "id": "film_14598",
@@ -1077,8 +2213,28 @@ module.exports = [
             "Film: Conan the Destroyer",
             "1984",
             "Cast",
-            "Source: https://catalog.afi.com/Film/57064-CONAN-THEDESTROYER"
-        ]
+            "Source: https://catalog.afi.com/Film/57064-CONAN-THEDESTROYER",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Princess Jehnna",
+            "Actor: Olivia d’Abo"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Destroyer",
+                "1984",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Princess Jehnna"
+            ]
+        }
     },
     {
         "id": "film_14599",
@@ -1099,8 +2255,28 @@ module.exports = [
             "Film: Conan the Destroyer",
             "1984",
             "Cast",
-            "Source: https://catalog.afi.com/Film/57064-CONAN-THEDESTROYER"
-        ]
+            "Source: https://catalog.afi.com/Film/57064-CONAN-THEDESTROYER",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Queen Taramis",
+            "Actor: Sarah Douglas"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Destroyer",
+                "1984",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Queen Taramis"
+            ]
+        }
     },
     {
         "id": "film_14600",
@@ -1121,8 +2297,26 @@ module.exports = [
             "Film: Conan the Destroyer",
             "1984",
             "Filming locations",
-            "Source: https://catalog.afi.com/Film/57064-CONAN-THEDESTROYER"
-        ]
+            "Source: https://catalog.afi.com/Film/57064-CONAN-THEDESTROYER",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Mexico"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Destroyer",
+                "1984",
+                "Filming locations",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery"
+            ]
+        }
     },
     {
         "id": "film_14601",
@@ -1136,15 +2330,41 @@ module.exports = [
         "correctAnswer": "Destroy it in darkness",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Conan",
+        "topic": "Red Sonja (1985 film)",
         "category": "Film",
         "tags": [
-            "Conan franchise",
             "Film: Red Sonja (1985 film)",
             "1985",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/58331-RED-SONJA"
-        ]
+            "Source: https://catalog.afi.com/Film/58331-RED-SONJA",
+            "Related franchise: Conan",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Queen Gedren",
+            "Priestesses",
+            "Talisman",
+            "Temples",
+            "Magical artefacts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Red Sonja (1985 film)",
+                "Film: Red Sonja (1985 film)",
+                "1985",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Queen Gedren",
+                "Priestesses",
+                "Talisman",
+                "Temples",
+                "Magical artefacts"
+            ]
+        }
     },
     {
         "id": "film_14602",
@@ -1158,15 +2378,34 @@ module.exports = [
         "correctAnswer": "Ernie Reyes Jr.",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Conan",
+        "topic": "Red Sonja (1985 film)",
         "category": "Film",
         "tags": [
-            "Conan franchise",
             "Film: Red Sonja (1985 film)",
             "1985",
             "Cast",
-            "Source: https://catalog.afi.com/Film/58331-RED-SONJA"
-        ]
+            "Source: https://catalog.afi.com/Film/58331-RED-SONJA",
+            "Related franchise: Conan",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Prince Tarn",
+            "Actor: Ernie Reyes Jr."
+        ],
+        "quizSelection": {
+            "Film": [
+                "Red Sonja (1985 film)",
+                "Film: Red Sonja (1985 film)",
+                "1985",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Prince Tarn"
+            ]
+        }
     },
     {
         "id": "film_14603",
@@ -1180,15 +2419,38 @@ module.exports = [
         "correctAnswer": "Paul L. Smith",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Conan",
+        "topic": "Red Sonja (1985 film)",
         "category": "Film",
         "tags": [
-            "Conan franchise",
             "Film: Red Sonja (1985 film)",
             "1985",
             "Cast",
-            "Source: https://catalog.afi.com/Film/58331-RED-SONJA"
-        ]
+            "Source: https://catalog.afi.com/Film/58331-RED-SONJA",
+            "Related franchise: Conan",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Character: Falkon",
+            "Character: Prince Tarn",
+            "Actor: Paul L. Smith",
+            "Guardians"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Red Sonja (1985 film)",
+                "Film: Red Sonja (1985 film)",
+                "1985",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Character: Falkon",
+                "Character: Prince Tarn",
+                "Guardians"
+            ]
+        }
     },
     {
         "id": "film_14604",
@@ -1202,15 +2464,38 @@ module.exports = [
         "correctAnswer": "Cinecittà",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Conan",
+        "topic": "Red Sonja (1985 film)",
         "category": "Film",
         "tags": [
-            "Conan franchise",
             "Film: Red Sonja (1985 film)",
             "1985",
             "Production",
-            "Source: https://catalog.afi.com/Film/58331-RED-SONJA"
-        ]
+            "Source: https://catalog.afi.com/Film/58331-RED-SONJA",
+            "Related franchise: Conan",
+            "Film",
+            "Fantasy films",
+            "1980s",
+            "Sword and sorcery",
+            "Studio: Cinecittà",
+            "Rome",
+            "Italy",
+            "Film studios"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Red Sonja (1985 film)",
+                "Film: Red Sonja (1985 film)",
+                "1985",
+                "Production",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Sword and sorcery",
+                "Rome",
+                "Italy",
+                "Film studios"
+            ]
+        }
     },
     {
         "id": "film_14605",
@@ -1231,8 +2516,33 @@ module.exports = [
             "Film: Conan the Barbarian (2011 film)",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)",
+            "Film",
+            "Fantasy films",
+            "2010s",
+            "Sword and sorcery",
+            "Character: Conan",
+            "Childhood",
+            "Initiation challenges",
+            "Warriors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (2011 film)",
+                "2011",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "2010s",
+                "Sword and sorcery",
+                "Character: Conan",
+                "Childhood",
+                "Initiation challenges",
+                "Warriors"
+            ]
+        }
     },
     {
         "id": "film_14606",
@@ -1253,8 +2563,28 @@ module.exports = [
             "Film: Conan the Barbarian (2011 film)",
             "2011",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)",
+            "Film",
+            "Fantasy films",
+            "2010s",
+            "Sword and sorcery",
+            "Character: Khalar Zym",
+            "Actor: Stephen Lang"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (2011 film)",
+                "2011",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "2010s",
+                "Sword and sorcery",
+                "Character: Khalar Zym"
+            ]
+        }
     },
     {
         "id": "film_14607",
@@ -1275,8 +2605,28 @@ module.exports = [
             "Film: Conan the Barbarian (2011 film)",
             "2011",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)",
+            "Film",
+            "Fantasy films",
+            "2010s",
+            "Sword and sorcery",
+            "Character: Tamara",
+            "Actor: Rachel Nichols"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (2011 film)",
+                "2011",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "2010s",
+                "Sword and sorcery",
+                "Character: Tamara"
+            ]
+        }
     },
     {
         "id": "film_14608",
@@ -1297,8 +2647,32 @@ module.exports = [
             "Film: Conan the Barbarian (2011 film)",
             "2011",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)",
+            "Film",
+            "Fantasy films",
+            "2010s",
+            "Sword and sorcery",
+            "Character: Artus",
+            "Character: Conan",
+            "Actor: Nonso Anozie",
+            "Pirates"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (2011 film)",
+                "2011",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "2010s",
+                "Sword and sorcery",
+                "Character: Artus",
+                "Character: Conan",
+                "Pirates"
+            ]
+        }
     },
     {
         "id": "film_14609",
@@ -1319,8 +2693,30 @@ module.exports = [
             "Film: Conan the Barbarian (2011 film)",
             "2011",
             "Filming locations",
-            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)",
+            "Film",
+            "Fantasy films",
+            "2010s",
+            "Sword and sorcery",
+            "Bulgaria",
+            "Studio: Nu Boyana",
+            "Vitosha"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Conan",
+                "Conan franchise",
+                "Film: Conan the Barbarian (2011 film)",
+                "2011",
+                "Filming locations",
+                "Film",
+                "Fantasy films",
+                "2010s",
+                "Sword and sorcery",
+                "Studio: Nu Boyana",
+                "Vitosha"
+            ]
+        }
     },
     {
         "id": "film_14610",
@@ -1334,15 +2730,39 @@ module.exports = [
         "correctAnswer": "An underworld dog",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Conan",
+        "topic": "She Is Conann",
         "category": "Film",
         "tags": [
-            "Conan franchise",
             "Film: She Is Conann",
             "2023",
             "Storyline",
-            "Source: https://sitgesfilmfestival.com/en/film/2023/conann"
-        ]
+            "Source: https://sitgesfilmfestival.com/en/film/2023/conann",
+            "Related franchise: Conan",
+            "Film",
+            "Fantasy films",
+            "2020s",
+            "Revisionist fantasy",
+            "Character: Rainer",
+            "Character: Conann",
+            "Underworld dogs",
+            "Narration"
+        ],
+        "quizSelection": {
+            "Film": [
+                "She Is Conann",
+                "Film: She Is Conann",
+                "2023",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "2020s",
+                "Revisionist fantasy",
+                "Character: Rainer",
+                "Character: Conann",
+                "Underworld dogs",
+                "Narration"
+            ]
+        }
     },
     {
         "id": "film_14611",
@@ -1356,15 +2776,39 @@ module.exports = [
         "correctAnswer": "Six",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Conan",
+        "topic": "She Is Conann",
         "category": "Film",
         "tags": [
-            "Conan franchise",
             "Film: She Is Conann",
             "2023",
             "Storyline",
-            "Source: https://sitgesfilmfestival.com/en/film/2023/conann"
-        ]
+            "Source: https://sitgesfilmfestival.com/en/film/2023/conann",
+            "Related franchise: Conan",
+            "Film",
+            "Fantasy films",
+            "2020s",
+            "Revisionist fantasy",
+            "Character: Rainer",
+            "Character: Conann",
+            "Incarnations",
+            "Narration"
+        ],
+        "quizSelection": {
+            "Film": [
+                "She Is Conann",
+                "Film: She Is Conann",
+                "2023",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "2020s",
+                "Revisionist fantasy",
+                "Character: Rainer",
+                "Character: Conann",
+                "Incarnations",
+                "Narration"
+            ]
+        }
     },
     {
         "id": "film_14612",
@@ -1378,14 +2822,40 @@ module.exports = [
         "correctAnswer": "Pierre Desprats",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Conan",
+        "topic": "She Is Conann",
         "category": "Film",
         "tags": [
-            "Conan franchise",
             "Film: She Is Conann",
             "2023",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/She_Is_Conann"
-        ]
+            "Source: https://en.wikipedia.org/wiki/She_Is_Conann",
+            "Related franchise: Conan",
+            "Film",
+            "Fantasy films",
+            "2020s",
+            "Revisionist fantasy",
+            "Composer: Pierre Desprats",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "She Is Conann",
+                "Film: She Is Conann",
+                "2023",
+                "Music",
+                "Film",
+                "Fantasy films",
+                "2020s",
+                "Revisionist fantasy",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2020s"
+            ]
+        }
     }
 ];
