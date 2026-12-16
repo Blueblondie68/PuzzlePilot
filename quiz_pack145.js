@@ -387,3 +387,70 @@ for (const [index, question] of questions.entries()) {
     texts.add(key);
 }
 module.exports = questions;
+
+// Madonna reconciliation: apply tested selector metadata without altering original questions.
+{
+  const auditedUpdates = [
+  [
+    "music_12510",
+    "Which artist released the album \"I'm Breathless\"?",
+    "Madonna",
+    {
+      "Music": [
+        "Music",
+        "1990s",
+        "Albums",
+        "Artists",
+        "album trivia",
+        "album history",
+        "1990",
+        "artist identification",
+        "I'm Breathless",
+        "Madonna",
+        "American music",
+        "pop music",
+        "dance-pop",
+        "female vocalists",
+        "singer-songwriters",
+        "Dick Tracy",
+        "Vogue",
+        "Hanky Panky",
+        "soundtrack albums"
+      ]
+    }
+  ],
+  [
+    "music_12582",
+    "Which album includes \"Frozen\" by Madonna?",
+    "Ray of Light",
+    {
+      "Music": [
+        "Music",
+        "1990s",
+        "Albums",
+        "Album tracks",
+        "album trivia",
+        "album history",
+        "1998",
+        "album identification",
+        "Ray of Light",
+        "Madonna",
+        "American music",
+        "pop music",
+        "dance-pop",
+        "female vocalists",
+        "singer-songwriters",
+        "Frozen",
+        "William Orbit",
+        "Madonna albums",
+        "Artist: Madonna"
+      ]
+    }
+  ]
+];
+  for (const [id, question, answer, selection] of auditedUpdates) {
+    const matches = module.exports.filter(q => q.id === id);
+    if (matches.length !== 1 || matches[0].question !== question || matches[0].correctAnswer !== answer) throw new Error("Audited selector record changed: " + id);
+    matches[0].quizSelection = selection;
+  }
+}

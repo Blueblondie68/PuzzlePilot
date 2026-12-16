@@ -1129,3 +1129,62 @@ const questions = [
 ];
 
 module.exports = questions;
+
+// Madonna reconciliation: apply tested selector metadata without altering original questions.
+{
+  const auditedUpdates = [
+  [
+    "music_0345",
+    "Which artist recorded Vogue?",
+    "Madonna",
+    {
+      "Music": [
+        "Music",
+        "1990s",
+        "pop",
+        "madonna",
+        "songs",
+        "american",
+        "singers"
+      ]
+    }
+  ],
+  [
+    "music_0346",
+    "Which artist recorded Frozen?",
+    "Madonna",
+    {
+      "Music": [
+        "Music",
+        "1990s",
+        "pop",
+        "madonna",
+        "songs",
+        "american",
+        "singers"
+      ]
+    }
+  ],
+  [
+    "music_0347",
+    "Which artist recorded Ray of Light?",
+    "Madonna",
+    {
+      "Music": [
+        "Music",
+        "1990s",
+        "pop",
+        "madonna",
+        "songs",
+        "american",
+        "singers"
+      ]
+    }
+  ]
+];
+  for (const [id, question, answer, selection] of auditedUpdates) {
+    const matches = module.exports.filter(q => q.id === id);
+    if (matches.length !== 1 || matches[0].question !== question || matches[0].correctAnswer !== answer) throw new Error("Audited selector record changed: " + id);
+    matches[0].quizSelection = selection;
+  }
+}

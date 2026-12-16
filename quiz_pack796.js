@@ -5159,3 +5159,33 @@ const questions = [
 const ids=new Set(),texts=new Set();
 for(const q of questions){const key=q.question.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();if(ids.has(q.id)||texts.has(key)||q.answers.length!==4||new Set(q.answers).size!==4||!q.answers.includes(q.correctAnswer)||!q.tags.includes('Artist: Eurythmics'))throw new Error('Pack 796 validation: '+q.id);ids.add(q.id);texts.add(key);}
 module.exports=questions;
+
+// Madonna reconciliation: apply tested selector metadata without altering original questions.
+{
+  const auditedUpdates = [
+  [
+    "music_16184",
+    "Which single by Madonna replaced Eurythmics' sole UK No. 1?",
+    "Into the Groove",
+    {
+      "Music": [
+        "Music",
+        "Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1985",
+        "UK charts",
+        "Source: https://jazzrocksoul.com/artists/eurythmics/",
+        "Artist: Madonna",
+        "Artist: Eurythmics"
+      ]
+    }
+  ]
+];
+  for (const [id, question, answer, selection] of auditedUpdates) {
+    const matches = module.exports.filter(q => q.id === id);
+    if (matches.length !== 1 || matches[0].question !== question || matches[0].correctAnswer !== answer) throw new Error("Audited selector record changed: " + id);
+    matches[0].quizSelection = selection;
+  }
+}

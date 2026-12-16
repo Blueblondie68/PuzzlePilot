@@ -10022,3 +10022,36 @@ for (const q of questions) {
   ids.add(q.id); texts.add(key);
 }
 module.exports = questions;
+
+// Madonna reconciliation: apply tested selector metadata without altering original questions.
+{
+  const auditedUpdates = [
+  [
+    "music_14371",
+    "Which ABBA song is sampled in Madonna's 2005 single Hung Up?",
+    "Gimme! Gimme! Gimme! (A Man After Midnight)",
+    {
+      "Music": [
+        "Music",
+        "ABBA",
+        "Swedish music",
+        "Pop",
+        "Groups",
+        "1979",
+        "2005",
+        "Madonna",
+        "Sampling",
+        "Dance music",
+        "Source: https://abbasite.com/articles/abba-gold-at-30/",
+        "Artist: Madonna",
+        "Artist: ABBA"
+      ]
+    }
+  ]
+];
+  for (const [id, question, answer, selection] of auditedUpdates) {
+    const matches = module.exports.filter(q => q.id === id);
+    if (matches.length !== 1 || matches[0].question !== question || matches[0].correctAnswer !== answer) throw new Error("Audited selector record changed: " + id);
+    matches[0].quizSelection = selection;
+  }
+}

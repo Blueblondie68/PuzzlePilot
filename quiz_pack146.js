@@ -383,3 +383,43 @@ for (const [index, q] of questions.entries()) {
 }
 
 module.exports = questions;
+
+// Madonna reconciliation: apply tested selector metadata without altering original questions.
+{
+  const auditedUpdates = [
+  [
+    "music_12653",
+    "Which album features \"Hung Up\" by Madonna?",
+    "Confessions on a Dance Floor",
+    {
+      "Music": [
+        "Music",
+        "2000s",
+        "Albums",
+        "Album tracks",
+        "album trivia",
+        "album history",
+        "2005",
+        "album identification",
+        "Confessions on a Dance Floor",
+        "Madonna",
+        "American music",
+        "pop music",
+        "dance-pop",
+        "female vocalists",
+        "singer-songwriters",
+        "Hung Up",
+        "Sorry",
+        "disco revival",
+        "Madonna albums",
+        "Artist: Madonna"
+      ]
+    }
+  ]
+];
+  for (const [id, question, answer, selection] of auditedUpdates) {
+    const matches = module.exports.filter(q => q.id === id);
+    if (matches.length !== 1 || matches[0].question !== question || matches[0].correctAnswer !== answer) throw new Error("Audited selector record changed: " + id);
+    matches[0].quizSelection = selection;
+  }
+}

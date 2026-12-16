@@ -1129,3 +1129,94 @@ const questions = [
 ];
 
 module.exports = questions;
+
+// Madonna reconciliation: apply tested selector metadata without altering original questions.
+{
+  const auditedUpdates = [
+  [
+    "music_0207",
+    "Which artist recorded Like a Virgin?",
+    "Madonna",
+    {
+      "Music": [
+        "Music",
+        "1980s",
+        "pop",
+        "madonna",
+        "songs",
+        "american",
+        "singers"
+      ]
+    }
+  ],
+  [
+    "music_0208",
+    "Which artist recorded Material Girl?",
+    "Madonna",
+    {
+      "Music": [
+        "Music",
+        "1980s",
+        "pop",
+        "madonna",
+        "songs",
+        "american",
+        "singers"
+      ]
+    }
+  ],
+  [
+    "music_0209",
+    "Which artist recorded Papa Don't Preach?",
+    "Madonna",
+    {
+      "Music": [
+        "Music",
+        "1980s",
+        "pop",
+        "madonna",
+        "songs",
+        "american",
+        "singers"
+      ]
+    }
+  ],
+  [
+    "music_0210",
+    "Which artist recorded La Isla Bonita?",
+    "Madonna",
+    {
+      "Music": [
+        "Music",
+        "1980s",
+        "pop",
+        "madonna",
+        "songs",
+        "american",
+        "singers"
+      ]
+    }
+  ],
+  [
+    "music_0211",
+    "Which artist recorded Into the Groove?",
+    "Madonna",
+    {
+      "Music": [
+        "Music",
+        "1980s",
+        "pop",
+        "madonna",
+        "songs",
+        "american",
+        "singers"
+      ]
+    }
+  ]
+];
+  for (const [id, question, answer, selection] of auditedUpdates) {
+    const matches = module.exports.filter(q => q.id === id);
+    if (matches.length !== 1 || matches[0].question !== question || matches[0].correctAnswer !== answer) throw new Error("Audited selector record changed: " + id);
+    matches[0].quizSelection = selection;
+  }
+}

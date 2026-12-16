@@ -1609,3 +1609,46 @@ module.exports = [
         ]
     }
 ];
+
+// Madonna reconciliation: apply tested selector metadata without altering original questions.
+{
+  const auditedUpdates = [
+  [
+    "film_13383",
+    "What subject trips Bridget up in the quiz at the Law Council dinner in Bridget Jones: The Edge of Reason?",
+    "Madonna",
+    {
+      "Film": [
+        "Film",
+        "Bridget Jones franchise",
+        "Film: Bridget Jones: The Edge of Reason",
+        "2004",
+        "Storyline",
+        "Source: https://en.wikipedia.org/wiki/Bridget_Jones%3A_The_Edge_of_Reason",
+        "Bridget Jones: The Edge of Reason"
+      ]
+    }
+  ],
+  [
+    "film_13388",
+    "Which Madonna song does Bridget teach the women in her prison cell in Bridget Jones: The Edge of Reason?",
+    "Like a Virgin",
+    {
+      "Film": [
+        "Film",
+        "Bridget Jones franchise",
+        "Film: Bridget Jones: The Edge of Reason",
+        "2004",
+        "Storyline",
+        "Source: https://en.wikipedia.org/wiki/Bridget_Jones%3A_The_Edge_of_Reason",
+        "Bridget Jones: The Edge of Reason"
+      ]
+    }
+  ]
+];
+  for (const [id, question, answer, selection] of auditedUpdates) {
+    const matches = module.exports.filter(q => q.id === id);
+    if (matches.length !== 1 || matches[0].question !== question || matches[0].correctAnswer !== answer) throw new Error("Audited selector record changed: " + id);
+    matches[0].quizSelection = selection;
+  }
+}

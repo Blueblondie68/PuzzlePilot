@@ -403,3 +403,42 @@ for (const item of questions) {
 }
 
 module.exports = questions;
+
+// Madonna reconciliation: apply tested selector metadata without altering original questions.
+{
+  const auditedUpdates = [
+  [
+    "music_13957",
+    "Who collaborated with Ricky Martin on \"Be Careful\" (1999)?",
+    "Madonna",
+    {
+      "Music": [
+        "Music",
+        "Duets & Collaborations",
+        "1990s",
+        "Identify Collaborator",
+        "music trivia",
+        "duets",
+        "collaborations",
+        "recorded collaborations",
+        "artist partnerships",
+        "collaborator identification",
+        "1999",
+        "Be Careful",
+        "Ricky Martin",
+        "Madonna",
+        "Latin pop",
+        "dance-pop",
+        "1990s pop",
+        "pop duets",
+        "Artist: Ricky Martin"
+      ]
+    }
+  ]
+];
+  for (const [id, question, answer, selection] of auditedUpdates) {
+    const matches = module.exports.filter(q => q.id === id);
+    if (matches.length !== 1 || matches[0].question !== question || matches[0].correctAnswer !== answer) throw new Error("Audited selector record changed: " + id);
+    matches[0].quizSelection = selection;
+  }
+}

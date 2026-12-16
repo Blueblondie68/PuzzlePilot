@@ -1723,3 +1723,41 @@ const questions = [
 ];
 if(questions.length!==49||new Set(questions.map(x=>x.id)).size!==questions.length||new Set(questions.map(x=>x.question.toLowerCase())).size!==questions.length||questions.some((x,i)=>x.id!=='tv_'+(50854+i)||x.category!=='TV'||x.topic!=="You Bet!"||x.answers.length!==4||new Set(x.answers.map(a=>a.toLowerCase())).size!==4||x.answers.filter(a=>a===x.correctAnswer).length!==1||x.tags.length<18||!x.tags.includes("Programme: You Bet!")||x.dailyEligible!==true))throw Error('Pack 603 validation failed');
 module.exports=questions;
+
+// Madonna reconciliation: apply tested selector metadata without altering original questions.
+{
+  const auditedUpdates = [
+  [
+    "tv_50883",
+    "Which type of song did a classic You Bet! memory challenge ask someone to recognise from five seconds of backing music?",
+    "Madonna songs",
+    {
+      "Television": [
+        "Television",
+        "British Television",
+        "Quiz Shows",
+        "You Bet!",
+        "Programme: You Bet!",
+        "ITV",
+        "UK Game Show",
+        "Celebrity Panel",
+        "Challenge Show",
+        "Predictions",
+        "Original run: 1988–1997",
+        "Revival: 2024–2025",
+        "United Kingdom",
+        "Programme History",
+        "Focus: Memory test",
+        "Focus: Madonna",
+        "Focus: Backing track",
+        "Source: https://www.ukgameshows.com/ukgs/You_Bet%21"
+      ]
+    }
+  ]
+];
+  for (const [id, question, answer, selection] of auditedUpdates) {
+    const matches = module.exports.filter(q => q.id === id);
+    if (matches.length !== 1 || matches[0].question !== question || matches[0].correctAnswer !== answer) throw new Error("Audited selector record changed: " + id);
+    matches[0].quizSelection = selection;
+  }
+}

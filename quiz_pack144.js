@@ -423,3 +423,43 @@ for (const [index, question] of questions.entries()) {
 }
 
 module.exports = questions;
+
+// Madonna reconciliation: apply tested selector metadata without altering original questions.
+{
+  const auditedUpdates = [
+  [
+    "music_12461",
+    "Which album features \"Papa Don't Preach\" by Madonna?",
+    "True Blue",
+    {
+      "Music": [
+        "Music",
+        "1980s",
+        "Albums",
+        "Album tracks",
+        "album trivia",
+        "album history",
+        "1986",
+        "album identification",
+        "True Blue",
+        "Madonna",
+        "American music",
+        "dance-pop",
+        "pop music",
+        "female vocalists",
+        "singer-songwriters",
+        "Papa Don't Preach",
+        "Open Your Heart",
+        "Live to Tell",
+        "Madonna albums",
+        "Artist: Madonna"
+      ]
+    }
+  ]
+];
+  for (const [id, question, answer, selection] of auditedUpdates) {
+    const matches = module.exports.filter(q => q.id === id);
+    if (matches.length !== 1 || matches[0].question !== question || matches[0].correctAnswer !== answer) throw new Error("Audited selector record changed: " + id);
+    matches[0].quizSelection = selection;
+  }
+}

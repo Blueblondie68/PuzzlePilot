@@ -266,3 +266,281 @@ const quizPack83 = [
 ];
 
 module.exports = quizPack83;
+
+// Madonna reconciliation: apply tested selector metadata without altering original questions.
+{
+  const auditedUpdates = [
+  [
+    "music_6422",
+    "Which singer recorded 'Justify My Love'?",
+    "Madonna",
+    {
+      "Music": [
+        "Music",
+        "songs",
+        "recordings",
+        "singles",
+        "1990s",
+        "1990s music",
+        "1990 releases",
+        "justify my love",
+        "madonna",
+        "american",
+        "pop",
+        "dance pop",
+        "female singers",
+        "solo artists",
+        "the immaculate collection album"
+      ]
+    }
+  ],
+  [
+    "music_6423",
+    "Which singer recorded 'Rescue Me'?",
+    "Madonna",
+    {
+      "Music": [
+        "Music",
+        "songs",
+        "recordings",
+        "singles",
+        "1990s",
+        "1990s music",
+        "1991 releases",
+        "rescue me",
+        "madonna",
+        "american",
+        "pop",
+        "dance pop",
+        "female singers",
+        "solo artists",
+        "the immaculate collection album"
+      ]
+    }
+  ],
+  [
+    "music_6424",
+    "Which singer recorded 'This Used to Be My Playground'?",
+    "Madonna",
+    {
+      "Music": [
+        "Music",
+        "songs",
+        "recordings",
+        "singles",
+        "1990s",
+        "1990s music",
+        "1992 releases",
+        "this used to be my playground",
+        "madonna",
+        "american",
+        "pop",
+        "dance pop",
+        "female singers",
+        "solo artists",
+        "a league of their own soundtrack",
+        "film soundtracks"
+      ]
+    }
+  ],
+  [
+    "music_6425",
+    "Which singer recorded 'Deeper and Deeper'?",
+    "Madonna",
+    {
+      "Music": [
+        "Music",
+        "songs",
+        "recordings",
+        "singles",
+        "1990s",
+        "1990s music",
+        "1992 releases",
+        "deeper and deeper",
+        "madonna",
+        "american",
+        "pop",
+        "dance pop",
+        "female singers",
+        "solo artists",
+        "erotica album"
+      ]
+    }
+  ],
+  [
+    "music_6426",
+    "Which singer recorded 'Rain'?",
+    "Madonna",
+    {
+      "Music": [
+        "Music",
+        "songs",
+        "recordings",
+        "singles",
+        "1990s",
+        "1990s music",
+        "1993 releases",
+        "rain",
+        "madonna",
+        "american",
+        "pop",
+        "dance pop",
+        "female singers",
+        "solo artists",
+        "erotica album"
+      ]
+    }
+  ],
+  [
+    "music_6427",
+    "Which singer recorded 'I'll Remember'?",
+    "Madonna",
+    {
+      "Music": [
+        "Music",
+        "songs",
+        "recordings",
+        "singles",
+        "1990s",
+        "1990s music",
+        "1994 releases",
+        "i'll remember",
+        "madonna",
+        "american",
+        "pop",
+        "dance pop",
+        "female singers",
+        "solo artists",
+        "with honors soundtrack",
+        "film soundtracks"
+      ]
+    }
+  ],
+  [
+    "music_6428",
+    "Which singer recorded 'Secret'?",
+    "Madonna",
+    {
+      "Music": [
+        "Music",
+        "songs",
+        "recordings",
+        "singles",
+        "1990s",
+        "1990s music",
+        "1994 releases",
+        "secret",
+        "madonna",
+        "american",
+        "pop",
+        "dance pop",
+        "female singers",
+        "solo artists",
+        "bedtime stories album"
+      ]
+    }
+  ],
+  [
+    "music_6429",
+    "Which singer recorded 'Take a Bow'?",
+    "Madonna",
+    {
+      "Music": [
+        "Music",
+        "songs",
+        "recordings",
+        "singles",
+        "1990s",
+        "1990s music",
+        "1994 releases",
+        "take a bow",
+        "madonna",
+        "american",
+        "pop",
+        "dance pop",
+        "female singers",
+        "solo artists",
+        "bedtime stories album"
+      ]
+    }
+  ],
+  [
+    "music_6430",
+    "Which singer recorded 'You'll See'?",
+    "Madonna",
+    {
+      "Music": [
+        "Music",
+        "songs",
+        "recordings",
+        "singles",
+        "1990s",
+        "1990s music",
+        "1995 releases",
+        "you'll see",
+        "madonna",
+        "american",
+        "pop",
+        "dance pop",
+        "female singers",
+        "solo artists",
+        "something to remember album"
+      ]
+    }
+  ],
+  [
+    "music_6431",
+    "Which singer recorded 'The Power of Good-Bye'?",
+    "Madonna",
+    {
+      "Music": [
+        "Music",
+        "songs",
+        "recordings",
+        "singles",
+        "1990s",
+        "1990s music",
+        "1998 releases",
+        "the power of good-bye",
+        "madonna",
+        "american",
+        "pop",
+        "dance pop",
+        "female singers",
+        "solo artists",
+        "ray of light album"
+      ]
+    }
+  ],
+  [
+    "music_6432",
+    "Which singer recorded 'Beautiful Stranger'?",
+    "Madonna",
+    {
+      "Music": [
+        "Music",
+        "songs",
+        "recordings",
+        "singles",
+        "1990s",
+        "1990s music",
+        "1999 releases",
+        "beautiful stranger",
+        "madonna",
+        "american",
+        "pop",
+        "dance pop",
+        "female singers",
+        "solo artists",
+        "austin powers the spy who shagged me soundtrack",
+        "film soundtracks"
+      ]
+    }
+  ]
+];
+  for (const [id, question, answer, selection] of auditedUpdates) {
+    const matches = module.exports.filter(q => q.id === id);
+    if (matches.length !== 1 || matches[0].question !== question || matches[0].correctAnswer !== answer) throw new Error("Audited selector record changed: " + id);
+    matches[0].quizSelection = selection;
+  }
+}

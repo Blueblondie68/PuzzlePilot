@@ -260,3 +260,87 @@ const quizPack54 = [
 ];
 
 module.exports = quizPack54;
+
+// Madonna reconciliation: apply tested selector metadata without altering original questions.
+{
+  const auditedUpdates = [
+  [
+    "music_3467",
+    "Which artist recorded 'Open Your Heart'?",
+    "Madonna",
+    {
+      "Music": [
+        "Music",
+        "1980s",
+        "1980s music",
+        "songs",
+        "recordings",
+        "open your heart",
+        "madonna",
+        "1986 singles",
+        "pop",
+        "dance-pop",
+        "female singers",
+        "american",
+        "solo artists",
+        "singer-songwriters",
+        "true blue album"
+      ]
+    }
+  ],
+  [
+    "music_3468",
+    "Which artist recorded 'Cherish'?",
+    "Madonna",
+    {
+      "Music": [
+        "Music",
+        "1980s",
+        "1980s music",
+        "songs",
+        "recordings",
+        "cherish",
+        "madonna",
+        "1989 singles",
+        "pop",
+        "dance-pop",
+        "female singers",
+        "american",
+        "solo artists",
+        "singer-songwriters",
+        "like a prayer album"
+      ]
+    }
+  ],
+  [
+    "music_3469",
+    "Which artist recorded 'Borderline'?",
+    "Madonna",
+    {
+      "Music": [
+        "Music",
+        "1980s",
+        "1980s music",
+        "songs",
+        "recordings",
+        "borderline",
+        "madonna",
+        "1984 singles",
+        "pop",
+        "dance-pop",
+        "female singers",
+        "american",
+        "solo artists",
+        "singer-songwriters",
+        "madonna debut album",
+        "1983 album tracks"
+      ]
+    }
+  ]
+];
+  for (const [id, question, answer, selection] of auditedUpdates) {
+    const matches = module.exports.filter(q => q.id === id);
+    if (matches.length !== 1 || matches[0].question !== question || matches[0].correctAnswer !== answer) throw new Error("Audited selector record changed: " + id);
+    matches[0].quizSelection = selection;
+  }
+}

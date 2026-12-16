@@ -409,3 +409,71 @@ for (const q of questions) {
 }
 
 module.exports = questions;
+
+// Madonna reconciliation: apply tested selector metadata without altering original questions.
+{
+  const auditedUpdates = [
+  [
+    "music_13878",
+    "Which song brought together Madonna and Justin Timberlake?",
+    "4 Minutes",
+    {
+      "Music": [
+        "Music",
+        "Duets & Collaborations",
+        "2000s",
+        "Identify Song",
+        "music trivia",
+        "collaborations",
+        "recorded collaborations",
+        "artist partnerships",
+        "recordings",
+        "song identification",
+        "2008",
+        "4 Minutes",
+        "Madonna",
+        "Justin Timberlake",
+        "dance-pop",
+        "2000s pop",
+        "electronic pop",
+        "pop collaborations",
+        "Artist: Madonna",
+        "Artist: Justin Timberlake"
+      ]
+    }
+  ],
+  [
+    "music_13879",
+    "Who collaborated with Britney Spears on \"Me Against the Music\" (2003)?",
+    "Madonna",
+    {
+      "Music": [
+        "Music",
+        "Duets & Collaborations",
+        "2000s",
+        "Identify Collaborator",
+        "music trivia",
+        "collaborations",
+        "recorded collaborations",
+        "artist partnerships",
+        "recordings",
+        "collaborator identification",
+        "2003",
+        "Me Against the Music",
+        "Britney Spears",
+        "Madonna",
+        "dance-pop",
+        "2000s pop",
+        "pop collaborations",
+        "female vocalists",
+        "Artist: Britney Spears"
+      ]
+    }
+  ]
+];
+  for (const [id, question, answer, selection] of auditedUpdates) {
+    const matches = module.exports.filter(q => q.id === id);
+    if (matches.length !== 1 || matches[0].question !== question || matches[0].correctAnswer !== answer) throw new Error("Audited selector record changed: " + id);
+    matches[0].quizSelection = selection;
+  }
+}

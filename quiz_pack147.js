@@ -392,3 +392,41 @@ for (const [index, q] of questions.entries()) {
 }
 
 module.exports = questions;
+
+// Madonna reconciliation: apply tested selector metadata without altering original questions.
+{
+  const auditedUpdates = [
+  [
+    "music_12799",
+    "Which artist released the album \"Madame X\"?",
+    "Madonna",
+    {
+      "Music": [
+        "Music",
+        "2010s",
+        "Albums",
+        "Artists",
+        "album trivia",
+        "album history",
+        "2019",
+        "artist identification",
+        "Madame X",
+        "Madonna",
+        "American music",
+        "pop music",
+        "dance-pop",
+        "female vocalists",
+        "singer-songwriters",
+        "Medellín",
+        "Crave",
+        "Madonna albums"
+      ]
+    }
+  ]
+];
+  for (const [id, question, answer, selection] of auditedUpdates) {
+    const matches = module.exports.filter(q => q.id === id);
+    if (matches.length !== 1 || matches[0].question !== question || matches[0].correctAnswer !== answer) throw new Error("Audited selector record changed: " + id);
+    matches[0].quizSelection = selection;
+  }
+}

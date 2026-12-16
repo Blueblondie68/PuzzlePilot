@@ -796,3 +796,30 @@ const questions = [
 ];
 
 module.exports = questions;
+
+// Madonna reconciliation: apply tested selector metadata without altering original questions.
+{
+  const auditedUpdates = [
+  [
+    "music_0160",
+    "Which singer released the 1989 album Like a Prayer?",
+    "Madonna",
+    {
+      "Music": [
+        "Music",
+        "1980s",
+        "american",
+        "singers",
+        "albums",
+        "pop",
+        "madonna"
+      ]
+    }
+  ]
+];
+  for (const [id, question, answer, selection] of auditedUpdates) {
+    const matches = module.exports.filter(q => q.id === id);
+    if (matches.length !== 1 || matches[0].question !== question || matches[0].correctAnswer !== answer) throw new Error("Audited selector record changed: " + id);
+    matches[0].quizSelection = selection;
+  }
+}

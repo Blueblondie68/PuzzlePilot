@@ -10503,3 +10503,66 @@ module.exports = [
         ]
     }
 ];
+
+// Madonna reconciliation: apply tested selector metadata without altering original questions.
+{
+  const auditedUpdates = [
+  [
+    "film_0890",
+    "Which singer performs the title song and appears as a fencing instructor in Die Another Day?",
+    "Madonna",
+    {
+      "Film": [
+        "Film",
+        "James Bond franchise",
+        "Eon Productions James Bond series",
+        "Film: Die Another Day",
+        "2002",
+        "Action",
+        "Spy Films",
+        "Music",
+        "Source: https://www.007magazine.co.uk/factfiles/factfiles_dad.htm",
+        "Die Another Day"
+      ]
+    }
+  ],
+  [
+    "film_0892",
+    "What Golden Globe category nominated the title song of Die Another Day?",
+    "Best Original Song",
+    {
+      "Film": [
+        "Film",
+        "James Bond franchise",
+        "Eon Productions James Bond series",
+        "Film: Die Another Day",
+        "2002",
+        "Action",
+        "Spy Films",
+        "Awards",
+        "Source: https://goldenglobes.com/person/madonna/",
+        "Source: https://www.007magazine.co.uk/factfiles/factfiles_dad.htm",
+        "Die Another Day"
+      ],
+      "Music": [
+        "Music",
+        "James Bond franchise",
+        "Eon Productions James Bond series",
+        "Film: Die Another Day",
+        "2002",
+        "Action",
+        "Spy Films",
+        "Awards",
+        "Source: https://goldenglobes.com/person/madonna/",
+        "Source: https://www.007magazine.co.uk/factfiles/factfiles_dad.htm",
+        "Artist: Madonna"
+      ]
+    }
+  ]
+];
+  for (const [id, question, answer, selection] of auditedUpdates) {
+    const matches = module.exports.filter(q => q.id === id);
+    if (matches.length !== 1 || matches[0].question !== question || matches[0].correctAnswer !== answer) throw new Error("Audited selector record changed: " + id);
+    matches[0].quizSelection = selection;
+  }
+}

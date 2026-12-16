@@ -4623,3 +4623,30 @@ const questions = [
 const ids=new Set(),texts=new Set();
 for(const q of questions){const k=q.question.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]/g,'');if(ids.has(q.id)||texts.has(k)||q.answers.length!==4||new Set(q.answers).size!==4||!q.answers.includes(q.correctAnswer)||!q.tags.includes('Artist: All Saints'))throw new Error('Pack 814 validation: '+q.id);ids.add(q.id);texts.add(k);}
 module.exports=questions;
+
+// Madonna reconciliation: apply tested selector metadata without altering original questions.
+{
+  const auditedUpdates = [
+  [
+    "music_17155",
+    "Which Madonna album won Best Album at the 1998 MTV Europe Music Awards, ahead of All Saints' debut?",
+    "Ray of Light",
+    {
+      "Music": [
+        "Music",
+        "All Saints",
+        "Awards",
+        "Source: https://www.worldradiohistory.com/UK/Music-Week/1998/Music-Week-1998-10-10-S-OCR.pdf#page=5",
+        "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2001/BB-2001-11-10.pdf#page=50",
+        "Artist: Madonna",
+        "Artist: All Saints"
+      ]
+    }
+  ]
+];
+  for (const [id, question, answer, selection] of auditedUpdates) {
+    const matches = module.exports.filter(q => q.id === id);
+    if (matches.length !== 1 || matches[0].question !== question || matches[0].correctAnswer !== answer) throw new Error("Audited selector record changed: " + id);
+    matches[0].quizSelection = selection;
+  }
+}

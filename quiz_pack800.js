@@ -6416,3 +6416,35 @@ const questions = [
 const ids=new Set(),texts=new Set();
 for(const q of questions){const key=q.question.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();if(ids.has(q.id)||texts.has(key)||q.answers.length!==4||new Set(q.answers).size!==4||!q.answers.includes(q.correctAnswer)||!q.tags.includes('Artist: Annie Lennox'))throw new Error('Pack 800 validation: '+q.id);ids.add(q.id);texts.add(key);}
 module.exports=questions;
+
+// Madonna reconciliation: apply tested selector metadata without altering original questions.
+{
+  const auditedUpdates = [
+  [
+    "music_16378",
+    "Which singer contributed to Sing alongside Annie Lennox, Dido and Céline Dion?",
+    "Madonna",
+    {
+      "Music": [
+        "Music",
+        "Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2007",
+        "Collaborations",
+        "charity",
+        "Source: https://musicbrainz.org/release/03382da8-8976-421c-9fbd-7cca39554d2d",
+        "Artist: Annie Lennox",
+        "Artist: Dido",
+        "Artist: Céline Dion"
+      ]
+    }
+  ]
+];
+  for (const [id, question, answer, selection] of auditedUpdates) {
+    const matches = module.exports.filter(q => q.id === id);
+    if (matches.length !== 1 || matches[0].question !== question || matches[0].correctAnswer !== answer) throw new Error("Audited selector record changed: " + id);
+    matches[0].quizSelection = selection;
+  }
+}
