@@ -21,8 +21,38 @@ module.exports = [
             "Film: Dr. Strange (1978 television film)",
             "1978",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Strange_(1978_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Strange_(1978_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: Stephen Strange",
+            "Psychiatry",
+            "Medical specialities"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Dr. Strange (1978 television film)",
+                "1978",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: Stephen Strange",
+                "Medical specialities"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Dr. Strange (1978 television film)",
+                "1970s",
+                "Character: Stephen Strange"
+            ]
+        }
     },
     {
         "id": "film_14197",
@@ -43,8 +73,40 @@ module.exports = [
             "Film: Dr. Strange (1978 television film)",
             "1978",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Strange_(1978_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Strange_(1978_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: Morgan le Fay",
+            "Character: Clea Lake",
+            "Possession",
+            "Patients"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Dr. Strange (1978 television film)",
+                "1978",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: Morgan le Fay",
+                "Possession",
+                "Patients"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Dr. Strange (1978 television film)",
+                "1970s",
+                "Character: Morgan le Fay"
+            ]
+        }
     },
     {
         "id": "film_14198",
@@ -65,7 +127,42 @@ module.exports = [
             "Film: Dr. Strange (1978 television film)",
             "1978",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Strange_(1978_film)"
+            "Source: https://en.wikipedia.org/wiki/Dr._Strange_(1978_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: Stephen Strange",
+            "Character: Thomas Lindmer",
+            "Sorcerer Supreme",
+            "Succession"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Dr. Strange (1978 television film)",
+                "1978",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: Stephen Strange",
+                "Sorcerer Supreme",
+                "Succession"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Dr. Strange (1978 television film)",
+                "1970s",
+                "Character: Stephen Strange"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14780"
         ]
     },
     {
@@ -87,8 +184,41 @@ module.exports = [
             "Film: Dr. Strange (1978 television film)",
             "1978",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Strange_(1978_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Strange_(1978_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: Stephen Strange",
+            "Character: Thomas Lindmer",
+            "Signet rings",
+            "Inheritance"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Dr. Strange (1978 television film)",
+                "1978",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: Stephen Strange",
+                "Character: Thomas Lindmer",
+                "Inheritance"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Dr. Strange (1978 television film)",
+                "1970s",
+                "Character: Stephen Strange",
+                "Character: Thomas Lindmer"
+            ]
+        }
     },
     {
         "id": "film_14200",
@@ -109,8 +239,41 @@ module.exports = [
             "Film: Dr. Strange (1978 television film)",
             "1978",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Strange_(1978_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Strange_(1978_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: Morgan le Fay",
+            "Character: Thomas Lindmer",
+            "Cats",
+            "Possession"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Dr. Strange (1978 television film)",
+                "1978",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: Morgan le Fay",
+                "Character: Thomas Lindmer",
+                "Possession"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Dr. Strange (1978 television film)",
+                "1970s",
+                "Character: Morgan le Fay",
+                "Character: Thomas Lindmer"
+            ]
+        }
     },
     {
         "id": "film_14201",
@@ -130,9 +293,37 @@ module.exports = [
             "Doctor Strange franchise",
             "Film: Dr. Strange (1978 television film)",
             "1978",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Strange_(1978_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Strange_(1978_film)",
+            "Cast",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: Stephen Strange",
+            "Actor: Peter Hooten"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Dr. Strange (1978 television film)",
+                "1978",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: Stephen Strange"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Dr. Strange (1978 television film)",
+                "1970s",
+                "Character: Stephen Strange"
+            ]
+        }
     },
     {
         "id": "film_14202",
@@ -152,9 +343,37 @@ module.exports = [
             "Doctor Strange franchise",
             "Film: Dr. Strange (1978 television film)",
             "1978",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Strange_(1978_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Strange_(1978_film)",
+            "Cast",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: Morgan le Fay",
+            "Actor: Jessica Walter"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Dr. Strange (1978 television film)",
+                "1978",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: Morgan le Fay"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Dr. Strange (1978 television film)",
+                "1970s",
+                "Character: Morgan le Fay"
+            ]
+        }
     },
     {
         "id": "film_14203",
@@ -175,8 +394,43 @@ module.exports = [
             "Film: Dr. Strange (1978 television film)",
             "1978",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Dr._Strange_(1978_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Strange_(1978_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Composer: Paul Chihara",
+            "Television film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Dr. Strange (1978 television film)",
+                "1978",
+                "Music",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Television film scores",
+                "Soundtracks"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Dr. Strange (1978 television film)",
+                "1970s"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "Television music",
+                "1970s"
+            ]
+        }
     },
     {
         "id": "film_14204",
@@ -197,8 +451,36 @@ module.exports = [
             "Film: Doctor Strange: The Sorcerer Supreme",
             "2007",
             "Storyline",
-            "Source: https://www.bcdb.com/cartoon/97696-doctor-strange"
-        ]
+            "Source: https://www.bcdb.com/cartoon/97696-doctor-strange",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Character: Stephen Strange",
+            "Character: Ancient One",
+            "Tibet",
+            "Healing"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange: The Sorcerer Supreme",
+                "2007",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Character: Stephen Strange",
+                "Character: Ancient One",
+                "Healing"
+            ]
+        }
     },
     {
         "id": "film_14205",
@@ -218,9 +500,33 @@ module.exports = [
             "Doctor Strange franchise",
             "Film: Doctor Strange: The Sorcerer Supreme",
             "2007",
-            "Storyline",
-            "Source: https://www.bcdb.com/cartoon/97696-doctor-strange"
-        ]
+            "Source: https://www.bcdb.com/cartoon/97696-doctor-strange",
+            "Voice cast",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Character: Stephen Strange",
+            "Actor: Bryce Johnson"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange: The Sorcerer Supreme",
+                "2007",
+                "Voice cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Character: Stephen Strange"
+            ]
+        }
     },
     {
         "id": "film_14206",
@@ -240,9 +546,33 @@ module.exports = [
             "Doctor Strange franchise",
             "Film: Doctor Strange: The Sorcerer Supreme",
             "2007",
-            "Storyline",
-            "Source: https://www.bcdb.com/cartoon/97696-doctor-strange"
-        ]
+            "Source: https://www.bcdb.com/cartoon/97696-doctor-strange",
+            "Voice cast",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Character: Wong",
+            "Actor: Paul Nakauchi"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange: The Sorcerer Supreme",
+                "2007",
+                "Voice cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Character: Wong"
+            ]
+        }
     },
     {
         "id": "film_14207",
@@ -262,9 +592,33 @@ module.exports = [
             "Doctor Strange franchise",
             "Film: Doctor Strange: The Sorcerer Supreme",
             "2007",
-            "Storyline",
-            "Source: https://www.bcdb.com/cartoon/97696-doctor-strange"
-        ]
+            "Source: https://www.bcdb.com/cartoon/97696-doctor-strange",
+            "Voice cast",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Character: Dormammu",
+            "Actor: Jonathan Adams"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange: The Sorcerer Supreme",
+                "2007",
+                "Voice cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Character: Dormammu"
+            ]
+        }
     },
     {
         "id": "film_14208",
@@ -284,9 +638,33 @@ module.exports = [
             "Doctor Strange franchise",
             "Film: Doctor Strange: The Sorcerer Supreme",
             "2007",
-            "Storyline",
-            "Source: https://www.bcdb.com/cartoon/97696-doctor-strange"
-        ]
+            "Source: https://www.bcdb.com/cartoon/97696-doctor-strange",
+            "Production",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Screenwriter: Greg Johnson",
+            "Screenplays"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange: The Sorcerer Supreme",
+                "2007",
+                "Production",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Screenplays"
+            ]
+        }
     },
     {
         "id": "film_14209",
@@ -307,8 +685,39 @@ module.exports = [
             "Film: Doctor Strange: The Sorcerer Supreme",
             "2007",
             "Music",
-            "Source: https://www.bcdb.com/cartoon/97696-doctor-strange"
-        ]
+            "Source: https://www.bcdb.com/cartoon/97696-doctor-strange",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Composer: Guy Michelmore",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange: The Sorcerer Supreme",
+                "2007",
+                "Music",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_14210",
@@ -329,8 +738,34 @@ module.exports = [
             "Film: Doctor Strange: The Sorcerer Supreme",
             "2007",
             "Awards",
-            "Source: https://www.bcdb.com/cartoon/97696-doctor-strange"
-        ]
+            "Source: https://www.bcdb.com/cartoon/97696-doctor-strange",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Annie Awards",
+            "Best Home Entertainment Production",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange: The Sorcerer Supreme",
+                "2007",
+                "Awards",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Annie Awards",
+                "Nominations"
+            ]
+        }
     },
     {
         "id": "film_14211",
@@ -351,7 +786,39 @@ module.exports = [
             "Film: Doctor Strange (2016 film)",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)"
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Jonathan Pangborn",
+            "Character: Stephen Strange",
+            "Location: Kamar-Taj",
+            "Patients",
+            "Healing"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange (2016 film)",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Stephen Strange",
+                "Location: Kamar-Taj",
+                "Patients",
+                "Healing"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14217",
+            "film_14790"
         ]
     },
     {
@@ -373,8 +840,32 @@ module.exports = [
             "Film: Doctor Strange (2016 film)",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Location: Kamar-Taj",
+            "Kathmandu",
+            "Nepal"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange (2016 film)",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Location: Kamar-Taj",
+                "Nepal"
+            ]
+        }
     },
     {
         "id": "film_14213",
@@ -395,8 +886,36 @@ module.exports = [
             "Film: Doctor Strange (2016 film)",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Sanctums",
+            "London",
+            "New York",
+            "Hong Kong",
+            "Earth",
+            "Magical protection"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange (2016 film)",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Sanctums",
+                "Earth",
+                "Magical protection"
+            ]
+        }
     },
     {
         "id": "film_14214",
@@ -417,8 +936,34 @@ module.exports = [
             "Film: Doctor Strange (2016 film)",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Stephen Strange",
+            "Cloak of Levitation",
+            "New York Sanctum",
+            "Magical artefacts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange (2016 film)",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Stephen Strange",
+                "New York Sanctum",
+                "Magical artefacts"
+            ]
+        }
     },
     {
         "id": "film_14215",
@@ -439,7 +984,36 @@ module.exports = [
             "Film: Doctor Strange (2016 film)",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)"
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Stephen Strange",
+            "Eye of Agamotto",
+            "Hong Kong Sanctum",
+            "Time reversal"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange (2016 film)",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Stephen Strange",
+                "Hong Kong Sanctum",
+                "Time reversal"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14216"
         ]
     },
     {
@@ -461,7 +1035,36 @@ module.exports = [
             "Film: Doctor Strange (2016 film)",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)"
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Dormammu",
+            "Character: Stephen Strange",
+            "Time loops",
+            "Bargains"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange (2016 film)",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Dormammu",
+                "Character: Stephen Strange",
+                "Bargains"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14215"
         ]
     },
     {
@@ -483,7 +1086,37 @@ module.exports = [
             "Film: Doctor Strange (2016 film)",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)"
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Mordo",
+            "Character: Jonathan Pangborn",
+            "Magic",
+            "Post-credits scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange (2016 film)",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Mordo",
+                "Magic",
+                "Post-credits scenes"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14211",
+            "film_14790"
         ]
     },
     {
@@ -504,9 +1137,31 @@ module.exports = [
             "Doctor Strange franchise",
             "Film: Doctor Strange (2016 film)",
             "2016",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)",
+            "Cast",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Ancient One",
+            "Actor: Tilda Swinton"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange (2016 film)",
+                "2016",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Ancient One"
+            ]
+        }
     },
     {
         "id": "film_14219",
@@ -526,9 +1181,31 @@ module.exports = [
             "Doctor Strange franchise",
             "Film: Doctor Strange (2016 film)",
             "2016",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)",
+            "Cast",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Kaecilius",
+            "Actor: Mads Mikkelsen"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange (2016 film)",
+                "2016",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Kaecilius"
+            ]
+        }
     },
     {
         "id": "film_14220",
@@ -549,8 +1226,30 @@ module.exports = [
             "Film: Doctor Strange (2016 film)",
             "2016",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Director: Scott Derrickson",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange (2016 film)",
+                "2016",
+                "Production",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_14221",
@@ -571,8 +1270,37 @@ module.exports = [
             "Film: Doctor Strange (2016 film)",
             "2016",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Composer: Michael Giacchino",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange (2016 film)",
+                "2016",
+                "Music",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_14222",
@@ -593,8 +1321,32 @@ module.exports = [
             "Film: Doctor Strange (2016 film)",
             "2016",
             "Awards",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Academy Awards",
+            "Visual effects",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange (2016 film)",
+                "2016",
+                "Awards",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Academy Awards",
+                "Nominations"
+            ]
+        }
     },
     {
         "id": "film_14223",
@@ -615,8 +1367,34 @@ module.exports = [
             "Film: Doctor Strange in the Multiverse of Madness",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: America Chavez",
+            "Multiverse",
+            "Portals",
+            "Superpowers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange in the Multiverse of Madness",
+                "2022",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Multiverse",
+                "Portals",
+                "Superpowers"
+            ]
+        }
     },
     {
         "id": "film_14224",
@@ -637,8 +1415,37 @@ module.exports = [
             "Film: Doctor Strange in the Multiverse of Madness",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Wanda Maximoff",
+            "Character: America Chavez",
+            "Character: Billy",
+            "Character: Tommy",
+            "Family",
+            "Multiverse"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange in the Multiverse of Madness",
+                "2022",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Wanda Maximoff",
+                "Character: America Chavez",
+                "Family",
+                "Multiverse"
+            ]
+        }
     },
     {
         "id": "film_14225",
@@ -659,8 +1466,36 @@ module.exports = [
             "Film: Doctor Strange in the Multiverse of Madness",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Earth-838",
+            "Team: Illuminati",
+            "Character: Stephen Strange",
+            "Character: America Chavez",
+            "Multiverse"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange in the Multiverse of Madness",
+                "2022",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Team: Illuminati",
+                "Character: Stephen Strange",
+                "Character: America Chavez",
+                "Multiverse"
+            ]
+        }
     },
     {
         "id": "film_14226",
@@ -681,8 +1516,34 @@ module.exports = [
             "Film: Doctor Strange in the Multiverse of Madness",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Wanda Maximoff",
+            "Darkhold",
+            "Mount Wundagore",
+            "Dreamwalking"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange in the Multiverse of Madness",
+                "2022",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Wanda Maximoff",
+                "Darkhold",
+                "Dreamwalking"
+            ]
+        }
     },
     {
         "id": "film_14227",
@@ -703,8 +1564,38 @@ module.exports = [
             "Film: Doctor Strange in the Multiverse of Madness",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Stephen Strange",
+            "Character: Christine Palmer",
+            "Character: America Chavez",
+            "Book of Vishanti",
+            "Darkhold",
+            "Magical artefacts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange in the Multiverse of Madness",
+                "2022",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Stephen Strange",
+                "Character: Christine Palmer",
+                "Character: America Chavez",
+                "Darkhold",
+                "Magical artefacts"
+            ]
+        }
     },
     {
         "id": "film_14228",
@@ -725,8 +1616,38 @@ module.exports = [
             "Film: Doctor Strange in the Multiverse of Madness",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Stephen Strange",
+            "Character: Defender Strange",
+            "Character: Wanda Maximoff",
+            "Character: America Chavez",
+            "Dreamwalking",
+            "Variants"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange in the Multiverse of Madness",
+                "2022",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Stephen Strange",
+                "Character: Wanda Maximoff",
+                "Character: America Chavez",
+                "Dreamwalking",
+                "Variants"
+            ]
+        }
     },
     {
         "id": "film_14229",
@@ -747,8 +1668,35 @@ module.exports = [
             "Film: Doctor Strange in the Multiverse of Madness",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Wanda Maximoff",
+            "Character: Billy",
+            "Character: Tommy",
+            "Family",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange in the Multiverse of Madness",
+                "2022",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Wanda Maximoff",
+                "Family",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_14230",
@@ -768,9 +1716,31 @@ module.exports = [
             "Doctor Strange franchise",
             "Film: Doctor Strange in the Multiverse of Madness",
             "2022",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
+            "Cast",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: America Chavez",
+            "Actor: Xochitl Gomez"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange in the Multiverse of Madness",
+                "2022",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: America Chavez"
+            ]
+        }
     },
     {
         "id": "film_14231",
@@ -790,9 +1760,35 @@ module.exports = [
             "Doctor Strange franchise",
             "Film: Doctor Strange in the Multiverse of Madness",
             "2022",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
+            "Cast",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Reed Richards",
+            "Team: Illuminati",
+            "Actor: John Krasinski",
+            "Earth-838"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange in the Multiverse of Madness",
+                "2022",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Reed Richards",
+                "Team: Illuminati",
+                "Earth-838"
+            ]
+        }
     },
     {
         "id": "film_14232",
@@ -812,9 +1808,33 @@ module.exports = [
             "Doctor Strange franchise",
             "Film: Doctor Strange in the Multiverse of Madness",
             "2022",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
+            "Cast",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Clea",
+            "Actor: Charlize Theron",
+            "Mid-credits scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange in the Multiverse of Madness",
+                "2022",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Clea",
+                "Mid-credits scenes"
+            ]
+        }
     },
     {
         "id": "film_14233",
@@ -835,8 +1855,30 @@ module.exports = [
             "Film: Doctor Strange in the Multiverse of Madness",
             "2022",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Director: Sam Raimi",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange in the Multiverse of Madness",
+                "2022",
+                "Production",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_14234",
@@ -857,8 +1899,37 @@ module.exports = [
             "Film: Doctor Strange in the Multiverse of Madness",
             "2022",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Composer: Danny Elfman",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange in the Multiverse of Madness",
+                "2022",
+                "Music",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2020s"
+            ]
+        }
     },
     {
         "id": "film_14780",
@@ -879,7 +1950,40 @@ module.exports = [
             "Film: Dr. Strange (1978 television film)",
             "1978",
             "Cast",
-            "Source: https://www.tvguide.com/movies/dr-strange/cast/2000124839/"
+            "Source: https://www.tvguide.com/movies/dr-strange/cast/2000124839/",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: Thomas Lindmer",
+            "Actor: John Mills",
+            "Sorcerers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Dr. Strange (1978 television film)",
+                "1978",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: Thomas Lindmer",
+                "Sorcerers"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Dr. Strange (1978 television film)",
+                "1970s",
+                "Character: Thomas Lindmer"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14198"
         ]
     },
     {
@@ -901,8 +2005,39 @@ module.exports = [
             "Film: Dr. Strange (1978 television film)",
             "1978",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Dr._Strange_(1978_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Strange_(1978_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: Wong",
+            "Character: Thomas Lindmer",
+            "Actor: Clyde Kusatsu"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Dr. Strange (1978 television film)",
+                "1978",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: Wong",
+                "Character: Thomas Lindmer"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Dr. Strange (1978 television film)",
+                "1970s",
+                "Character: Wong",
+                "Character: Thomas Lindmer"
+            ]
+        }
     },
     {
         "id": "film_14782",
@@ -923,8 +2058,38 @@ module.exports = [
             "Film: Dr. Strange (1978 television film)",
             "1978",
             "Cast",
-            "Source: https://www.tvguide.com/movies/dr-strange/cast/2000124839/"
-        ]
+            "Source: https://www.tvguide.com/movies/dr-strange/cast/2000124839/",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Character: Nameless One",
+            "Actor: David Hooks",
+            "Supernatural entities"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Dr. Strange (1978 television film)",
+                "1978",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "Character: Nameless One",
+                "Supernatural entities"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Dr. Strange (1978 television film)",
+                "1970s",
+                "Character: Nameless One"
+            ]
+        }
     },
     {
         "id": "film_14783",
@@ -945,8 +2110,37 @@ module.exports = [
             "Film: Dr. Strange (1978 television film)",
             "1978",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Dr._Strange_(1978_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Strange_(1978_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "1970s",
+            "Television films",
+            "Television network: CBS",
+            "United States",
+            "First broadcasts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Dr. Strange (1978 television film)",
+                "1978",
+                "Production",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "1970s",
+                "Television films",
+                "United States",
+                "First broadcasts"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Dr. Strange (1978 television film)",
+                "1970s"
+            ]
+        }
     },
     {
         "id": "film_14784",
@@ -967,8 +2161,32 @@ module.exports = [
             "Film: Doctor Strange: The Sorcerer Supreme",
             "2007",
             "Voice cast",
-            "Source: https://www.screend.co/media/doctor-strange-0ddc182e"
-        ]
+            "Source: https://www.screend.co/media/doctor-strange-0ddc182e",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Character: Mordo",
+            "Actor: Kevin Michael Richardson"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange: The Sorcerer Supreme",
+                "2007",
+                "Voice cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Character: Mordo"
+            ]
+        }
     },
     {
         "id": "film_14785",
@@ -989,8 +2207,32 @@ module.exports = [
             "Film: Doctor Strange: The Sorcerer Supreme",
             "2007",
             "Voice cast",
-            "Source: https://www.screend.co/media/doctor-strange-0ddc182e"
-        ]
+            "Source: https://www.screend.co/media/doctor-strange-0ddc182e",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Character: Ancient One",
+            "Actor: Michael Yama"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange: The Sorcerer Supreme",
+                "2007",
+                "Voice cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Character: Ancient One"
+            ]
+        }
     },
     {
         "id": "film_14786",
@@ -1011,8 +2253,36 @@ module.exports = [
             "Film: Doctor Strange: The Sorcerer Supreme",
             "2007",
             "Production",
-            "Source: https://www.bcdb.com/cartoon/97696-doctor-strange"
-        ]
+            "Source: https://www.bcdb.com/cartoon/97696-doctor-strange",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Director: Frank Paur",
+            "Director: Jay Oliva",
+            "Co-directors",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange: The Sorcerer Supreme",
+                "2007",
+                "Production",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Director: Frank Paur",
+                "Co-directors",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_14787",
@@ -1033,8 +2303,35 @@ module.exports = [
             "Film: Doctor Strange (2016 film)",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Stephen Strange",
+            "Nerve damage",
+            "Hands",
+            "Surgery",
+            "Career changes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange (2016 film)",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Stephen Strange",
+                "Surgery",
+                "Career changes"
+            ]
+        }
     },
     {
         "id": "film_14788",
@@ -1055,8 +2352,34 @@ module.exports = [
             "Film: Doctor Strange (2016 film)",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Ancient One",
+            "Dark Dimension",
+            "Magic",
+            "Longevity"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange (2016 film)",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Ancient One",
+                "Magic",
+                "Longevity"
+            ]
+        }
     },
     {
         "id": "film_14789",
@@ -1077,8 +2400,32 @@ module.exports = [
             "Film: Doctor Strange (2016 film)",
             "2016",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Christine Palmer",
+            "Actor: Rachel McAdams",
+            "Surgeons"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange (2016 film)",
+                "2016",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Christine Palmer",
+                "Surgeons"
+            ]
+        }
     },
     {
         "id": "film_14790",
@@ -1099,7 +2446,37 @@ module.exports = [
             "Film: Doctor Strange (2016 film)",
             "2016",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)"
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Character: Jonathan Pangborn",
+            "Character: Stephen Strange",
+            "Actor: Benjamin Bratt",
+            "Location: Kamar-Taj"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange (2016 film)",
+                "2016",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Character: Jonathan Pangborn",
+                "Character: Stephen Strange",
+                "Location: Kamar-Taj"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14211",
+            "film_14217"
         ]
     },
     {
@@ -1121,8 +2498,40 @@ module.exports = [
             "Film: Doctor Strange (2016 film)",
             "2016",
             "Music",
-            "Source: https://www.imdb.com/title/tt1211837/soundtrack/"
-        ]
+            "Source: https://www.imdb.com/title/tt1211837/soundtrack/",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Artist: Pink Floyd",
+            "Song: Interstellar Overdrive",
+            "Soundtracks",
+            "Psychedelic rock"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange (2016 film)",
+                "2016",
+                "Music",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Song: Interstellar Overdrive",
+                "Soundtracks",
+                "Psychedelic rock"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s",
+                "Song: Interstellar Overdrive"
+            ]
+        }
     },
     {
         "id": "film_14792",
@@ -1143,8 +2552,42 @@ module.exports = [
             "Film: Doctor Strange (2016 film)",
             "2016",
             "Music",
-            "Source: https://www.imdb.com/title/tt1211837/soundtrack/"
-        ]
+            "Source: https://www.imdb.com/title/tt1211837/soundtrack/",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Artist: Chuck Mangione",
+            "Song: Feels So Good",
+            "Jazz",
+            "Instrumentals",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange (2016 film)",
+                "2016",
+                "Music",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Song: Feels So Good",
+                "Jazz",
+                "Instrumentals",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s",
+                "Song: Feels So Good"
+            ]
+        }
     },
     {
         "id": "film_14793",
@@ -1165,8 +2608,34 @@ module.exports = [
             "Film: Doctor Strange (2016 film)",
             "2016",
             "Awards",
-            "Source: https://www.imdb.com/title/tt1211837/awards/"
-        ]
+            "Source: https://www.imdb.com/title/tt1211837/awards/",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Saturn Awards",
+            "2017",
+            "Best Comic-to-Film Motion Picture",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange (2016 film)",
+                "2016",
+                "Awards",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Saturn Awards",
+                "2017",
+                "Award winners"
+            ]
+        }
     },
     {
         "id": "film_14794",
@@ -1187,8 +2656,36 @@ module.exports = [
             "Film: Doctor Strange in the Multiverse of Madness",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Stephen Strange",
+            "Character: Christine Palmer",
+            "Character: America Chavez",
+            "Weddings",
+            "New York"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange in the Multiverse of Madness",
+                "2022",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Stephen Strange",
+                "Character: Christine Palmer",
+                "Character: America Chavez",
+                "New York"
+            ]
+        }
     },
     {
         "id": "film_14795",
@@ -1209,8 +2706,34 @@ module.exports = [
             "Film: Doctor Strange in the Multiverse of Madness",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Creature: Gargantos",
+            "Character: America Chavez",
+            "New York",
+            "Monsters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange in the Multiverse of Madness",
+                "2022",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: America Chavez",
+                "New York",
+                "Monsters"
+            ]
+        }
     },
     {
         "id": "film_14796",
@@ -1231,8 +2754,34 @@ module.exports = [
             "Film: Doctor Strange in the Multiverse of Madness",
             "2022",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Pizza Poppa",
+            "Actor: Bruce Campbell",
+            "Street vendors",
+            "Cameos"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange in the Multiverse of Madness",
+                "2022",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Pizza Poppa",
+                "Street vendors",
+                "Cameos"
+            ]
+        }
     },
     {
         "id": "film_14797",
@@ -1253,8 +2802,34 @@ module.exports = [
             "Film: Doctor Strange in the Multiverse of Madness",
             "2022",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Maria Rambeau",
+            "Character: Captain Marvel",
+            "Actor: Lashana Lynch",
+            "Earth-838"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange in the Multiverse of Madness",
+                "2022",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Maria Rambeau",
+                "Character: Captain Marvel",
+                "Earth-838"
+            ]
+        }
     },
     {
         "id": "film_14798",
@@ -1275,8 +2850,42 @@ module.exports = [
             "Film: Doctor Strange in the Multiverse of Madness",
             "2022",
             "Music",
-            "Source: https://www.imdb.com/title/tt9419884/soundtrack/"
-        ]
+            "Source: https://www.imdb.com/title/tt9419884/soundtrack/",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Composer: Ludwig van Beethoven",
+            "Work: Symphony No. 5",
+            "Classical music",
+            "Musical quotations",
+            "Magic"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange in the Multiverse of Madness",
+                "2022",
+                "Music",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Work: Symphony No. 5",
+                "Classical music",
+                "Musical quotations",
+                "Magic"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2020s",
+                "Work: Symphony No. 5"
+            ]
+        }
     },
     {
         "id": "film_14799",
@@ -1297,7 +2906,29 @@ module.exports = [
             "Film: Doctor Strange in the Multiverse of Madness",
             "2022",
             "Visual effects",
-            "Source: https://www.artofvfx.com/doctor-strange-in-the-multiverse-of-madness-julian-foddy-vfx-supervisor-florian-witzel-associate-vfx-supervisor-ilm/"
-        ]
+            "Source: https://www.artofvfx.com/doctor-strange-in-the-multiverse-of-madness-julian-foddy-vfx-supervisor-florian-witzel-associate-vfx-supervisor-ilm/",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Visual effects studio: Industrial Light & Magic",
+            "Visual effects supervisor: Julian Foddy"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Strange",
+                "Doctor Strange franchise",
+                "Film: Doctor Strange in the Multiverse of Madness",
+                "2022",
+                "Visual effects",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Visual effects supervisor: Julian Foddy"
+            ]
+        }
     }
 ];
