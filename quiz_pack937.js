@@ -21,7 +21,38 @@ module.exports = [
             "Film: G.I. Joe: The Movie",
             "1987",
             "Storyline",
-            "Source: https://gijoe.army/cartoons/movie/"
+            "Source: https://gijoe.army/cartoons/movie/",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "1980s",
+            "Animation",
+            "Animated films",
+            "Character: Golobulus",
+            "Civilisation: Cobra-La",
+            "Fictional civilisations",
+            "Rulers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: The Movie",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: The Movie",
+                "1987",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "1980s",
+                "Animation",
+                "Animated films",
+                "Character: Golobulus",
+                "Fictional civilisations",
+                "Rulers"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15376"
         ]
     },
     {
@@ -43,8 +74,36 @@ module.exports = [
             "Film: G.I. Joe: The Movie",
             "1987",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Movie"
-        ]
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Movie",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "1980s",
+            "Animation",
+            "Animated films",
+            "Organisation: Cobra-La",
+            "Broadcast Energy Transmitter",
+            "Fictional technology",
+            "Spores"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: The Movie",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: The Movie",
+                "1987",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "1980s",
+                "Animation",
+                "Animated films",
+                "Organisation: Cobra-La",
+                "Fictional technology",
+                "Spores"
+            ]
+        }
     },
     {
         "id": "film_15376",
@@ -64,8 +123,37 @@ module.exports = [
             "G.I. Joe franchise",
             "Film: G.I. Joe: The Movie",
             "1987",
-            "Cast",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Movie"
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Movie",
+            "Voice cast",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "1980s",
+            "Animation",
+            "Animated films",
+            "Character: Golobulus",
+            "Actor: Burgess Meredith",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: The Movie",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: The Movie",
+                "1987",
+                "Voice cast",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "1980s",
+                "Animation",
+                "Animated films",
+                "Character: Golobulus",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15374"
         ]
     },
     {
@@ -86,9 +174,35 @@ module.exports = [
             "G.I. Joe franchise",
             "Film: G.I. Joe: The Movie",
             "1987",
-            "Cast",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Movie"
-        ]
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Movie",
+            "Voice cast",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "1980s",
+            "Animation",
+            "Animated films",
+            "Character: Lieutenant Falcon",
+            "Actor: Don Johnson",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: The Movie",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: The Movie",
+                "1987",
+                "Voice cast",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "1980s",
+                "Animation",
+                "Animated films",
+                "Character: Lieutenant Falcon",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15378",
@@ -109,8 +223,32 @@ module.exports = [
             "Film: G.I. Joe: The Movie",
             "1987",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Movie"
-        ]
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Movie",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "1980s",
+            "Animation",
+            "Animated films",
+            "Director: Don Jurwich",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: The Movie",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: The Movie",
+                "1987",
+                "Production",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "1980s",
+                "Animation",
+                "Animated films",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_15379",
@@ -131,7 +269,41 @@ module.exports = [
             "Film: G.I. Joe: Spy Troops",
             "2003",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Spy_Troops"
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Spy_Troops",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Animation studio: Reel FX Creative Studios",
+            "Computer animation",
+            "Production companies"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: Spy Troops",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: Spy Troops",
+                "2003",
+                "Production",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Computer animation",
+                "Production companies"
+            ],
+            "Television": [
+                "Animation",
+                "TV programme: G.I. Joe: Spy Troops",
+                "2000s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16356"
         ]
     },
     {
@@ -153,8 +325,45 @@ module.exports = [
             "Film: G.I. Joe: Spy Troops",
             "2003",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Spy_Troops"
-        ]
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Spy_Troops",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Writer: Larry Hama",
+            "Comic books",
+            "Screenwriting",
+            "Comic adaptations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: Spy Troops",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: Spy Troops",
+                "2003",
+                "Production",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Comic books",
+                "Screenwriting",
+                "Comic adaptations"
+            ],
+            "Television": [
+                "Animation",
+                "TV programme: G.I. Joe: Spy Troops",
+                "2000s"
+            ],
+            "Literature": [
+                "Comic adaptations",
+                "Comic books"
+            ]
+        }
     },
     {
         "id": "film_15381",
@@ -175,8 +384,34 @@ module.exports = [
             "Film: G.I. Joe: Valor vs. Venom",
             "2004",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Valor_vs._Venom"
-        ]
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Valor_vs._Venom",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Character: General Hawk",
+            "Character: Venomous Maximus",
+            "Transformations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: Valor vs. Venom",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: Valor vs. Venom",
+                "2004",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Character: Venomous Maximus",
+                "Transformations"
+            ]
+        }
     },
     {
         "id": "film_15382",
@@ -197,8 +432,40 @@ module.exports = [
             "Film: G.I. Joe: Ninja Battles",
             "2004",
             "Storyline",
-            "Source: https://toynewsi.com/9-4536"
-        ]
+            "Source: https://toynewsi.com/9-4536",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Short films",
+            "Toy-pack DVDs",
+            "Character: Iron Master",
+            "Clan: Arashikage",
+            "Narration",
+            "Weaponsmiths"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: Ninja Battles",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: Ninja Battles",
+                "2004",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Short films",
+                "Toy-pack DVDs",
+                "Clan: Arashikage",
+                "Narration",
+                "Weaponsmiths"
+            ]
+        }
     },
     {
         "id": "film_15383",
@@ -219,8 +486,41 @@ module.exports = [
             "Film: G.I. Joe: Resolute",
             "2009",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Resolute"
-        ]
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Resolute",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Animated web series",
+            "Television specials",
+            "Writer: Warren Ellis",
+            "Screenwriting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: Resolute",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: Resolute",
+                "2009",
+                "Production",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Animated web series",
+                "Television specials",
+                "Screenwriting"
+            ],
+            "Television": [
+                "Animation",
+                "TV programme: G.I. Joe: Resolute",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_15384",
@@ -241,8 +541,43 @@ module.exports = [
             "Film: G.I. Joe: Resolute",
             "2009",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Resolute"
-        ]
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Resolute",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Animated web series",
+            "Television specials",
+            "Moscow",
+            "Russia",
+            "Fictional destruction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: Resolute",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: Resolute",
+                "2009",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Animated web series",
+                "Television specials",
+                "Russia",
+                "Fictional destruction"
+            ],
+            "Television": [
+                "Animation",
+                "TV programme: G.I. Joe: Resolute",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_15385",
@@ -263,8 +598,36 @@ module.exports = [
             "Film: G.I. Joe: The Rise of Cobra",
             "2009",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Rise_of_Cobra"
-        ]
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Rise_of_Cobra",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2000s",
+            "Live-action adaptations",
+            "Eiffel Tower",
+            "Paris",
+            "France",
+            "Landmarks",
+            "Fictional destruction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: The Rise of Cobra",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: The Rise of Cobra",
+                "2009",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2000s",
+                "Live-action adaptations",
+                "Paris",
+                "France",
+                "Landmarks",
+                "Fictional destruction"
+            ]
+        }
     },
     {
         "id": "film_15386",
@@ -285,8 +648,34 @@ module.exports = [
             "Film: G.I. Joe: The Rise of Cobra",
             "2009",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Rise_of_Cobra"
-        ]
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Rise_of_Cobra",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2000s",
+            "Live-action adaptations",
+            "Character: Rex Lewis",
+            "Character: Baroness",
+            "Scientists",
+            "Siblings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: The Rise of Cobra",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: The Rise of Cobra",
+                "2009",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2000s",
+                "Live-action adaptations",
+                "Character: Baroness",
+                "Scientists",
+                "Siblings"
+            ]
+        }
     },
     {
         "id": "film_15387",
@@ -307,8 +696,32 @@ module.exports = [
             "Film: G.I. Joe: The Rise of Cobra",
             "2009",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Rise_of_Cobra"
-        ]
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Rise_of_Cobra",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2000s",
+            "Live-action adaptations",
+            "Character: James McCullen",
+            "Actor: Christopher Eccleston",
+            "Fictional manufacturers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: The Rise of Cobra",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: The Rise of Cobra",
+                "2009",
+                "Cast",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2000s",
+                "Live-action adaptations",
+                "Character: James McCullen",
+                "Fictional manufacturers"
+            ]
+        }
     },
     {
         "id": "film_15388",
@@ -329,7 +742,32 @@ module.exports = [
             "Film: G.I. Joe: The Rise of Cobra",
             "2009",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Rise_of_Cobra"
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Rise_of_Cobra",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2000s",
+            "Live-action adaptations",
+            "Character: Baroness",
+            "Actor: Sienna Miller"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: The Rise of Cobra",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: The Rise of Cobra",
+                "2009",
+                "Cast",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2000s",
+                "Live-action adaptations",
+                "Character: Baroness"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16454"
         ]
     },
     {
@@ -351,8 +789,30 @@ module.exports = [
             "Film: G.I. Joe: The Rise of Cobra",
             "2009",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Rise_of_Cobra"
-        ]
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Rise_of_Cobra",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2000s",
+            "Live-action adaptations",
+            "Character: General Hawk",
+            "Actor: Dennis Quaid"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: The Rise of Cobra",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: The Rise of Cobra",
+                "2009",
+                "Cast",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2000s",
+                "Live-action adaptations",
+                "Character: General Hawk"
+            ]
+        }
     },
     {
         "id": "film_15390",
@@ -373,8 +833,30 @@ module.exports = [
             "Film: G.I. Joe: The Rise of Cobra",
             "2009",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Rise_of_Cobra"
-        ]
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Rise_of_Cobra",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2000s",
+            "Live-action adaptations",
+            "Director: Stephen Sommers",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: The Rise of Cobra",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: The Rise of Cobra",
+                "2009",
+                "Production",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2000s",
+                "Live-action adaptations",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_15391",
@@ -395,8 +877,37 @@ module.exports = [
             "Film: G.I. Joe: The Rise of Cobra",
             "2009",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Rise_of_Cobra"
-        ]
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Rise_of_Cobra",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2000s",
+            "Live-action adaptations",
+            "Composer: Alan Silvestri",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: The Rise of Cobra",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: The Rise of Cobra",
+                "2009",
+                "Music",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2000s",
+                "Live-action adaptations",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_15392",
@@ -417,8 +928,34 @@ module.exports = [
             "Film: G.I. Joe: Retaliation",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Retaliation"
-        ]
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Retaliation",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2010s",
+            "Live-action adaptations",
+            "Character: Zartan",
+            "Organisation: Cobra",
+            "US president",
+            "Impersonation"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: Retaliation",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: Retaliation",
+                "2013",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2010s",
+                "Live-action adaptations",
+                "Organisation: Cobra",
+                "US president",
+                "Impersonation"
+            ]
+        }
     },
     {
         "id": "film_15393",
@@ -439,8 +976,34 @@ module.exports = [
             "Film: G.I. Joe: Retaliation",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Retaliation"
-        ]
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Retaliation",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2010s",
+            "Live-action adaptations",
+            "London",
+            "United Kingdom",
+            "Fictional destruction",
+            "Fictional satellites"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: Retaliation",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: Retaliation",
+                "2013",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2010s",
+                "Live-action adaptations",
+                "United Kingdom",
+                "Fictional destruction",
+                "Fictional satellites"
+            ]
+        }
     },
     {
         "id": "film_15394",
@@ -461,8 +1024,30 @@ module.exports = [
             "Film: G.I. Joe: Retaliation",
             "2013",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Retaliation"
-        ]
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Retaliation",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2010s",
+            "Live-action adaptations",
+            "Character: Roadblock",
+            "Actor: Dwayne Johnson"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: Retaliation",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: Retaliation",
+                "2013",
+                "Cast",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2010s",
+                "Live-action adaptations",
+                "Character: Roadblock"
+            ]
+        }
     },
     {
         "id": "film_15395",
@@ -483,8 +1068,30 @@ module.exports = [
             "Film: G.I. Joe: Retaliation",
             "2013",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Retaliation"
-        ]
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Retaliation",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2010s",
+            "Live-action adaptations",
+            "Character: General Joseph Colton",
+            "Actor: Bruce Willis"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: Retaliation",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: Retaliation",
+                "2013",
+                "Cast",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2010s",
+                "Live-action adaptations",
+                "Character: General Joseph Colton"
+            ]
+        }
     },
     {
         "id": "film_15396",
@@ -505,8 +1112,30 @@ module.exports = [
             "Film: G.I. Joe: Retaliation",
             "2013",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Retaliation"
-        ]
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Retaliation",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2010s",
+            "Live-action adaptations",
+            "Director: Jon M. Chu",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: Retaliation",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: Retaliation",
+                "2013",
+                "Production",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2010s",
+                "Live-action adaptations",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_15397",
@@ -527,8 +1156,37 @@ module.exports = [
             "Film: G.I. Joe: Retaliation",
             "2013",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Retaliation"
-        ]
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Retaliation",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2010s",
+            "Live-action adaptations",
+            "Composer: Henry Jackman",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: Retaliation",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: Retaliation",
+                "2013",
+                "Music",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2010s",
+                "Live-action adaptations",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_15398",
@@ -549,7 +1207,36 @@ module.exports = [
             "Film: Snake Eyes: G.I. Joe Origins",
             "2021",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Snake_Eyes:_G.I._Joe_Origins"
+            "Source: https://en.wikipedia.org/wiki/Snake_Eyes:_G.I._Joe_Origins",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2020s",
+            "Live-action adaptations",
+            "Character: Tommy",
+            "Character: Snake Eyes",
+            "Clan: Arashikage",
+            "Clans"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Snake Eyes: G.I. Joe Origins",
+                "G.I. Joe franchise",
+                "Film: Snake Eyes: G.I. Joe Origins",
+                "2021",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2020s",
+                "Live-action adaptations",
+                "Character: Tommy",
+                "Character: Snake Eyes",
+                "Clans"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15697"
         ]
     },
     {
@@ -571,8 +1258,34 @@ module.exports = [
             "Film: Snake Eyes: G.I. Joe Origins",
             "2021",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Snake_Eyes:_G.I._Joe_Origins"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Snake_Eyes:_G.I._Joe_Origins",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2020s",
+            "Live-action adaptations",
+            "Character: Kenta",
+            "Character: Snake Eyes",
+            "Jewel of the Sun",
+            "Fictional artefacts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Snake Eyes: G.I. Joe Origins",
+                "G.I. Joe franchise",
+                "Film: Snake Eyes: G.I. Joe Origins",
+                "2021",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2020s",
+                "Live-action adaptations",
+                "Character: Kenta",
+                "Character: Snake Eyes",
+                "Fictional artefacts"
+            ]
+        }
     },
     {
         "id": "film_15400",
@@ -593,8 +1306,30 @@ module.exports = [
             "Film: Snake Eyes: G.I. Joe Origins",
             "2021",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Snake_Eyes:_G.I._Joe_Origins"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Snake_Eyes:_G.I._Joe_Origins",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2020s",
+            "Live-action adaptations",
+            "Character: Snake Eyes",
+            "Actor: Henry Golding"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Snake Eyes: G.I. Joe Origins",
+                "G.I. Joe franchise",
+                "Film: Snake Eyes: G.I. Joe Origins",
+                "2021",
+                "Cast",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2020s",
+                "Live-action adaptations",
+                "Character: Snake Eyes"
+            ]
+        }
     },
     {
         "id": "film_15401",
@@ -615,8 +1350,32 @@ module.exports = [
             "Film: Snake Eyes: G.I. Joe Origins",
             "2021",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Snake_Eyes:_G.I._Joe_Origins"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Snake_Eyes:_G.I._Joe_Origins",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2020s",
+            "Live-action adaptations",
+            "Character: Tommy",
+            "Character: Storm Shadow",
+            "Actor: Andrew Koji"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Snake Eyes: G.I. Joe Origins",
+                "G.I. Joe franchise",
+                "Film: Snake Eyes: G.I. Joe Origins",
+                "2021",
+                "Cast",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2020s",
+                "Live-action adaptations",
+                "Character: Tommy",
+                "Character: Storm Shadow"
+            ]
+        }
     },
     {
         "id": "film_15402",
@@ -637,8 +1396,32 @@ module.exports = [
             "Film: Snake Eyes: G.I. Joe Origins",
             "2021",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Snake_Eyes:_G.I._Joe_Origins"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Snake_Eyes:_G.I._Joe_Origins",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2020s",
+            "Live-action adaptations",
+            "Character: Hard Master",
+            "Actor: Iko Uwais",
+            "Martial arts performers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Snake Eyes: G.I. Joe Origins",
+                "G.I. Joe franchise",
+                "Film: Snake Eyes: G.I. Joe Origins",
+                "2021",
+                "Cast",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2020s",
+                "Live-action adaptations",
+                "Character: Hard Master",
+                "Martial arts performers"
+            ]
+        }
     },
     {
         "id": "film_15403",
@@ -659,8 +1442,30 @@ module.exports = [
             "Film: Snake Eyes: G.I. Joe Origins",
             "2021",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Snake_Eyes:_G.I._Joe_Origins"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Snake_Eyes:_G.I._Joe_Origins",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2020s",
+            "Live-action adaptations",
+            "Director: Robert Schwentke",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Snake Eyes: G.I. Joe Origins",
+                "G.I. Joe franchise",
+                "Film: Snake Eyes: G.I. Joe Origins",
+                "2021",
+                "Production",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2020s",
+                "Live-action adaptations",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_15688",
@@ -681,8 +1486,36 @@ module.exports = [
             "Film: G.I. Joe: The Movie",
             "1987",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Movie"
-        ]
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Movie",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "1980s",
+            "Animation",
+            "Animated films",
+            "Character: Cobra Commander",
+            "Organisation: Cobra-La",
+            "Snakes",
+            "Transformations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: The Movie",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: The Movie",
+                "1987",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "1980s",
+                "Animation",
+                "Animated films",
+                "Character: Cobra Commander",
+                "Organisation: Cobra-La",
+                "Transformations"
+            ]
+        }
     },
     {
         "id": "film_15689",
@@ -703,8 +1536,34 @@ module.exports = [
             "Film: G.I. Joe: The Movie",
             "1987",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Movie"
-        ]
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Movie",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "1980s",
+            "Animation",
+            "Animated films",
+            "Character: Cobra Commander",
+            "Actor: Chris Latta",
+            "English-language voice cast"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: The Movie",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: The Movie",
+                "1987",
+                "Voice cast",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "1980s",
+                "Animation",
+                "Animated films",
+                "Character: Cobra Commander",
+                "English-language voice cast"
+            ]
+        }
     },
     {
         "id": "film_15690",
@@ -725,8 +1584,39 @@ module.exports = [
             "Film: G.I. Joe: Spy Troops",
             "2003",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Spy_Troops"
-        ]
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Spy_Troops",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Director: Dale Carman",
+            "Computer animation",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: Spy Troops",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: Spy Troops",
+                "2003",
+                "Production",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Computer animation",
+                "Direction"
+            ],
+            "Television": [
+                "Animation",
+                "TV programme: G.I. Joe: Spy Troops",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_15691",
@@ -747,8 +1637,38 @@ module.exports = [
             "Film: G.I. Joe: Valor vs. Venom",
             "2004",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Valor_vs._Venom"
-        ]
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Valor_vs._Venom",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Character: Dr Mindbender",
+            "Organisation: Cobra",
+            "Fictional scientists",
+            "Animal hybrids",
+            "Transformations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: Valor vs. Venom",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: Valor vs. Venom",
+                "2004",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Organisation: Cobra",
+                "Fictional scientists",
+                "Animal hybrids",
+                "Transformations"
+            ]
+        }
     },
     {
         "id": "film_15692",
@@ -769,8 +1689,41 @@ module.exports = [
             "Film: G.I. Joe: Resolute",
             "2009",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Resolute"
-        ]
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Resolute",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Animated web series",
+            "Television specials",
+            "Director: Joaquim Dos Santos",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: Resolute",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: Resolute",
+                "2009",
+                "Production",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Animated web series",
+                "Television specials",
+                "Direction"
+            ],
+            "Television": [
+                "Animation",
+                "TV programme: G.I. Joe: Resolute",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_15693",
@@ -791,8 +1744,30 @@ module.exports = [
             "Film: G.I. Joe: The Rise of Cobra",
             "2009",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Rise_of_Cobra"
-        ]
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Rise_of_Cobra",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2000s",
+            "Live-action adaptations",
+            "Character: Duke",
+            "Actor: Channing Tatum"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: The Rise of Cobra",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: The Rise of Cobra",
+                "2009",
+                "Cast",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2000s",
+                "Live-action adaptations",
+                "Character: Duke"
+            ]
+        }
     },
     {
         "id": "film_15694",
@@ -813,8 +1788,30 @@ module.exports = [
             "Film: G.I. Joe: The Rise of Cobra",
             "2009",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Rise_of_Cobra"
-        ]
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Rise_of_Cobra",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2000s",
+            "Live-action adaptations",
+            "Character: Ripcord",
+            "Actor: Marlon Wayans"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: The Rise of Cobra",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: The Rise of Cobra",
+                "2009",
+                "Cast",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2000s",
+                "Live-action adaptations",
+                "Character: Ripcord"
+            ]
+        }
     },
     {
         "id": "film_15695",
@@ -835,8 +1832,32 @@ module.exports = [
             "Film: G.I. Joe: Retaliation",
             "2013",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Retaliation"
-        ]
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Retaliation",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2010s",
+            "Live-action adaptations",
+            "Character: Firefly",
+            "Actor: Ray Stevenson",
+            "Mercenaries"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: Retaliation",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: Retaliation",
+                "2013",
+                "Cast",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2010s",
+                "Live-action adaptations",
+                "Character: Firefly",
+                "Mercenaries"
+            ]
+        }
     },
     {
         "id": "film_15696",
@@ -857,8 +1878,30 @@ module.exports = [
             "Film: G.I. Joe: Retaliation",
             "2013",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Retaliation"
-        ]
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Retaliation",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2010s",
+            "Live-action adaptations",
+            "Character: Lady Jaye",
+            "Actor: Adrianne Palicki"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: Retaliation",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: Retaliation",
+                "2013",
+                "Cast",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2010s",
+                "Live-action adaptations",
+                "Character: Lady Jaye"
+            ]
+        }
     },
     {
         "id": "film_15697",
@@ -879,7 +1922,36 @@ module.exports = [
             "Film: Snake Eyes: G.I. Joe Origins",
             "2021",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Snake_Eyes:_G.I._Joe_Origins"
+            "Source: https://en.wikipedia.org/wiki/Snake_Eyes:_G.I._Joe_Origins",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2020s",
+            "Live-action adaptations",
+            "Character: Akiko",
+            "Actor: Haruka Abe",
+            "Clan: Arashikage",
+            "Security"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Snake Eyes: G.I. Joe Origins",
+                "G.I. Joe franchise",
+                "Film: Snake Eyes: G.I. Joe Origins",
+                "2021",
+                "Cast",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2020s",
+                "Live-action adaptations",
+                "Character: Akiko",
+                "Clan: Arashikage",
+                "Security"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15398"
         ]
     },
     {
@@ -901,7 +1973,338 @@ module.exports = [
             "Film: Snake Eyes: G.I. Joe Origins",
             "2021",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Snake_Eyes:_G.I._Joe_Origins"
+            "Source: https://en.wikipedia.org/wiki/Snake_Eyes:_G.I._Joe_Origins",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2020s",
+            "Live-action adaptations",
+            "Character: Baroness",
+            "Actor: Úrsula Corberó",
+            "Recasting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Snake Eyes: G.I. Joe Origins",
+                "G.I. Joe franchise",
+                "Film: Snake Eyes: G.I. Joe Origins",
+                "2021",
+                "Cast",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2020s",
+                "Live-action adaptations",
+                "Character: Baroness",
+                "Recasting"
+            ]
+        }
+    },
+    {
+        "id": "film_16356",
+        "question": "Which animation studio produced the new animation for the toy-pack DVD G.I. Joe: Ninja Battles?",
+        "answers": [
+            "Film Roman",
+            "Sunbow Productions",
+            "Reel FX",
+            "Mainframe Entertainment"
+        ],
+        "correctAnswer": "Reel FX",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "G.I. Joe: Ninja Battles",
+        "category": "Film",
+        "tags": [
+            "G.I. Joe franchise",
+            "Film: G.I. Joe: Ninja Battles",
+            "2004",
+            "Production",
+            "Source: https://www.generalsjoesreborn.com/reviews/2004/vehicles/ninjabattles.htm",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Short films",
+            "Toy-pack DVDs",
+            "Animation studio: Reel FX",
+            "DVD releases",
+            "Toy tie-ins",
+            "Animation production"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: Ninja Battles",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: Ninja Battles",
+                "2004",
+                "Production",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Short films",
+                "Toy-pack DVDs",
+                "DVD releases",
+                "Toy tie-ins",
+                "Animation production"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15379"
+        ]
+    },
+    {
+        "id": "film_16357",
+        "question": "What other story format came with the G.I. Joe: Ninja Battles toy set alongside the DVD?",
+        "answers": [
+            "A comic book",
+            "A video game",
+            "An illustrated novella",
+            "An audio drama"
+        ],
+        "correctAnswer": "A comic book",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "G.I. Joe: Ninja Battles",
+        "category": "Film",
+        "tags": [
+            "G.I. Joe franchise",
+            "Film: G.I. Joe: Ninja Battles",
+            "2004",
+            "Production",
+            "Source: https://www.generalsjoesreborn.com/reviews/2004/vehicles/ninjabattles.htm",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Short films",
+            "Toy-pack DVDs",
+            "Comic books",
+            "DVD releases",
+            "Toy tie-ins",
+            "Multimedia releases"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: Ninja Battles",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: Ninja Battles",
+                "2004",
+                "Production",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Short films",
+                "Toy-pack DVDs",
+                "DVD releases",
+                "Toy tie-ins",
+                "Multimedia releases"
+            ],
+            "Literature": [
+                "Comic adaptations"
+            ]
+        }
+    },
+    {
+        "id": "film_16358",
+        "question": "Which NASA facility served as a filming location for G.I. Joe: Retaliation?",
+        "answers": [
+            "Jet Propulsion Laboratory",
+            "Stennis Space Center",
+            "Goddard Space Flight Center",
+            "Michoud Assembly Facility"
+        ],
+        "correctAnswer": "Michoud Assembly Facility",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "G.I. Joe: Retaliation",
+        "category": "Film",
+        "tags": [
+            "G.I. Joe franchise",
+            "Film: G.I. Joe: Retaliation",
+            "2013",
+            "Filming locations",
+            "Source: https://oig.nasa.gov/wp-content/uploads/2024/02/ig-14-020.pdf#page=27",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2010s",
+            "Live-action adaptations",
+            "Michoud Assembly Facility",
+            "NASA",
+            "New Orleans",
+            "Louisiana",
+            "United States"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: Retaliation",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: Retaliation",
+                "2013",
+                "Filming locations",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2010s",
+                "Live-action adaptations",
+                "NASA",
+                "New Orleans",
+                "Louisiana",
+                "United States"
+            ]
+        }
+    },
+    {
+        "id": "film_16452",
+        "question": "Which city in the Czech Republic hosted filming for G.I. Joe: The Rise of Cobra?",
+        "answers": [
+            "Brno",
+            "Bratislava",
+            "Budapest",
+            "Prague"
+        ],
+        "correctAnswer": "Prague",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "G.I. Joe: The Rise of Cobra",
+        "category": "Film",
+        "tags": [
+            "G.I. Joe franchise",
+            "Film: G.I. Joe: The Rise of Cobra",
+            "2009",
+            "Filming locations",
+            "Source: https://filmcommission.gov.cz/en/film/gijoe/",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2000s",
+            "Live-action adaptations",
+            "Prague",
+            "Czech Republic"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: The Rise of Cobra",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: The Rise of Cobra",
+                "2009",
+                "Filming locations",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2000s",
+                "Live-action adaptations",
+                "Czech Republic"
+            ]
+        }
+    },
+    {
+        "id": "film_16453",
+        "question": "Which Hyōgo Prefecture city did the Japan Film Commission identify as a filming location for Snake Eyes: G.I. Joe Origins?",
+        "answers": [
+            "Nagoya",
+            "Himeji",
+            "Nara",
+            "Kyoto"
+        ],
+        "correctAnswer": "Himeji",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Snake Eyes: G.I. Joe Origins",
+        "category": "Film",
+        "tags": [
+            "G.I. Joe franchise",
+            "Film: Snake Eyes: G.I. Joe Origins",
+            "2021",
+            "Filming locations",
+            "Source: https://www.japanfc.org/news/g-k-joe_snakeeyes_released.html",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2020s",
+            "Live-action adaptations",
+            "Himeji",
+            "Hyōgo Prefecture",
+            "Japan",
+            "Japan Film Commission"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Snake Eyes: G.I. Joe Origins",
+                "G.I. Joe franchise",
+                "Film: Snake Eyes: G.I. Joe Origins",
+                "2021",
+                "Filming locations",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2020s",
+                "Live-action adaptations",
+                "Hyōgo Prefecture",
+                "Japan",
+                "Japan Film Commission"
+            ]
+        }
+    },
+    {
+        "id": "film_16454",
+        "question": "Who received the Worst Supporting Actress Golden Raspberry for G.I. Joe: The Rise of Cobra?",
+        "answers": [
+            "Rachel Nichols",
+            "Diane Kruger",
+            "Sienna Miller",
+            "Karolína Kurková"
+        ],
+        "correctAnswer": "Sienna Miller",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "G.I. Joe: The Rise of Cobra",
+        "category": "Film",
+        "tags": [
+            "G.I. Joe franchise",
+            "Film: G.I. Joe: The Rise of Cobra",
+            "2009",
+            "Awards",
+            "Source: https://www.movienco.co.uk/films/g-i-joe-the-rise-of-cobra/awards/",
+            "Film",
+            "Action films",
+            "Toy adaptations",
+            "2000s",
+            "Live-action adaptations",
+            "Actor: Sienna Miller",
+            "Golden Raspberry Awards",
+            "Worst Supporting Actress",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "G.I. Joe: The Rise of Cobra",
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: The Rise of Cobra",
+                "2009",
+                "Awards",
+                "Film",
+                "Action films",
+                "Toy adaptations",
+                "2000s",
+                "Live-action adaptations",
+                "Golden Raspberry Awards",
+                "Worst Supporting Actress",
+                "Award winners"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15388"
         ]
     }
 ];
