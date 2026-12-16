@@ -21,8 +21,37 @@ module.exports = [
             "Film: Dumb and Dumber",
             "1994",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "1990s",
+            "Road trip films",
+            "Character: Lloyd Christmas",
+            "Character: Mary Swanson",
+            "Limousines",
+            "Occupations",
+            "First meetings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber",
+                "1994",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "1990s",
+                "Road trip films",
+                "Character: Lloyd Christmas",
+                "Character: Mary Swanson",
+                "Limousines",
+                "Occupations",
+                "First meetings"
+            ]
+        }
     },
     {
         "id": "film_14301",
@@ -43,8 +72,32 @@ module.exports = [
             "Film: Dumb and Dumber",
             "1994",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "1990s",
+            "Road trip films",
+            "Character: Harry Dunne",
+            "Dog grooming",
+            "Occupations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber",
+                "1994",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "1990s",
+                "Road trip films",
+                "Character: Harry Dunne",
+                "Occupations"
+            ]
+        }
     },
     {
         "id": "film_14302",
@@ -65,8 +118,38 @@ module.exports = [
             "Film: Dumb and Dumber",
             "1994",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "1990s",
+            "Road trip films",
+            "Character: Harry Dunne",
+            "Character: Lloyd Christmas",
+            "Providence",
+            "Rhode Island",
+            "Aspen",
+            "Road trips"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber",
+                "1994",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "1990s",
+                "Road trip films",
+                "Character: Harry Dunne",
+                "Character: Lloyd Christmas",
+                "Rhode Island",
+                "Aspen",
+                "Road trips"
+            ]
+        }
     },
     {
         "id": "film_14303",
@@ -87,8 +170,34 @@ module.exports = [
             "Film: Dumb and Dumber",
             "1994",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "1990s",
+            "Road trip films",
+            "Character: Mary Swanson",
+            "Briefcases",
+            "Airports",
+            "Ransom money"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber",
+                "1994",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "1990s",
+                "Road trip films",
+                "Character: Mary Swanson",
+                "Briefcases",
+                "Airports"
+            ]
+        }
     },
     {
         "id": "film_14304",
@@ -109,8 +218,35 @@ module.exports = [
             "Film: Dumb and Dumber",
             "1994",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "1990s",
+            "Road trip films",
+            "Character: Harry Dunne",
+            "Dog-shaped van",
+            "Dogs",
+            "Vehicles"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber",
+                "1994",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "1990s",
+                "Road trip films",
+                "Character: Harry Dunne",
+                "Dog-shaped van",
+                "Dogs",
+                "Vehicles"
+            ]
+        }
     },
     {
         "id": "film_14305",
@@ -131,7 +267,38 @@ module.exports = [
             "Film: Dumb and Dumber",
             "1994",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber"
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "1990s",
+            "Road trip films",
+            "Character: Joe Mentalino",
+            "Character: Harry Dunne",
+            "Character: Lloyd Christmas",
+            "Hitchhiking",
+            "Disguises"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber",
+                "1994",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "1990s",
+                "Road trip films",
+                "Character: Harry Dunne",
+                "Character: Lloyd Christmas",
+                "Hitchhiking",
+                "Disguises"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14830"
         ]
     },
     {
@@ -153,8 +320,37 @@ module.exports = [
             "Film: Dumb and Dumber",
             "1994",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "1990s",
+            "Road trip films",
+            "Character: Lloyd Christmas",
+            "Dog-shaped van",
+            "Minibikes",
+            "Trades",
+            "Road trips"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber",
+                "1994",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "1990s",
+                "Road trip films",
+                "Character: Lloyd Christmas",
+                "Dog-shaped van",
+                "Minibikes",
+                "Trades",
+                "Road trips"
+            ]
+        }
     },
     {
         "id": "film_14307",
@@ -175,8 +371,36 @@ module.exports = [
             "Film: Dumb and Dumber",
             "1994",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "1990s",
+            "Road trip films",
+            "Character: Harry Dunne",
+            "Character: Mary Swanson",
+            "Character: Lloyd Christmas",
+            "Skiing",
+            "Dating"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber",
+                "1994",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "1990s",
+                "Road trip films",
+                "Character: Harry Dunne",
+                "Character: Mary Swanson",
+                "Character: Lloyd Christmas",
+                "Dating"
+            ]
+        }
     },
     {
         "id": "film_14308",
@@ -197,8 +421,36 @@ module.exports = [
             "Film: Dumb and Dumber",
             "1994",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "1990s",
+            "Road trip films",
+            "Character: Harry Dunne",
+            "Character: Lloyd Christmas",
+            "Briefcases",
+            "IOUs",
+            "Money"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber",
+                "1994",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "1990s",
+                "Road trip films",
+                "Character: Harry Dunne",
+                "Character: Lloyd Christmas",
+                "Briefcases",
+                "Money"
+            ]
+        }
     },
     {
         "id": "film_14309",
@@ -219,8 +471,32 @@ module.exports = [
             "Film: Dumb and Dumber",
             "1994",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "1990s",
+            "Road trip films",
+            "Character: Beth",
+            "FBI",
+            "Undercover agents"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber",
+                "1994",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "1990s",
+                "Road trip films",
+                "FBI",
+                "Undercover agents"
+            ]
+        }
     },
     {
         "id": "film_14310",
@@ -240,9 +516,31 @@ module.exports = [
             "Dumb and Dumber franchise",
             "Film: Dumb and Dumber",
             "1994",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber",
+            "Cast",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "1990s",
+            "Road trip films",
+            "Character: Mary Swanson",
+            "Actor: Lauren Holly"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber",
+                "1994",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "1990s",
+                "Road trip films",
+                "Character: Mary Swanson"
+            ]
+        }
     },
     {
         "id": "film_14311",
@@ -262,9 +560,31 @@ module.exports = [
             "Dumb and Dumber franchise",
             "Film: Dumb and Dumber",
             "1994",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber",
+            "Cast",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "1990s",
+            "Road trip films",
+            "Character: Nicholas Andre",
+            "Actor: Charles Rocket"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber",
+                "1994",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "1990s",
+                "Road trip films",
+                "Character: Nicholas Andre"
+            ]
+        }
     },
     {
         "id": "film_14312",
@@ -284,9 +604,35 @@ module.exports = [
             "Dumb and Dumber franchise",
             "Film: Dumb and Dumber",
             "1994",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber",
+            "Cast",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "1990s",
+            "Road trip films",
+            "Character: Sea Bass",
+            "Actor: Cam Neely",
+            "Ice hockey",
+            "Athlete acting appearances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber",
+                "1994",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "1990s",
+                "Road trip films",
+                "Character: Sea Bass",
+                "Ice hockey",
+                "Athlete acting appearances"
+            ]
+        }
     },
     {
         "id": "film_14313",
@@ -306,9 +652,31 @@ module.exports = [
             "Dumb and Dumber franchise",
             "Film: Dumb and Dumber",
             "1994",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber",
+            "Production",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "1990s",
+            "Road trip films",
+            "Director: Peter Farrelly",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber",
+                "1994",
+                "Production",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "1990s",
+                "Road trip films",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_14314",
@@ -329,8 +697,37 @@ module.exports = [
             "Film: Dumb and Dumber",
             "1994",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "1990s",
+            "Road trip films",
+            "Composer: Todd Rundgren",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber",
+                "1994",
+                "Music",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "1990s",
+                "Road trip films",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1990s"
+            ]
+        }
     },
     {
         "id": "film_14315",
@@ -351,8 +748,38 @@ module.exports = [
             "Film: Dumb and Dumber",
             "1994",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber_(soundtrack)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber_(soundtrack)",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "1990s",
+            "Road trip films",
+            "Artist: Deadeye Dick",
+            "Song: New Age Girl",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber",
+                "1994",
+                "Music",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "1990s",
+                "Road trip films",
+                "Song: New Age Girl",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1990s",
+                "Song: New Age Girl"
+            ]
+        }
     },
     {
         "id": "film_14316",
@@ -373,8 +800,38 @@ module.exports = [
             "Film: Dumb and Dumber",
             "1994",
             "Awards",
-            "Source: https://www.upi.com/Archives/1995/06/12/People/6351802929600/"
-        ]
+            "Source: https://www.upi.com/Archives/1995/06/12/People/6351802929600/",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "1990s",
+            "Road trip films",
+            "Actor: Jim Carrey",
+            "Actor: Lauren Holly",
+            "MTV Movie Awards",
+            "1995",
+            "Best Kiss",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber",
+                "1994",
+                "Awards",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "1990s",
+                "Road trip films",
+                "Actor: Jim Carrey",
+                "Actor: Lauren Holly",
+                "MTV Movie Awards",
+                "1995",
+                "Award winners"
+            ]
+        }
     },
     {
         "id": "film_14317",
@@ -395,8 +852,38 @@ module.exports = [
             "Film: Dumb and Dumberer: When Harry Met Lloyd",
             "2003",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2000s",
+            "Prequels",
+            "Character: Harry Dunne",
+            "Character: Lloyd Christmas",
+            "1986",
+            "1980s",
+            "Teenage years",
+            "First meetings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumberer: When Harry Met Lloyd",
+                "2003",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2000s",
+                "Prequels",
+                "Character: Harry Dunne",
+                "Character: Lloyd Christmas",
+                "1980s",
+                "Teenage years",
+                "First meetings"
+            ]
+        }
     },
     {
         "id": "film_14318",
@@ -417,8 +904,37 @@ module.exports = [
             "Film: Dumb and Dumberer: When Harry Met Lloyd",
             "2003",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2000s",
+            "Prequels",
+            "Character: Ray",
+            "Character: Lloyd Christmas",
+            "Adoption",
+            "School staff",
+            "Janitors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumberer: When Harry Met Lloyd",
+                "2003",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2000s",
+                "Prequels",
+                "Character: Ray",
+                "Character: Lloyd Christmas",
+                "Adoption",
+                "School staff",
+                "Janitors"
+            ]
+        }
     },
     {
         "id": "film_14319",
@@ -439,7 +955,37 @@ module.exports = [
             "Film: Dumb and Dumberer: When Harry Met Lloyd",
             "2003",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd"
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2000s",
+            "Prequels",
+            "Character: Principal Collins",
+            "School grants",
+            "Fictional fraud",
+            "Schools"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumberer: When Harry Met Lloyd",
+                "2003",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2000s",
+                "Prequels",
+                "School grants",
+                "Fictional fraud",
+                "Schools"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14322",
+            "film_14324"
         ]
     },
     {
@@ -461,7 +1007,36 @@ module.exports = [
             "Film: Dumb and Dumberer: When Harry Met Lloyd",
             "2003",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd"
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2000s",
+            "Prequels",
+            "Character: Jessica Matthews",
+            "School newspapers",
+            "Journalism",
+            "Investigations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumberer: When Harry Met Lloyd",
+                "2003",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2000s",
+                "Prequels",
+                "School newspapers",
+                "Journalism",
+                "Investigations"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14835"
         ]
     },
     {
@@ -483,8 +1058,34 @@ module.exports = [
             "Film: Dumb and Dumberer: When Harry Met Lloyd",
             "2003",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2000s",
+            "Prequels",
+            "Thanksgiving",
+            "Parades",
+            "School classes",
+            "Fictional fraud"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumberer: When Harry Met Lloyd",
+                "2003",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2000s",
+                "Prequels",
+                "Parades",
+                "School classes",
+                "Fictional fraud"
+            ]
+        }
     },
     {
         "id": "film_14322",
@@ -505,7 +1106,37 @@ module.exports = [
             "Film: Dumb and Dumberer: When Harry Met Lloyd",
             "2003",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd"
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2000s",
+            "Prequels",
+            "Character: Principal Collins",
+            "George Washington",
+            "Parade floats",
+            "School pupils"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumberer: When Harry Met Lloyd",
+                "2003",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2000s",
+                "Prequels",
+                "Character: Principal Collins",
+                "George Washington",
+                "Parade floats",
+                "School pupils"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14319"
         ]
     },
     {
@@ -526,9 +1157,33 @@ module.exports = [
             "Dumb and Dumber franchise",
             "Film: Dumb and Dumberer: When Harry Met Lloyd",
             "2003",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd",
+            "Cast",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2000s",
+            "Prequels",
+            "Character: Lloyd Christmas",
+            "Actor: Eric Christian Olsen",
+            "Teenage years"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumberer: When Harry Met Lloyd",
+                "2003",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2000s",
+                "Prequels",
+                "Character: Lloyd Christmas",
+                "Teenage years"
+            ]
+        }
     },
     {
         "id": "film_14324",
@@ -548,8 +1203,33 @@ module.exports = [
             "Dumb and Dumber franchise",
             "Film: Dumb and Dumberer: When Harry Met Lloyd",
             "2003",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd"
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd",
+            "Cast",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2000s",
+            "Prequels",
+            "Character: Principal Collins",
+            "Actor: Eugene Levy"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumberer: When Harry Met Lloyd",
+                "2003",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2000s",
+                "Prequels",
+                "Character: Principal Collins"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14319"
         ]
     },
     {
@@ -571,8 +1251,30 @@ module.exports = [
             "Film: Dumb and Dumberer: When Harry Met Lloyd",
             "2003",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2000s",
+            "Prequels",
+            "Director: Troy Miller",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumberer: When Harry Met Lloyd",
+                "2003",
+                "Production",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2000s",
+                "Prequels",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_14326",
@@ -593,8 +1295,37 @@ module.exports = [
             "Film: Dumb and Dumberer: When Harry Met Lloyd",
             "2003",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2000s",
+            "Prequels",
+            "Composer: Eban Schletter",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumberer: When Harry Met Lloyd",
+                "2003",
+                "Music",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2000s",
+                "Prequels",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_14327",
@@ -615,8 +1346,35 @@ module.exports = [
             "Film: Dumb and Dumber To",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber_To"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber_To",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2010s",
+            "Road trip films",
+            "Character: Lloyd Christmas",
+            "Character: Harry Dunne",
+            "Pranks",
+            "Time spans"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber To",
+                "2014",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2010s",
+                "Road trip films",
+                "Character: Lloyd Christmas",
+                "Character: Harry Dunne",
+                "Pranks",
+                "Time spans"
+            ]
+        }
     },
     {
         "id": "film_14328",
@@ -637,8 +1395,34 @@ module.exports = [
             "Film: Dumb and Dumber To",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber_To"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber_To",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2010s",
+            "Road trip films",
+            "Character: Fraida Felcher",
+            "Character: Harry Dunne",
+            "Postcards",
+            "Pregnancy"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber To",
+                "2014",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2010s",
+                "Road trip films",
+                "Character: Harry Dunne",
+                "Postcards",
+                "Pregnancy"
+            ]
+        }
     },
     {
         "id": "film_14329",
@@ -659,8 +1443,34 @@ module.exports = [
             "Film: Dumb and Dumber To",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber_To"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber_To",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2010s",
+            "Road trip films",
+            "Character: Penny Pinchelow",
+            "KEN Convention",
+            "El Paso",
+            "Texas"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber To",
+                "2014",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2010s",
+                "Road trip films",
+                "Character: Penny Pinchelow",
+                "KEN Convention",
+                "Texas"
+            ]
+        }
     },
     {
         "id": "film_14330",
@@ -681,8 +1491,35 @@ module.exports = [
             "Film: Dumb and Dumber To",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber_To"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber_To",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2010s",
+            "Road trip films",
+            "Character: Harry Dunne",
+            "Character: Bernard Pinchelow",
+            "KEN Convention",
+            "Impersonation"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber To",
+                "2014",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2010s",
+                "Road trip films",
+                "Character: Harry Dunne",
+                "Character: Bernard Pinchelow",
+                "KEN Convention",
+                "Impersonation"
+            ]
+        }
     },
     {
         "id": "film_14331",
@@ -703,8 +1540,32 @@ module.exports = [
             "Film: Dumb and Dumber To",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber_To"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber_To",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2010s",
+            "Road trip films",
+            "Character: Bernard Pinchelow",
+            "Packages",
+            "Cupcakes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber To",
+                "2014",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2010s",
+                "Road trip films",
+                "Character: Bernard Pinchelow",
+                "Packages"
+            ]
+        }
     },
     {
         "id": "film_14332",
@@ -725,8 +1586,37 @@ module.exports = [
             "Film: Dumb and Dumber To",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber_To"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber_To",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2010s",
+            "Road trip films",
+            "Character: Lloyd Christmas",
+            "Organ donation",
+            "Coolers",
+            "Pork chops",
+            "Medical comedy"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber To",
+                "2014",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2010s",
+                "Road trip films",
+                "Character: Lloyd Christmas",
+                "Organ donation",
+                "Coolers",
+                "Pork chops",
+                "Medical comedy"
+            ]
+        }
     },
     {
         "id": "film_14333",
@@ -747,8 +1637,34 @@ module.exports = [
             "Film: Dumb and Dumber To",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber_To"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber_To",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2010s",
+            "Road trip films",
+            "Character: Penny Pinchelow",
+            "Character: Peter Stainer",
+            "Paternity",
+            "Family revelations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber To",
+                "2014",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2010s",
+                "Road trip films",
+                "Character: Penny Pinchelow",
+                "Paternity",
+                "Family revelations"
+            ]
+        }
     },
     {
         "id": "film_14334",
@@ -768,9 +1684,31 @@ module.exports = [
             "Dumb and Dumber franchise",
             "Film: Dumb and Dumber To",
             "2014",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber_To"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber_To",
+            "Cast",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2010s",
+            "Road trip films",
+            "Character: Fraida Felcher",
+            "Actor: Kathleen Turner"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber To",
+                "2014",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2010s",
+                "Road trip films",
+                "Character: Fraida Felcher"
+            ]
+        }
     },
     {
         "id": "film_14335",
@@ -790,9 +1728,35 @@ module.exports = [
             "Dumb and Dumber franchise",
             "Film: Dumb and Dumber To",
             "2014",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber_To"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber_To",
+            "Cast",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2010s",
+            "Road trip films",
+            "Character: Travis",
+            "Character: Captain Lippincott",
+            "Actor: Rob Riggle",
+            "Dual roles"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber To",
+                "2014",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2010s",
+                "Road trip films",
+                "Character: Travis",
+                "Character: Captain Lippincott",
+                "Dual roles"
+            ]
+        }
     },
     {
         "id": "film_14336",
@@ -813,8 +1777,37 @@ module.exports = [
             "Film: Dumb and Dumber To",
             "2014",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber_To"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber_To",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2010s",
+            "Road trip films",
+            "Artist: Empire of the Sun",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber To",
+                "2014",
+                "Music",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2010s",
+                "Road trip films",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_14828",
@@ -835,8 +1828,40 @@ module.exports = [
             "Film: Dumb and Dumber",
             "1994",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "1990s",
+            "Road trip films",
+            "Character: Harry Dunne",
+            "Character: Lloyd Christmas",
+            "Character: Joe Mentalino",
+            "Chilli peppers",
+            "Burgers",
+            "Diners",
+            "Pranks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber",
+                "1994",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "1990s",
+                "Road trip films",
+                "Character: Harry Dunne",
+                "Character: Lloyd Christmas",
+                "Character: Joe Mentalino",
+                "Burgers",
+                "Diners",
+                "Pranks"
+            ]
+        }
     },
     {
         "id": "film_14829",
@@ -857,8 +1882,35 @@ module.exports = [
             "Film: Dumb and Dumber",
             "1994",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "1990s",
+            "Road trip films",
+            "Character: Harry Dunne",
+            "Animal character: Petey",
+            "Parakeets",
+            "Animal deaths"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber",
+                "1994",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "1990s",
+                "Road trip films",
+                "Character: Harry Dunne",
+                "Animal character: Petey",
+                "Parakeets",
+                "Animal deaths"
+            ]
+        }
     },
     {
         "id": "film_14830",
@@ -879,7 +1931,32 @@ module.exports = [
             "Film: Dumb and Dumber",
             "1994",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber"
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "1990s",
+            "Road trip films",
+            "Character: Joe Mentalino",
+            "Actor: Mike Starr"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber",
+                "1994",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "1990s",
+                "Road trip films",
+                "Character: Joe Mentalino"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14305"
         ]
     },
     {
@@ -901,8 +1978,32 @@ module.exports = [
             "Film: Dumb and Dumber",
             "1994",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "1990s",
+            "Road trip films",
+            "Actor: Harland Williams",
+            "State troopers",
+            "Dog-shaped van"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber",
+                "1994",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "1990s",
+                "Road trip films",
+                "State troopers",
+                "Dog-shaped van"
+            ]
+        }
     },
     {
         "id": "film_14832",
@@ -923,8 +2024,35 @@ module.exports = [
             "Film: Dumb and Dumber",
             "1994",
             "Filming locations",
-            "Source: https://www.imdb.com/title/tt0109686/locations?item=lc0096401"
-        ]
+            "Source: https://www.imdb.com/title/tt0109686/locations?item=lc0096401",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "1990s",
+            "Road trip films",
+            "Stanley Hotel",
+            "Estes Park",
+            "Colorado",
+            "Aspen"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber",
+                "1994",
+                "Filming locations",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "1990s",
+                "Road trip films",
+                "Stanley Hotel",
+                "Estes Park",
+                "Colorado",
+                "Aspen"
+            ]
+        }
     },
     {
         "id": "film_14833",
@@ -945,8 +2073,40 @@ module.exports = [
             "Film: Dumb and Dumber",
             "1994",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "1990s",
+            "Road trip films",
+            "Artist: Crash Test Dummies",
+            "Song: Mmm Mmm Mmm Mmm",
+            "Canadian music",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber",
+                "1994",
+                "Music",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "1990s",
+                "Road trip films",
+                "Song: Mmm Mmm Mmm Mmm",
+                "Canadian music",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1990s",
+                "Song: Mmm Mmm Mmm Mmm"
+            ]
+        }
     },
     {
         "id": "film_14834",
@@ -967,8 +2127,32 @@ module.exports = [
             "Film: Dumb and Dumberer: When Harry Met Lloyd",
             "2003",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2000s",
+            "Prequels",
+            "Character: Harry Dunne",
+            "Actor: Derek Richardson",
+            "Teenage years"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumberer: When Harry Met Lloyd",
+                "2003",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2000s",
+                "Prequels",
+                "Character: Harry Dunne",
+                "Teenage years"
+            ]
+        }
     },
     {
         "id": "film_14835",
@@ -989,7 +2173,34 @@ module.exports = [
             "Film: Dumb and Dumberer: When Harry Met Lloyd",
             "2003",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd"
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2000s",
+            "Prequels",
+            "Character: Jessica Matthews",
+            "Actor: Rachel Nichols",
+            "Student reporters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumberer: When Harry Met Lloyd",
+                "2003",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2000s",
+                "Prequels",
+                "Character: Jessica Matthews",
+                "Student reporters"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14320"
         ]
     },
     {
@@ -1011,8 +2222,32 @@ module.exports = [
             "Film: Dumb and Dumberer: When Harry Met Lloyd",
             "2003",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2000s",
+            "Prequels",
+            "Character: Turk",
+            "Actor: Elden Henson",
+            "School bullies"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumberer: When Harry Met Lloyd",
+                "2003",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2000s",
+                "Prequels",
+                "Character: Turk",
+                "School bullies"
+            ]
+        }
     },
     {
         "id": "film_14837",
@@ -1033,8 +2268,34 @@ module.exports = [
             "Film: Dumb and Dumberer: When Harry Met Lloyd",
             "2003",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2000s",
+            "Prequels",
+            "Character: Ray",
+            "Actor: Luis Guzmán",
+            "Adoption",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumberer: When Harry Met Lloyd",
+                "2003",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2000s",
+                "Prequels",
+                "Character: Ray",
+                "Adoption",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_14838",
@@ -1055,8 +2316,34 @@ module.exports = [
             "Film: Dumb and Dumberer: When Harry Met Lloyd",
             "2003",
             "Filming locations",
-            "Source: https://www.imdb.com/title/tt0329028/locations"
-        ]
+            "Source: https://www.imdb.com/title/tt0329028/locations",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2000s",
+            "Prequels",
+            "Atlanta",
+            "Georgia",
+            "United States",
+            "Schools"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumberer: When Harry Met Lloyd",
+                "2003",
+                "Filming locations",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2000s",
+                "Prequels",
+                "Georgia",
+                "United States",
+                "Schools"
+            ]
+        }
     },
     {
         "id": "film_14839",
@@ -1077,8 +2364,35 @@ module.exports = [
             "Film: Dumb and Dumber To",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber_To"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber_To",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2010s",
+            "Road trip films",
+            "Character: Harry Dunne",
+            "Kidney transplants",
+            "Blood relatives",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber To",
+                "2014",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2010s",
+                "Road trip films",
+                "Character: Harry Dunne",
+                "Kidney transplants",
+                "Blood relatives",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_14840",
@@ -1099,8 +2413,30 @@ module.exports = [
             "Film: Dumb and Dumber To",
             "2014",
             "Cast",
-            "Source: https://www.fandango.com/dumb-and-dumber-to-170279/cast-and-crew"
-        ]
+            "Source: https://www.fandango.com/dumb-and-dumber-to-170279/cast-and-crew",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2010s",
+            "Road trip films",
+            "Character: Penny Pinchelow",
+            "Actor: Rachel Melvin"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber To",
+                "2014",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2010s",
+                "Road trip films",
+                "Character: Penny Pinchelow"
+            ]
+        }
     },
     {
         "id": "film_14841",
@@ -1121,8 +2457,30 @@ module.exports = [
             "Film: Dumb and Dumber To",
             "2014",
             "Cast",
-            "Source: https://www.fandango.com/dumb-and-dumber-to-170279/cast-and-crew"
-        ]
+            "Source: https://www.fandango.com/dumb-and-dumber-to-170279/cast-and-crew",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2010s",
+            "Road trip films",
+            "Character: Adele Pinchelow",
+            "Actor: Laurie Holden"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber To",
+                "2014",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2010s",
+                "Road trip films",
+                "Character: Adele Pinchelow"
+            ]
+        }
     },
     {
         "id": "film_14842",
@@ -1143,8 +2501,34 @@ module.exports = [
             "Film: Dumb and Dumber To",
             "2014",
             "Cameos",
-            "Source: https://www.fandango.com/dumb-and-dumber-to-170279/cast-and-crew"
-        ]
+            "Source: https://www.fandango.com/dumb-and-dumber-to-170279/cast-and-crew",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2010s",
+            "Road trip films",
+            "Character: Ice Pick",
+            "Character: Harry Dunne",
+            "Actor: Bill Murray",
+            "Flatmates"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber To",
+                "2014",
+                "Cameos",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2010s",
+                "Road trip films",
+                "Character: Ice Pick",
+                "Character: Harry Dunne",
+                "Flatmates"
+            ]
+        }
     },
     {
         "id": "film_14843",
@@ -1165,7 +2549,31 @@ module.exports = [
             "Film: Dumb and Dumber To",
             "2014",
             "Filming locations",
-            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber_To"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber_To",
+            "Film",
+            "Comedy films",
+            "Buddy comedies",
+            "2010s",
+            "Road trip films",
+            "Georgia",
+            "United States",
+            "Road trips"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dumb and Dumber",
+                "Dumb and Dumber franchise",
+                "Film: Dumb and Dumber To",
+                "2014",
+                "Filming locations",
+                "Film",
+                "Comedy films",
+                "Buddy comedies",
+                "2010s",
+                "Road trip films",
+                "United States",
+                "Road trips"
+            ]
+        }
     }
 ];
