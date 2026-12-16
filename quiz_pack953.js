@@ -21,8 +21,43 @@ module.exports = [
             "Film: The Incredible Journey",
             "1963",
             "Production",
-            "Source: https://d23.com/a-to-z/incredible-journey-the-film/"
-        ]
+            "Source: https://d23.com/a-to-z/incredible-journey-the-film/",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1960s",
+            "Author: Sheila Burnford",
+            "Book: The Incredible Journey",
+            "Novels",
+            "Literary adaptations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredible Journey",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: The Incredible Journey",
+                "1963",
+                "Production",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1960s",
+                "Book: The Incredible Journey",
+                "Novels",
+                "Literary adaptations"
+            ],
+            "Literature": [
+                "Novels",
+                "Literary adaptations",
+                "Book: The Incredible Journey"
+            ]
+        }
     },
     {
         "id": "film_15722",
@@ -42,9 +77,33 @@ module.exports = [
             "Homeward Bound / The Incredible Journey franchise",
             "Film: The Incredible Journey",
             "1963",
-            "Cast",
-            "Source: https://d23.com/a-to-z/incredible-journey-the-film/"
-        ]
+            "Source: https://d23.com/a-to-z/incredible-journey-the-film/",
+            "Narration",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1960s",
+            "Narrator: Rex Allen"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredible Journey",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: The Incredible Journey",
+                "1963",
+                "Narration",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1960s"
+            ]
+        }
     },
     {
         "id": "film_15723",
@@ -65,8 +124,38 @@ module.exports = [
             "Film: The Incredible Journey",
             "1963",
             "Storyline",
-            "Source: https://d23.com/a-to-z/incredible-journey-the-film/"
-        ]
+            "Source: https://d23.com/a-to-z/incredible-journey-the-film/",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1960s",
+            "Character: Tao",
+            "Siamese cats",
+            "Cats",
+            "Animal characters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredible Journey",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: The Incredible Journey",
+                "1963",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1960s",
+                "Siamese cats",
+                "Cats",
+                "Animal characters"
+            ]
+        }
     },
     {
         "id": "film_15724",
@@ -87,8 +176,38 @@ module.exports = [
             "Film: The Incredible Journey",
             "1963",
             "Storyline",
-            "Source: https://d23.com/a-to-z/incredible-journey-the-film/"
-        ]
+            "Source: https://d23.com/a-to-z/incredible-journey-the-film/",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1960s",
+            "Character: Bodger",
+            "Bull terriers",
+            "Dogs",
+            "Animal characters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredible Journey",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: The Incredible Journey",
+                "1963",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1960s",
+                "Bull terriers",
+                "Dogs",
+                "Animal characters"
+            ]
+        }
     },
     {
         "id": "film_15725",
@@ -109,8 +228,39 @@ module.exports = [
             "Film: The Incredible Journey",
             "1963",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Incredible_Journey_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Incredible_Journey_(film)",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1960s",
+            "Character: Luath",
+            "Labrador retrievers",
+            "Dogs",
+            "Animal characters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredible Journey",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: The Incredible Journey",
+                "1963",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1960s",
+                "Character: Luath",
+                "Labrador retrievers",
+                "Dogs",
+                "Animal characters"
+            ]
+        }
     },
     {
         "id": "film_15726",
@@ -131,7 +281,36 @@ module.exports = [
             "Film: The Incredible Journey",
             "1963",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/The_Incredible_Journey_(film)"
+            "Source: https://en.wikipedia.org/wiki/The_Incredible_Journey_(film)",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1960s",
+            "Director: Fletcher Markle",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredible Journey",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: The Incredible Journey",
+                "1963",
+                "Production",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1960s",
+                "Direction"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16463"
         ]
     },
     {
@@ -153,8 +332,38 @@ module.exports = [
             "Film: Homeward Bound: The Incredible Journey",
             "1993",
             "Storyline",
-            "Source: https://d23.com/a-to-z/homeward-bound-the-incredible-journey-film/"
-        ]
+            "Source: https://d23.com/a-to-z/homeward-bound-the-incredible-journey-film/",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1990s",
+            "Character: Chance",
+            "Dogs",
+            "Animal characters",
+            "Age"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Homeward Bound: The Incredible Journey",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: Homeward Bound: The Incredible Journey",
+                "1993",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1990s",
+                "Dogs",
+                "Animal characters",
+                "Age"
+            ]
+        }
     },
     {
         "id": "film_15728",
@@ -175,8 +384,39 @@ module.exports = [
             "Film: Homeward Bound: The Incredible Journey",
             "1993",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Homeward_Bound:_The_Incredible_Journey"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Homeward_Bound:_The_Incredible_Journey",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1990s",
+            "Character: Sassy",
+            "Rivers",
+            "Waterfalls",
+            "Animal characters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Homeward Bound: The Incredible Journey",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: Homeward Bound: The Incredible Journey",
+                "1993",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1990s",
+                "Character: Sassy",
+                "Rivers",
+                "Waterfalls",
+                "Animal characters"
+            ]
+        }
     },
     {
         "id": "film_15729",
@@ -197,8 +437,39 @@ module.exports = [
             "Film: Homeward Bound: The Incredible Journey",
             "1993",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Homeward_Bound:_The_Incredible_Journey"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Homeward_Bound:_The_Incredible_Journey",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1990s",
+            "Character: Chance",
+            "Porcupines",
+            "Quills",
+            "Animal encounters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Homeward Bound: The Incredible Journey",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: Homeward Bound: The Incredible Journey",
+                "1993",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1990s",
+                "Character: Chance",
+                "Porcupines",
+                "Quills",
+                "Animal encounters"
+            ]
+        }
     },
     {
         "id": "film_15730",
@@ -219,8 +490,39 @@ module.exports = [
             "Film: Homeward Bound: The Incredible Journey",
             "1993",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Homeward_Bound:_The_Incredible_Journey"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Homeward_Bound:_The_Incredible_Journey",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1990s",
+            "Character: Shadow",
+            "Muddy pits",
+            "Animal rescues",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Homeward Bound: The Incredible Journey",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: Homeward Bound: The Incredible Journey",
+                "1993",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1990s",
+                "Character: Shadow",
+                "Muddy pits",
+                "Animal rescues",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_15731",
@@ -241,8 +543,38 @@ module.exports = [
             "Film: Homeward Bound: The Incredible Journey",
             "1993",
             "Voice cast",
-            "Source: https://d23.com/a-to-z/homeward-bound-the-incredible-journey-film/"
-        ]
+            "Source: https://d23.com/a-to-z/homeward-bound-the-incredible-journey-film/",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1990s",
+            "Character: Shadow",
+            "Actor: Don Ameche",
+            "Dogs",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Homeward Bound: The Incredible Journey",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: Homeward Bound: The Incredible Journey",
+                "1993",
+                "Voice cast",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1990s",
+                "Character: Shadow",
+                "Dogs",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15732",
@@ -263,8 +595,38 @@ module.exports = [
             "Film: Homeward Bound: The Incredible Journey",
             "1993",
             "Voice cast",
-            "Source: https://d23.com/a-to-z/homeward-bound-the-incredible-journey-film/"
-        ]
+            "Source: https://d23.com/a-to-z/homeward-bound-the-incredible-journey-film/",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1990s",
+            "Character: Sassy",
+            "Actor: Sally Field",
+            "Cats",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Homeward Bound: The Incredible Journey",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: Homeward Bound: The Incredible Journey",
+                "1993",
+                "Voice cast",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1990s",
+                "Character: Sassy",
+                "Cats",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15733",
@@ -285,8 +647,34 @@ module.exports = [
             "Film: Homeward Bound: The Incredible Journey",
             "1993",
             "Production",
-            "Source: https://d23.com/a-to-z/homeward-bound-the-incredible-journey-film/"
-        ]
+            "Source: https://d23.com/a-to-z/homeward-bound-the-incredible-journey-film/",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1990s",
+            "Director: Duwayne Dunham",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Homeward Bound: The Incredible Journey",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: Homeward Bound: The Incredible Journey",
+                "1993",
+                "Production",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1990s",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_15734",
@@ -307,7 +695,43 @@ module.exports = [
             "Film: Homeward Bound: The Incredible Journey",
             "1993",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Homeward_Bound:_The_Incredible_Journey"
+            "Source: https://en.wikipedia.org/wiki/Homeward_Bound:_The_Incredible_Journey",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1990s",
+            "Composer: Bruce Broughton",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Homeward Bound: The Incredible Journey",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: Homeward Bound: The Incredible Journey",
+                "1993",
+                "Music",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1990s",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1990s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16017"
         ]
     },
     {
@@ -329,8 +753,39 @@ module.exports = [
             "Film: Homeward Bound II: Lost in San Francisco",
             "1996",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Homeward_Bound_II:_Lost_in_San_Francisco"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Homeward_Bound_II:_Lost_in_San_Francisco",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1990s",
+            "Airports",
+            "Pet carriers",
+            "Escapes",
+            "Opening scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Homeward Bound II: Lost in San Francisco",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: Homeward Bound II: Lost in San Francisco",
+                "1996",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1990s",
+                "Airports",
+                "Pet carriers",
+                "Escapes",
+                "Opening scenes"
+            ]
+        }
     },
     {
         "id": "film_15736",
@@ -351,7 +806,40 @@ module.exports = [
             "Film: Homeward Bound II: Lost in San Francisco",
             "1996",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Homeward_Bound_II:_Lost_in_San_Francisco"
+            "Source: https://en.wikipedia.org/wiki/Homeward_Bound_II:_Lost_in_San_Francisco",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1990s",
+            "Character: Delilah",
+            "Character: Chance",
+            "Stray dogs",
+            "Romance"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Homeward Bound II: Lost in San Francisco",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: Homeward Bound II: Lost in San Francisco",
+                "1996",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1990s",
+                "Character: Chance",
+                "Stray dogs",
+                "Romance"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15740"
         ]
     },
     {
@@ -373,7 +861,38 @@ module.exports = [
             "Film: Homeward Bound II: Lost in San Francisco",
             "1996",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Homeward_Bound_II:_Lost_in_San_Francisco"
+            "Source: https://en.wikipedia.org/wiki/Homeward_Bound_II:_Lost_in_San_Francisco",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1990s",
+            "Character: Riley",
+            "Stray dogs",
+            "Leadership"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Homeward Bound II: Lost in San Francisco",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: Homeward Bound II: Lost in San Francisco",
+                "1996",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1990s",
+                "Stray dogs",
+                "Leadership"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16015"
         ]
     },
     {
@@ -395,8 +914,38 @@ module.exports = [
             "Film: Homeward Bound II: Lost in San Francisco",
             "1996",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Homeward_Bound_II:_Lost_in_San_Francisco"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Homeward_Bound_II:_Lost_in_San_Francisco",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1990s",
+            "Dogcatchers",
+            "Vans",
+            "Vehicle colours",
+            "Red"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Homeward Bound II: Lost in San Francisco",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: Homeward Bound II: Lost in San Francisco",
+                "1996",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1990s",
+                "Dogcatchers",
+                "Vans",
+                "Vehicle colours"
+            ]
+        }
     },
     {
         "id": "film_15739",
@@ -417,8 +966,38 @@ module.exports = [
             "Film: Homeward Bound II: Lost in San Francisco",
             "1996",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Homeward_Bound_II:_Lost_in_San_Francisco"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Homeward_Bound_II:_Lost_in_San_Francisco",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1990s",
+            "Character: Shadow",
+            "Actor: Ralph Waite",
+            "Voice performances",
+            "Recasting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Homeward Bound II: Lost in San Francisco",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: Homeward Bound II: Lost in San Francisco",
+                "1996",
+                "Voice cast",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1990s",
+                "Character: Shadow",
+                "Voice performances",
+                "Recasting"
+            ]
+        }
     },
     {
         "id": "film_15740",
@@ -439,7 +1018,40 @@ module.exports = [
             "Film: Homeward Bound II: Lost in San Francisco",
             "1996",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Homeward_Bound_II:_Lost_in_San_Francisco"
+            "Source: https://en.wikipedia.org/wiki/Homeward_Bound_II:_Lost_in_San_Francisco",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1990s",
+            "Character: Delilah",
+            "Actor: Carla Gugino",
+            "Dogs",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Homeward Bound II: Lost in San Francisco",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: Homeward Bound II: Lost in San Francisco",
+                "1996",
+                "Voice cast",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1990s",
+                "Character: Delilah",
+                "Dogs",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15736"
         ]
     },
     {
@@ -461,8 +1073,34 @@ module.exports = [
             "Film: Homeward Bound II: Lost in San Francisco",
             "1996",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Homeward_Bound_II:_Lost_in_San_Francisco"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Homeward_Bound_II:_Lost_in_San_Francisco",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1990s",
+            "Director: David R. Ellis",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Homeward Bound II: Lost in San Francisco",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: Homeward Bound II: Lost in San Francisco",
+                "1996",
+                "Production",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1990s",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_16010",
@@ -483,8 +1121,36 @@ module.exports = [
             "Film: The Incredible Journey",
             "1963",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Incredible_Journey_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Incredible_Journey_(film)",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1960s",
+            "Canada",
+            "Geographical settings",
+            "Animal journeys"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredible Journey",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: The Incredible Journey",
+                "1963",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1960s",
+                "Geographical settings",
+                "Animal journeys"
+            ]
+        }
     },
     {
         "id": "film_16011",
@@ -505,8 +1171,34 @@ module.exports = [
             "Film: The Incredible Journey",
             "1963",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Incredible_Journey_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Incredible_Journey_(film)",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1960s",
+            "Character: John Longridge",
+            "Actor: Émile Genest"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredible Journey",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: The Incredible Journey",
+                "1963",
+                "Cast",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1960s",
+                "Character: John Longridge"
+            ]
+        }
     },
     {
         "id": "film_16012",
@@ -527,8 +1219,38 @@ module.exports = [
             "Film: Homeward Bound: The Incredible Journey",
             "1993",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Homeward_Bound:_The_Incredible_Journey"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Homeward_Bound:_The_Incredible_Journey",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1990s",
+            "Character: Chance",
+            "Actor: Michael J. Fox",
+            "Dogs",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Homeward Bound: The Incredible Journey",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: Homeward Bound: The Incredible Journey",
+                "1993",
+                "Voice cast",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1990s",
+                "Character: Chance",
+                "Dogs",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_16013",
@@ -549,8 +1271,36 @@ module.exports = [
             "Film: Homeward Bound: The Incredible Journey",
             "1993",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Homeward_Bound:_The_Incredible_Journey"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Homeward_Bound:_The_Incredible_Journey",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1990s",
+            "Character: Bob Seaver",
+            "Actor: Robert Hays",
+            "Stepfamilies"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Homeward Bound: The Incredible Journey",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: Homeward Bound: The Incredible Journey",
+                "1993",
+                "Cast",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1990s",
+                "Character: Bob Seaver",
+                "Stepfamilies"
+            ]
+        }
     },
     {
         "id": "film_16014",
@@ -571,8 +1321,39 @@ module.exports = [
             "Film: Homeward Bound: The Incredible Journey",
             "1993",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Homeward_Bound:_The_Incredible_Journey"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Homeward_Bound:_The_Incredible_Journey",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1990s",
+            "Character: Chance",
+            "Character: Shadow",
+            "Mountain lions",
+            "Animal encounters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Homeward Bound: The Incredible Journey",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: Homeward Bound: The Incredible Journey",
+                "1993",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1990s",
+                "Character: Chance",
+                "Character: Shadow",
+                "Mountain lions",
+                "Animal encounters"
+            ]
+        }
     },
     {
         "id": "film_16015",
@@ -593,7 +1374,40 @@ module.exports = [
             "Film: Homeward Bound II: Lost in San Francisco",
             "1996",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Homeward_Bound_II:_Lost_in_San_Francisco"
+            "Source: https://en.wikipedia.org/wiki/Homeward_Bound_II:_Lost_in_San_Francisco",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1990s",
+            "Character: Riley",
+            "Actor: Sinbad",
+            "Stray dogs",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Homeward Bound II: Lost in San Francisco",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: Homeward Bound II: Lost in San Francisco",
+                "1996",
+                "Voice cast",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1990s",
+                "Character: Riley",
+                "Stray dogs",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15737"
         ]
     },
     {
@@ -615,8 +1429,38 @@ module.exports = [
             "Film: Homeward Bound II: Lost in San Francisco",
             "1996",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Homeward_Bound_II:_Lost_in_San_Francisco"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Homeward_Bound_II:_Lost_in_San_Francisco",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1990s",
+            "Character: Ashcan",
+            "Actor: Jon Polito",
+            "Boxer dogs",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Homeward Bound II: Lost in San Francisco",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: Homeward Bound II: Lost in San Francisco",
+                "1996",
+                "Voice cast",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1990s",
+                "Character: Ashcan",
+                "Boxer dogs",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_16017",
@@ -637,7 +1481,317 @@ module.exports = [
             "Film: Homeward Bound II: Lost in San Francisco",
             "1996",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Homeward_Bound_II:_Lost_in_San_Francisco"
+            "Source: https://en.wikipedia.org/wiki/Homeward_Bound_II:_Lost_in_San_Francisco",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1990s",
+            "Composer: Bruce Broughton",
+            "Film scores",
+            "Soundtracks",
+            "Returning crew"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Homeward Bound II: Lost in San Francisco",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: Homeward Bound II: Lost in San Francisco",
+                "1996",
+                "Music",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1990s",
+                "Film scores",
+                "Soundtracks",
+                "Returning crew"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1990s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15734"
         ]
+    },
+    {
+        "id": "film_16384",
+        "question": "Which Canadian city was used alongside San Francisco for location filming on Homeward Bound II: Lost in San Francisco?",
+        "answers": [
+            "Toronto",
+            "Montreal",
+            "Calgary",
+            "Vancouver"
+        ],
+        "correctAnswer": "Vancouver",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Homeward Bound II: Lost in San Francisco",
+        "category": "Film",
+        "tags": [
+            "Film: Homeward Bound II: Lost in San Francisco",
+            "1996",
+            "Filming locations",
+            "Source: https://d23.com/a-to-z/homeward-bound-ii-lost-in-san-francisco-film/",
+            "Homeward Bound / The Incredible Journey franchise",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1990s",
+            "Vancouver",
+            "British Columbia",
+            "Canada",
+            "San Francisco",
+            "California"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Homeward Bound II: Lost in San Francisco",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: Homeward Bound II: Lost in San Francisco",
+                "1996",
+                "Filming locations",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1990s",
+                "British Columbia",
+                "Canada",
+                "San Francisco",
+                "California"
+            ]
+        }
+    },
+    {
+        "id": "film_16385",
+        "question": "Which organisation monitored the animal performers in Homeward Bound: The Incredible Journey under its No Animals Were Harmed programme?",
+        "answers": [
+            "American Humane Society",
+            "World Animal Protection",
+            "National Audubon Society",
+            "American Kennel Club"
+        ],
+        "correctAnswer": "American Humane Society",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Homeward Bound: The Incredible Journey",
+        "category": "Film",
+        "tags": [
+            "Film: Homeward Bound: The Incredible Journey",
+            "1993",
+            "Production",
+            "Source: https://www.americanhumane.org/production/homeward-bound-the-incredible-journey/",
+            "Homeward Bound / The Incredible Journey franchise",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1990s",
+            "American Humane Society",
+            "No Animals Were Harmed",
+            "Animal welfare",
+            "Animal performers",
+            "Production oversight"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Homeward Bound: The Incredible Journey",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: Homeward Bound: The Incredible Journey",
+                "1993",
+                "Production",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1990s",
+                "No Animals Were Harmed",
+                "Animal welfare",
+                "Animal performers",
+                "Production oversight"
+            ]
+        }
+    },
+    {
+        "id": "film_16463",
+        "question": "How did director Fletcher Markle avoid accidentally giving the trained animals commands while discussing scenes for The Incredible Journey?",
+        "answers": [
+            "He gave all directions in French",
+            "He spelt out words the animals might recognise",
+            "He used a whistle for every instruction",
+            "He discussed every scene away from the set"
+        ],
+        "correctAnswer": "He spelt out words the animals might recognise",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Incredible Journey",
+        "category": "Film",
+        "tags": [
+            "Film: The Incredible Journey",
+            "1963",
+            "Animal production",
+            "Source: https://catalog.afi.com/Film/22410-THE-INCREDIBLE-JOURNEY?cxt=filmography",
+            "Homeward Bound / The Incredible Journey franchise",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1960s",
+            "Director: Fletcher Markle",
+            "Animal trainers",
+            "Animal performers",
+            "Production techniques"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredible Journey",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: The Incredible Journey",
+                "1963",
+                "Animal production",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1960s",
+                "Director: Fletcher Markle",
+                "Animal trainers",
+                "Animal performers",
+                "Production techniques"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15726"
+        ]
+    },
+    {
+        "id": "film_16464",
+        "question": "Which Fisherman’s Wharf attraction appears in San Francisco’s filming-location records for Homeward Bound II?",
+        "answers": [
+            "The Hyde Street Pier",
+            "Ghirardelli Square",
+            "Pier 39",
+            "The Maritime Museum"
+        ],
+        "correctAnswer": "Pier 39",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Homeward Bound II: Lost in San Francisco",
+        "category": "Film",
+        "tags": [
+            "Film: Homeward Bound II: Lost in San Francisco",
+            "1996",
+            "Filming locations",
+            "Source: https://data.sf.gov/api/views/w32p-4svs/rows.pdf?accessType=DOWNLOAD",
+            "Homeward Bound / The Incredible Journey franchise",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1990s",
+            "Pier 39",
+            "Fisherman’s Wharf",
+            "San Francisco",
+            "California",
+            "United States"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Homeward Bound II: Lost in San Francisco",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: Homeward Bound II: Lost in San Francisco",
+                "1996",
+                "Filming locations",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1990s",
+                "Fisherman’s Wharf",
+                "San Francisco",
+                "California",
+                "United States"
+            ]
+        }
+    },
+    {
+        "id": "film_16465",
+        "question": "Which organisation monitored the animal action during the Canadian shoot for Homeward Bound II?",
+        "answers": [
+            "American Humane",
+            "British Columbia SPCA",
+            "Toronto Humane Society",
+            "Royal Society for the Prevention of Cruelty to Animals"
+        ],
+        "correctAnswer": "British Columbia SPCA",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Homeward Bound II: Lost in San Francisco",
+        "category": "Film",
+        "tags": [
+            "Film: Homeward Bound II: Lost in San Francisco",
+            "1996",
+            "Animal production",
+            "Source: https://www.americanhumane.org/production/homeward-bound-ii-lost-in-san-francisco/",
+            "Homeward Bound / The Incredible Journey franchise",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "Disney",
+            "Live-action films",
+            "Animal films",
+            "1990s",
+            "British Columbia SPCA",
+            "Canada",
+            "Animal welfare",
+            "Animal performers",
+            "Production oversight"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Homeward Bound II: Lost in San Francisco",
+                "Homeward Bound / The Incredible Journey franchise",
+                "Film: Homeward Bound II: Lost in San Francisco",
+                "1996",
+                "Animal production",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "Disney",
+                "Live-action films",
+                "Animal films",
+                "1990s",
+                "Canada",
+                "Animal welfare",
+                "Animal performers",
+                "Production oversight"
+            ]
+        }
     }
 ];
