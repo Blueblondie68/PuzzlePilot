@@ -21,8 +21,37 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Storyline",
-            "Source: https://www.imdb.com/title/tt0328880/plotsummary/"
-        ]
+            "Source: https://www.imdb.com/title/tt0328880/plotsummary/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Tanana",
+            "Character: Kenai",
+            "Totems",
+            "Coming-of-age ceremonies",
+            "Symbolism"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Tanana",
+                "Character: Kenai",
+                "Totems",
+                "Coming-of-age ceremonies",
+                "Symbolism"
+            ]
+        }
     },
     {
         "id": "film_13530",
@@ -43,8 +72,35 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Storyline",
-            "Source: https://www.imdb.com/title/tt0328880/plotsummary/"
-        ]
+            "Source: https://www.imdb.com/title/tt0328880/plotsummary/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Kenai",
+            "Bears",
+            "Salmon",
+            "Chase scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Kenai",
+                "Bears",
+                "Salmon",
+                "Chase scenes"
+            ]
+        }
     },
     {
         "id": "film_13531",
@@ -65,8 +121,39 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Storyline",
-            "Source: https://www.imdb.com/title/tt0328880/plotsummary/"
-        ]
+            "Source: https://www.imdb.com/title/tt0328880/plotsummary/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Sitka",
+            "Character: Kenai",
+            "Character: Denahi",
+            "Glaciers",
+            "Sacrifice",
+            "Rescues"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Sitka",
+                "Character: Kenai",
+                "Character: Denahi",
+                "Glaciers",
+                "Sacrifice",
+                "Rescues"
+            ]
+        }
     },
     {
         "id": "film_13532",
@@ -87,8 +174,39 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Storyline",
-            "Source: https://d23.com/a-to-z/brother-bear-film/"
-        ]
+            "Source: https://d23.com/a-to-z/brother-bear-film/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Denahi",
+            "Character: Kenai",
+            "Great Spirits",
+            "Transformation",
+            "Mistaken identity",
+            "Revenge"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Denahi",
+                "Character: Kenai",
+                "Great Spirits",
+                "Transformation",
+                "Mistaken identity",
+                "Revenge"
+            ]
+        }
     },
     {
         "id": "film_13533",
@@ -109,8 +227,35 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Storyline",
-            "Source: https://www.imdb.com/title/tt0328880/plotsummary/"
-        ]
+            "Source: https://www.imdb.com/title/tt0328880/plotsummary/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Sitka",
+            "Bald eagles",
+            "Spirits",
+            "Animal forms"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Sitka",
+                "Bald eagles",
+                "Spirits",
+                "Animal forms"
+            ]
+        }
     },
     {
         "id": "film_13534",
@@ -131,8 +276,35 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Storyline",
-            "Source: https://www.imdb.com/title/tt0328880/plotsummary/"
-        ]
+            "Source: https://www.imdb.com/title/tt0328880/plotsummary/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Kenai",
+            "Character: Koda",
+            "Traps",
+            "Rescues"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Kenai",
+                "Character: Koda",
+                "Traps",
+                "Rescues"
+            ]
+        }
     },
     {
         "id": "film_13535",
@@ -153,8 +325,33 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Storyline",
-            "Source: https://www.imdb.com/title/tt0328880/plotsummary/"
-        ]
+            "Source: https://www.imdb.com/title/tt0328880/plotsummary/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Koda",
+            "Salmon runs",
+            "Family reunions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Koda",
+                "Salmon runs",
+                "Family reunions"
+            ]
+        }
     },
     {
         "id": "film_13536",
@@ -175,8 +372,35 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Storyline",
-            "Source: https://www.imdb.com/title/tt0328880/plotsummary/"
-        ]
+            "Source: https://www.imdb.com/title/tt0328880/plotsummary/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Kenai",
+            "Woolly mammoths",
+            "Tracking",
+            "Escape scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Kenai",
+                "Woolly mammoths",
+                "Tracking",
+                "Escape scenes"
+            ]
+        }
     },
     {
         "id": "film_13537",
@@ -197,8 +421,39 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Storyline",
-            "Source: https://www.imdb.com/title/tt0328880/plotsummary/"
-        ]
+            "Source: https://www.imdb.com/title/tt0328880/plotsummary/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Kenai",
+            "Character: Koda",
+            "Koda’s mother",
+            "Glaciers",
+            "Revelations",
+            "Guilt"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Kenai",
+                "Character: Koda",
+                "Koda’s mother",
+                "Glaciers",
+                "Revelations",
+                "Guilt"
+            ]
+        }
     },
     {
         "id": "film_13538",
@@ -219,8 +474,39 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Storyline",
-            "Source: https://www.imdb.com/title/tt0328880/plotsummary/"
-        ]
+            "Source: https://www.imdb.com/title/tt0328880/plotsummary/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Koda",
+            "Character: Kenai",
+            "Character: Rutt",
+            "Character: Tuke",
+            "Reconciliation",
+            "Forgiveness"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Koda",
+                "Character: Kenai",
+                "Character: Rutt",
+                "Character: Tuke",
+                "Reconciliation",
+                "Forgiveness"
+            ]
+        }
     },
     {
         "id": "film_13539",
@@ -241,8 +527,37 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Storyline",
-            "Source: https://www.imdb.com/title/tt0328880/plotsummary/"
-        ]
+            "Source: https://www.imdb.com/title/tt0328880/plotsummary/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Koda",
+            "Character: Denahi",
+            "Character: Kenai",
+            "Spears",
+            "Confrontations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Koda",
+                "Character: Denahi",
+                "Character: Kenai",
+                "Spears",
+                "Confrontations"
+            ]
+        }
     },
     {
         "id": "film_13540",
@@ -263,8 +578,37 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Storyline",
-            "Source: https://www.imdb.com/title/tt0328880/plotsummary/"
-        ]
+            "Source: https://www.imdb.com/title/tt0328880/plotsummary/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Kenai",
+            "Character: Koda",
+            "Transformation",
+            "Endings",
+            "Family bonds"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Kenai",
+                "Character: Koda",
+                "Transformation",
+                "Endings",
+                "Family bonds"
+            ]
+        }
     },
     {
         "id": "film_13541",
@@ -285,8 +629,35 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Storyline",
-            "Source: https://www.fact-archive.com/encyclopedia/Brother_Bear"
-        ]
+            "Source: https://www.fact-archive.com/encyclopedia/Brother_Bear",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Kenai",
+            "Cave paintings",
+            "Pawprints",
+            "Endings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Kenai",
+                "Cave paintings",
+                "Pawprints",
+                "Endings"
+            ]
+        }
     },
     {
         "id": "film_13542",
@@ -307,8 +678,33 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Cast",
-            "Source: https://d23.com/a-to-z/brother-bear-film/"
-        ]
+            "Source: https://d23.com/a-to-z/brother-bear-film/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Kenai",
+            "Actor: Joaquin Phoenix",
+            "Voice cast"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Kenai",
+                "Actor: Joaquin Phoenix",
+                "Voice cast"
+            ]
+        }
     },
     {
         "id": "film_13543",
@@ -329,8 +725,33 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Cast",
-            "Source: https://d23.com/a-to-z/brother-bear-film/"
-        ]
+            "Source: https://d23.com/a-to-z/brother-bear-film/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Denahi",
+            "Actor: Jason Raize",
+            "Voice cast"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Denahi",
+                "Actor: Jason Raize",
+                "Voice cast"
+            ]
+        }
     },
     {
         "id": "film_13544",
@@ -351,8 +772,35 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Cast",
-            "Source: https://d23.com/a-to-z/brother-bear-film/"
-        ]
+            "Source: https://d23.com/a-to-z/brother-bear-film/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Tanana",
+            "Actor: Joan Copeland",
+            "Voice cast",
+            "Totems"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Tanana",
+                "Actor: Joan Copeland",
+                "Voice cast",
+                "Totems"
+            ]
+        }
     },
     {
         "id": "film_13545",
@@ -373,8 +821,35 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Cast",
-            "Source: https://d23.com/a-to-z/brother-bear-film/"
-        ]
+            "Source: https://d23.com/a-to-z/brother-bear-film/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Tug",
+            "Actor: Michael Clarke Duncan",
+            "Voice cast",
+            "Salmon runs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Tug",
+                "Actor: Michael Clarke Duncan",
+                "Voice cast",
+                "Salmon runs"
+            ]
+        }
     },
     {
         "id": "film_13546",
@@ -395,8 +870,35 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Production",
-            "Source: https://d23.com/a-to-z/brother-bear-film/"
-        ]
+            "Source: https://d23.com/a-to-z/brother-bear-film/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Director: Aaron Blaise",
+            "Director: Robert Walker",
+            "Co-directors",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Director: Aaron Blaise",
+                "Director: Robert Walker",
+                "Co-directors",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_13547",
@@ -417,8 +919,35 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Production",
-            "Source: https://d23.com/a-to-z/brother-bear-film/"
-        ]
+            "Source: https://d23.com/a-to-z/brother-bear-film/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Studio: Walt Disney Feature Animation",
+            "Florida",
+            "United States",
+            "Animation studios"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Studio: Walt Disney Feature Animation",
+                "Florida",
+                "United States",
+                "Animation studios"
+            ]
+        }
     },
     {
         "id": "film_13548",
@@ -439,8 +968,37 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Production",
-            "Source: https://d23.com/a-to-z/brother-bear-film/"
-        ]
+            "Source: https://d23.com/a-to-z/brother-bear-film/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "CinemaScope",
+            "Aspect ratios",
+            "Character: Kenai",
+            "Transformation",
+            "Animation techniques"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "CinemaScope",
+                "Aspect ratios",
+                "Character: Kenai",
+                "Transformation",
+                "Animation techniques"
+            ]
+        }
     },
     {
         "id": "film_13549",
@@ -461,8 +1019,33 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Production",
-            "Source: https://d23.com/a-to-z/brother-bear-film/"
-        ]
+            "Source: https://d23.com/a-to-z/brother-bear-film/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Working titles",
+            "Studio: Disney",
+            "Title: Bears"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Working titles",
+                "Studio: Disney",
+                "Title: Bears"
+            ]
+        }
     },
     {
         "id": "film_13550",
@@ -483,8 +1066,44 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Music",
-            "Source: https://disney.go.com/disneyrecords/soundtracks/brotherbear/"
-        ]
+            "Source: https://disney.go.com/disneyrecords/soundtracks/brotherbear/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Composer: Mark Mancina",
+            "Artist: Phil Collins",
+            "Film scores",
+            "Soundtracks",
+            "Co-composers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Composer: Mark Mancina",
+                "Artist: Phil Collins",
+                "Film scores",
+                "Soundtracks",
+                "Co-composers"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s",
+                "Artist: Phil Collins",
+                "Composer: Mark Mancina"
+            ]
+        }
     },
     {
         "id": "film_13551",
@@ -505,8 +1124,41 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Music",
-            "Source: https://disney.go.com/disneyrecords/soundtracks/brotherbear/"
-        ]
+            "Source: https://disney.go.com/disneyrecords/soundtracks/brotherbear/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Artist: Tina Turner",
+            "Song: Great Spirits",
+            "Soundtracks",
+            "Film songs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Artist: Tina Turner",
+                "Song: Great Spirits",
+                "Soundtracks",
+                "Film songs"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s",
+                "Song: Great Spirits"
+            ]
+        }
     },
     {
         "id": "film_13552",
@@ -527,8 +1179,43 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Music",
-            "Source: https://disney.go.com/disneyrecords/soundtracks/brotherbear/"
-        ]
+            "Source: https://disney.go.com/disneyrecords/soundtracks/brotherbear/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Artist: The Bulgarian Women’s Choir",
+            "Song: Transformation",
+            "Choral music",
+            "Soundtracks",
+            "Film songs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Artist: The Bulgarian Women’s Choir",
+                "Song: Transformation",
+                "Choral music",
+                "Soundtracks",
+                "Film songs"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s",
+                "Song: Transformation"
+            ]
+        }
     },
     {
         "id": "film_13553",
@@ -549,19 +1236,57 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Music",
-            "Source: https://disney.go.com/disneyrecords/soundtracks/brotherbear/"
-        ]
+            "Source: https://disney.go.com/disneyrecords/soundtracks/brotherbear/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Artist: Phil Collins",
+            "Artist: The Blind Boys of Alabama",
+            "Song: Welcome",
+            "Gospel music",
+            "Collaborations",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Artist: Phil Collins",
+                "Artist: The Blind Boys of Alabama",
+                "Song: Welcome",
+                "Gospel music",
+                "Collaborations",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s",
+                "Artist: Phil Collins",
+                "Song: Welcome"
+            ]
+        }
     },
     {
         "id": "film_13554",
-        "question": "Which film won the Animated Feature Oscar for which Brother Bear was nominated?",
+        "question": "Which film joined Brother Bear and Finding Nemo as the third Animated Feature nominee at the 2004 Oscars?",
         "answers": [
             "The Triplets of Belleville",
             "Spirited Away",
-            "Finding Nemo",
+            "Sinbad: Legend of the Seven Seas",
             "Shrek 2"
         ],
-        "correctAnswer": "Finding Nemo",
+        "correctAnswer": "The Triplets of Belleville",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Brother Bear",
@@ -571,8 +1296,39 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Awards",
-            "Source: https://www.oscars.org/oscars/ceremonies/2004"
-        ]
+            "Source: https://www.oscars.org/oscars/ceremonies/2004",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Academy Awards",
+            "2004",
+            "Animated Feature",
+            "Nominations",
+            "Film: Finding Nemo",
+            "Film: The Triplets of Belleville"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Awards",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Academy Awards",
+                "2004",
+                "Animated Feature",
+                "Nominations",
+                "Film: Finding Nemo",
+                "Film: The Triplets of Belleville"
+            ]
+        }
     },
     {
         "id": "film_13555",
@@ -593,8 +1349,35 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Awards",
-            "Source: https://www.imdb.com/title/tt0328880/awards/"
-        ]
+            "Source: https://www.imdb.com/title/tt0328880/awards/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Animator: Byron Howard",
+            "Annie Awards",
+            "Nominations",
+            "Character animation"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Awards",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Animator: Byron Howard",
+                "Annie Awards",
+                "Nominations",
+                "Character animation"
+            ]
+        }
     },
     {
         "id": "film_13556",
@@ -615,8 +1398,37 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Storyline",
-            "Source: https://d23.com/a-to-z/brother-bear-2-film/"
-        ]
+            "Source: https://d23.com/a-to-z/brother-bear-2-film/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Kenai",
+            "Character: Koda",
+            "Location: Crowberry Ridge",
+            "Spring",
+            "Berries"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Kenai",
+                "Character: Koda",
+                "Location: Crowberry Ridge",
+                "Spring",
+                "Berries"
+            ]
+        }
     },
     {
         "id": "film_13557",
@@ -637,8 +1449,37 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Nita",
+            "Character: Atka",
+            "Great Spirits",
+            "Weddings",
+            "Marriage"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Nita",
+                "Character: Atka",
+                "Great Spirits",
+                "Weddings",
+                "Marriage"
+            ]
+        }
     },
     {
         "id": "film_13558",
@@ -659,8 +1500,37 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Storyline",
-            "Source: https://d23.com/a-to-z/brother-bear-2-film/"
-        ]
+            "Source: https://d23.com/a-to-z/brother-bear-2-film/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Kenai",
+            "Character: Nita",
+            "Amulets",
+            "Rituals",
+            "Marriage"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Kenai",
+                "Character: Nita",
+                "Amulets",
+                "Rituals",
+                "Marriage"
+            ]
+        }
     },
     {
         "id": "film_13559",
@@ -681,8 +1551,35 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Storyline",
-            "Source: https://d23.com/a-to-z/brother-bear-2-film/"
-        ]
+            "Source: https://d23.com/a-to-z/brother-bear-2-film/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Nita",
+            "Character: Kenai",
+            "Location: Hokani Falls",
+            "Rituals"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Nita",
+                "Character: Kenai",
+                "Location: Hokani Falls",
+                "Rituals"
+            ]
+        }
     },
     {
         "id": "film_13560",
@@ -703,8 +1600,37 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Innoko",
+            "Character: Nita",
+            "Animal communication",
+            "Magic",
+            "Quests"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Innoko",
+                "Character: Nita",
+                "Animal communication",
+                "Magic",
+                "Quests"
+            ]
+        }
     },
     {
         "id": "film_13561",
@@ -725,8 +1651,37 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Nita",
+            "Character: Koda",
+            "Caves",
+            "Avalanches",
+            "Rescues"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Nita",
+                "Character: Koda",
+                "Caves",
+                "Avalanches",
+                "Rescues"
+            ]
+        }
     },
     {
         "id": "film_13562",
@@ -747,8 +1702,37 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Rutt",
+            "Character: Tuke",
+            "Character: Koda",
+            "Rescues",
+            "Villagers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Rutt",
+                "Character: Tuke",
+                "Character: Koda",
+                "Rescues",
+                "Villagers"
+            ]
+        }
     },
     {
         "id": "film_13563",
@@ -769,8 +1753,37 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Nita",
+            "Great Spirits",
+            "Transformation",
+            "Bears",
+            "Endings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Nita",
+                "Great Spirits",
+                "Transformation",
+                "Bears",
+                "Endings"
+            ]
+        }
     },
     {
         "id": "film_13564",
@@ -791,8 +1804,37 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Nita",
+            "Character: Chilkoot",
+            "Family bonds",
+            "Transformation",
+            "Endings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Nita",
+                "Character: Chilkoot",
+                "Family bonds",
+                "Transformation",
+                "Endings"
+            ]
+        }
     },
     {
         "id": "film_13565",
@@ -813,8 +1855,35 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Cast",
-            "Source: https://d23.com/a-to-z/brother-bear-2-film/"
-        ]
+            "Source: https://d23.com/a-to-z/brother-bear-2-film/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Kenai",
+            "Actor: Patrick Dempsey",
+            "Voice cast",
+            "Recasting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Kenai",
+                "Actor: Patrick Dempsey",
+                "Voice cast",
+                "Recasting"
+            ]
+        }
     },
     {
         "id": "film_13566",
@@ -835,8 +1904,33 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Cast",
-            "Source: https://d23.com/a-to-z/brother-bear-2-film/"
-        ]
+            "Source: https://d23.com/a-to-z/brother-bear-2-film/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Nita",
+            "Actor: Mandy Moore",
+            "Voice cast"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Nita",
+                "Actor: Mandy Moore",
+                "Voice cast"
+            ]
+        }
     },
     {
         "id": "film_13567",
@@ -857,8 +1951,37 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Cast",
-            "Source: https://d23.com/a-to-z/brother-bear-2-film/"
-        ]
+            "Source: https://d23.com/a-to-z/brother-bear-2-film/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Innoko",
+            "Character: Nita",
+            "Actor: Wanda Sykes",
+            "Voice cast",
+            "Shamans"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Innoko",
+                "Character: Nita",
+                "Actor: Wanda Sykes",
+                "Voice cast",
+                "Shamans"
+            ]
+        }
     },
     {
         "id": "film_13568",
@@ -879,8 +2002,35 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Cast",
-            "Source: https://d23.com/a-to-z/brother-bear-2-film/"
-        ]
+            "Source: https://d23.com/a-to-z/brother-bear-2-film/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Kata",
+            "Actor: Catherine O’Hara",
+            "Voice cast",
+            "Moose"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Kata",
+                "Actor: Catherine O’Hara",
+                "Voice cast",
+                "Moose"
+            ]
+        }
     },
     {
         "id": "film_13569",
@@ -901,8 +2051,31 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Production",
-            "Source: https://d23.com/a-to-z/brother-bear-2-film/"
-        ]
+            "Source: https://d23.com/a-to-z/brother-bear-2-film/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Director: Ben Gluck",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Director: Ben Gluck",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_13570",
@@ -923,8 +2096,33 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Production",
-            "Source: https://d23.com/a-to-z/brother-bear-2-film/"
-        ]
+            "Source: https://d23.com/a-to-z/brother-bear-2-film/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Studio: DisneyToon Studios",
+            "Australia",
+            "Animation studios"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Studio: DisneyToon Studios",
+                "Australia",
+                "Animation studios"
+            ]
+        }
     },
     {
         "id": "film_13571",
@@ -945,8 +2143,40 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Music",
-            "Source: https://d23.com/a-to-z/brother-bear-2-film/"
-        ]
+            "Source: https://d23.com/a-to-z/brother-bear-2-film/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Artist: Melissa Etheridge",
+            "Songwriting",
+            "Original songs",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Artist: Melissa Etheridge",
+                "Songwriting",
+                "Original songs",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_13572",
@@ -967,8 +2197,44 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Artist: Melissa Etheridge",
+            "Artist: Josh Kelley",
+            "Song: Feels Like Home",
+            "Duets",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Artist: Melissa Etheridge",
+                "Artist: Josh Kelley",
+                "Song: Feels Like Home",
+                "Duets",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s",
+                "Artist: Melissa Etheridge",
+                "Song: Feels Like Home"
+            ]
+        }
     },
     {
         "id": "film_14337",
@@ -989,8 +2255,37 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Storyline",
-            "Source: https://www.imdb.com/title/tt0328880/plotsummary/"
-        ]
+            "Source: https://www.imdb.com/title/tt0328880/plotsummary/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Tanana",
+            "Character: Kenai",
+            "Transformation",
+            "Mountains",
+            "Great Spirits"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Tanana",
+                "Character: Kenai",
+                "Transformation",
+                "Mountains",
+                "Great Spirits"
+            ]
+        }
     },
     {
         "id": "film_14338",
@@ -1011,8 +2306,35 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Voice cast",
-            "Source: https://www.rottentomatoes.com/m/brother_bear/cast-and-crew"
-        ]
+            "Source: https://www.rottentomatoes.com/m/brother_bear/cast-and-crew",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Denahi",
+            "Actor: Harold Gould",
+            "Narration",
+            "Framing story"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Denahi",
+                "Actor: Harold Gould",
+                "Narration",
+                "Framing story"
+            ]
+        }
     },
     {
         "id": "film_14339",
@@ -1033,8 +2355,35 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Voice cast",
-            "Source: https://www.rottentomatoes.com/m/brother_bear/cast-and-crew"
-        ]
+            "Source: https://www.rottentomatoes.com/m/brother_bear/cast-and-crew",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Sitka",
+            "Character: Kenai",
+            "Actor: D.B. Sweeney",
+            "Siblings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Sitka",
+                "Character: Kenai",
+                "Actor: D.B. Sweeney",
+                "Siblings"
+            ]
+        }
     },
     {
         "id": "film_14340",
@@ -1055,8 +2404,32 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Voice cast",
-            "Source: https://www.rottentomatoes.com/m/brother_bear/cast-and-crew"
-        ]
+            "Source: https://www.rottentomatoes.com/m/brother_bear/cast-and-crew",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Actor: Estelle Harris",
+            "Character: Old lady bear",
+            "Related TV programme: Seinfeld"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Actor: Estelle Harris",
+                "Character: Old lady bear"
+            ]
+        }
     },
     {
         "id": "film_14341",
@@ -1077,8 +2450,31 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Voice cast",
-            "Source: https://www.rottentomatoes.com/m/brother_bear/cast-and-crew"
-        ]
+            "Source: https://www.rottentomatoes.com/m/brother_bear/cast-and-crew",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Actor: Pauley Perrette",
+            "Character: Female sweetheart bear"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Actor: Pauley Perrette",
+                "Character: Female sweetheart bear"
+            ]
+        }
     },
     {
         "id": "film_14342",
@@ -1099,8 +2495,32 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Voice cast",
-            "Source: https://www.rottentomatoes.com/m/brother_bear/cast-and-crew"
-        ]
+            "Source: https://www.rottentomatoes.com/m/brother_bear/cast-and-crew",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Actor: Greg Proops",
+            "Character: Male sweetheart bear",
+            "Related TV programme: Whose Line Is It Anyway?"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Actor: Greg Proops",
+                "Character: Male sweetheart bear"
+            ]
+        }
     },
     {
         "id": "film_14343",
@@ -1121,8 +2541,38 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Voice cast",
-            "Source: https://www.rottentomatoes.com/m/brother_bear/cast-and-crew"
-        ]
+            "Source: https://www.rottentomatoes.com/m/brother_bear/cast-and-crew",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Actor: Rick Moranis",
+            "Actor: Dave Thomas",
+            "Character: Rutt",
+            "Character: Tuke",
+            "Moose",
+            "Related TV programme: SCTV"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Actor: Rick Moranis",
+                "Actor: Dave Thomas",
+                "Character: Rutt",
+                "Character: Tuke",
+                "Moose"
+            ]
+        }
     },
     {
         "id": "film_14344",
@@ -1143,8 +2593,33 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Production",
-            "Source: https://www.rottentomatoes.com/m/brother_bear/cast-and-crew"
-        ]
+            "Source: https://www.rottentomatoes.com/m/brother_bear/cast-and-crew",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Art director: Robh Ruppel",
+            "Art direction",
+            "Animation production"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Art director: Robh Ruppel",
+                "Art direction",
+                "Animation production"
+            ]
+        }
     },
     {
         "id": "film_14345",
@@ -1165,8 +2640,37 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Production",
-            "Source: https://am.animatedviews.com/BrotherBear.html"
-        ]
+            "Source: https://am.animatedviews.com/BrotherBear.html",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Alaska",
+            "United States",
+            "Visual reference",
+            "Location research",
+            "Animation production"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Alaska",
+                "United States",
+                "Visual reference",
+                "Location research",
+                "Animation production"
+            ]
+        }
     },
     {
         "id": "film_14346",
@@ -1187,8 +2691,37 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Production",
-            "Source: https://d23.com/a-to-z/brother-bear-film/"
-        ]
+            "Source: https://d23.com/a-to-z/brother-bear-film/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "New York",
+            "Los Angeles",
+            "United States",
+            "Theatrical releases",
+            "Limited releases"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "New York",
+                "Los Angeles",
+                "United States",
+                "Theatrical releases",
+                "Limited releases"
+            ]
+        }
     },
     {
         "id": "film_14347",
@@ -1209,8 +2742,44 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Home video",
-            "Source: https://www.awn.com/news/brother-bear-reborn-dvd"
-        ]
+            "Source: https://www.awn.com/news/brother-bear-reborn-dvd",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Artist: Phil Collins",
+            "Song: Fishing Song",
+            "DVD extras",
+            "Deleted songs",
+            "Film songs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Home video",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Artist: Phil Collins",
+                "Song: Fishing Song",
+                "DVD extras",
+                "Deleted songs",
+                "Film songs"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s",
+                "Artist: Phil Collins",
+                "Song: Fishing Song"
+            ]
+        }
     },
     {
         "id": "film_14348",
@@ -1231,8 +2800,35 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Home video",
-            "Source: https://www.awn.com/news/brother-bear-reborn-dvd"
-        ]
+            "Source: https://www.awn.com/news/brother-bear-reborn-dvd",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Muri",
+            "Squirrels",
+            "Deleted scenes",
+            "DVD extras"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Home video",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Muri",
+                "Squirrels",
+                "Deleted scenes",
+                "DVD extras"
+            ]
+        }
     },
     {
         "id": "film_14349",
@@ -1253,8 +2849,37 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Home video",
-            "Source: https://www.awn.com/news/brother-bear-reborn-dvd"
-        ]
+            "Source: https://www.awn.com/news/brother-bear-reborn-dvd",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Rutt",
+            "Character: Tuke",
+            "DVD commentary",
+            "DVD extras",
+            "In-character commentary"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Home video",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Rutt",
+                "Character: Tuke",
+                "DVD commentary",
+                "DVD extras",
+                "In-character commentary"
+            ]
+        }
     },
     {
         "id": "film_14350",
@@ -1275,8 +2900,44 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Music",
-            "Source: https://disney.go.com/disneyrecords/Soundtracks/brotherbear/index.html"
-        ]
+            "Source: https://disney.go.com/disneyrecords/Soundtracks/brotherbear/index.html",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Artist: Phil Collins",
+            "Song: Look Through My Eyes",
+            "Singles",
+            "Music videos",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Artist: Phil Collins",
+                "Song: Look Through My Eyes",
+                "Singles",
+                "Music videos",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s",
+                "Artist: Phil Collins",
+                "Song: Look Through My Eyes"
+            ]
+        }
     },
     {
         "id": "film_14351",
@@ -1297,8 +2958,35 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Awards",
-            "Source: https://en.wikipedia.org/wiki/Brother_Bear#Awards_and_nominations"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear#Awards_and_nominations",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Actor: Jeremy Suarez",
+            "Annie Awards",
+            "Voice acting",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Awards",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Actor: Jeremy Suarez",
+                "Annie Awards",
+                "Voice acting",
+                "Nominations"
+            ]
+        }
     },
     {
         "id": "film_14352",
@@ -1319,8 +3007,43 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Awards",
-            "Source: https://en.wikipedia.org/wiki/Brother_Bear#Awards_and_nominations"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear#Awards_and_nominations",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Song: Great Spirits",
+            "Satellite Awards",
+            "Best Original Song",
+            "Nominations",
+            "Film songs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Awards",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Song: Great Spirits",
+                "Satellite Awards",
+                "Best Original Song",
+                "Nominations",
+                "Film songs"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s",
+                "Song: Great Spirits"
+            ]
+        }
     },
     {
         "id": "film_14353",
@@ -1341,8 +3064,35 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Awards",
-            "Source: https://en.wikipedia.org/wiki/Brother_Bear#Awards_and_nominations"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear#Awards_and_nominations",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character designer: Rune Bennicke",
+            "Annie Awards",
+            "Character design",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Awards",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character designer: Rune Bennicke",
+                "Annie Awards",
+                "Character design",
+                "Nominations"
+            ]
+        }
     },
     {
         "id": "film_14354",
@@ -1363,8 +3113,35 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Awards",
-            "Source: https://en.wikipedia.org/wiki/Brother_Bear#Awards_and_nominations"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear#Awards_and_nominations",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Animator: Jason Wolbert",
+            "Annie Awards",
+            "Animated effects",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Awards",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Animator: Jason Wolbert",
+                "Annie Awards",
+                "Animated effects",
+                "Nominations"
+            ]
+        }
     },
     {
         "id": "film_14355",
@@ -1385,8 +3162,43 @@ module.exports = [
             "Film: Brother Bear",
             "2003",
             "Awards",
-            "Source: https://www.bmi.com/news/2004_bmi_film_tv_awards"
-        ]
+            "Source: https://www.bmi.com/news/2004_bmi_film_tv_awards",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Composer: Mark Mancina",
+            "BMI",
+            "2004",
+            "Film music awards",
+            "Performing rights organisations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear",
+                "2003",
+                "Awards",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Composer: Mark Mancina",
+                "BMI",
+                "2004",
+                "Film music awards",
+                "Performing rights organisations"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s",
+                "Composer: Mark Mancina"
+            ]
+        }
     },
     {
         "id": "film_14356",
@@ -1407,8 +3219,39 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Nita",
+            "Character: Kenai",
+            "Childhood",
+            "Flashbacks",
+            "Icy water",
+            "Rescues"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Nita",
+                "Character: Kenai",
+                "Childhood",
+                "Flashbacks",
+                "Icy water",
+                "Rescues"
+            ]
+        }
     },
     {
         "id": "film_14357",
@@ -1429,8 +3272,37 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Nita",
+            "Character: Atka",
+            "Weddings",
+            "Fissures",
+            "Interrupted ceremonies"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Nita",
+                "Character: Atka",
+                "Weddings",
+                "Fissures",
+                "Interrupted ceremonies"
+            ]
+        }
     },
     {
         "id": "film_14358",
@@ -1451,8 +3323,39 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Kenai",
+            "Character: Nita",
+            "Location: Hokani Falls",
+            "Amulets",
+            "Spring equinox",
+            "Ritual deadlines"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Kenai",
+                "Character: Nita",
+                "Location: Hokani Falls",
+                "Amulets",
+                "Spring equinox",
+                "Ritual deadlines"
+            ]
+        }
     },
     {
         "id": "film_14359",
@@ -1473,8 +3376,37 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Kenai",
+            "Character: Koda",
+            "Character: Nita",
+            "Raccoons",
+            "Quests"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Kenai",
+                "Character: Koda",
+                "Character: Nita",
+                "Raccoons",
+                "Quests"
+            ]
+        }
     },
     {
         "id": "film_14360",
@@ -1495,8 +3427,39 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Nita",
+            "Character: Kenai",
+            "Character: Koda",
+            "Amulets",
+            "Animal communication",
+            "Magic"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Nita",
+                "Character: Kenai",
+                "Character: Koda",
+                "Amulets",
+                "Animal communication",
+                "Magic"
+            ]
+        }
     },
     {
         "id": "film_14361",
@@ -1517,8 +3480,37 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Koda",
+            "Character: Kenai",
+            "Koda’s mother",
+            "Spirits",
+            "Transformation"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Koda",
+                "Character: Kenai",
+                "Koda’s mother",
+                "Spirits",
+                "Transformation"
+            ]
+        }
     },
     {
         "id": "film_14362",
@@ -1539,8 +3531,37 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Koda",
+            "Character: Nita",
+            "Character: Kenai",
+            "Villages",
+            "Reconciliation"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Koda",
+                "Character: Nita",
+                "Character: Kenai",
+                "Villages",
+                "Reconciliation"
+            ]
+        }
     },
     {
         "id": "film_14363",
@@ -1561,8 +3582,35 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Character: Kenai",
+            "Character: Atka",
+            "Cliffs",
+            "Confrontations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Character: Kenai",
+                "Character: Atka",
+                "Cliffs",
+                "Confrontations"
+            ]
+        }
     },
     {
         "id": "film_14364",
@@ -1583,8 +3631,37 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Voice cast",
-            "Source: https://www.imdb.com/title/tt0465925/fullcredits"
-        ]
+            "Source: https://www.imdb.com/title/tt0465925/fullcredits",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Actor: Jim Cummings",
+            "Character: Chilkoot",
+            "Character: Bering",
+            "Character: Nita",
+            "Multiple roles"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Actor: Jim Cummings",
+                "Character: Chilkoot",
+                "Character: Bering",
+                "Character: Nita",
+                "Multiple roles"
+            ]
+        }
     },
     {
         "id": "film_14365",
@@ -1605,8 +3682,35 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Voice cast",
-            "Source: https://www.imdb.com/title/tt0465925/fullcredits"
-        ]
+            "Source: https://www.imdb.com/title/tt0465925/fullcredits",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Actor: Jeff Bennett",
+            "Character: Atka",
+            "Character: Nita",
+            "Marriage"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Actor: Jeff Bennett",
+                "Character: Atka",
+                "Character: Nita",
+                "Marriage"
+            ]
+        }
     },
     {
         "id": "film_14366",
@@ -1627,8 +3731,34 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Voice cast",
-            "Source: https://www.imdb.com/title/tt0465925/fullcredits"
-        ]
+            "Source: https://www.imdb.com/title/tt0465925/fullcredits",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Actor: Andrea Martin",
+            "Character: Anda",
+            "Moose",
+            "Related TV programme: SCTV"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Actor: Andrea Martin",
+                "Character: Anda",
+                "Moose"
+            ]
+        }
     },
     {
         "id": "film_14367",
@@ -1649,8 +3779,35 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Voice cast",
-            "Source: https://www.imdb.com/title/tt0465925/fullcredits"
-        ]
+            "Source: https://www.imdb.com/title/tt0465925/fullcredits",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Actor: Wendie Malick",
+            "Character: Siqiniq",
+            "Character: Nita",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Actor: Wendie Malick",
+                "Character: Siqiniq",
+                "Character: Nita",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_14368",
@@ -1671,8 +3828,35 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Voice cast",
-            "Source: https://www.imdb.com/title/tt0465925/fullcredits"
-        ]
+            "Source: https://www.imdb.com/title/tt0465925/fullcredits",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Actor: Kathy Najimy",
+            "Character: Taqqiq",
+            "Character: Nita",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Actor: Kathy Najimy",
+                "Character: Taqqiq",
+                "Character: Nita",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_14369",
@@ -1693,8 +3877,33 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Production",
-            "Source: https://www.imdb.com/title/tt0465925/fullcredits"
-        ]
+            "Source: https://www.imdb.com/title/tt0465925/fullcredits",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Screenwriter: Rich Burns",
+            "Screenplays",
+            "Writing credits"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Screenwriter: Rich Burns",
+                "Screenplays",
+                "Writing credits"
+            ]
+        }
     },
     {
         "id": "film_14370",
@@ -1715,8 +3924,39 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Music",
-            "Source: https://movies.fandom.com/wiki/Brother_Bear_2/Credits"
-        ]
+            "Source: https://movies.fandom.com/wiki/Brother_Bear_2/Credits",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Composer: Dave Metzger",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Composer: Dave Metzger",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s",
+                "Composer: Dave Metzger"
+            ]
+        }
     },
     {
         "id": "film_14371",
@@ -1737,7 +3977,40 @@ module.exports = [
             "Film: Brother Bear 2",
             "2006",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2000s",
+            "Song: Welcome to This Day",
+            "Soundtracks",
+            "Reprises",
+            "Track sequencing"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Brother Bear",
+                "Brother Bear franchise",
+                "Film: Brother Bear 2",
+                "2006",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2000s",
+                "Song: Welcome to This Day",
+                "Soundtracks",
+                "Reprises",
+                "Track sequencing"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s",
+                "Song: Welcome to This Day"
+            ]
+        }
     }
 ];
