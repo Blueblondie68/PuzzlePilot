@@ -1,5 +1,5 @@
-// Pack 855 — Queen written audit; held pending Render approval and loader connection.
-const questions = [
+// QA candidate only
+module.exports = [
   {
     "category": "Music",
     "topic": "Queen",
@@ -17,10 +17,25 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Career",
+      "UK music",
+      "Band formation",
+      "Related act: Smile",
       "Source: https://www.hollywoodrecords.com/press/queen/"
     ],
     "dailyEligible": true,
-    "id": "music_18966"
+    "id": "music_18966",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Career",
+        "UK music",
+        "Band formation",
+        "Related act: Smile",
+        "Source: https://www.hollywoodrecords.com/press/queen/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -39,10 +54,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Career",
+      "UK music",
+      "1970",
+      "1970s",
+      "Band formation",
       "Source: https://www.hollywoodrecords.com/press/queen/"
     ],
     "dailyEligible": true,
-    "id": "music_18967"
+    "id": "music_18967",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Career",
+        "UK music",
+        "1970",
+        "1970s",
+        "Band formation",
+        "Source: https://www.hollywoodrecords.com/press/queen/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -61,10 +93,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Career",
+      "UK music",
+      "Related act: Smile",
+      "Member: Brian May",
+      "Member: Roger Taylor",
+      "Early bands",
       "Source: https://www.hollywoodrecords.com/press/queen/"
     ],
     "dailyEligible": true,
-    "id": "music_18968"
+    "id": "music_18968",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Career",
+        "UK music",
+        "Related act: Smile",
+        "Member: Brian May",
+        "Member: Roger Taylor",
+        "Early bands",
+        "Source: https://www.hollywoodrecords.com/press/queen/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -83,10 +134,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Career",
+      "UK music",
+      "1971",
+      "1970s",
+      "Member: John Deacon",
+      "Line-up changes",
       "Source: https://www.queenonline.com/john_deacon"
     ],
     "dailyEligible": true,
-    "id": "music_18969"
+    "id": "music_18969",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Career",
+        "UK music",
+        "1971",
+        "1970s",
+        "Member: John Deacon",
+        "Line-up changes",
+        "Source: https://www.queenonline.com/john_deacon",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -105,10 +175,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "1973",
+      "1970s",
+      "Album: Queen (1973)",
+      "Debut albums",
+      "Release years",
       "Source: https://brianmay.com/queen-news/2024/09/press-release-queen-i-queen-remixed-remastered-and-expanded-out-october-25/"
     ],
     "dailyEligible": true,
-    "id": "music_18970"
+    "id": "music_18970",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "1973",
+        "1970s",
+        "Album: Queen (1973)",
+        "Debut albums",
+        "Release years",
+        "Source: https://brianmay.com/queen-news/2024/09/press-release-queen-i-queen-remixed-remastered-and-expanded-out-october-25/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -127,10 +218,30 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: Keep Yourself Alive",
+      "Debut singles",
+      "UK releases",
       "Source: https://brianmay.com/queen-news/2024/09/press-release-queen-i-queen-remixed-remastered-and-expanded-out-october-25/"
     ],
     "dailyEligible": true,
-    "id": "music_18971"
+    "id": "music_18971",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: Keep Yourself Alive",
+        "Debut singles",
+        "UK releases",
+        "Source: https://brianmay.com/queen-news/2024/09/press-release-queen-i-queen-remixed-remastered-and-expanded-out-october-25/",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19317"
+    ]
   },
   {
     "category": "Music",
@@ -149,10 +260,34 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "1973",
+      "1970s",
+      "Album: Queen (1973)",
+      "Song: Keep Yourself Alive",
+      "Opening tracks",
       "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
     ],
     "dailyEligible": true,
-    "id": "music_18972"
+    "id": "music_18972",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "1973",
+        "1970s",
+        "Album: Queen (1973)",
+        "Song: Keep Yourself Alive",
+        "Opening tracks",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19317"
+    ]
   },
   {
     "category": "Music",
@@ -170,11 +305,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Titles",
-      "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
+      "Missing words",
+      "UK music",
+      "Album: Queen (1973)",
+      "Song: Great King Rat",
+      "Song titles",
+      "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th",
+      "Titles"
     ],
     "dailyEligible": true,
-    "id": "music_18973"
+    "id": "music_18973",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Album: Queen (1973)",
+        "Song: Great King Rat",
+        "Song titles",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th",
+        "Titles",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -192,11 +346,28 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Titles",
-      "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
+      "Missing words",
+      "UK music",
+      "Song: My Fairy King",
+      "Song titles",
+      "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th",
+      "Titles"
     ],
     "dailyEligible": true,
-    "id": "music_18974"
+    "id": "music_18974",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Song: My Fairy King",
+        "Song titles",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th",
+        "Titles",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -214,11 +385,36 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Rarities",
-      "Source: https://www.queenonline.com/news/queen-i-queen-remixed-remastered-and-expanded-out-now"
+      "Rare recordings",
+      "UK music",
+      "2024",
+      "2020s",
+      "Album: Queen I",
+      "Song: Mad the Swine",
+      "Reissues",
+      "Restored tracks",
+      "Source: https://www.queenonline.com/news/queen-i-queen-remixed-remastered-and-expanded-out-now",
+      "Rarities"
     ],
     "dailyEligible": true,
-    "id": "music_18975"
+    "id": "music_18975",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Rare recordings",
+        "UK music",
+        "2024",
+        "2020s",
+        "Album: Queen I",
+        "Song: Mad the Swine",
+        "Reissues",
+        "Restored tracks",
+        "Source: https://www.queenonline.com/news/queen-i-queen-remixed-remastered-and-expanded-out-now",
+        "Rarities",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -236,11 +432,34 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Rarities",
-      "Source: https://www.queenonline.com/news/queen-i-queen-remixed-remastered-and-expanded-out-now"
+      "Rare recordings",
+      "UK music",
+      "2024",
+      "2020s",
+      "Box set: Queen I",
+      "Track counts",
+      "Collector's editions",
+      "Source: https://www.queenonline.com/news/queen-i-queen-remixed-remastered-and-expanded-out-now",
+      "Rarities"
     ],
     "dailyEligible": true,
-    "id": "music_18976"
+    "id": "music_18976",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Rare recordings",
+        "UK music",
+        "2024",
+        "2020s",
+        "Box set: Queen I",
+        "Track counts",
+        "Collector's editions",
+        "Source: https://www.queenonline.com/news/queen-i-queen-remixed-remastered-and-expanded-out-now",
+        "Rarities",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -258,11 +477,32 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Production",
-      "Source: https://brianmay.com/queen-news/2024/09/press-release-queen-i-queen-remixed-remastered-and-expanded-out-october-25/"
+      "Recording credits",
+      "UK music",
+      "Album: Queen (1973)",
+      "Recording studios",
+      "Trident Studios",
+      "London",
+      "Source: https://brianmay.com/queen-news/2024/09/press-release-queen-i-queen-remixed-remastered-and-expanded-out-october-25/",
+      "Production"
     ],
     "dailyEligible": true,
-    "id": "music_18977"
+    "id": "music_18977",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Album: Queen (1973)",
+        "Recording studios",
+        "Trident Studios",
+        "London",
+        "Source: https://brianmay.com/queen-news/2024/09/press-release-queen-i-queen-remixed-remastered-and-expanded-out-october-25/",
+        "Production",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -280,11 +520,32 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Production",
-      "Source: https://brianmay.com/queen-news/2024/09/press-release-queen-i-queen-remixed-remastered-and-expanded-out-october-25/"
+      "Recording credits",
+      "UK music",
+      "Demos",
+      "Recording studios",
+      "De Lane Lea Studios",
+      "Early recordings",
+      "Source: https://brianmay.com/queen-news/2024/09/press-release-queen-i-queen-remixed-remastered-and-expanded-out-october-25/",
+      "Production"
     ],
     "dailyEligible": true,
-    "id": "music_18978"
+    "id": "music_18978",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Demos",
+        "Recording studios",
+        "De Lane Lea Studios",
+        "Early recordings",
+        "Source: https://brianmay.com/queen-news/2024/09/press-release-queen-i-queen-remixed-remastered-and-expanded-out-october-25/",
+        "Production",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -303,10 +564,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Record labels",
+      "UK music",
+      "Album: Queen (1973)",
+      "EMI",
+      "UK releases",
       "Source: https://brianmay.com/queen-news/2024/09/press-release-queen-i-queen-remixed-remastered-and-expanded-out-october-25/"
     ],
     "dailyEligible": true,
-    "id": "music_18979"
+    "id": "music_18979",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Record labels",
+        "UK music",
+        "Album: Queen (1973)",
+        "EMI",
+        "UK releases",
+        "Source: https://brianmay.com/queen-news/2024/09/press-release-queen-i-queen-remixed-remastered-and-expanded-out-october-25/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -325,10 +603,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Record labels",
+      "UK music",
+      "Album: Queen (1973)",
+      "Elektra Records",
+      "US releases",
       "Source: https://brianmay.com/queen-news/2024/09/press-release-queen-i-queen-remixed-remastered-and-expanded-out-october-25/"
     ],
     "dailyEligible": true,
-    "id": "music_18980"
+    "id": "music_18980",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Record labels",
+        "UK music",
+        "Album: Queen (1973)",
+        "Elektra Records",
+        "US releases",
+        "Source: https://brianmay.com/queen-news/2024/09/press-release-queen-i-queen-remixed-remastered-and-expanded-out-october-25/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -346,11 +641,34 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Rarities",
-      "Source: https://www.queenonline.com/news/queen-i-queen-remixed-remastered-and-expanded-out-now"
+      "Rare recordings",
+      "UK music",
+      "2024",
+      "2020s",
+      "Box set: Queen I",
+      "BBC sessions",
+      "CD editions",
+      "Source: https://www.queenonline.com/news/queen-i-queen-remixed-remastered-and-expanded-out-now",
+      "Rarities"
     ],
     "dailyEligible": true,
-    "id": "music_18981"
+    "id": "music_18981",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Rare recordings",
+        "UK music",
+        "2024",
+        "2020s",
+        "Box set: Queen I",
+        "BBC sessions",
+        "CD editions",
+        "Source: https://www.queenonline.com/news/queen-i-queen-remixed-remastered-and-expanded-out-now",
+        "Rarities",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -369,10 +687,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "1974",
+      "1970s",
+      "Album: Queen II",
+      "Release years",
       "Source: https://www.queenwiki.queenarchives.com/index.php?title=Queen_II"
     ],
     "dailyEligible": true,
-    "id": "music_18982"
+    "id": "music_18982",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "1974",
+        "1970s",
+        "Album: Queen II",
+        "Release years",
+        "Source: https://www.queenwiki.queenarchives.com/index.php?title=Queen_II",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -391,10 +728,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: Queen II",
+      "Vinyl editions",
+      "Track listings",
+      "Side names",
       "Source: https://www.hollywoodrecords.com/press/queen/"
     ],
     "dailyEligible": true,
-    "id": "music_18983"
+    "id": "music_18983",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: Queen II",
+        "Vinyl editions",
+        "Track listings",
+        "Side names",
+        "Source: https://www.hollywoodrecords.com/press/queen/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -412,11 +768,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Titles",
-      "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
+      "Missing words",
+      "UK music",
+      "Album: Queen II",
+      "Song: Father to Son",
+      "Song titles",
+      "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th",
+      "Titles"
     ],
     "dailyEligible": true,
-    "id": "music_18984"
+    "id": "music_18984",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Album: Queen II",
+        "Song: Father to Son",
+        "Song titles",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th",
+        "Titles",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -435,10 +810,30 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: Queen II",
+      "Song: White Queen (As It Began)",
+      "Song subtitles",
       "Source: https://www.queenwiki.queenarchives.com/index.php?title=Queen_II"
     ],
     "dailyEligible": true,
-    "id": "music_18985"
+    "id": "music_18985",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: Queen II",
+        "Song: White Queen (As It Began)",
+        "Song subtitles",
+        "Source: https://www.queenwiki.queenarchives.com/index.php?title=Queen_II",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19014"
+    ]
   },
   {
     "category": "Music",
@@ -457,10 +852,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Album: Queen II",
+      "Song: The Loser in the End",
+      "Songwriter: Roger Taylor",
       "Source: https://www.queenwiki.queenarchives.com/index.php?title=Queen_II"
     ],
     "dailyEligible": true,
-    "id": "music_18986"
+    "id": "music_18986",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Album: Queen II",
+        "Song: The Loser in the End",
+        "Songwriter: Roger Taylor",
+        "Source: https://www.queenwiki.queenarchives.com/index.php?title=Queen_II",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -479,10 +891,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Album: Queen II",
+      "Songwriter: Brian May",
+      "Vinyl editions",
       "Source: https://www.queenwiki.queenarchives.com/index.php?title=Queen_II"
     ],
     "dailyEligible": true,
-    "id": "music_18987"
+    "id": "music_18987",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Album: Queen II",
+        "Songwriter: Brian May",
+        "Vinyl editions",
+        "Source: https://www.queenwiki.queenarchives.com/index.php?title=Queen_II",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -501,10 +930,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Album: Queen II",
+      "Songwriter: Freddie Mercury",
+      "Vinyl editions",
       "Source: https://www.queenwiki.queenarchives.com/index.php?title=Queen_II"
     ],
     "dailyEligible": true,
-    "id": "music_18988"
+    "id": "music_18988",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Album: Queen II",
+        "Songwriter: Freddie Mercury",
+        "Vinyl editions",
+        "Source: https://www.queenwiki.queenarchives.com/index.php?title=Queen_II",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -523,10 +969,30 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: Queen II",
+      "Song: Ogre Battle",
+      "First album appearances",
       "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
     ],
     "dailyEligible": true,
-    "id": "music_18989"
+    "id": "music_18989",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: Queen II",
+        "Song: Ogre Battle",
+        "First album appearances",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19017"
+    ]
   },
   {
     "category": "Music",
@@ -544,11 +1010,33 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Titles",
-      "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
+      "Missing words",
+      "UK music",
+      "Album: Queen II",
+      "Song: The Fairy Feller's Master-Stroke",
+      "Song titles",
+      "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th",
+      "Titles"
     ],
     "dailyEligible": true,
-    "id": "music_18990"
+    "id": "music_18990",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Album: Queen II",
+        "Song: The Fairy Feller's Master-Stroke",
+        "Song titles",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th",
+        "Titles",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19013"
+    ]
   },
   {
     "category": "Music",
@@ -566,11 +1054,29 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Titles",
-      "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
+      "Missing words",
+      "UK music",
+      "Album: Queen II",
+      "Song: The March of the Black Queen",
+      "Song titles",
+      "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th",
+      "Titles"
     ],
     "dailyEligible": true,
-    "id": "music_18991"
+    "id": "music_18991",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Album: Queen II",
+        "Song: The March of the Black Queen",
+        "Song titles",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th",
+        "Titles"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -589,10 +1095,36 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "B-sides",
+      "UK music",
+      "Song: Seven Seas of Rhye",
+      "Song: See What a Fool I've Been",
+      "UK releases",
+      "Non-album tracks",
       "Source: https://www.queenwiki.queenarchives.com/index.php?title=Queen_II"
     ],
     "dailyEligible": true,
-    "id": "music_18992"
+    "id": "music_18992",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "B-sides",
+        "UK music",
+        "Song: Seven Seas of Rhye",
+        "Song: See What a Fool I've Been",
+        "UK releases",
+        "Non-album tracks",
+        "Source: https://www.queenwiki.queenarchives.com/index.php?title=Queen_II",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_18993",
+      "music_19009",
+      "music_19018",
+      "music_19019",
+      "music_19503"
+    ]
   },
   {
     "category": "Music",
@@ -610,11 +1142,34 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/artist/21275/queen/"
+      "Chart achievements",
+      "UK music",
+      "Song: Seven Seas of Rhye",
+      "UK Singles Chart",
+      "Top 10 singles",
+      "Source: https://www.officialcharts.com/artist/21275/queen/",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_18993"
+    "id": "music_18993",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "Song: Seven Seas of Rhye",
+        "UK Singles Chart",
+        "Top 10 singles",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Charts",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_18992",
+      "music_18994"
+    ]
   },
   {
     "category": "Music",
@@ -632,11 +1187,39 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://ultimatequeen.net/miscellaneous/statistics/singles-queen-week-by-week.htm"
+      "Chart achievements",
+      "UK music",
+      "1974",
+      "1970s",
+      "Song: Seven Seas of Rhye",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://ultimatequeen.net/miscellaneous/statistics/singles-queen-week-by-week.htm",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_18994"
+    "id": "music_18994",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1974",
+        "1970s",
+        "Song: Seven Seas of Rhye",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://ultimatequeen.net/miscellaneous/statistics/singles-queen-week-by-week.htm",
+        "Charts",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_18993",
+      "music_19009",
+      "music_19503"
+    ]
   },
   {
     "category": "Music",
@@ -654,11 +1237,38 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://ultimatequeen.net/miscellaneous/statistics/singles-queen-week-by-week.htm"
+      "Chart achievements",
+      "UK music",
+      "1974",
+      "1970s",
+      "Song: Killer Queen",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://ultimatequeen.net/miscellaneous/statistics/singles-queen-week-by-week.htm",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_18995"
+    "id": "music_18995",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1974",
+        "1970s",
+        "Song: Killer Queen",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://ultimatequeen.net/miscellaneous/statistics/singles-queen-week-by-week.htm",
+        "Charts",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19326",
+      "music_19429"
+    ]
   },
   {
     "category": "Music",
@@ -676,11 +1286,40 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/charts/singles-chart/19741110/7501/"
+      "Chart achievements",
+      "UK music",
+      "1974",
+      "1970s",
+      "Song: Killer Queen",
+      "UK Singles Chart",
+      "Related artist: David Essex",
+      "Related song: Gonna Make You a Star",
+      "Source: https://www.officialcharts.com/charts/singles-chart/19741110/7501/",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_18996"
+    "id": "music_18996",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1974",
+        "1970s",
+        "Song: Killer Queen",
+        "UK Singles Chart",
+        "Related artist: David Essex",
+        "Related song: Gonna Make You a Star",
+        "Source: https://www.officialcharts.com/charts/singles-chart/19741110/7501/",
+        "Charts",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19326",
+      "music_19429"
+    ]
   },
   {
     "category": "Music",
@@ -698,11 +1337,37 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://ultimatequeen.net/miscellaneous/statistics/singles-queen-week-by-week.htm"
+      "Chart achievements",
+      "UK music",
+      "1975",
+      "1970s",
+      "Song: Now I'm Here",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://ultimatequeen.net/miscellaneous/statistics/singles-queen-week-by-week.htm",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_18997"
+    "id": "music_18997",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1975",
+        "1970s",
+        "Song: Now I'm Here",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://ultimatequeen.net/miscellaneous/statistics/singles-queen-week-by-week.htm",
+        "Charts",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19504"
+    ]
   },
   {
     "category": "Music",
@@ -721,10 +1386,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: Sheer Heart Attack",
+      "Song: Brighton Rock",
+      "Opening tracks",
       "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
     ],
     "dailyEligible": true,
-    "id": "music_18998"
+    "id": "music_18998",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: Sheer Heart Attack",
+        "Song: Brighton Rock",
+        "Opening tracks",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -743,10 +1425,25 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Song: She Makes Me (Stormtrooper in Stilettos)",
+      "Song subtitles",
       "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
     ],
     "dailyEligible": true,
-    "id": "music_18999"
+    "id": "music_18999",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Song: She Makes Me (Stormtrooper in Stilettos)",
+        "Song subtitles",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -765,10 +1462,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: Sheer Heart Attack",
+      "Song: In the Lap of the Gods... Revisited",
+      "Closing tracks",
       "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
     ],
     "dailyEligible": true,
-    "id": "music_19000"
+    "id": "music_19000",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: Sheer Heart Attack",
+        "Song: In the Lap of the Gods... Revisited",
+        "Closing tracks",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -786,11 +1500,32 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Titles",
-      "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
+      "Missing words",
+      "UK music",
+      "Song: Bring Back That Leroy Brown",
+      "Song titles",
+      "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th",
+      "Titles"
     ],
     "dailyEligible": true,
-    "id": "music_19001"
+    "id": "music_19001",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Song: Bring Back That Leroy Brown",
+        "Song titles",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th",
+        "Titles",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19490",
+      "music_19491"
+    ]
   },
   {
     "category": "Music",
@@ -808,11 +1543,32 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Production",
-      "Source: https://www.queenonline.com/news/queen-51-years-on"
+      "Recording credits",
+      "UK music",
+      "Album: Queen (1973)",
+      "Producer: Roy Thomas Baker",
+      "Producer: John Anthony",
+      "Co-production",
+      "Source: https://www.queenonline.com/news/queen-51-years-on",
+      "Production"
     ],
     "dailyEligible": true,
-    "id": "music_19002"
+    "id": "music_19002",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Album: Queen (1973)",
+        "Producer: Roy Thomas Baker",
+        "Producer: John Anthony",
+        "Co-production",
+        "Source: https://www.queenonline.com/news/queen-51-years-on",
+        "Production",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -830,11 +1586,32 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Production",
-      "Source: https://www.queenonline.com/news/queen-51-years-on"
+      "Recording credits",
+      "UK music",
+      "Album: Queen (1973)",
+      "Song: The Night Comes Down",
+      "Producer: Louie Austin",
+      "Co-production",
+      "Source: https://www.queenonline.com/news/queen-51-years-on",
+      "Production"
     ],
     "dailyEligible": true,
-    "id": "music_19003"
+    "id": "music_19003",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Album: Queen (1973)",
+        "Song: The Night Comes Down",
+        "Producer: Louie Austin",
+        "Co-production",
+        "Source: https://www.queenonline.com/news/queen-51-years-on",
+        "Production",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -852,11 +1629,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Artwork",
-      "Source: https://www.queenonline.com/news/queen-51-years-on"
+      "Album artwork",
+      "UK music",
+      "Album: Queen (1973)",
+      "Photographer: Douglas Puddifoot",
+      "Photography",
+      "Source: https://www.queenonline.com/news/queen-51-years-on",
+      "Artwork"
     ],
     "dailyEligible": true,
-    "id": "music_19004"
+    "id": "music_19004",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Album artwork",
+        "UK music",
+        "Album: Queen (1973)",
+        "Photographer: Douglas Puddifoot",
+        "Photography",
+        "Source: https://www.queenonline.com/news/queen-51-years-on",
+        "Artwork",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -874,11 +1670,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Artwork",
-      "Source: https://www.queenonline.com/news/queen-51-years-on"
+      "Album artwork",
+      "UK music",
+      "Album: Queen (1973)",
+      "US editions",
+      "Cover colours",
+      "Source: https://www.queenonline.com/news/queen-51-years-on",
+      "Artwork"
     ],
     "dailyEligible": true,
-    "id": "music_19005"
+    "id": "music_19005",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Album artwork",
+        "UK music",
+        "Album: Queen (1973)",
+        "US editions",
+        "Cover colours",
+        "Source: https://www.queenonline.com/news/queen-51-years-on",
+        "Artwork",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -896,11 +1711,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Artwork",
-      "Source: https://www.queenonline.com/news/queen-51-years-on"
+      "Album artwork",
+      "UK music",
+      "Designer: Freddie Mercury",
+      "Band logos",
+      "Queen crest",
+      "Source: https://www.queenonline.com/news/queen-51-years-on",
+      "Artwork"
     ],
     "dailyEligible": true,
-    "id": "music_19006"
+    "id": "music_19006",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Album artwork",
+        "UK music",
+        "Designer: Freddie Mercury",
+        "Band logos",
+        "Queen crest",
+        "Source: https://www.queenonline.com/news/queen-51-years-on",
+        "Artwork",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -919,10 +1753,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Instruments",
+      "UK music",
+      "Member: John Deacon",
+      "Deacy Amp",
+      "Amplifiers",
+      "Equipment design",
       "Source: https://www.queenonline.com/news/queen-51-years-on"
     ],
     "dailyEligible": true,
-    "id": "music_19007"
+    "id": "music_19007",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Instruments",
+        "UK music",
+        "Member: John Deacon",
+        "Deacy Amp",
+        "Amplifiers",
+        "Equipment design",
+        "Source: https://www.queenonline.com/news/queen-51-years-on",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -940,11 +1793,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Production",
-      "Source: https://www.queenonline.com/news/queen-51-years-on"
+      "Recording credits",
+      "UK music",
+      "Album: The Game",
+      "Synthesiser",
+      "Recording technology",
+      "Source: https://www.queenonline.com/news/queen-51-years-on",
+      "Production"
     ],
     "dailyEligible": true,
-    "id": "music_19008"
+    "id": "music_19008",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Album: The Game",
+        "Synthesiser",
+        "Recording technology",
+        "Source: https://www.queenonline.com/news/queen-51-years-on",
+        "Production",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -963,10 +1835,35 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: Queen (1973)",
+      "Album: Queen II",
+      "Song: Seven Seas of Rhye",
+      "Instrumentals",
+      "Alternate versions",
       "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
     ],
     "dailyEligible": true,
-    "id": "music_19009"
+    "id": "music_19009",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: Queen (1973)",
+        "Album: Queen II",
+        "Song: Seven Seas of Rhye",
+        "Instrumentals",
+        "Alternate versions",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_18992",
+      "music_18994"
+    ]
   },
   {
     "category": "Music",
@@ -985,10 +1882,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Doing All Right",
+      "Related act: Smile",
+      "Songwriter: Tim Staffell",
+      "Songwriter: Brian May",
       "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
     ],
     "dailyEligible": true,
-    "id": "music_19010"
+    "id": "music_19010",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Doing All Right",
+        "Related act: Smile",
+        "Songwriter: Tim Staffell",
+        "Songwriter: Brian May",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1006,11 +1922,32 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Vocals",
-      "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
+      "Vocal credits",
+      "UK music",
+      "Album: Queen II",
+      "Song: Some Day One Day",
+      "Lead vocals",
+      "Vocalist: Brian May",
+      "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux",
+      "Vocals"
     ],
     "dailyEligible": true,
-    "id": "music_19011"
+    "id": "music_19011",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Vocal credits",
+        "UK music",
+        "Album: Queen II",
+        "Song: Some Day One Day",
+        "Lead vocals",
+        "Vocalist: Brian May",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux",
+        "Vocals",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1028,11 +1965,32 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Vocals",
-      "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
+      "Vocal credits",
+      "UK music",
+      "Song: The Loser in the End",
+      "Lead vocals",
+      "Vocalist: Roger Taylor",
+      "Drums",
+      "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux",
+      "Vocals"
     ],
     "dailyEligible": true,
-    "id": "music_19012"
+    "id": "music_19012",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Vocal credits",
+        "UK music",
+        "Song: The Loser in the End",
+        "Lead vocals",
+        "Vocalist: Roger Taylor",
+        "Drums",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux",
+        "Vocals",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1051,10 +2009,32 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: The Fairy Feller's Master-Stroke",
+      "Song inspiration",
+      "Visual artist: Richard Dadd",
+      "Songwriter: Freddie Mercury",
       "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
     ],
     "dailyEligible": true,
-    "id": "music_19013"
+    "id": "music_19013",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: The Fairy Feller's Master-Stroke",
+        "Song inspiration",
+        "Visual artist: Richard Dadd",
+        "Songwriter: Freddie Mercury",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_18990"
+    ]
   },
   {
     "category": "Music",
@@ -1073,10 +2053,34 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: White Queen (As It Began)",
+      "Song inspiration",
+      "Book: The White Goddess",
+      "Author: Robert Graves",
+      "Songwriter: Brian May",
       "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
     ],
     "dailyEligible": true,
-    "id": "music_19014"
+    "id": "music_19014",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: White Queen (As It Began)",
+        "Song inspiration",
+        "Book: The White Goddess",
+        "Author: Robert Graves",
+        "Songwriter: Brian May",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_18985"
+    ]
   },
   {
     "category": "Music",
@@ -1094,11 +2098,32 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Production",
-      "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
+      "Recording credits",
+      "UK music",
+      "Song: Funny How Love Is",
+      "Producer: Robin Cable",
+      "Wall of sound",
+      "Recording techniques",
+      "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux",
+      "Production"
     ],
     "dailyEligible": true,
-    "id": "music_19015"
+    "id": "music_19015",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Song: Funny How Love Is",
+        "Producer: Robin Cable",
+        "Wall of sound",
+        "Recording techniques",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux",
+        "Production",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1117,10 +2142,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: Queen II",
+      "Song: Procession",
+      "Opening tracks",
       "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
     ],
     "dailyEligible": true,
-    "id": "music_19016"
+    "id": "music_19016",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: Queen II",
+        "Song: Procession",
+        "Opening tracks",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1139,10 +2181,32 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: Queen II",
+      "Song: Ogre Battle",
+      "Vinyl editions",
+      "Track listings",
       "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
     ],
     "dailyEligible": true,
-    "id": "music_19017"
+    "id": "music_19017",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: Queen II",
+        "Song: Ogre Battle",
+        "Vinyl editions",
+        "Track listings",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_18989"
+    ]
   },
   {
     "category": "Music",
@@ -1161,10 +2225,32 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "B-sides",
+      "UK music",
+      "Song: See What a Fool I've Been",
+      "Song inspiration",
+      "Related act: Sonny Terry and Brownie McGhee",
+      "Blues",
       "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
     ],
     "dailyEligible": true,
-    "id": "music_19018"
+    "id": "music_19018",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "B-sides",
+        "UK music",
+        "Song: See What a Fool I've Been",
+        "Song inspiration",
+        "Related act: Sonny Terry and Brownie McGhee",
+        "Blues",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_18992"
+    ]
   },
   {
     "category": "Music",
@@ -1183,10 +2269,32 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "B-sides",
+      "UK music",
+      "Song: See What a Fool I've Been",
+      "Related song: That's How I Feel",
+      "Song inspiration",
+      "Blues",
       "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
     ],
     "dailyEligible": true,
-    "id": "music_19019"
+    "id": "music_19019",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "B-sides",
+        "UK music",
+        "Song: See What a Fool I've Been",
+        "Related song: That's How I Feel",
+        "Song inspiration",
+        "Blues",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_18992"
+    ]
   },
   {
     "category": "Music",
@@ -1205,10 +2313,37 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Career",
+      "UK music",
+      "1974",
+      "1970s",
+      "TV programme: Top of the Pops",
+      "Music television",
+      "Related artist: David Bowie",
       "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
     ],
     "dailyEligible": true,
-    "id": "music_19020"
+    "id": "music_19020",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Career",
+        "UK music",
+        "1974",
+        "1970s",
+        "TV programme: Top of the Pops",
+        "Music television",
+        "Related artist: David Bowie",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux",
+        "Artist: Queen"
+      ],
+      "Television": [
+        "Television",
+        "1974",
+        "1970s",
+        "TV programme: Top of the Pops"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1227,10 +2362,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Tours",
+      "UK music",
+      "1974",
+      "1970s",
+      "Sunbury Festival",
+      "Australian concerts",
+      "Music festivals",
       "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
     ],
     "dailyEligible": true,
-    "id": "music_19021"
+    "id": "music_19021",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tours",
+        "UK music",
+        "1974",
+        "1970s",
+        "Sunbury Festival",
+        "Australian concerts",
+        "Music festivals",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1249,10 +2405,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Tours",
+      "UK music",
+      "1974",
+      "1970s",
+      "US tours",
+      "Tour support",
+      "Related act: Mott the Hoople",
       "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
     ],
     "dailyEligible": true,
-    "id": "music_19022"
+    "id": "music_19022",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tours",
+        "UK music",
+        "1974",
+        "1970s",
+        "US tours",
+        "Tour support",
+        "Related act: Mott the Hoople",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1270,11 +2447,34 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://shorefire.com/releases/entry/queen-studio-album-discography"
+      "Chart achievements",
+      "UK music",
+      "1974",
+      "1970s",
+      "Album: Queen II",
+      "UK Albums Chart",
+      "Chart positions",
+      "Source: https://shorefire.com/releases/entry/queen-studio-album-discography",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19023"
+    "id": "music_19023",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1974",
+        "1970s",
+        "Album: Queen II",
+        "UK Albums Chart",
+        "Chart positions",
+        "Source: https://shorefire.com/releases/entry/queen-studio-album-discography",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1292,11 +2492,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Artwork",
-      "Source: https://www.queenonline.com/news/queen-ii-out-now"
+      "Album artwork",
+      "UK music",
+      "Album: Queen II",
+      "Photography",
+      "Photographer: Mick Rock",
+      "Source: https://www.queenonline.com/news/queen-ii-out-now",
+      "Artwork"
     ],
     "dailyEligible": true,
-    "id": "music_19024"
+    "id": "music_19024",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Album artwork",
+        "UK music",
+        "Album: Queen II",
+        "Photography",
+        "Photographer: Mick Rock",
+        "Source: https://www.queenonline.com/news/queen-ii-out-now",
+        "Artwork",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1314,11 +2533,34 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Rarities",
-      "Source: https://www.queenonline.com/news/queen-ii-out-now"
+      "Rare recordings",
+      "UK music",
+      "2026",
+      "2020s",
+      "Box set: Queen II Collector's Edition",
+      "CD editions",
+      "Track formats",
+      "Source: https://www.queenonline.com/news/queen-ii-out-now",
+      "Rarities"
     ],
     "dailyEligible": true,
-    "id": "music_19025"
+    "id": "music_19025",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Rare recordings",
+        "UK music",
+        "2026",
+        "2020s",
+        "Box set: Queen II Collector's Edition",
+        "CD editions",
+        "Track formats",
+        "Source: https://www.queenonline.com/news/queen-ii-out-now",
+        "Rarities",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1337,10 +2579,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Album: Sheer Heart Attack",
+      "Song: Misfire",
+      "Songwriter: John Deacon",
+      "First compositions",
       "Source: https://www.queenonline.com/news/sheer-heart-attack50-years-on"
     ],
     "dailyEligible": true,
-    "id": "music_19026"
+    "id": "music_19026",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Album: Sheer Heart Attack",
+        "Song: Misfire",
+        "Songwriter: John Deacon",
+        "First compositions",
+        "Source: https://www.queenonline.com/news/sheer-heart-attack50-years-on",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1359,10 +2620,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "1975",
+      "1970s",
+      "Song: Now I'm Here",
+      "Songwriter: Brian May",
       "Source: https://www.queenonline.com/news/sheer-heart-attack50-years-on"
     ],
     "dailyEligible": true,
-    "id": "music_19027"
+    "id": "music_19027",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "1975",
+        "1970s",
+        "Song: Now I'm Here",
+        "Songwriter: Brian May",
+        "Source: https://www.queenonline.com/news/sheer-heart-attack50-years-on",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19504",
+      "music_19572"
+    ]
   },
   {
     "category": "Music",
@@ -1380,11 +2664,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/albums/queen-sheer-heart-attack/"
+      "Chart achievements",
+      "UK music",
+      "Album: Sheer Heart Attack",
+      "UK Albums Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/albums/queen-sheer-heart-attack/",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19028"
+    "id": "music_19028",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "Album: Sheer Heart Attack",
+        "UK Albums Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/albums/queen-sheer-heart-attack/",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1402,11 +2705,32 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://shorefire.com/releases/entry/queen-studio-album-discography"
+      "Chart achievements",
+      "UK music",
+      "Album: Sheer Heart Attack",
+      "US charts",
+      "Album charts",
+      "Chart positions",
+      "Source: https://shorefire.com/releases/entry/queen-studio-album-discography",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19029"
+    "id": "music_19029",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "Album: Sheer Heart Attack",
+        "US charts",
+        "Album charts",
+        "Chart positions",
+        "Source: https://shorefire.com/releases/entry/queen-studio-album-discography",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1424,11 +2748,32 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Production",
-      "Source: https://www.queenonline.com/features/queen-in-the-welsh-marches-fan-feature-by-nathan-hodges"
+      "Recording credits",
+      "UK music",
+      "Album: Sheer Heart Attack",
+      "Recording studios",
+      "Rockfield Studios",
+      "Wales",
+      "Source: https://www.queenonline.com/features/queen-in-the-welsh-marches-fan-feature-by-nathan-hodges",
+      "Production"
     ],
     "dailyEligible": true,
-    "id": "music_19030"
+    "id": "music_19030",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Album: Sheer Heart Attack",
+        "Recording studios",
+        "Rockfield Studios",
+        "Wales",
+        "Source: https://www.queenonline.com/features/queen-in-the-welsh-marches-fan-feature-by-nathan-hodges",
+        "Production",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1446,11 +2791,32 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Production",
-      "Source: https://www.queenonline.com/features/queen-in-the-welsh-marches-fan-feature-by-nathan-hodges"
+      "Recording credits",
+      "UK music",
+      "Album: Sheer Heart Attack",
+      "Song: Misfire",
+      "Working titles",
+      "Banana Blues",
+      "Source: https://www.queenonline.com/features/queen-in-the-welsh-marches-fan-feature-by-nathan-hodges",
+      "Production"
     ],
     "dailyEligible": true,
-    "id": "music_19031"
+    "id": "music_19031",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Album: Sheer Heart Attack",
+        "Song: Misfire",
+        "Working titles",
+        "Banana Blues",
+        "Source: https://www.queenonline.com/features/queen-in-the-welsh-marches-fan-feature-by-nathan-hodges",
+        "Production",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1468,11 +2834,36 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Production",
-      "Source: https://www.queenonline.com/features/queen-in-the-welsh-marches-fan-feature-by-nathan-hodges"
+      "Recording credits",
+      "UK music",
+      "Album: Sheer Heart Attack",
+      "Song: Tenement Funster",
+      "Working titles",
+      "You're Young and Crazy",
+      "Source: https://www.queenonline.com/features/queen-in-the-welsh-marches-fan-feature-by-nathan-hodges",
+      "Production"
     ],
     "dailyEligible": true,
-    "id": "music_19032"
+    "id": "music_19032",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Album: Sheer Heart Attack",
+        "Song: Tenement Funster",
+        "Working titles",
+        "You're Young and Crazy",
+        "Source: https://www.queenonline.com/features/queen-in-the-welsh-marches-fan-feature-by-nathan-hodges",
+        "Production",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19040",
+      "music_19042"
+    ]
   },
   {
     "category": "Music",
@@ -1490,11 +2881,28 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Titles",
-      "Source: https://www.ultimatequeen.co.uk/queen/songs/sheer-heart-attack.htm"
+      "Missing words",
+      "UK music",
+      "Song: Flick of the Wrist",
+      "Song titles",
+      "Source: https://www.ultimatequeen.co.uk/queen/songs/sheer-heart-attack.htm",
+      "Titles"
     ],
     "dailyEligible": true,
-    "id": "music_19033"
+    "id": "music_19033",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Song: Flick of the Wrist",
+        "Song titles",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/sheer-heart-attack.htm",
+        "Titles",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1513,10 +2921,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Tours",
+      "UK music",
+      "1974",
+      "1970s",
+      "Album: Live at the Rainbow '74",
+      "Venue: Rainbow Theatre",
+      "London",
+      "Concert recordings",
       "Source: https://www.queenonline.com/news/watch-queen-the-greatest-the-landmark-gig-live-at-the-rainbow-episode-2"
     ],
     "dailyEligible": true,
-    "id": "music_19034"
+    "id": "music_19034",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tours",
+        "UK music",
+        "1974",
+        "1970s",
+        "Album: Live at the Rainbow '74",
+        "Venue: Rainbow Theatre",
+        "London",
+        "Concert recordings",
+        "Source: https://www.queenonline.com/news/watch-queen-the-greatest-the-landmark-gig-live-at-the-rainbow-episode-2",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1535,10 +2966,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Tours",
+      "UK music",
+      "1974",
+      "1970s",
+      "Tour: Sheer Heart Attack",
+      "UK tours",
+      "Tour support",
+      "Related act: Hustler",
       "Source: https://www.queenonline.com/live/1974"
     ],
     "dailyEligible": true,
-    "id": "music_19035"
+    "id": "music_19035",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tours",
+        "UK music",
+        "1974",
+        "1970s",
+        "Tour: Sheer Heart Attack",
+        "UK tours",
+        "Tour support",
+        "Related act: Hustler",
+        "Source: https://www.queenonline.com/live/1974",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1557,10 +3011,25 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Great King Rat",
+      "Songwriter: Freddie Mercury",
       "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
     ],
     "dailyEligible": true,
-    "id": "music_19036"
+    "id": "music_19036",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Great King Rat",
+        "Songwriter: Freddie Mercury",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1579,11 +3048,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Album: Queen (1973)",
+      "Song: Modern Times Rock 'n' Roll",
+      "Songwriter: Roger Taylor",
       "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen",
       "Source: https://www.queenonline.com/features/the-year-1973-by-patrick-lemieux"
     ],
     "dailyEligible": true,
-    "id": "music_19037"
+    "id": "music_19037",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Album: Queen (1973)",
+        "Song: Modern Times Rock 'n' Roll",
+        "Songwriter: Roger Taylor",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen",
+        "Source: https://www.queenonline.com/features/the-year-1973-by-patrick-lemieux",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1601,12 +3088,32 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Vocals",
+      "Vocal credits",
+      "UK music",
+      "Song: Modern Times Rock 'n' Roll",
+      "Lead vocals",
+      "Vocalist: Roger Taylor",
       "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen",
-      "Source: https://www.queenonline.com/features/the-year-1973-by-patrick-lemieux"
+      "Source: https://www.queenonline.com/features/the-year-1973-by-patrick-lemieux",
+      "Vocals"
     ],
     "dailyEligible": true,
-    "id": "music_19038"
+    "id": "music_19038",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Vocal credits",
+        "UK music",
+        "Song: Modern Times Rock 'n' Roll",
+        "Lead vocals",
+        "Vocalist: Roger Taylor",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen",
+        "Source: https://www.queenonline.com/features/the-year-1973-by-patrick-lemieux",
+        "Vocals",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1624,11 +3131,43 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Rarities",
-      "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
+      "Rare recordings",
+      "UK music",
+      "1975",
+      "2011",
+      "1970s",
+      "2010s",
+      "Album: Queen (1973)",
+      "Song: Keep Yourself Alive",
+      "Alternate recordings",
+      "Bonus EPs",
+      "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th",
+      "Rarities"
     ],
     "dailyEligible": true,
-    "id": "music_19039"
+    "id": "music_19039",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Rare recordings",
+        "UK music",
+        "1975",
+        "2011",
+        "1970s",
+        "2010s",
+        "Album: Queen (1973)",
+        "Song: Keep Yourself Alive",
+        "Alternate recordings",
+        "Bonus EPs",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th",
+        "Rarities",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19317"
+    ]
   },
   {
     "category": "Music",
@@ -1647,10 +3186,28 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Tenement Funster",
+      "Songwriter: Roger Taylor",
       "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
     ],
     "dailyEligible": true,
-    "id": "music_19040"
+    "id": "music_19040",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Tenement Funster",
+        "Songwriter: Roger Taylor",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19032"
+    ]
   },
   {
     "category": "Music",
@@ -1669,10 +3226,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Album: Sheer Heart Attack",
+      "Song: Dear Friends",
+      "Songwriter: Brian May",
       "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
     ],
     "dailyEligible": true,
-    "id": "music_19041"
+    "id": "music_19041",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Album: Sheer Heart Attack",
+        "Song: Dear Friends",
+        "Songwriter: Brian May",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1691,10 +3265,36 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: Sheer Heart Attack",
+      "Song: Tenement Funster",
+      "Song: Flick of the Wrist",
+      "Song: Lily of the Valley",
+      "Track listings",
       "Source: https://musicbrainz.org/release/8b75d351-e511-42af-b0f4-ee10b2663469"
     ],
     "dailyEligible": true,
-    "id": "music_19042"
+    "id": "music_19042",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: Sheer Heart Attack",
+        "Song: Tenement Funster",
+        "Song: Flick of the Wrist",
+        "Song: Lily of the Valley",
+        "Track listings",
+        "Source: https://musicbrainz.org/release/8b75d351-e511-42af-b0f4-ee10b2663469",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19032",
+      "music_19044",
+      "music_19319"
+    ]
   },
   {
     "category": "Music",
@@ -1713,11 +3313,32 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Album: Sheer Heart Attack",
+      "Song: Stone Cold Crazy",
+      "Joint songwriting",
       "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen",
       "Source: https://www.queenonline.com/news/sheer-heart-attack50-years-on"
     ],
     "dailyEligible": true,
-    "id": "music_19043"
+    "id": "music_19043",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Album: Sheer Heart Attack",
+        "Song: Stone Cold Crazy",
+        "Joint songwriting",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen",
+        "Source: https://www.queenonline.com/news/sheer-heart-attack50-years-on",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19245"
+    ]
   },
   {
     "category": "Music",
@@ -1735,11 +3356,31 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Titles",
-      "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
+      "Missing words",
+      "UK music",
+      "Song: Lily of the Valley",
+      "Song titles",
+      "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th",
+      "Titles"
     ],
     "dailyEligible": true,
-    "id": "music_19044"
+    "id": "music_19044",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Song: Lily of the Valley",
+        "Song titles",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th",
+        "Titles",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19042"
+    ]
   },
   {
     "category": "Music",
@@ -1758,10 +3399,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: A Night at the Opera",
+      "UK Albums Chart",
+      "Number-one albums",
       "Source: https://store-au.queenonline.com/collections/a-night-at-the-opera"
     ],
     "dailyEligible": true,
-    "id": "music_19045"
+    "id": "music_19045",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: A Night at the Opera",
+        "UK Albums Chart",
+        "Number-one albums",
+        "Source: https://store-au.queenonline.com/collections/a-night-at-the-opera",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1780,10 +3438,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: A Night at the Opera",
+      "Song: Death on Two Legs",
+      "Opening tracks",
       "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19046"
+    "id": "music_19046",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: A Night at the Opera",
+        "Song: Death on Two Legs",
+        "Opening tracks",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1802,10 +3477,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: A Night at the Opera",
+      "Song: God Save the Queen",
+      "Instrumentals",
+      "Closing tracks",
       "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19047"
+    "id": "music_19047",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: A Night at the Opera",
+        "Song: God Save the Queen",
+        "Instrumentals",
+        "Closing tracks",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1824,10 +3518,28 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: You're My Best Friend",
+      "Songwriter: John Deacon",
       "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19048"
+    "id": "music_19048",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: You're My Best Friend",
+        "Songwriter: John Deacon",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19053"
+    ]
   },
   {
     "category": "Music",
@@ -1846,10 +3558,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: '39",
+      "Songwriter: Brian May",
+      "Science fiction",
       "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19049"
+    "id": "music_19049",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: '39",
+        "Songwriter: Brian May",
+        "Science fiction",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1868,10 +3597,28 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: I'm in Love with My Car",
+      "Songwriter: Roger Taylor",
       "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19050"
+    "id": "music_19050",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: I'm in Love with My Car",
+        "Songwriter: Roger Taylor",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19051"
+    ]
   },
   {
     "category": "Music",
@@ -1890,10 +3637,38 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: Bohemian Rhapsody",
+      "Song: I'm in Love with My Car",
+      "B-sides",
+      "UK releases",
       "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19051"
+    "id": "music_19051",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: Bohemian Rhapsody",
+        "Song: I'm in Love with My Car",
+        "B-sides",
+        "UK releases",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19050",
+      "music_19178",
+      "music_19282",
+      "music_19387",
+      "music_19389",
+      "music_19446",
+      "music_19469"
+    ]
   },
   {
     "category": "Music",
@@ -1912,10 +3687,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: You're My Best Friend",
+      "Song: '39",
+      "B-sides",
+      "UK releases",
       "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19052"
+    "id": "music_19052",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: You're My Best Friend",
+        "Song: '39",
+        "B-sides",
+        "UK releases",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1934,10 +3728,32 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Instruments",
+      "UK music",
+      "Song: You're My Best Friend",
+      "Member: John Deacon",
+      "Electric piano",
+      "Wurlitzer",
       "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19053"
+    "id": "music_19053",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Instruments",
+        "UK music",
+        "Song: You're My Best Friend",
+        "Member: John Deacon",
+        "Electric piano",
+        "Wurlitzer",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19048"
+    ]
   },
   {
     "category": "Music",
@@ -1955,11 +3771,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Vocals",
-      "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
+      "Vocal credits",
+      "UK music",
+      "Song: Good Company",
+      "Lead vocals",
+      "Vocalist: Brian May",
+      "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm",
+      "Vocals"
     ],
     "dailyEligible": true,
-    "id": "music_19054"
+    "id": "music_19054",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Vocal credits",
+        "UK music",
+        "Song: Good Company",
+        "Lead vocals",
+        "Vocalist: Brian May",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm",
+        "Vocals",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1978,10 +3813,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: A Night at the Opera",
+      "Song: The Prophet's Song",
+      "Track duration",
       "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19055"
+    "id": "music_19055",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: A Night at the Opera",
+        "Song: The Prophet's Song",
+        "Track duration",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -1999,11 +3851,31 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Titles",
-      "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
+      "Missing words",
+      "UK music",
+      "Song: Lazing on a Sunday Afternoon",
+      "Song titles",
+      "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th",
+      "Titles"
     ],
     "dailyEligible": true,
-    "id": "music_19056"
+    "id": "music_19056",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Song: Lazing on a Sunday Afternoon",
+        "Song titles",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th",
+        "Titles",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19349"
+    ]
   },
   {
     "category": "Music",
@@ -2021,11 +3893,31 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Titles",
-      "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
+      "Missing words",
+      "UK music",
+      "Song: Seaside Rendezvous",
+      "Song titles",
+      "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th",
+      "Titles"
     ],
     "dailyEligible": true,
-    "id": "music_19057"
+    "id": "music_19057",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Song: Seaside Rendezvous",
+        "Song titles",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th",
+        "Titles",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19348"
+    ]
   },
   {
     "category": "Music",
@@ -2044,10 +3936,35 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Music videos",
+      "UK music",
+      "Song: Bohemian Rhapsody",
+      "Director: Bruce Gowers",
+      "Promotional videos",
       "Source: https://www.queenonline.com/news/bohemian-rhapsody-1-billion-views-on-you-tube"
     ],
     "dailyEligible": true,
-    "id": "music_19058"
+    "id": "music_19058",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Music videos",
+        "UK music",
+        "Song: Bohemian Rhapsody",
+        "Director: Bruce Gowers",
+        "Promotional videos",
+        "Source: https://www.queenonline.com/news/bohemian-rhapsody-1-billion-views-on-you-tube",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19178",
+      "music_19282",
+      "music_19387",
+      "music_19389",
+      "music_19446",
+      "music_19469"
+    ]
   },
   {
     "category": "Music",
@@ -2066,10 +3983,35 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Music videos",
+      "UK music",
+      "Song: Bohemian Rhapsody",
+      "Promotional videos",
+      "Production costs",
       "Source: https://www.queenonline.com/news/bohemian-rhapsody-1-billion-views-on-you-tube"
     ],
     "dailyEligible": true,
-    "id": "music_19059"
+    "id": "music_19059",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Music videos",
+        "UK music",
+        "Song: Bohemian Rhapsody",
+        "Promotional videos",
+        "Production costs",
+        "Source: https://www.queenonline.com/news/bohemian-rhapsody-1-billion-views-on-you-tube",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19178",
+      "music_19282",
+      "music_19387",
+      "music_19389",
+      "music_19446",
+      "music_19469"
+    ]
   },
   {
     "category": "Music",
@@ -2087,11 +4029,40 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.queenonline.com/news/bohemian-rhapsody-1-billion-views-on-you-tube"
+      "Chart achievements",
+      "UK music",
+      "Song: Bohemian Rhapsody",
+      "UK Singles Chart",
+      "Number-one singles",
+      "Chart duration",
+      "Source: https://www.queenonline.com/news/bohemian-rhapsody-1-billion-views-on-you-tube",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19060"
+    "id": "music_19060",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "Song: Bohemian Rhapsody",
+        "UK Singles Chart",
+        "Number-one singles",
+        "Chart duration",
+        "Source: https://www.queenonline.com/news/bohemian-rhapsody-1-billion-views-on-you-tube",
+        "Charts",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19178",
+      "music_19282",
+      "music_19387",
+      "music_19389",
+      "music_19446",
+      "music_19469"
+    ]
   },
   {
     "category": "Music",
@@ -2110,10 +4081,39 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Music videos",
+      "UK music",
+      "2019",
+      "2010s",
+      "Song: Bohemian Rhapsody",
+      "YouTube",
+      "Viewing milestones",
       "Source: https://www.queenonline.com/news/bohemian-rhapsody-1-billion-views-on-you-tube"
     ],
     "dailyEligible": true,
-    "id": "music_19061"
+    "id": "music_19061",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Music videos",
+        "UK music",
+        "2019",
+        "2010s",
+        "Song: Bohemian Rhapsody",
+        "YouTube",
+        "Viewing milestones",
+        "Source: https://www.queenonline.com/news/bohemian-rhapsody-1-billion-views-on-you-tube",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19178",
+      "music_19282",
+      "music_19387",
+      "music_19389",
+      "music_19446",
+      "music_19469"
+    ]
   },
   {
     "category": "Music",
@@ -2132,10 +4132,35 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Career",
+      "UK music",
+      "Song: Bohemian Rhapsody",
+      "Radio promotion",
+      "Radio DJ: Kenny Everett",
       "Source: https://queenonline.com/features/bohemian-rhapsody-at-40-a-little-silhouetto-of-bohemian-rhapsody-fan-feature-by-patrick-lemieux"
     ],
     "dailyEligible": true,
-    "id": "music_19062"
+    "id": "music_19062",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Career",
+        "UK music",
+        "Song: Bohemian Rhapsody",
+        "Radio promotion",
+        "Radio DJ: Kenny Everett",
+        "Source: https://queenonline.com/features/bohemian-rhapsody-at-40-a-little-silhouetto-of-bohemian-rhapsody-fan-feature-by-patrick-lemieux",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19178",
+      "music_19282",
+      "music_19387",
+      "music_19389",
+      "music_19446",
+      "music_19469"
+    ]
   },
   {
     "category": "Music",
@@ -2154,10 +4179,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Tours",
+      "UK music",
+      "1975",
+      "1970s",
+      "Venue: Hammersmith Odeon",
+      "London",
+      "Christmas concerts",
+      "Televised concerts",
       "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-ogre-battle-episode-14"
     ],
     "dailyEligible": true,
-    "id": "music_19063"
+    "id": "music_19063",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tours",
+        "UK music",
+        "1975",
+        "1970s",
+        "Venue: Hammersmith Odeon",
+        "London",
+        "Christmas concerts",
+        "Televised concerts",
+        "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-ogre-battle-episode-14",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -2176,10 +4224,35 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Live albums",
+      "UK music",
+      "1975",
+      "2015",
+      "1970s",
+      "2010s",
+      "Album: A Night at the Odeon",
+      "Christmas concerts",
+      "Archive releases",
       "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-ogre-battle-episode-14"
     ],
     "dailyEligible": true,
-    "id": "music_19064"
+    "id": "music_19064",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live albums",
+        "UK music",
+        "1975",
+        "2015",
+        "1970s",
+        "2010s",
+        "Album: A Night at the Odeon",
+        "Christmas concerts",
+        "Archive releases",
+        "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-ogre-battle-episode-14",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -2197,11 +4270,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Production",
-      "Source: https://store.queenonline.com/products/a-day-at-the-races-blue-marbled-vinyl"
+      "Recording credits",
+      "UK music",
+      "Album: A Day at the Races",
+      "Self-production",
+      "Studio albums",
+      "Source: https://store.queenonline.com/products/a-day-at-the-races-blue-marbled-vinyl",
+      "Production"
     ],
     "dailyEligible": true,
-    "id": "music_19065"
+    "id": "music_19065",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Album: A Day at the Races",
+        "Self-production",
+        "Studio albums",
+        "Source: https://store.queenonline.com/products/a-day-at-the-races-blue-marbled-vinyl",
+        "Production",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -2219,11 +4311,28 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Production",
-      "Source: https://store.queenonline.com/products/a-day-at-the-races-blue-marbled-vinyl"
+      "Recording credits",
+      "UK music",
+      "Album: A Day at the Races",
+      "Engineer: Mike Stone",
+      "Source: https://store.queenonline.com/products/a-day-at-the-races-blue-marbled-vinyl",
+      "Production"
     ],
     "dailyEligible": true,
-    "id": "music_19066"
+    "id": "music_19066",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Album: A Day at the Races",
+        "Engineer: Mike Stone",
+        "Source: https://store.queenonline.com/products/a-day-at-the-races-blue-marbled-vinyl",
+        "Production",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -2242,10 +4351,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "1976",
+      "1970s",
+      "Album: A Day at the Races",
+      "Release years",
       "Source: https://www.queenonline.com/news/a-day-at-the-races48-years-on"
     ],
     "dailyEligible": true,
-    "id": "music_19067"
+    "id": "music_19067",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "1976",
+        "1970s",
+        "Album: A Day at the Races",
+        "Release years",
+        "Source: https://www.queenonline.com/news/a-day-at-the-races48-years-on",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -2264,10 +4392,32 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: A Day at the Races",
+      "Song: Tie Your Mother Down",
+      "Opening tracks",
       "Source: https://www.ultimatequeen.co.uk/queen/songs/a-day-at-the-races.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19068"
+    "id": "music_19068",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: A Day at the Races",
+        "Song: Tie Your Mother Down",
+        "Opening tracks",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/a-day-at-the-races.htm",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19321",
+      "music_19510",
+      "music_19558"
+    ]
   },
   {
     "category": "Music",
@@ -2286,10 +4436,28 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: You and I",
+      "Songwriter: John Deacon",
       "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
     ],
     "dailyEligible": true,
-    "id": "music_19069"
+    "id": "music_19069",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: You and I",
+        "Songwriter: John Deacon",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19321"
+    ]
   },
   {
     "category": "Music",
@@ -2308,10 +4476,25 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Drowse",
+      "Songwriter: Roger Taylor",
       "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
     ],
     "dailyEligible": true,
-    "id": "music_19070"
+    "id": "music_19070",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Drowse",
+        "Songwriter: Roger Taylor",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -2329,11 +4512,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Vocals",
-      "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
+      "Vocal credits",
+      "UK music",
+      "Song: Long Away",
+      "Lead vocals",
+      "Vocalist: Brian May",
+      "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen",
+      "Vocals"
     ],
     "dailyEligible": true,
-    "id": "music_19071"
+    "id": "music_19071",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Vocal credits",
+        "UK music",
+        "Song: Long Away",
+        "Lead vocals",
+        "Vocalist: Brian May",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen",
+        "Vocals",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -2352,10 +4554,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Album: A Day at the Races",
+      "Song: Teo Torriatte (Let Us Cling Together)",
+      "Japanese releases",
+      "Japanese-language recordings",
       "Source: https://www.queenonline.com/news/press-release-queen-a-day-at-the-races-50th-anniversary-release"
     ],
     "dailyEligible": true,
-    "id": "music_19072"
+    "id": "music_19072",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Album: A Day at the Races",
+        "Song: Teo Torriatte (Let Us Cling Together)",
+        "Japanese releases",
+        "Japanese-language recordings",
+        "Source: https://www.queenonline.com/news/press-release-queen-a-day-at-the-races-50th-anniversary-release",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -2374,10 +4595,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Teo Torriatte (Let Us Cling Together)",
+      "Songwriter: Brian May",
+      "Japanese fans",
       "Source: https://www.queenonline.com/news/watch-queen-the-greatest-queen-in-japan-part-1-queenmania-episode-14"
     ],
     "dailyEligible": true,
-    "id": "music_19073"
+    "id": "music_19073",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Teo Torriatte (Let Us Cling Together)",
+        "Songwriter: Brian May",
+        "Japanese fans",
+        "Source: https://www.queenonline.com/news/watch-queen-the-greatest-queen-in-japan-part-1-queenmania-episode-14",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -2395,11 +4633,28 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Titles",
-      "Source: https://www.ultimatequeen.co.uk/queen/songs/a-day-at-the-races.htm"
+      "Missing words",
+      "UK music",
+      "Song: The Millionaire Waltz",
+      "Song titles",
+      "Source: https://www.ultimatequeen.co.uk/queen/songs/a-day-at-the-races.htm",
+      "Titles"
     ],
     "dailyEligible": true,
-    "id": "music_19074"
+    "id": "music_19074",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Song: The Millionaire Waltz",
+        "Song titles",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/a-day-at-the-races.htm",
+        "Titles",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -2417,11 +4672,28 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Titles",
-      "Source: https://www.ultimatequeen.co.uk/queen/songs/a-day-at-the-races.htm"
+      "Missing words",
+      "UK music",
+      "Song: Good Old-Fashioned Lover Boy",
+      "Song titles",
+      "Source: https://www.ultimatequeen.co.uk/queen/songs/a-day-at-the-races.htm",
+      "Titles"
     ],
     "dailyEligible": true,
-    "id": "music_19075"
+    "id": "music_19075",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Song: Good Old-Fashioned Lover Boy",
+        "Song titles",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/a-day-at-the-races.htm",
+        "Titles",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -2440,10 +4712,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "1977",
+      "1970s",
+      "EP: Queen's First EP",
+      "Song: Good Old-Fashioned Lover Boy",
+      "EPs",
+      "Lead tracks",
       "Source: https://www.ultimatequeen.co.uk/queen/songs/a-day-at-the-races.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19076"
+    "id": "music_19076",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "1977",
+        "1970s",
+        "EP: Queen's First EP",
+        "Song: Good Old-Fashioned Lover Boy",
+        "EPs",
+        "Lead tracks",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/a-day-at-the-races.htm",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -2461,11 +4756,36 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/charts/singles-chart/19761205/7501/"
+      "Chart achievements",
+      "UK music",
+      "1976",
+      "1970s",
+      "Song: Somebody to Love",
+      "UK Singles Chart",
+      "Related act: Showaddywaddy",
+      "Related song: Under the Moon of Love",
+      "Source: https://www.officialcharts.com/charts/singles-chart/19761205/7501/",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19077"
+    "id": "music_19077",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1976",
+        "1970s",
+        "Song: Somebody to Love",
+        "UK Singles Chart",
+        "Related act: Showaddywaddy",
+        "Related song: Under the Moon of Love",
+        "Source: https://www.officialcharts.com/charts/singles-chart/19761205/7501/",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -2484,10 +4804,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Tours",
+      "UK music",
+      "1976",
+      "1970s",
+      "Venue: Hyde Park",
+      "London",
+      "Free concerts",
+      "Outdoor concerts",
       "Source: https://www.queenconcerts.com/live/queen/1976-summer.html"
     ],
     "dailyEligible": true,
-    "id": "music_19078"
+    "id": "music_19078",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tours",
+        "UK music",
+        "1976",
+        "1970s",
+        "Venue: Hyde Park",
+        "London",
+        "Free concerts",
+        "Outdoor concerts",
+        "Source: https://www.queenconcerts.com/live/queen/1976-summer.html",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -2506,10 +4849,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "1977",
+      "1970s",
+      "Album: News of the World",
+      "Release years",
       "Source: https://www.queenonline.com/news/news-of-the-world47-years-on"
     ],
     "dailyEligible": true,
-    "id": "music_19079"
+    "id": "music_19079",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "1977",
+        "1970s",
+        "Album: News of the World",
+        "Release years",
+        "Source: https://www.queenonline.com/news/news-of-the-world47-years-on",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -2527,11 +4889,32 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Artwork",
-      "Source: https://www.queenonline.com/features/news-of-the-world-by-jim-jenkins"
+      "Album artwork",
+      "UK music",
+      "Album: News of the World",
+      "Illustrator: Frank Kelly Freas",
+      "Science fiction",
+      "Illustration",
+      "Source: https://www.queenonline.com/features/news-of-the-world-by-jim-jenkins",
+      "Artwork"
     ],
     "dailyEligible": true,
-    "id": "music_19080"
+    "id": "music_19080",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Album artwork",
+        "UK music",
+        "Album: News of the World",
+        "Illustrator: Frank Kelly Freas",
+        "Science fiction",
+        "Illustration",
+        "Source: https://www.queenonline.com/features/news-of-the-world-by-jim-jenkins",
+        "Artwork",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -2549,11 +4932,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Artwork",
-      "Source: https://www.queenonline.com/features/news-of-the-world-by-jim-jenkins"
+      "Album artwork",
+      "UK music",
+      "Album: News of the World",
+      "Cover characters",
+      "Robot: Frank",
+      "Source: https://www.queenonline.com/features/news-of-the-world-by-jim-jenkins",
+      "Artwork"
     ],
     "dailyEligible": true,
-    "id": "music_19081"
+    "id": "music_19081",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Album artwork",
+        "UK music",
+        "Album: News of the World",
+        "Cover characters",
+        "Robot: Frank",
+        "Source: https://www.queenonline.com/features/news-of-the-world-by-jim-jenkins",
+        "Artwork",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -2571,11 +4973,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Production",
-      "Source: https://musicbrainz.org/release/0060992e-439c-34b0-9aeb-9df1dcef23f3"
+      "Recording credits",
+      "UK music",
+      "Album: News of the World",
+      "Producer: Mike Stone",
+      "Co-production",
+      "Source: https://musicbrainz.org/release/0060992e-439c-34b0-9aeb-9df1dcef23f3",
+      "Production"
     ],
     "dailyEligible": true,
-    "id": "music_19082"
+    "id": "music_19082",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Album: News of the World",
+        "Producer: Mike Stone",
+        "Co-production",
+        "Source: https://musicbrainz.org/release/0060992e-439c-34b0-9aeb-9df1dcef23f3",
+        "Production",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -2594,11 +5015,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: We Will Rock You",
+      "Songwriter: Brian May",
       "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
       "Source: https://prog-atlas.com/crossover-prog/queen/news-of-the-world/"
     ],
     "dailyEligible": true,
-    "id": "music_19083"
+    "id": "music_19083",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: We Will Rock You",
+        "Songwriter: Brian May",
+        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
+        "Source: https://prog-atlas.com/crossover-prog/queen/news-of-the-world/",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19085",
+      "music_19528"
+    ]
   },
   {
     "category": "Music",
@@ -2617,11 +5058,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: We Are the Champions",
+      "Songwriter: Freddie Mercury",
       "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
       "Source: https://prog-atlas.com/crossover-prog/queen/news-of-the-world/"
     ],
     "dailyEligible": true,
-    "id": "music_19084"
+    "id": "music_19084",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: We Are the Champions",
+        "Songwriter: Freddie Mercury",
+        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
+        "Source: https://prog-atlas.com/crossover-prog/queen/news-of-the-world/",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19179",
+      "music_19252"
+    ]
   },
   {
     "category": "Music",
@@ -2640,11 +5101,38 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: We Are the Champions",
+      "Song: We Will Rock You",
+      "B-sides",
+      "UK releases",
       "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
       "Source: https://prog-atlas.com/crossover-prog/queen/news-of-the-world/"
     ],
     "dailyEligible": true,
-    "id": "music_19085"
+    "id": "music_19085",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: We Are the Champions",
+        "Song: We Will Rock You",
+        "B-sides",
+        "UK releases",
+        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
+        "Source: https://prog-atlas.com/crossover-prog/queen/news-of-the-world/",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19083",
+      "music_19179",
+      "music_19393",
+      "music_19403",
+      "music_19563"
+    ]
   },
   {
     "category": "Music",
@@ -2662,11 +5150,37 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/artist/21275/queen/"
+      "Chart achievements",
+      "UK music",
+      "1977",
+      "1970s",
+      "Song: We Are the Champions",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/artist/21275/queen/",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19086"
+    "id": "music_19086",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1977",
+        "1970s",
+        "Song: We Are the Champions",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Charts",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19179"
+    ]
   },
   {
     "category": "Music",
@@ -2684,11 +5198,39 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/charts/singles-chart/19771113/7501/"
+      "Chart achievements",
+      "UK music",
+      "1977",
+      "1970s",
+      "Song: We Are the Champions",
+      "UK Singles Chart",
+      "Related act: ABBA",
+      "Related song: The Name of the Game",
+      "Source: https://www.officialcharts.com/charts/singles-chart/19771113/7501/",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19087"
+    "id": "music_19087",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1977",
+        "1970s",
+        "Song: We Are the Champions",
+        "UK Singles Chart",
+        "Related act: ABBA",
+        "Related song: The Name of the Game",
+        "Source: https://www.officialcharts.com/charts/singles-chart/19771113/7501/",
+        "Charts",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19179"
+    ]
   },
   {
     "category": "Music",
@@ -2707,11 +5249,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Spread Your Wings",
+      "Songwriter: John Deacon",
       "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
       "Source: https://prog-atlas.com/crossover-prog/queen/news-of-the-world/"
     ],
     "dailyEligible": true,
-    "id": "music_19088"
+    "id": "music_19088",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Spread Your Wings",
+        "Songwriter: John Deacon",
+        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
+        "Source: https://prog-atlas.com/crossover-prog/queen/news-of-the-world/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -2730,10 +5288,36 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: Spread Your Wings",
+      "Song: Sheer Heart Attack",
+      "Songwriter: Roger Taylor",
+      "B-sides",
+      "UK releases",
       "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19089"
+    "id": "music_19089",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: Spread Your Wings",
+        "Song: Sheer Heart Attack",
+        "Songwriter: Roger Taylor",
+        "B-sides",
+        "UK releases",
+        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19090",
+      "music_19091",
+      "music_19369"
+    ]
   },
   {
     "category": "Music",
@@ -2752,10 +5336,30 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: News of the World",
+      "Song: Sheer Heart Attack",
+      "Album tracks",
       "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19090"
+    "id": "music_19090",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: News of the World",
+        "Song: Sheer Heart Attack",
+        "Album tracks",
+        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19089"
+    ]
   },
   {
     "category": "Music",
@@ -2774,11 +5378,30 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Sheer Heart Attack",
+      "Songwriter: Roger Taylor",
       "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
       "Source: https://prog-atlas.com/crossover-prog/queen/news-of-the-world/"
     ],
     "dailyEligible": true,
-    "id": "music_19091"
+    "id": "music_19091",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Sheer Heart Attack",
+        "Songwriter: Roger Taylor",
+        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
+        "Source: https://prog-atlas.com/crossover-prog/queen/news-of-the-world/",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19089"
+    ]
   },
   {
     "category": "Music",
@@ -2796,12 +5419,32 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Vocals",
+      "Vocal credits",
+      "UK music",
+      "Song: Sleeping on the Sidewalk",
+      "Lead vocals",
+      "Vocalist: Brian May",
       "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
-      "Source: https://www.queenpedia.com/index.php?title=News_Of_The_World"
+      "Source: https://www.queenpedia.com/index.php?title=News_Of_The_World",
+      "Vocals"
     ],
     "dailyEligible": true,
-    "id": "music_19092"
+    "id": "music_19092",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Vocal credits",
+        "UK music",
+        "Song: Sleeping on the Sidewalk",
+        "Lead vocals",
+        "Vocalist: Brian May",
+        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
+        "Source: https://www.queenpedia.com/index.php?title=News_Of_The_World",
+        "Vocals",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -2820,11 +5463,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Who Needs You",
+      "Songwriter: John Deacon",
       "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
       "Source: https://prog-atlas.com/crossover-prog/queen/news-of-the-world/"
     ],
     "dailyEligible": true,
-    "id": "music_19093"
+    "id": "music_19093",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Who Needs You",
+        "Songwriter: John Deacon",
+        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
+        "Source: https://prog-atlas.com/crossover-prog/queen/news-of-the-world/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -2842,11 +5501,31 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Titles",
-      "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm"
+      "Missing words",
+      "UK music",
+      "Song: Fight from the Inside",
+      "Song titles",
+      "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
+      "Titles"
     ],
     "dailyEligible": true,
-    "id": "music_19094"
+    "id": "music_19094",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Song: Fight from the Inside",
+        "Song titles",
+        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
+        "Titles",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19369"
+    ]
   },
   {
     "category": "Music",
@@ -2865,10 +5544,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: News of the World",
+      "Song: My Melancholy Blues",
+      "Songwriter: Freddie Mercury",
+      "Piano",
+      "Closing tracks",
       "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19095"
+    "id": "music_19095",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: News of the World",
+        "Song: My Melancholy Blues",
+        "Songwriter: Freddie Mercury",
+        "Piano",
+        "Closing tracks",
+        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -2886,11 +5586,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Vocals",
-      "Source: https://www.queenonline.com/news/all-dead-all-dead-unheard-freddie-lead-vocal-and-new-animated-video"
+      "Vocal credits",
+      "UK music",
+      "Song: All Dead, All Dead",
+      "Lead vocals",
+      "Vocalist: Brian May",
+      "Source: https://www.queenonline.com/news/all-dead-all-dead-unheard-freddie-lead-vocal-and-new-animated-video",
+      "Vocals"
     ],
     "dailyEligible": true,
-    "id": "music_19096"
+    "id": "music_19096",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Vocal credits",
+        "UK music",
+        "Song: All Dead, All Dead",
+        "Lead vocals",
+        "Vocalist: Brian May",
+        "Source: https://www.queenonline.com/news/all-dead-all-dead-unheard-freddie-lead-vocal-and-new-animated-video",
+        "Vocals",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -2908,11 +5627,36 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Rarities",
-      "Source: https://www.queenonline.com/news/all-dead-all-dead-unheard-freddie-lead-vocal-and-new-animated-video"
+      "Rare recordings",
+      "UK music",
+      "2017",
+      "2010s",
+      "Song: All Dead, All Dead",
+      "Alternate recordings",
+      "Lead vocals",
+      "Vocalist: Freddie Mercury",
+      "Source: https://www.queenonline.com/news/all-dead-all-dead-unheard-freddie-lead-vocal-and-new-animated-video",
+      "Rarities"
     ],
     "dailyEligible": true,
-    "id": "music_19097"
+    "id": "music_19097",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Rare recordings",
+        "UK music",
+        "2017",
+        "2010s",
+        "Song: All Dead, All Dead",
+        "Alternate recordings",
+        "Lead vocals",
+        "Vocalist: Freddie Mercury",
+        "Source: https://www.queenonline.com/news/all-dead-all-dead-unheard-freddie-lead-vocal-and-new-animated-video",
+        "Rarities",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -2931,10 +5675,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Music videos",
+      "UK music",
+      "2017",
+      "2010s",
+      "Song: All Dead, All Dead",
+      "Animation",
+      "Character: Pixie",
       "Source: https://brianmay.com/queen-news/2017/10/queen-unveil-unheard-freddie-mercury-vocals-in-alternative-version-of-all-dead-all-dead-with-animated-video/"
     ],
     "dailyEligible": true,
-    "id": "music_19098"
+    "id": "music_19098",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Music videos",
+        "UK music",
+        "2017",
+        "2010s",
+        "Song: All Dead, All Dead",
+        "Animation",
+        "Character: Pixie",
+        "Source: https://brianmay.com/queen-news/2017/10/queen-unveil-unheard-freddie-mercury-vocals-in-alternative-version-of-all-dead-all-dead-with-animated-video/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -2952,11 +5717,34 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Rarities",
-      "Source: https://www.queenonline.com/news/press-release-news-of-the-world-40th-anniversary-edition"
+      "Rare recordings",
+      "UK music",
+      "Album: News of the World",
+      "Anniversary editions",
+      "Release: Raw Sessions",
+      "Alternate recordings",
+      "Box sets",
+      "Source: https://www.queenonline.com/news/press-release-news-of-the-world-40th-anniversary-edition",
+      "Rarities"
     ],
     "dailyEligible": true,
-    "id": "music_19099"
+    "id": "music_19099",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Rare recordings",
+        "UK music",
+        "Album: News of the World",
+        "Anniversary editions",
+        "Release: Raw Sessions",
+        "Alternate recordings",
+        "Box sets",
+        "Source: https://www.queenonline.com/news/press-release-news-of-the-world-40th-anniversary-edition",
+        "Rarities",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -2974,11 +5762,42 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Rarities",
-      "Source: https://www.queenonline.com/news/press-release-news-of-the-world-40th-anniversary-edition"
+      "Rare recordings",
+      "UK music",
+      "2017",
+      "2010s",
+      "Album: News of the World",
+      "Film: Queen: The American Dream",
+      "Documentaries",
+      "Box sets",
+      "Source: https://www.queenonline.com/news/press-release-news-of-the-world-40th-anniversary-edition",
+      "Rarities"
     ],
     "dailyEligible": true,
-    "id": "music_19100"
+    "id": "music_19100",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Rare recordings",
+        "UK music",
+        "2017",
+        "2010s",
+        "Album: News of the World",
+        "Film: Queen: The American Dream",
+        "Documentaries",
+        "Box sets",
+        "Source: https://www.queenonline.com/news/press-release-news-of-the-world-40th-anniversary-edition",
+        "Rarities",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "2017",
+        "2010s",
+        "Film: Queen: The American Dream"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -2997,11 +5816,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "1978",
+      "1970s",
+      "Album: Jazz",
+      "Release years",
       "Source: https://en.wikipedia.org/wiki/Jazz_(Queen_album)",
       "Source: https://www.queenonline.com/news/jazz46-years-on"
     ],
     "dailyEligible": true,
-    "id": "music_19101"
+    "id": "music_19101",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "1978",
+        "1970s",
+        "Album: Jazz",
+        "Release years",
+        "Source: https://en.wikipedia.org/wiki/Jazz_(Queen_album)",
+        "Source: https://www.queenonline.com/news/jazz46-years-on",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -3019,12 +5858,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "Album: Jazz",
+      "Producer: Roy Thomas Baker",
       "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm",
-      "Source: https://www.musik-sammler.de/release/queen-jazz-lp-279474/"
+      "Source: https://www.musik-sammler.de/release/queen-jazz-lp-279474/",
+      "Production"
     ],
     "dailyEligible": true,
-    "id": "music_19102"
+    "id": "music_19102",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Album: Jazz",
+        "Producer: Roy Thomas Baker",
+        "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm",
+        "Source: https://www.musik-sammler.de/release/queen-jazz-lp-279474/",
+        "Production",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -3042,12 +5899,34 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "Album: Jazz",
+      "Recording locations",
+      "France",
+      "Switzerland",
       "Source: https://en.wikipedia.org/wiki/Jazz_(Queen_album)",
-      "Source: https://www.queenonline.com/news/jazz46-years-on"
+      "Source: https://www.queenonline.com/news/jazz46-years-on",
+      "Production"
     ],
     "dailyEligible": true,
-    "id": "music_19103"
+    "id": "music_19103",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Album: Jazz",
+        "Recording locations",
+        "France",
+        "Switzerland",
+        "Source: https://en.wikipedia.org/wiki/Jazz_(Queen_album)",
+        "Source: https://www.queenonline.com/news/jazz46-years-on",
+        "Production",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -3066,11 +5945,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: Jazz",
+      "Song: Mustapha",
+      "Opening tracks",
       "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm",
       "Source: https://www.musik-sammler.de/release/queen-jazz-lp-279474/"
     ],
     "dailyEligible": true,
-    "id": "music_19104"
+    "id": "music_19104",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: Jazz",
+        "Song: Mustapha",
+        "Opening tracks",
+        "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm",
+        "Source: https://www.musik-sammler.de/release/queen-jazz-lp-279474/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -3089,10 +5986,28 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Fat Bottomed Girls",
+      "Songwriter: Brian May",
       "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19105"
+    "id": "music_19105",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Fat Bottomed Girls",
+        "Songwriter: Brian May",
+        "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19107"
+    ]
   },
   {
     "category": "Music",
@@ -3111,10 +6026,25 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Bicycle Race",
+      "Songwriter: Freddie Mercury",
       "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19106"
+    "id": "music_19106",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Bicycle Race",
+        "Songwriter: Freddie Mercury",
+        "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -3133,10 +6063,34 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: Bicycle Race",
+      "Song: Fat Bottomed Girls",
+      "Seven-inch singles",
+      "UK releases",
       "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19107"
+    "id": "music_19107",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: Bicycle Race",
+        "Song: Fat Bottomed Girls",
+        "Seven-inch singles",
+        "UK releases",
+        "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19105",
+      "music_19108",
+      "music_19530"
+    ]
   },
   {
     "category": "Music",
@@ -3154,11 +6108,35 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/artist/21275/queen/"
+      "Chart achievements",
+      "UK music",
+      "Song: Bicycle Race",
+      "Song: Fat Bottomed Girls",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/artist/21275/queen/",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19108"
+    "id": "music_19108",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "Song: Bicycle Race",
+        "Song: Fat Bottomed Girls",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Charts",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19107"
+    ]
   },
   {
     "category": "Music",
@@ -3176,11 +6154,37 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/artist/21275/queen/"
+      "Chart achievements",
+      "UK music",
+      "1979",
+      "1970s",
+      "Song: Don't Stop Me Now",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/artist/21275/queen/",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19109"
+    "id": "music_19109",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1979",
+        "1970s",
+        "Song: Don't Stop Me Now",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Charts",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19529"
+    ]
   },
   {
     "category": "Music",
@@ -3199,10 +6203,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Album: Jazz",
+      "Song: If You Can't Beat Them",
+      "Songwriter: John Deacon",
       "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19110"
+    "id": "music_19110",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Album: Jazz",
+        "Song: If You Can't Beat Them",
+        "Songwriter: John Deacon",
+        "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -3221,10 +6242,28 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: In Only Seven Days",
+      "Songwriter: John Deacon",
       "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19111"
+    "id": "music_19111",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: In Only Seven Days",
+        "Songwriter: John Deacon",
+        "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19316"
+    ]
   },
   {
     "category": "Music",
@@ -3242,11 +6281,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Vocals",
-      "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm"
+      "Vocal credits",
+      "UK music",
+      "Song: Leaving Home Ain't Easy",
+      "Lead vocals",
+      "Vocalist: Brian May",
+      "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm",
+      "Vocals"
     ],
     "dailyEligible": true,
-    "id": "music_19112"
+    "id": "music_19112",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Vocal credits",
+        "UK music",
+        "Song: Leaving Home Ain't Easy",
+        "Lead vocals",
+        "Vocalist: Brian May",
+        "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm",
+        "Vocals",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -3265,11 +6323,32 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: Jazz",
+      "Song: More of That Jazz",
+      "Closing tracks",
       "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm",
       "Source: https://www.musik-sammler.de/release/queen-jazz-lp-279474/"
     ],
     "dailyEligible": true,
-    "id": "music_19113"
+    "id": "music_19113",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: Jazz",
+        "Song: More of That Jazz",
+        "Closing tracks",
+        "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm",
+        "Source: https://www.musik-sammler.de/release/queen-jazz-lp-279474/",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19354"
+    ]
   },
   {
     "category": "Music",
@@ -3287,11 +6366,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/artist/21275/queen/"
+      "Chart achievements",
+      "UK music",
+      "Album: Jazz",
+      "UK Albums Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/artist/21275/queen/",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19114"
+    "id": "music_19114",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "Album: Jazz",
+        "UK Albums Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -3310,10 +6408,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Career",
+      "UK music",
+      "1978",
+      "1970s",
+      "Album: Jazz",
+      "Launch parties",
+      "Halloween",
+      "New Orleans",
       "Source: https://www.queenonline.com/news/watch-queen-the-greatest-the-parties-episode-35"
     ],
     "dailyEligible": true,
-    "id": "music_19115"
+    "id": "music_19115",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Career",
+        "UK music",
+        "1978",
+        "1970s",
+        "Album: Jazz",
+        "Launch parties",
+        "Halloween",
+        "New Orleans",
+        "Source: https://www.queenonline.com/news/watch-queen-the-greatest-the-parties-episode-35",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -3332,10 +6453,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Live albums",
+      "UK music",
+      "Album: Live Killers",
+      "First live albums",
+      "Concert recordings",
       "Source: https://www.queenonline.com/news/live-killers-45-years-on"
     ],
     "dailyEligible": true,
-    "id": "music_19116"
+    "id": "music_19116",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live albums",
+        "UK music",
+        "Album: Live Killers",
+        "First live albums",
+        "Concert recordings",
+        "Source: https://www.queenonline.com/news/live-killers-45-years-on",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -3354,10 +6492,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Live albums",
+      "UK music",
+      "1979",
+      "1970s",
+      "Album: Live Killers",
+      "Release years",
       "Source: https://www.queenonline.com/news/live-killers-45-years-on"
     ],
     "dailyEligible": true,
-    "id": "music_19117"
+    "id": "music_19117",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live albums",
+        "UK music",
+        "1979",
+        "1970s",
+        "Album: Live Killers",
+        "Release years",
+        "Source: https://www.queenonline.com/news/live-killers-45-years-on",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -3376,10 +6533,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Live albums",
+      "UK music",
+      "1979",
+      "1970s",
+      "Album: Live Killers",
+      "European tours",
+      "Concert recordings",
       "Source: https://www.queenonline.com/news/live-killers-45-years-on"
     ],
     "dailyEligible": true,
-    "id": "music_19118"
+    "id": "music_19118",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live albums",
+        "UK music",
+        "1979",
+        "1970s",
+        "Album: Live Killers",
+        "European tours",
+        "Concert recordings",
+        "Source: https://www.queenonline.com/news/live-killers-45-years-on",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -3398,10 +6576,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Live albums",
+      "UK music",
+      "Album: A Night at the Opera",
+      "Album: Live Killers",
+      "Song: Love of My Life",
+      "Live singles",
       "Source: https://www.queenonline.com/features/the-story-of-love-of-my-life-now-credited-as-one-of-queens-finest-and-most-popular-songs-fan-feature-by-nathan-hodges"
     ],
     "dailyEligible": true,
-    "id": "music_19119"
+    "id": "music_19119",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live albums",
+        "UK music",
+        "Album: A Night at the Opera",
+        "Album: Live Killers",
+        "Song: Love of My Life",
+        "Live singles",
+        "Source: https://www.queenonline.com/features/the-story-of-love-of-my-life-now-credited-as-one-of-queens-finest-and-most-popular-songs-fan-feature-by-nathan-hodges",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19504",
+      "music_19531"
+    ]
   },
   {
     "category": "Music",
@@ -3419,11 +6620,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Production",
-      "Source: https://www.queenonline.com/news/the-game-44-years-on"
+      "Recording credits",
+      "UK music",
+      "Album: The Game",
+      "Producer: Reinhold Mack",
+      "Alias: Mack",
+      "Source: https://www.queenonline.com/news/the-game-44-years-on",
+      "Production"
     ],
     "dailyEligible": true,
-    "id": "music_19120"
+    "id": "music_19120",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Album: The Game",
+        "Producer: Reinhold Mack",
+        "Alias: Mack",
+        "Source: https://www.queenonline.com/news/the-game-44-years-on",
+        "Production",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -3442,11 +6662,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Instruments",
+      "UK music",
+      "Album: The Game",
+      "Synthesiser",
+      "Oberheim OB-X",
+      "Recording technology",
       "Source: https://ultimatequeen.org/queen/songs/the-game.htm",
       "Source: https://www.shanesqueensite.com/project/play-the-game-single"
     ],
     "dailyEligible": true,
-    "id": "music_19121"
+    "id": "music_19121",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Instruments",
+        "UK music",
+        "Album: The Game",
+        "Synthesiser",
+        "Oberheim OB-X",
+        "Recording technology",
+        "Source: https://ultimatequeen.org/queen/songs/the-game.htm",
+        "Source: https://www.shanesqueensite.com/project/play-the-game-single",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -3465,11 +6705,37 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "1980",
+      "1980s",
+      "Album: The Game",
+      "Song: Play the Game",
+      "Opening tracks",
       "Source: https://ultimatequeen.org/queen/songs/the-game.htm",
       "Source: https://www.shanesqueensite.com/project/play-the-game-single"
     ],
     "dailyEligible": true,
-    "id": "music_19122"
+    "id": "music_19122",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "1980",
+        "1980s",
+        "Album: The Game",
+        "Song: Play the Game",
+        "Opening tracks",
+        "Source: https://ultimatequeen.org/queen/songs/the-game.htm",
+        "Source: https://www.shanesqueensite.com/project/play-the-game-single",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19128",
+      "music_19131"
+    ]
   },
   {
     "category": "Music",
@@ -3488,10 +6754,30 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: The Game",
+      "Song: Save Me",
+      "Closing tracks",
       "Source: https://ultimatequeen.org/queen/songs/the-game.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19123"
+    "id": "music_19123",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: The Game",
+        "Song: Save Me",
+        "Closing tracks",
+        "Source: https://ultimatequeen.org/queen/songs/the-game.htm",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19133"
+    ]
   },
   {
     "category": "Music",
@@ -3510,10 +6796,28 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Crazy Little Thing Called Love",
+      "Songwriter: Freddie Mercury",
       "Source: https://ultimatequeen.org/queen/songs/the-game.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19124"
+    "id": "music_19124",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Crazy Little Thing Called Love",
+        "Songwriter: Freddie Mercury",
+        "Source: https://ultimatequeen.org/queen/songs/the-game.htm",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19561"
+    ]
   },
   {
     "category": "Music",
@@ -3531,11 +6835,36 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/charts/uk-top-40-singles-chart/19791125/750140/"
+      "Chart achievements",
+      "UK music",
+      "1979",
+      "1970s",
+      "Song: Crazy Little Thing Called Love",
+      "UK Singles Chart",
+      "Related act: Dr Hook",
+      "Related song: When You're in Love with a Beautiful Woman",
+      "Source: https://www.officialcharts.com/charts/uk-top-40-singles-chart/19791125/750140/",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19125"
+    "id": "music_19125",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1979",
+        "1970s",
+        "Song: Crazy Little Thing Called Love",
+        "UK Singles Chart",
+        "Related act: Dr Hook",
+        "Related song: When You're in Love with a Beautiful Woman",
+        "Source: https://www.officialcharts.com/charts/uk-top-40-singles-chart/19791125/750140/",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -3553,11 +6882,34 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.ultimatequeen.co.uk/miscellaneous/statistics/single-chart-positions.htm"
+      "Chart achievements",
+      "UK music",
+      "Song: Crazy Little Thing Called Love",
+      "Song: Another One Bites the Dust",
+      "US charts",
+      "Billboard Hot 100",
+      "Number-one singles",
+      "Source: https://www.ultimatequeen.co.uk/miscellaneous/statistics/single-chart-positions.htm",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19126"
+    "id": "music_19126",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "Song: Crazy Little Thing Called Love",
+        "Song: Another One Bites the Dust",
+        "US charts",
+        "Billboard Hot 100",
+        "Number-one singles",
+        "Source: https://www.ultimatequeen.co.uk/miscellaneous/statistics/single-chart-positions.htm",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -3576,10 +6928,32 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Another One Bites the Dust",
+      "Songwriter: John Deacon",
+      "Bass guitar",
       "Source: https://en.wikipedia.org/wiki/Another_One_Bites_the_Dust"
     ],
     "dailyEligible": true,
-    "id": "music_19127"
+    "id": "music_19127",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Another One Bites the Dust",
+        "Songwriter: John Deacon",
+        "Bass guitar",
+        "Source: https://en.wikipedia.org/wiki/Another_One_Bites_the_Dust",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19283",
+      "music_19465",
+      "music_19484"
+    ]
   },
   {
     "category": "Music",
@@ -3598,11 +6972,36 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "B-sides",
+      "UK music",
+      "Song: Play the Game",
+      "Song: A Human Body",
+      "Songwriter: Roger Taylor",
+      "Non-album tracks",
+      "UK releases",
       "Source: https://ultimatequeen.org/queen/songs/the-game.htm",
       "Source: https://www.shanesqueensite.com/project/play-the-game-single"
     ],
     "dailyEligible": true,
-    "id": "music_19128"
+    "id": "music_19128",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "B-sides",
+        "UK music",
+        "Song: Play the Game",
+        "Song: A Human Body",
+        "Songwriter: Roger Taylor",
+        "Non-album tracks",
+        "UK releases",
+        "Source: https://ultimatequeen.org/queen/songs/the-game.htm",
+        "Source: https://www.shanesqueensite.com/project/play-the-game-single",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19122"
+    ]
   },
   {
     "category": "Music",
@@ -3621,10 +7020,34 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "B-sides",
+      "UK music",
+      "Song: Another One Bites the Dust",
+      "Song: Dragon Attack",
+      "UK releases",
       "Source: https://en.wikipedia.org/wiki/Another_One_Bites_the_Dust"
     ],
     "dailyEligible": true,
-    "id": "music_19129"
+    "id": "music_19129",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "B-sides",
+        "UK music",
+        "Song: Another One Bites the Dust",
+        "Song: Dragon Attack",
+        "UK releases",
+        "Source: https://en.wikipedia.org/wiki/Another_One_Bites_the_Dust",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19283",
+      "music_19465",
+      "music_19479",
+      "music_19484",
+      "music_19549"
+    ]
   },
   {
     "category": "Music",
@@ -3643,10 +7066,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "B-sides",
+      "UK music",
+      "Song: Another One Bites the Dust",
+      "Song: Don't Try Suicide",
+      "US releases",
       "Source: https://en.wikipedia.org/wiki/Another_One_Bites_the_Dust"
     ],
     "dailyEligible": true,
-    "id": "music_19130"
+    "id": "music_19130",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "B-sides",
+        "UK music",
+        "Song: Another One Bites the Dust",
+        "Song: Don't Try Suicide",
+        "US releases",
+        "Source: https://en.wikipedia.org/wiki/Another_One_Bites_the_Dust",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19283",
+      "music_19465",
+      "music_19484",
+      "music_19551"
+    ]
   },
   {
     "category": "Music",
@@ -3664,11 +7110,33 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.ultimatequeen.co.uk/miscellaneous/statistics/single-chart-positions.htm"
+      "Chart achievements",
+      "UK music",
+      "Song: Play the Game",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.ultimatequeen.co.uk/miscellaneous/statistics/single-chart-positions.htm",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19131"
+    "id": "music_19131",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "Song: Play the Game",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.ultimatequeen.co.uk/miscellaneous/statistics/single-chart-positions.htm",
+        "Charts",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19122"
+    ]
   },
   {
     "category": "Music",
@@ -3686,11 +7154,35 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.ultimatequeen.co.uk/miscellaneous/statistics/single-chart-positions.htm"
+      "Chart achievements",
+      "UK music",
+      "Song: Another One Bites the Dust",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.ultimatequeen.co.uk/miscellaneous/statistics/single-chart-positions.htm",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19132"
+    "id": "music_19132",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "Song: Another One Bites the Dust",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.ultimatequeen.co.uk/miscellaneous/statistics/single-chart-positions.htm",
+        "Charts",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19283",
+      "music_19465",
+      "music_19484"
+    ]
   },
   {
     "category": "Music",
@@ -3709,10 +7201,28 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Save Me",
+      "Songwriter: Brian May",
       "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
     ],
     "dailyEligible": true,
-    "id": "music_19133"
+    "id": "music_19133",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Save Me",
+        "Songwriter: Brian May",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19123"
+    ]
   },
   {
     "category": "Music",
@@ -3731,10 +7241,25 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Need Your Loving Tonight",
+      "Songwriter: John Deacon",
       "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
     ],
     "dailyEligible": true,
-    "id": "music_19134"
+    "id": "music_19134",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Need Your Loving Tonight",
+        "Songwriter: John Deacon",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -3753,10 +7278,25 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Rock It (Prime Jive)",
+      "Songwriter: Roger Taylor",
       "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
     ],
     "dailyEligible": true,
-    "id": "music_19135"
+    "id": "music_19135",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Rock It (Prime Jive)",
+        "Songwriter: Roger Taylor",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -3774,11 +7314,28 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Titles",
-      "Source: https://ultimatequeen.org/queen/songs/the-game.htm"
+      "Missing words",
+      "UK music",
+      "Song: Sail Away Sweet Sister",
+      "Song titles",
+      "Source: https://ultimatequeen.org/queen/songs/the-game.htm",
+      "Titles"
     ],
     "dailyEligible": true,
-    "id": "music_19136"
+    "id": "music_19136",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Song: Sail Away Sweet Sister",
+        "Song titles",
+        "Source: https://ultimatequeen.org/queen/songs/the-game.htm",
+        "Titles",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -3797,10 +7354,38 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Film",
+      "UK music",
+      "1980",
+      "1980s",
+      "Film: Flash Gordon",
+      "Film soundtracks",
+      "Science fiction",
       "Source: https://www.queenonline.com/news/flash-gordon44-years-on"
     ],
     "dailyEligible": true,
-    "id": "music_19137"
+    "id": "music_19137",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Film",
+        "UK music",
+        "1980",
+        "1980s",
+        "Film: Flash Gordon",
+        "Film soundtracks",
+        "Science fiction",
+        "Source: https://www.queenonline.com/news/flash-gordon44-years-on",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "1980",
+        "1980s",
+        "Film: Flash Gordon",
+        "Film soundtracks"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -3818,11 +7403,39 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Production",
-      "Source: https://www.queenonline.com/news/flash-gordon44-years-on"
+      "Recording credits",
+      "UK music",
+      "Film: Flash Gordon",
+      "Film soundtracks",
+      "Orchestral arrangements",
+      "Arranger: Howard Blake",
+      "Conducting",
+      "Source: https://www.queenonline.com/news/flash-gordon44-years-on",
+      "Production"
     ],
     "dailyEligible": true,
-    "id": "music_19138"
+    "id": "music_19138",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Film: Flash Gordon",
+        "Film soundtracks",
+        "Orchestral arrangements",
+        "Arranger: Howard Blake",
+        "Conducting",
+        "Source: https://www.queenonline.com/news/flash-gordon44-years-on",
+        "Production",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "Film: Flash Gordon",
+        "Film soundtracks"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -3840,11 +7453,39 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Production",
-      "Source: https://www.queenonline.com/news/flash-gordon44-years-on"
+      "Recording credits",
+      "UK music",
+      "Film: Flash Gordon",
+      "Film soundtracks",
+      "Recording studios",
+      "Anvil Studios",
+      "Orchestral recordings",
+      "Source: https://www.queenonline.com/news/flash-gordon44-years-on",
+      "Production"
     ],
     "dailyEligible": true,
-    "id": "music_19139"
+    "id": "music_19139",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Film: Flash Gordon",
+        "Film soundtracks",
+        "Recording studios",
+        "Anvil Studios",
+        "Orchestral recordings",
+        "Source: https://www.queenonline.com/news/flash-gordon44-years-on",
+        "Production",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "Film: Flash Gordon",
+        "Film soundtracks"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -3862,11 +7503,32 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Artwork",
-      "Source: https://www.queenonline.com/news/flash-gordon44-years-on"
+      "Album artwork",
+      "UK music",
+      "Album: Flash Gordon",
+      "Film soundtracks",
+      "Designer: Freddie Mercury",
+      "Cover colours",
+      "Source: https://www.queenonline.com/news/flash-gordon44-years-on",
+      "Artwork"
     ],
     "dailyEligible": true,
-    "id": "music_19140"
+    "id": "music_19140",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Album artwork",
+        "UK music",
+        "Album: Flash Gordon",
+        "Film soundtracks",
+        "Designer: Freddie Mercury",
+        "Cover colours",
+        "Source: https://www.queenonline.com/news/flash-gordon44-years-on",
+        "Artwork",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -3884,11 +7546,32 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Artwork",
-      "Source: https://www.queenonline.com/news/flash-gordon44-years-on"
+      "Album artwork",
+      "UK music",
+      "Album: Flash Gordon",
+      "Photography",
+      "Photographer: Neal Preston",
+      "Inner sleeves",
+      "Source: https://www.queenonline.com/news/flash-gordon44-years-on",
+      "Artwork"
     ],
     "dailyEligible": true,
-    "id": "music_19141"
+    "id": "music_19141",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Album artwork",
+        "UK music",
+        "Album: Flash Gordon",
+        "Photography",
+        "Photographer: Neal Preston",
+        "Inner sleeves",
+        "Source: https://www.queenonline.com/news/flash-gordon44-years-on",
+        "Artwork",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -3907,10 +7590,34 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Film: Flash Gordon",
+      "Song: Flash's Theme",
+      "Film soundtracks",
+      "Songwriter: Brian May",
       "Source: https://www.ultimatequeen.co.uk/queen/songs/flash-gordon.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19142"
+    "id": "music_19142",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Film: Flash Gordon",
+        "Song: Flash's Theme",
+        "Film soundtracks",
+        "Songwriter: Brian May",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/flash-gordon.htm",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "Film: Flash Gordon",
+        "Film soundtracks"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -3929,10 +7636,32 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: Flash Gordon",
+      "Song: The Hero",
+      "Film soundtracks",
+      "Closing tracks",
       "Source: https://www.ultimatequeen.co.uk/queen/songs/flash-gordon.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19143"
+    "id": "music_19143",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: Flash Gordon",
+        "Song: The Hero",
+        "Film soundtracks",
+        "Closing tracks",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/flash-gordon.htm",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19555"
+    ]
   },
   {
     "category": "Music",
@@ -3950,11 +7679,34 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Production",
-      "Source: https://www.ultimatequeen.co.uk/queen/songs/flash-gordon.htm"
+      "Recording credits",
+      "UK music",
+      "Album: Flash Gordon",
+      "Film soundtracks",
+      "Producer: Brian May",
+      "Producer: Reinhold Mack",
+      "Alias: Mack",
+      "Source: https://www.ultimatequeen.co.uk/queen/songs/flash-gordon.htm",
+      "Production"
     ],
     "dailyEligible": true,
-    "id": "music_19144"
+    "id": "music_19144",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Album: Flash Gordon",
+        "Film soundtracks",
+        "Producer: Brian May",
+        "Producer: Reinhold Mack",
+        "Alias: Mack",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/flash-gordon.htm",
+        "Production",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -3972,11 +7724,32 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Titles",
-      "Source: https://www.ultimatequeen.co.uk/queen/songs/flash-gordon.htm"
+      "Missing words",
+      "UK music",
+      "Album: Flash Gordon",
+      "Song: In the Space Capsule",
+      "Film soundtracks",
+      "Song titles",
+      "Source: https://www.ultimatequeen.co.uk/queen/songs/flash-gordon.htm",
+      "Titles"
     ],
     "dailyEligible": true,
-    "id": "music_19145"
+    "id": "music_19145",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Album: Flash Gordon",
+        "Song: In the Space Capsule",
+        "Film soundtracks",
+        "Song titles",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/flash-gordon.htm",
+        "Titles",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -3995,10 +7768,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "1982",
+      "1980s",
+      "Album: Hot Space",
+      "Release years",
       "Source: https://www.queenonline.com/news/hot-space-42-years-on"
     ],
     "dailyEligible": true,
-    "id": "music_19146"
+    "id": "music_19146",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "1982",
+        "1980s",
+        "Album: Hot Space",
+        "Release years",
+        "Source: https://www.queenonline.com/news/hot-space-42-years-on",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4016,11 +7808,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Production",
-      "Source: https://www.queenonline.com/news/hot-space-42-years-on"
+      "Recording credits",
+      "UK music",
+      "Album: Hot Space",
+      "Engineer: David Richards",
+      "Producer: Reinhold Mack",
+      "Source: https://www.queenonline.com/news/hot-space-42-years-on",
+      "Production"
     ],
     "dailyEligible": true,
-    "id": "music_19147"
+    "id": "music_19147",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Album: Hot Space",
+        "Engineer: David Richards",
+        "Producer: Reinhold Mack",
+        "Source: https://www.queenonline.com/news/hot-space-42-years-on",
+        "Production",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4039,10 +7850,25 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Back Chat",
+      "Songwriter: John Deacon",
       "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
     ],
     "dailyEligible": true,
-    "id": "music_19148"
+    "id": "music_19148",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Back Chat",
+        "Songwriter: John Deacon",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4061,10 +7887,28 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Calling All Girls",
+      "Songwriter: Roger Taylor",
       "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
     ],
     "dailyEligible": true,
-    "id": "music_19149"
+    "id": "music_19149",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Calling All Girls",
+        "Songwriter: Roger Taylor",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19157"
+    ]
   },
   {
     "category": "Music",
@@ -4083,10 +7927,25 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Las Palabras de Amor (The Words of Love)",
+      "Songwriter: Brian May",
       "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
     ],
     "dailyEligible": true,
-    "id": "music_19150"
+    "id": "music_19150",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Las Palabras de Amor (The Words of Love)",
+        "Songwriter: Brian May",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4105,10 +7964,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Life Is Real",
+      "Tribute songs",
+      "Related artist: John Lennon",
       "Source: https://www.ultimatequeen.co.uk/queen/songs/hot-space.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19151"
+    "id": "music_19151",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Life Is Real",
+        "Tribute songs",
+        "Related artist: John Lennon",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/hot-space.htm",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4127,10 +8003,30 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "B-sides",
+      "UK music",
+      "Song: Under Pressure",
+      "Song: Soul Brother",
+      "Co-subject: David Bowie",
+      "Non-album tracks",
       "Source: https://www.ultimatequeen.co.uk/queen/songs/hot-space.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19152"
+    "id": "music_19152",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "B-sides",
+        "UK music",
+        "Song: Under Pressure",
+        "Song: Soul Brother",
+        "Co-subject: David Bowie",
+        "Non-album tracks",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/hot-space.htm",
+        "Artist: Queen",
+        "Artist: David Bowie"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4148,11 +8044,34 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/artist/21275/queen/"
+      "Chart achievements",
+      "UK music",
+      "1981",
+      "1980s",
+      "Song: Under Pressure",
+      "UK Singles Chart",
+      "Number-one singles",
+      "Source: https://www.officialcharts.com/artist/21275/queen/",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19153"
+    "id": "music_19153",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1981",
+        "1980s",
+        "Song: Under Pressure",
+        "UK Singles Chart",
+        "Number-one singles",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4170,11 +8089,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.queenwiki.queenarchives.com/index.php?title=Hot_Space"
+      "Chart achievements",
+      "UK music",
+      "Album: Hot Space",
+      "UK Albums Chart",
+      "Chart positions",
+      "Source: https://www.queenwiki.queenarchives.com/index.php?title=Hot_Space",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19154"
+    "id": "music_19154",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "Album: Hot Space",
+        "UK Albums Chart",
+        "Chart positions",
+        "Source: https://www.queenwiki.queenarchives.com/index.php?title=Hot_Space",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4192,12 +8130,43 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Rarities",
+      "Rare recordings",
+      "UK music",
+      "2024",
+      "2020s",
+      "Album: Hot Space",
+      "Song: Cool Cat",
+      "Record Store Day",
+      "Seven-inch singles",
       "Source: https://www.queenonline.com/news/today-cool-cat-released-as-7-single-for-record-store-day",
-      "Source: https://recordstoreday.com/SpecialRelease/17610"
+      "Source: https://recordstoreday.com/SpecialRelease/17610",
+      "Rarities"
     ],
     "dailyEligible": true,
-    "id": "music_19155"
+    "id": "music_19155",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Rare recordings",
+        "UK music",
+        "2024",
+        "2020s",
+        "Album: Hot Space",
+        "Song: Cool Cat",
+        "Record Store Day",
+        "Seven-inch singles",
+        "Source: https://www.queenonline.com/news/today-cool-cat-released-as-7-single-for-record-store-day",
+        "Source: https://recordstoreday.com/SpecialRelease/17610",
+        "Rarities",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19416",
+      "music_19417",
+      "music_19418"
+    ]
   },
   {
     "category": "Music",
@@ -4215,11 +8184,28 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Titles",
-      "Source: https://www.ultimatequeen.co.uk/queen/songs/hot-space.htm"
+      "Missing words",
+      "UK music",
+      "Song: Put Out the Fire",
+      "Song titles",
+      "Source: https://www.ultimatequeen.co.uk/queen/songs/hot-space.htm",
+      "Titles"
     ],
     "dailyEligible": true,
-    "id": "music_19156"
+    "id": "music_19156",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Song: Put Out the Fire",
+        "Song titles",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/hot-space.htm",
+        "Titles",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4237,11 +8223,31 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Titles",
-      "Source: https://www.ultimatequeen.co.uk/queen/songs/hot-space.htm"
+      "Missing words",
+      "UK music",
+      "Song: Calling All Girls",
+      "Song titles",
+      "Source: https://www.ultimatequeen.co.uk/queen/songs/hot-space.htm",
+      "Titles"
     ],
     "dailyEligible": true,
-    "id": "music_19157"
+    "id": "music_19157",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Song: Calling All Girls",
+        "Song titles",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/hot-space.htm",
+        "Titles",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19149"
+    ]
   },
   {
     "category": "Music",
@@ -4260,10 +8266,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Tours",
+      "UK music",
+      "1982",
+      "1980s",
+      "Album: Hot Space",
+      "Album promotion",
+      "Concert tours",
       "Source: https://www.queenonline.com/live/1982"
     ],
     "dailyEligible": true,
-    "id": "music_19158"
+    "id": "music_19158",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tours",
+        "UK music",
+        "1982",
+        "1980s",
+        "Album: Hot Space",
+        "Album promotion",
+        "Concert tours",
+        "Source: https://www.queenonline.com/live/1982",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4282,10 +8309,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "1984",
+      "1980s",
+      "Album: The Works",
+      "UK releases",
+      "Release dates",
       "Source: https://www.queenonline.com/news/the-works-40-years-on"
     ],
     "dailyEligible": true,
-    "id": "music_19159"
+    "id": "music_19159",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "1984",
+        "1980s",
+        "Album: The Works",
+        "UK releases",
+        "Release dates",
+        "Source: https://www.queenonline.com/news/the-works-40-years-on",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4303,11 +8351,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.ultimatequeen.co.uk/miscellaneous/statistics/album-chart-positions.htm"
+      "Chart achievements",
+      "UK music",
+      "Album: The Works",
+      "UK Albums Chart",
+      "Chart positions",
+      "Source: https://www.ultimatequeen.co.uk/miscellaneous/statistics/album-chart-positions.htm",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19160"
+    "id": "music_19160",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "Album: The Works",
+        "UK Albums Chart",
+        "Chart positions",
+        "Source: https://www.ultimatequeen.co.uk/miscellaneous/statistics/album-chart-positions.htm",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4326,11 +8393,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Radio Ga Ga",
+      "Songwriter: Roger Taylor",
       "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)",
       "Source: https://www.queenonline.com/news/the-works-40-years-on"
     ],
     "dailyEligible": true,
-    "id": "music_19161"
+    "id": "music_19161",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Radio Ga Ga",
+        "Songwriter: Roger Taylor",
+        "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)",
+        "Source: https://www.queenonline.com/news/the-works-40-years-on",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4348,11 +8431,36 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/chart-news/radio-ga-ga-the-biggest-radio-singles-on-the-official-chart__19940/"
+      "Chart achievements",
+      "UK music",
+      "1984",
+      "1980s",
+      "Song: Radio Ga Ga",
+      "UK Singles Chart",
+      "Related act: Frankie Goes to Hollywood",
+      "Related song: Relax",
+      "Source: https://www.officialcharts.com/chart-news/radio-ga-ga-the-biggest-radio-singles-on-the-official-chart__19940/",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19162"
+    "id": "music_19162",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1984",
+        "1980s",
+        "Song: Radio Ga Ga",
+        "UK Singles Chart",
+        "Related act: Frankie Goes to Hollywood",
+        "Related song: Relax",
+        "Source: https://www.officialcharts.com/chart-news/radio-ga-ga-the-biggest-radio-singles-on-the-official-chart__19940/",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4370,11 +8478,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.queenonline.com/news/the-works-40-years-on"
+      "Chart achievements",
+      "UK music",
+      "Song: Radio Ga Ga",
+      "International charts",
+      "Number-one singles",
+      "Source: https://www.queenonline.com/news/the-works-40-years-on",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19163"
+    "id": "music_19163",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "Song: Radio Ga Ga",
+        "International charts",
+        "Number-one singles",
+        "Source: https://www.queenonline.com/news/the-works-40-years-on",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4393,10 +8520,25 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: I Want to Break Free",
+      "Songwriter: John Deacon",
       "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)"
     ],
     "dailyEligible": true,
-    "id": "music_19164"
+    "id": "music_19164",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: I Want to Break Free",
+        "Songwriter: John Deacon",
+        "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4415,10 +8557,25 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Hammer to Fall",
+      "Songwriter: Brian May",
       "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)"
     ],
     "dailyEligible": true,
-    "id": "music_19165"
+    "id": "music_19165",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Hammer to Fall",
+        "Songwriter: Brian May",
+        "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4437,10 +8594,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: Radio Ga Ga",
+      "Song: I Go Crazy",
+      "B-sides",
+      "UK releases",
       "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19166"
+    "id": "music_19166",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: Radio Ga Ga",
+        "Song: I Go Crazy",
+        "B-sides",
+        "UK releases",
+        "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4459,10 +8635,32 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: I Want to Break Free",
+      "Song: Machines (Or Back to Humans)",
+      "B-sides",
+      "UK releases",
       "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19167"
+    "id": "music_19167",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: I Want to Break Free",
+        "Song: Machines (Or Back to Humans)",
+        "B-sides",
+        "UK releases",
+        "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19494"
+    ]
   },
   {
     "category": "Music",
@@ -4481,10 +8679,32 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: Hammer to Fall",
+      "Song: Tear It Up",
+      "B-sides",
+      "UK releases",
       "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19168"
+    "id": "music_19168",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: Hammer to Fall",
+        "Song: Tear It Up",
+        "B-sides",
+        "UK releases",
+        "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19356"
+    ]
   },
   {
     "category": "Music",
@@ -4503,10 +8723,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: Thank God It's Christmas",
+      "Song: Man on the Prowl",
+      "Song: Keep Passing the Open Windows",
+      "B-sides",
+      "Seven-inch singles",
+      "UK releases",
       "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19169"
+    "id": "music_19169",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: Thank God It's Christmas",
+        "Song: Man on the Prowl",
+        "Song: Keep Passing the Open Windows",
+        "B-sides",
+        "Seven-inch singles",
+        "UK releases",
+        "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4525,10 +8768,32 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Is This the World We Created...?",
+      "Songwriter: Freddie Mercury",
+      "Songwriter: Brian May",
+      "Joint songwriting",
       "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)"
     ],
     "dailyEligible": true,
-    "id": "music_19170"
+    "id": "music_19170",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Is This the World We Created...?",
+        "Songwriter: Freddie Mercury",
+        "Songwriter: Brian May",
+        "Joint songwriting",
+        "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19502"
+    ]
   },
   {
     "category": "Music",
@@ -4546,11 +8811,31 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Titles",
-      "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)"
+      "Missing words",
+      "UK music",
+      "Song: Keep Passing the Open Windows",
+      "Song titles",
+      "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)",
+      "Titles"
     ],
     "dailyEligible": true,
-    "id": "music_19171"
+    "id": "music_19171",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Song: Keep Passing the Open Windows",
+        "Song titles",
+        "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)",
+        "Titles",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19496"
+    ]
   },
   {
     "category": "Music",
@@ -4569,10 +8854,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: The Works",
+      "Song: Man on the Prowl",
+      "Album tracks",
       "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)"
     ],
     "dailyEligible": true,
-    "id": "music_19172"
+    "id": "music_19172",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: The Works",
+        "Song: Man on the Prowl",
+        "Album tracks",
+        "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4591,10 +8893,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Tours",
+      "UK music",
+      "1984",
+      "1980s",
+      "Tour: The Works Tour",
+      "Tour opening dates",
+      "Brussels",
+      "Belgium",
       "Source: https://www.queenonline.com/live/1984"
     ],
     "dailyEligible": true,
-    "id": "music_19173"
+    "id": "music_19173",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tours",
+        "UK music",
+        "1984",
+        "1980s",
+        "Tour: The Works Tour",
+        "Tour opening dates",
+        "Brussels",
+        "Belgium",
+        "Source: https://www.queenonline.com/live/1984",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4613,10 +8938,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Tours",
+      "UK music",
+      "1985",
+      "1980s",
+      "Rock in Rio",
+      "Music festivals",
+      "Brazilian concerts",
       "Source: https://www.queenonline.com/live/1985"
     ],
     "dailyEligible": true,
-    "id": "music_19174"
+    "id": "music_19174",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tours",
+        "UK music",
+        "1985",
+        "1980s",
+        "Rock in Rio",
+        "Music festivals",
+        "Brazilian concerts",
+        "Source: https://www.queenonline.com/live/1985",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4635,10 +8981,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Live Aid",
+      "UK music",
+      "1985",
+      "1980s",
+      "Charity concerts",
+      "Concert dates",
       "Source: https://store.queenonline.com/products/live-aid-poster"
     ],
     "dailyEligible": true,
-    "id": "music_19175"
+    "id": "music_19175",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live Aid",
+        "UK music",
+        "1985",
+        "1980s",
+        "Charity concerts",
+        "Concert dates",
+        "Source: https://store.queenonline.com/products/live-aid-poster",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4657,10 +9022,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Live Aid",
+      "UK music",
+      "Venue: Wembley Stadium",
+      "London",
+      "Charity concerts",
       "Source: https://store.queenonline.com/products/live-aid-poster"
     ],
     "dailyEligible": true,
-    "id": "music_19176"
+    "id": "music_19176",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live Aid",
+        "UK music",
+        "Venue: Wembley Stadium",
+        "London",
+        "Charity concerts",
+        "Source: https://store.queenonline.com/products/live-aid-poster",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4679,10 +9061,25 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Live Aid",
+      "UK music",
+      "Charity concerts",
+      "Set duration",
       "Source: https://store.queenonline.com/products/live-aid-poster"
     ],
     "dailyEligible": true,
-    "id": "music_19177"
+    "id": "music_19177",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live Aid",
+        "UK music",
+        "Charity concerts",
+        "Set duration",
+        "Source: https://store.queenonline.com/products/live-aid-poster",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4701,10 +9098,51 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Live Aid",
+      "UK music",
+      "Song: Bohemian Rhapsody",
+      "Setlists",
+      "Opening songs",
+      "Charity concerts",
       "Source: https://store.queenonline.com/products/live-aid-poster"
     ],
     "dailyEligible": true,
-    "id": "music_19178"
+    "id": "music_19178",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live Aid",
+        "UK music",
+        "Song: Bohemian Rhapsody",
+        "Setlists",
+        "Opening songs",
+        "Charity concerts",
+        "Source: https://store.queenonline.com/products/live-aid-poster",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19051",
+      "music_19058",
+      "music_19059",
+      "music_19060",
+      "music_19061",
+      "music_19062",
+      "music_19251",
+      "music_19287",
+      "music_19292",
+      "music_19305",
+      "music_19306",
+      "music_19364",
+      "music_19365",
+      "music_19390",
+      "music_19391",
+      "music_19406",
+      "music_19485",
+      "music_19486",
+      "music_19487",
+      "music_19489"
+    ]
   },
   {
     "category": "Music",
@@ -4723,10 +9161,39 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Live Aid",
+      "UK music",
+      "Song: We Are the Champions",
+      "Setlists",
+      "Closing songs",
+      "Charity concerts",
       "Source: https://store.queenonline.com/products/live-aid-poster"
     ],
     "dailyEligible": true,
-    "id": "music_19179"
+    "id": "music_19179",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live Aid",
+        "UK music",
+        "Song: We Are the Champions",
+        "Setlists",
+        "Closing songs",
+        "Charity concerts",
+        "Source: https://store.queenonline.com/products/live-aid-poster",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19084",
+      "music_19085",
+      "music_19086",
+      "music_19087",
+      "music_19252",
+      "music_19377",
+      "music_19542",
+      "music_19580"
+    ]
   },
   {
     "category": "Music",
@@ -4745,10 +9212,41 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Film",
+      "UK music",
+      "1986",
+      "1980s",
+      "Film: Iron Eagle",
+      "Song: One Vision",
+      "Film soundtracks",
       "Source: https://en.wikipedia.org/wiki/One_Vision"
     ],
     "dailyEligible": true,
-    "id": "music_19180"
+    "id": "music_19180",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Film",
+        "UK music",
+        "1986",
+        "1980s",
+        "Film: Iron Eagle",
+        "Song: One Vision",
+        "Film soundtracks",
+        "Source: https://en.wikipedia.org/wiki/One_Vision",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "1986",
+        "1980s",
+        "Film: Iron Eagle",
+        "Film soundtracks"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19185"
+    ]
   },
   {
     "category": "Music",
@@ -4767,10 +9265,32 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: One Vision",
+      "Song: Blurred Vision",
+      "B-sides",
+      "Remixes",
       "Source: https://en.wikipedia.org/wiki/One_Vision"
     ],
     "dailyEligible": true,
-    "id": "music_19181"
+    "id": "music_19181",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: One Vision",
+        "Song: Blurred Vision",
+        "B-sides",
+        "Remixes",
+        "Source: https://en.wikipedia.org/wiki/One_Vision",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19185"
+    ]
   },
   {
     "category": "Music",
@@ -4789,10 +9309,34 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Film",
+      "UK music",
+      "Film: Highlander",
+      "Album: A Kind of Magic",
+      "Film soundtracks",
+      "Fantasy films",
       "Source: https://www.queenonline.com/news/a-kind-of-magic-38-years-on"
     ],
     "dailyEligible": true,
-    "id": "music_19182"
+    "id": "music_19182",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Film",
+        "UK music",
+        "Film: Highlander",
+        "Album: A Kind of Magic",
+        "Film soundtracks",
+        "Fantasy films",
+        "Source: https://www.queenonline.com/news/a-kind-of-magic-38-years-on",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "Film: Highlander",
+        "Film soundtracks"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4811,10 +9355,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Film",
+      "UK music",
+      "Film: Highlander",
+      "Director: Russell Mulcahy",
+      "Film soundtracks",
       "Source: https://www.queenonline.com/news/a-kind-of-magic-38-years-on"
     ],
     "dailyEligible": true,
-    "id": "music_19183"
+    "id": "music_19183",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Film",
+        "UK music",
+        "Film: Highlander",
+        "Director: Russell Mulcahy",
+        "Film soundtracks",
+        "Source: https://www.queenonline.com/news/a-kind-of-magic-38-years-on",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "Film: Highlander",
+        "Director: Russell Mulcahy",
+        "Film soundtracks"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4833,10 +9400,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "1986",
+      "1980s",
+      "Album: A Kind of Magic",
+      "Release years",
       "Source: https://www.queenonline.com/news/a-kind-of-magic-38-years-on"
     ],
     "dailyEligible": true,
-    "id": "music_19184"
+    "id": "music_19184",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "1986",
+        "1980s",
+        "Album: A Kind of Magic",
+        "Release years",
+        "Source: https://www.queenonline.com/news/a-kind-of-magic-38-years-on",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4855,10 +9441,32 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: A Kind of Magic",
+      "Song: One Vision",
+      "Opening tracks",
       "Source: https://en.wikipedia.org/wiki/A_Kind_of_Magic"
     ],
     "dailyEligible": true,
-    "id": "music_19185"
+    "id": "music_19185",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: A Kind of Magic",
+        "Song: One Vision",
+        "Opening tracks",
+        "Source: https://en.wikipedia.org/wiki/A_Kind_of_Magic",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19180",
+      "music_19181",
+      "music_19506"
+    ]
   },
   {
     "category": "Music",
@@ -4877,10 +9485,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: A Kind of Magic",
+      "Song: Princes of the Universe",
+      "Vinyl editions",
+      "Closing tracks",
       "Source: https://en.wikipedia.org/wiki/A_Kind_of_Magic"
     ],
     "dailyEligible": true,
-    "id": "music_19186"
+    "id": "music_19186",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: A Kind of Magic",
+        "Song: Princes of the Universe",
+        "Vinyl editions",
+        "Closing tracks",
+        "Source: https://en.wikipedia.org/wiki/A_Kind_of_Magic",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19189",
+      "music_19475"
+    ]
   },
   {
     "category": "Music",
@@ -4899,10 +9530,25 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: A Kind of Magic",
+      "Songwriter: Roger Taylor",
       "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-a-kind-of-magic-episode-39"
     ],
     "dailyEligible": true,
-    "id": "music_19187"
+    "id": "music_19187",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: A Kind of Magic",
+        "Songwriter: Roger Taylor",
+        "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-a-kind-of-magic-episode-39",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4921,10 +9567,28 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Who Wants to Live Forever",
+      "Songwriter: Brian May",
       "Source: https://www.queenonline.com/news/watch-queen-the-greatest-queen-at-the-movies-take-2-highlander-episode-32"
     ],
     "dailyEligible": true,
-    "id": "music_19188"
+    "id": "music_19188",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Who Wants to Live Forever",
+        "Songwriter: Brian May",
+        "Source: https://www.queenonline.com/news/watch-queen-the-greatest-queen-at-the-movies-take-2-highlander-episode-32",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19412"
+    ]
   },
   {
     "category": "Music",
@@ -4943,10 +9607,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Princes of the Universe",
+      "Songwriter: Freddie Mercury",
       "Source: https://en.wikipedia.org/wiki/A_Kind_of_Magic"
     ],
     "dailyEligible": true,
-    "id": "music_19189"
+    "id": "music_19189",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Princes of the Universe",
+        "Songwriter: Freddie Mercury",
+        "Source: https://en.wikipedia.org/wiki/A_Kind_of_Magic",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19186",
+      "music_19476"
+    ]
   },
   {
     "category": "Music",
@@ -4965,10 +9648,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Friends Will Be Friends",
+      "Songwriter: Freddie Mercury",
+      "Songwriter: John Deacon",
+      "Joint songwriting",
       "Source: https://en.wikipedia.org/wiki/A_Kind_of_Magic"
     ],
     "dailyEligible": true,
-    "id": "music_19190"
+    "id": "music_19190",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Friends Will Be Friends",
+        "Songwriter: Freddie Mercury",
+        "Songwriter: John Deacon",
+        "Joint songwriting",
+        "Source: https://en.wikipedia.org/wiki/A_Kind_of_Magic",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -4987,10 +9689,34 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: A Kind of Magic",
+      "Song: A Dozen Red Roses for My Darling",
+      "Instrumentals",
+      "B-sides",
+      "UK releases",
       "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19191"
+    "id": "music_19191",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: A Kind of Magic",
+        "Song: A Dozen Red Roses for My Darling",
+        "Instrumentals",
+        "B-sides",
+        "UK releases",
+        "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19413"
+    ]
   },
   {
     "category": "Music",
@@ -5008,11 +9734,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-a-kind-of-magic-episode-39"
+      "Chart achievements",
+      "UK music",
+      "Song: A Kind of Magic",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-a-kind-of-magic-episode-39",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19192"
+    "id": "music_19192",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "Song: A Kind of Magic",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-a-kind-of-magic-episode-39",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -5030,11 +9775,33 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-who-wants-to-live-forever-episode-12"
+      "Chart achievements",
+      "UK music",
+      "Song: Who Wants to Live Forever",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-who-wants-to-live-forever-episode-12",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19193"
+    "id": "music_19193",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "Song: Who Wants to Live Forever",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-who-wants-to-live-forever-episode-12",
+        "Charts",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19412"
+    ]
   },
   {
     "category": "Music",
@@ -5052,11 +9819,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Artwork",
-      "Source: https://www.queenonline.com/features/animation-in-queen-videos-its-magicfan-feature-by-nathan-hodges"
+      "Album artwork",
+      "UK music",
+      "Album: A Kind of Magic",
+      "Animation",
+      "Designer: Roger Chiasson",
+      "Source: https://www.queenonline.com/features/animation-in-queen-videos-its-magicfan-feature-by-nathan-hodges",
+      "Artwork"
     ],
     "dailyEligible": true,
-    "id": "music_19194"
+    "id": "music_19194",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Album artwork",
+        "UK music",
+        "Album: A Kind of Magic",
+        "Animation",
+        "Designer: Roger Chiasson",
+        "Source: https://www.queenonline.com/features/animation-in-queen-videos-its-magicfan-feature-by-nathan-hodges",
+        "Artwork",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -5075,10 +9861,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Music videos",
+      "UK music",
+      "Song: A Kind of Magic",
+      "Animation",
+      "The Walt Disney Company",
       "Source: https://www.queenonline.com/features/animation-in-queen-videos-its-magicfan-feature-by-nathan-hodges"
     ],
     "dailyEligible": true,
-    "id": "music_19195"
+    "id": "music_19195",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Music videos",
+        "UK music",
+        "Song: A Kind of Magic",
+        "Animation",
+        "The Walt Disney Company",
+        "Source: https://www.queenonline.com/features/animation-in-queen-videos-its-magicfan-feature-by-nathan-hodges",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -5097,10 +9900,30 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Music videos",
+      "UK music",
+      "Song: Who Wants to Live Forever",
+      "Orchestras",
+      "National Philharmonic Orchestra",
       "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-who-wants-to-live-forever-episode-12"
     ],
     "dailyEligible": true,
-    "id": "music_19196"
+    "id": "music_19196",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Music videos",
+        "UK music",
+        "Song: Who Wants to Live Forever",
+        "Orchestras",
+        "National Philharmonic Orchestra",
+        "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-who-wants-to-live-forever-episode-12",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19412"
+    ]
   },
   {
     "category": "Music",
@@ -5118,11 +9941,28 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Titles",
-      "Source: https://en.wikipedia.org/wiki/A_Kind_of_Magic"
+      "Missing words",
+      "UK music",
+      "Song: Gimme the Prize",
+      "Song titles",
+      "Source: https://en.wikipedia.org/wiki/A_Kind_of_Magic",
+      "Titles"
     ],
     "dailyEligible": true,
-    "id": "music_19197"
+    "id": "music_19197",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Song: Gimme the Prize",
+        "Song titles",
+        "Source: https://en.wikipedia.org/wiki/A_Kind_of_Magic",
+        "Titles",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -5141,10 +9981,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Tours",
+      "UK music",
+      "Tour: The Magic Tour",
+      "Member: Freddie Mercury",
+      "Final tours",
       "Source: https://www.queenonline.com/live/1986"
     ],
     "dailyEligible": true,
-    "id": "music_19198"
+    "id": "music_19198",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tours",
+        "UK music",
+        "Tour: The Magic Tour",
+        "Member: Freddie Mercury",
+        "Final tours",
+        "Source: https://www.queenonline.com/live/1986",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -5163,10 +10020,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Tours",
+      "UK music",
+      "Tour: The Magic Tour",
+      "Venue: Knebworth Park",
+      "Member: Freddie Mercury",
+      "Final concerts",
       "Source: https://www.queenonline.com/live/1986"
     ],
     "dailyEligible": true,
-    "id": "music_19199"
+    "id": "music_19199",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tours",
+        "UK music",
+        "Tour: The Magic Tour",
+        "Venue: Knebworth Park",
+        "Member: Freddie Mercury",
+        "Final concerts",
+        "Source: https://www.queenonline.com/live/1986",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -5185,10 +10061,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Tours",
+      "UK music",
+      "1986",
+      "1980s",
+      "Member: Freddie Mercury",
+      "Final concerts",
       "Source: https://www.queenonline.com/live/1986"
     ],
     "dailyEligible": true,
-    "id": "music_19200"
+    "id": "music_19200",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tours",
+        "UK music",
+        "1986",
+        "1980s",
+        "Member: Freddie Mercury",
+        "Final concerts",
+        "Source: https://www.queenonline.com/live/1986",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -5207,10 +10102,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "1989",
+      "1980s",
+      "Album: The Miracle",
+      "UK releases",
+      "Release dates",
       "Source: https://www.queenonline.com/news/the-miracle-35-years-on"
     ],
     "dailyEligible": true,
-    "id": "music_19201"
+    "id": "music_19201",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "1989",
+        "1980s",
+        "Album: The Miracle",
+        "UK releases",
+        "Release dates",
+        "Source: https://www.queenonline.com/news/the-miracle-35-years-on",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -5229,10 +10145,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Album: The Miracle",
+      "Joint songwriting",
+      "Songwriting credits",
       "Source: https://www.queenonline.com/news/the-miracle-35-years-on"
     ],
     "dailyEligible": true,
-    "id": "music_19202"
+    "id": "music_19202",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Album: The Miracle",
+        "Joint songwriting",
+        "Songwriting credits",
+        "Source: https://www.queenonline.com/news/the-miracle-35-years-on",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -5250,11 +10183,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Artwork",
-      "Source: https://www.ultimatequeen.co.uk/queen/songs/the-miracle.htm"
+      "Album artwork",
+      "UK music",
+      "Album: The Miracle",
+      "Designer: Richard Gray",
+      "Sleeve design",
+      "Source: https://www.ultimatequeen.co.uk/queen/songs/the-miracle.htm",
+      "Artwork"
     ],
     "dailyEligible": true,
-    "id": "music_19203"
+    "id": "music_19203",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Album artwork",
+        "UK music",
+        "Album: The Miracle",
+        "Designer: Richard Gray",
+        "Sleeve design",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/the-miracle.htm",
+        "Artwork",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -5273,10 +10225,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: The Miracle",
+      "Song: Party",
+      "Opening tracks",
       "Source: https://www.ultimatequeen.co.uk/queen/songs/the-miracle.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19204"
+    "id": "music_19204",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: The Miracle",
+        "Song: Party",
+        "Opening tracks",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/the-miracle.htm",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -5295,10 +10264,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: The Miracle",
+      "Song: Was It All Worth It",
+      "Closing tracks",
       "Source: https://www.ultimatequeen.co.uk/queen/songs/the-miracle.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19205"
+    "id": "music_19205",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: The Miracle",
+        "Song: Was It All Worth It",
+        "Closing tracks",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/the-miracle.htm",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -5316,11 +10302,28 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Titles",
-      "Source: https://www.ultimatequeen.co.uk/queen/songs/the-miracle.htm"
+      "Missing words",
+      "UK music",
+      "Song: Khashoggi's Ship",
+      "Song titles",
+      "Source: https://www.ultimatequeen.co.uk/queen/songs/the-miracle.htm",
+      "Titles"
     ],
     "dailyEligible": true,
-    "id": "music_19206"
+    "id": "music_19206",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Song: Khashoggi's Ship",
+        "Song titles",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/the-miracle.htm",
+        "Titles",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -5338,11 +10341,28 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Titles",
-      "Source: https://www.ultimatequeen.co.uk/queen/songs/the-miracle.htm"
+      "Missing words",
+      "UK music",
+      "Song: Rain Must Fall",
+      "Song titles",
+      "Source: https://www.ultimatequeen.co.uk/queen/songs/the-miracle.htm",
+      "Titles"
     ],
     "dailyEligible": true,
-    "id": "music_19207"
+    "id": "music_19207",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Song: Rain Must Fall",
+        "Song titles",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/the-miracle.htm",
+        "Titles",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -5361,10 +10381,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: I Want It All",
+      "Song: Hang On in There",
+      "B-sides",
+      "Non-album tracks",
+      "UK releases",
       "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19208"
+    "id": "music_19208",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: I Want It All",
+        "Song: Hang On in There",
+        "B-sides",
+        "Non-album tracks",
+        "UK releases",
+        "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -5383,10 +10424,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: Breakthru",
+      "Song: Stealin'",
+      "B-sides",
+      "UK releases",
       "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19209"
+    "id": "music_19209",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: Breakthru",
+        "Song: Stealin'",
+        "B-sides",
+        "UK releases",
+        "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -5405,10 +10465,32 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: The Invisible Man",
+      "Song: Hijack My Heart",
+      "B-sides",
+      "UK releases",
       "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19210"
+    "id": "music_19210",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: The Invisible Man",
+        "Song: Hijack My Heart",
+        "B-sides",
+        "UK releases",
+        "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19398"
+    ]
   },
   {
     "category": "Music",
@@ -5427,10 +10509,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: Scandal",
+      "Song: My Life Has Been Saved",
+      "B-sides",
+      "UK releases",
       "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19211"
+    "id": "music_19211",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: Scandal",
+        "Song: My Life Has Been Saved",
+        "B-sides",
+        "UK releases",
+        "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -5449,10 +10550,35 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: The Miracle",
+      "Song: Stone Cold Crazy",
+      "B-sides",
+      "Live recordings",
+      "UK releases",
       "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19212"
+    "id": "music_19212",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: The Miracle",
+        "Song: Stone Cold Crazy",
+        "B-sides",
+        "Live recordings",
+        "UK releases",
+        "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19245",
+      "music_19334"
+    ]
   },
   {
     "category": "Music",
@@ -5470,11 +10596,40 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Rarities",
-      "Source: https://www.queenonline.com/news/queen-the-miracle-collectors-edition-out-now"
+      "Rare recordings",
+      "UK music",
+      "2022",
+      "2020s",
+      "Album: The Miracle",
+      "Song: Too Much Love Will Kill You",
+      "Vinyl editions",
+      "Restored tracks",
+      "Source: https://www.queenonline.com/news/queen-the-miracle-collectors-edition-out-now",
+      "Rarities"
     ],
     "dailyEligible": true,
-    "id": "music_19213"
+    "id": "music_19213",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Rare recordings",
+        "UK music",
+        "2022",
+        "2020s",
+        "Album: The Miracle",
+        "Song: Too Much Love Will Kill You",
+        "Vinyl editions",
+        "Restored tracks",
+        "Source: https://www.queenonline.com/news/queen-the-miracle-collectors-edition-out-now",
+        "Rarities",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19444",
+      "music_19501"
+    ]
   },
   {
     "category": "Music",
@@ -5492,11 +10647,40 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Rarities",
-      "Source: https://www.queenonline.com/news/press-release-new-single-face-it-alone-out-now?prev_filter=10-2022"
+      "Rare recordings",
+      "UK music",
+      "2022",
+      "2020s",
+      "Album: The Miracle",
+      "Song: Face It Alone",
+      "Archive releases",
+      "Singles",
+      "Source: https://www.queenonline.com/news/press-release-new-single-face-it-alone-out-now?prev_filter=10-2022",
+      "Rarities"
     ],
     "dailyEligible": true,
-    "id": "music_19214"
+    "id": "music_19214",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Rare recordings",
+        "UK music",
+        "2022",
+        "2020s",
+        "Album: The Miracle",
+        "Song: Face It Alone",
+        "Archive releases",
+        "Singles",
+        "Source: https://www.queenonline.com/news/press-release-new-single-face-it-alone-out-now?prev_filter=10-2022",
+        "Rarities",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19216",
+      "music_19462"
+    ]
   },
   {
     "category": "Music",
@@ -5514,11 +10698,32 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Rarities",
-      "Source: https://www.queenonline.com/news/press-release-new-single-face-it-alone-out-now?prev_filter=10-2022"
+      "Rare recordings",
+      "UK music",
+      "2022",
+      "2020s",
+      "Box set: The Miracle Collector's Edition",
+      "Disc counts",
+      "Source: https://www.queenonline.com/news/press-release-new-single-face-it-alone-out-now?prev_filter=10-2022",
+      "Rarities"
     ],
     "dailyEligible": true,
-    "id": "music_19215"
+    "id": "music_19215",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Rare recordings",
+        "UK music",
+        "2022",
+        "2020s",
+        "Box set: The Miracle Collector's Edition",
+        "Disc counts",
+        "Source: https://www.queenonline.com/news/press-release-new-single-face-it-alone-out-now?prev_filter=10-2022",
+        "Rarities",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -5537,10 +10742,32 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Music videos",
+      "UK music",
+      "2022",
+      "2020s",
+      "Song: Face It Alone",
+      "Director: Simon Lupton",
       "Source: https://www.queenonline.com/news/watch-queen-release-newly-created-video-for-face-it-alone"
     ],
     "dailyEligible": true,
-    "id": "music_19216"
+    "id": "music_19216",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Music videos",
+        "UK music",
+        "2022",
+        "2020s",
+        "Song: Face It Alone",
+        "Director: Simon Lupton",
+        "Source: https://www.queenonline.com/news/watch-queen-release-newly-created-video-for-face-it-alone",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19214"
+    ]
   },
   {
     "category": "Music",
@@ -5558,11 +10785,34 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Rarities",
-      "Source: https://www.queenonline.com/news/watch-queen-release-newly-created-video-for-face-it-alone"
+      "Rare recordings",
+      "UK music",
+      "2022",
+      "2020s",
+      "Box set: The Miracle Collector's Edition",
+      "Song: Dog With a Bone",
+      "Archive releases",
+      "Source: https://www.queenonline.com/news/watch-queen-release-newly-created-video-for-face-it-alone",
+      "Rarities"
     ],
     "dailyEligible": true,
-    "id": "music_19217"
+    "id": "music_19217",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Rare recordings",
+        "UK music",
+        "2022",
+        "2020s",
+        "Box set: The Miracle Collector's Edition",
+        "Song: Dog With a Bone",
+        "Archive releases",
+        "Source: https://www.queenonline.com/news/watch-queen-release-newly-created-video-for-face-it-alone",
+        "Rarities",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -5581,10 +10831,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "1991",
+      "1990s",
+      "Album: Innuendo",
+      "UK releases",
+      "Release dates",
       "Source: https://www.pcpki.com/queen/innuendo/"
     ],
     "dailyEligible": true,
-    "id": "music_19218"
+    "id": "music_19218",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "1991",
+        "1990s",
+        "Album: Innuendo",
+        "UK releases",
+        "Release dates",
+        "Source: https://www.pcpki.com/queen/innuendo/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -5602,11 +10873,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Production",
-      "Source: https://queenpedia.com/index.php?title=Innuendo_%28album%29"
+      "Recording credits",
+      "UK music",
+      "Album: Innuendo",
+      "Producer: David Richards",
+      "Co-production",
+      "Source: https://queenpedia.com/index.php?title=Innuendo_%28album%29",
+      "Production"
     ],
     "dailyEligible": true,
-    "id": "music_19219"
+    "id": "music_19219",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Album: Innuendo",
+        "Producer: David Richards",
+        "Co-production",
+        "Source: https://queenpedia.com/index.php?title=Innuendo_%28album%29",
+        "Production",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -5625,10 +10915,30 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Collaborations",
+      "UK music",
+      "Song: Innuendo",
+      "Guest musician: Steve Howe",
+      "Guitar",
       "Source: https://www.pcpki.com/queen/innuendo/"
     ],
     "dailyEligible": true,
-    "id": "music_19220"
+    "id": "music_19220",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Collaborations",
+        "UK music",
+        "Song: Innuendo",
+        "Guest musician: Steve Howe",
+        "Guitar",
+        "Source: https://www.pcpki.com/queen/innuendo/",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19228"
+    ]
   },
   {
     "category": "Music",
@@ -5647,10 +10957,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: Innuendo",
+      "Song: The Show Must Go On",
+      "Closing tracks",
       "Source: https://www.pcpki.com/queen/innuendo/"
     ],
     "dailyEligible": true,
-    "id": "music_19221"
+    "id": "music_19221",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: Innuendo",
+        "Song: The Show Must Go On",
+        "Closing tracks",
+        "Source: https://www.pcpki.com/queen/innuendo/",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19329",
+      "music_19401",
+      "music_19520",
+      "music_19577"
+    ]
   },
   {
     "category": "Music",
@@ -5669,10 +11002,32 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: Innuendo",
+      "Song: Bijou",
+      "B-sides",
+      "UK releases",
       "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19222"
+    "id": "music_19222",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: Innuendo",
+        "Song: Bijou",
+        "B-sides",
+        "UK releases",
+        "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19228"
+    ]
   },
   {
     "category": "Music",
@@ -5690,11 +11045,28 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Titles",
-      "Source: https://www.ultimatequeen.co.uk/queen/songs/innuendo.htm"
+      "Missing words",
+      "UK music",
+      "Song: I'm Going Slightly Mad",
+      "Song titles",
+      "Source: https://www.ultimatequeen.co.uk/queen/songs/innuendo.htm",
+      "Titles"
     ],
     "dailyEligible": true,
-    "id": "music_19223"
+    "id": "music_19223",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Song: I'm Going Slightly Mad",
+        "Song titles",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/innuendo.htm",
+        "Titles",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -5712,11 +11084,28 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Titles",
-      "Source: https://www.ultimatequeen.co.uk/queen/songs/innuendo.htm"
+      "Missing words",
+      "UK music",
+      "Song: Ride the Wild Wind",
+      "Song titles",
+      "Source: https://www.ultimatequeen.co.uk/queen/songs/innuendo.htm",
+      "Titles"
     ],
     "dailyEligible": true,
-    "id": "music_19224"
+    "id": "music_19224",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Song: Ride the Wild Wind",
+        "Song titles",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/innuendo.htm",
+        "Titles",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -5735,10 +11124,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Career",
+      "UK music",
+      "Song: Delilah",
+      "Member: Freddie Mercury",
+      "Song inspiration",
+      "Pets",
       "Source: https://www.vanityfair.com/hollywood/2018/11/freddie-mercury-and-his-love-affair-with-his-cats"
     ],
     "dailyEligible": true,
-    "id": "music_19225"
+    "id": "music_19225",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Career",
+        "UK music",
+        "Song: Delilah",
+        "Member: Freddie Mercury",
+        "Song inspiration",
+        "Pets",
+        "Source: https://www.vanityfair.com/hollywood/2018/11/freddie-mercury-and-his-love-affair-with-his-cats",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -5757,10 +11165,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: Innuendo",
+      "Song: Delilah",
+      "Album tracks",
       "Source: https://www.pcpki.com/queen/innuendo/"
     ],
     "dailyEligible": true,
-    "id": "music_19226"
+    "id": "music_19226",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: Innuendo",
+        "Song: Delilah",
+        "Album tracks",
+        "Source: https://www.pcpki.com/queen/innuendo/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -5779,10 +11204,30 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: Innuendo",
+      "Song: All God's People",
+      "Album tracks",
       "Source: https://www.pcpki.com/queen/innuendo/"
     ],
     "dailyEligible": true,
-    "id": "music_19227"
+    "id": "music_19227",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: Innuendo",
+        "Song: All God's People",
+        "Album tracks",
+        "Source: https://www.pcpki.com/queen/innuendo/",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19328"
+    ]
   },
   {
     "category": "Music",
@@ -5800,11 +11245,38 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://en.wikipedia.org/wiki/Queen_discography"
+      "Chart achievements",
+      "UK music",
+      "1991",
+      "1990s",
+      "Song: Innuendo",
+      "UK Singles Chart",
+      "Number-one singles",
+      "Source: https://en.wikipedia.org/wiki/Queen_discography",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19228"
+    "id": "music_19228",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1991",
+        "1990s",
+        "Song: Innuendo",
+        "UK Singles Chart",
+        "Number-one singles",
+        "Source: https://en.wikipedia.org/wiki/Queen_discography",
+        "Charts",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19220",
+      "music_19222"
+    ]
   },
   {
     "category": "Music",
@@ -5823,10 +11295,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "1995",
+      "1990s",
+      "Album: Made in Heaven",
+      "Release dates",
       "Source: https://www.queenonline.com/news/made-in-heaven30-years-on"
     ],
     "dailyEligible": true,
-    "id": "music_19229"
+    "id": "music_19229",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "1995",
+        "1990s",
+        "Album: Made in Heaven",
+        "Release dates",
+        "Source: https://www.queenonline.com/news/made-in-heaven30-years-on",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -5845,10 +11336,30 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: Made in Heaven",
+      "Song: It's a Beautiful Day",
+      "Opening tracks",
       "Source: https://store-au.queenonline.com/products/made-in-heaven-cd"
     ],
     "dailyEligible": true,
-    "id": "music_19230"
+    "id": "music_19230",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: Made in Heaven",
+        "Song: It's a Beautiful Day",
+        "Opening tracks",
+        "Source: https://store-au.queenonline.com/products/made-in-heaven-cd",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19240"
+    ]
   },
   {
     "category": "Music",
@@ -5867,10 +11378,32 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Collaborations",
+      "UK music",
+      "Song: Heaven for Everyone",
+      "Related act: The Cross",
+      "Original recordings",
+      "Re-recordings",
       "Source: https://www.queenonline.com/news/queen-the-greatest-made-in-heaven-episode-41"
     ],
     "dailyEligible": true,
-    "id": "music_19231"
+    "id": "music_19231",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Collaborations",
+        "UK music",
+        "Song: Heaven for Everyone",
+        "Related act: The Cross",
+        "Original recordings",
+        "Re-recordings",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-made-in-heaven-episode-41",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19233"
+    ]
   },
   {
     "category": "Music",
@@ -5889,10 +11422,35 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Collaborations",
+      "UK music",
+      "1985",
+      "1980s",
+      "Album: Made in Heaven",
+      "Song: I Was Born to Love You",
+      "Related artist: Freddie Mercury",
+      "Solo recordings",
+      "Re-recordings",
       "Source: https://www.queenonline.com/news/queen-the-greatest-made-in-heaven-episode-41"
     ],
     "dailyEligible": true,
-    "id": "music_19232"
+    "id": "music_19232",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Collaborations",
+        "UK music",
+        "1985",
+        "1980s",
+        "Album: Made in Heaven",
+        "Song: I Was Born to Love You",
+        "Related artist: Freddie Mercury",
+        "Solo recordings",
+        "Re-recordings",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-made-in-heaven-episode-41",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -5911,10 +11469,34 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: Made in Heaven",
+      "Song: Heaven for Everyone",
+      "Singles",
+      "Lead singles",
       "Source: https://www.queenonline.com/news/queen-the-greatest-made-in-heaven-episode-41"
     ],
     "dailyEligible": true,
-    "id": "music_19233"
+    "id": "music_19233",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: Made in Heaven",
+        "Song: Heaven for Everyone",
+        "Singles",
+        "Lead singles",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-made-in-heaven-episode-41",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19231",
+      "music_19411",
+      "music_19579"
+    ]
   },
   {
     "category": "Music",
@@ -5933,10 +11515,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: Made in Heaven",
+      "Song: Made in Heaven",
+      "Related album: Mr Bad Guy",
+      "Related artist: Freddie Mercury",
+      "Solo recordings",
       "Source: https://www.queenonline.com/news/made-in-heaven30-years-on"
     ],
     "dailyEligible": true,
-    "id": "music_19234"
+    "id": "music_19234",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: Made in Heaven",
+        "Song: Made in Heaven",
+        "Related album: Mr Bad Guy",
+        "Related artist: Freddie Mercury",
+        "Solo recordings",
+        "Source: https://www.queenonline.com/news/made-in-heaven30-years-on",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -5954,11 +11557,33 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Recording",
-      "Source: https://en.wikipedia.org/wiki/Mother_Love_%28song%29"
+      "Recording credits",
+      "UK music",
+      "Song: Mother Love",
+      "Vocalist: Freddie Mercury",
+      "Final recordings",
+      "Source: https://en.wikipedia.org/wiki/Mother_Love_%28song%29",
+      "Recording"
     ],
     "dailyEligible": true,
-    "id": "music_19235"
+    "id": "music_19235",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Song: Mother Love",
+        "Vocalist: Freddie Mercury",
+        "Final recordings",
+        "Source: https://en.wikipedia.org/wiki/Mother_Love_%28song%29",
+        "Recording",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19236"
+    ]
   },
   {
     "category": "Music",
@@ -5976,11 +11601,37 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Vocals",
-      "Source: https://en.wikipedia.org/wiki/Mother_Love_%28song%29"
+      "Vocal credits",
+      "UK music",
+      "Song: Mother Love",
+      "Vocalist: Brian May",
+      "Vocalist: Freddie Mercury",
+      "Lead vocals",
+      "Final recordings",
+      "Source: https://en.wikipedia.org/wiki/Mother_Love_%28song%29",
+      "Vocals"
     ],
     "dailyEligible": true,
-    "id": "music_19236"
+    "id": "music_19236",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Vocal credits",
+        "UK music",
+        "Song: Mother Love",
+        "Vocalist: Brian May",
+        "Vocalist: Freddie Mercury",
+        "Lead vocals",
+        "Final recordings",
+        "Source: https://en.wikipedia.org/wiki/Mother_Love_%28song%29",
+        "Vocals",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19235"
+    ]
   },
   {
     "category": "Music",
@@ -5998,11 +11649,32 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Recording",
-      "Source: https://www.queenonline.com/news/press-release-queen-the-studio-experience-montreux-"
+      "Recording credits",
+      "UK music",
+      "Recording studios",
+      "Mountain Studios",
+      "Montreux",
+      "Switzerland",
+      "Source: https://www.queenonline.com/news/press-release-queen-the-studio-experience-montreux-",
+      "Recording"
     ],
     "dailyEligible": true,
-    "id": "music_19237"
+    "id": "music_19237",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Recording studios",
+        "Mountain Studios",
+        "Montreux",
+        "Switzerland",
+        "Source: https://www.queenonline.com/news/press-release-queen-the-studio-experience-montreux-",
+        "Recording",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6020,11 +11692,28 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Titles",
-      "Source: https://store-au.queenonline.com/products/made-in-heaven-cd"
+      "Missing words",
+      "UK music",
+      "Song: A Winter's Tale",
+      "Song titles",
+      "Source: https://store-au.queenonline.com/products/made-in-heaven-cd",
+      "Titles"
     ],
     "dailyEligible": true,
-    "id": "music_19238"
+    "id": "music_19238",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Song: A Winter's Tale",
+        "Song titles",
+        "Source: https://store-au.queenonline.com/products/made-in-heaven-cd",
+        "Titles",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6042,11 +11731,28 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Titles",
-      "Source: https://store-au.queenonline.com/products/made-in-heaven-cd"
+      "Missing words",
+      "UK music",
+      "Song: You Don't Fool Me",
+      "Song titles",
+      "Source: https://store-au.queenonline.com/products/made-in-heaven-cd",
+      "Titles"
     ],
     "dailyEligible": true,
-    "id": "music_19239"
+    "id": "music_19239",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Song: You Don't Fool Me",
+        "Song titles",
+        "Source: https://store-au.queenonline.com/products/made-in-heaven-cd",
+        "Titles",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6065,10 +11771,30 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: Made in Heaven",
+      "Song: It's a Beautiful Day",
+      "Reprises",
       "Source: https://store-au.queenonline.com/products/made-in-heaven-cd"
     ],
     "dailyEligible": true,
-    "id": "music_19240"
+    "id": "music_19240",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: Made in Heaven",
+        "Song: It's a Beautiful Day",
+        "Reprises",
+        "Source: https://store-au.queenonline.com/products/made-in-heaven-cd",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19230"
+    ]
   },
   {
     "category": "Music",
@@ -6086,11 +11812,34 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Tribute",
-      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      "Tribute concerts",
+      "UK music",
+      "1992",
+      "1990s",
+      "Freddie Mercury Tribute Concert",
+      "Charity concerts",
+      "Concert dates",
+      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+      "Tribute"
     ],
     "dailyEligible": true,
-    "id": "music_19241"
+    "id": "music_19241",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tribute concerts",
+        "UK music",
+        "1992",
+        "1990s",
+        "Freddie Mercury Tribute Concert",
+        "Charity concerts",
+        "Concert dates",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "Tribute",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6108,11 +11857,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Tribute",
-      "Source: https://www.queenonline.com/features/the-freddie-mercury-tribute-concert-by-queen-archivist-greg-brooks-and-gary-taylor-"
+      "Tribute concerts",
+      "UK music",
+      "Freddie Mercury Tribute Concert",
+      "Mercury Phoenix Trust",
+      "Charities",
+      "Source: https://www.queenonline.com/features/the-freddie-mercury-tribute-concert-by-queen-archivist-greg-brooks-and-gary-taylor-",
+      "Tribute"
     ],
     "dailyEligible": true,
-    "id": "music_19242"
+    "id": "music_19242",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tribute concerts",
+        "UK music",
+        "Freddie Mercury Tribute Concert",
+        "Mercury Phoenix Trust",
+        "Charities",
+        "Source: https://www.queenonline.com/features/the-freddie-mercury-tribute-concert-by-queen-archivist-greg-brooks-and-gary-taylor-",
+        "Tribute",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6130,11 +11898,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Tribute",
-      "Source: https://www.queenonline.com/features/the-freddie-mercury-tribute-concert-by-queen-archivist-greg-brooks-and-gary-taylor-"
+      "Tribute concerts",
+      "UK music",
+      "Freddie Mercury Tribute Concert",
+      "Director: David Mallet",
+      "Televised concerts",
+      "Source: https://www.queenonline.com/features/the-freddie-mercury-tribute-concert-by-queen-archivist-greg-brooks-and-gary-taylor-",
+      "Tribute"
     ],
     "dailyEligible": true,
-    "id": "music_19243"
+    "id": "music_19243",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tribute concerts",
+        "UK music",
+        "Freddie Mercury Tribute Concert",
+        "Director: David Mallet",
+        "Televised concerts",
+        "Source: https://www.queenonline.com/features/the-freddie-mercury-tribute-concert-by-queen-archivist-greg-brooks-and-gary-taylor-",
+        "Tribute",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6152,11 +11939,36 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Tribute",
-      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      "Tribute concerts",
+      "UK music",
+      "1992",
+      "1990s",
+      "Freddie Mercury Tribute Concert",
+      "Song: I Want It All",
+      "Co-subject: Roger Daltrey",
+      "Guest vocals",
+      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+      "Tribute"
     ],
     "dailyEligible": true,
-    "id": "music_19244"
+    "id": "music_19244",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tribute concerts",
+        "UK music",
+        "1992",
+        "1990s",
+        "Freddie Mercury Tribute Concert",
+        "Song: I Want It All",
+        "Co-subject: Roger Daltrey",
+        "Guest vocals",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "Tribute",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6174,11 +11986,38 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Tribute",
-      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      "Tribute concerts",
+      "UK music",
+      "Freddie Mercury Tribute Concert",
+      "Song: Stone Cold Crazy",
+      "Co-subject: James Hetfield",
+      "Related act: Metallica",
+      "Guest vocals",
+      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+      "Tribute"
     ],
     "dailyEligible": true,
-    "id": "music_19245"
+    "id": "music_19245",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tribute concerts",
+        "UK music",
+        "Freddie Mercury Tribute Concert",
+        "Song: Stone Cold Crazy",
+        "Co-subject: James Hetfield",
+        "Related act: Metallica",
+        "Guest vocals",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "Tribute",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19043",
+      "music_19212"
+    ]
   },
   {
     "category": "Music",
@@ -6196,11 +12035,32 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Tribute",
-      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      "Tribute concerts",
+      "UK music",
+      "Freddie Mercury Tribute Concert",
+      "Song: Radio Ga Ga",
+      "Co-subject: Paul Young",
+      "Guest vocals",
+      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+      "Tribute"
     ],
     "dailyEligible": true,
-    "id": "music_19246"
+    "id": "music_19246",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tribute concerts",
+        "UK music",
+        "Freddie Mercury Tribute Concert",
+        "Song: Radio Ga Ga",
+        "Co-subject: Paul Young",
+        "Guest vocals",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "Tribute",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6218,11 +12078,35 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Tribute",
-      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      "Tribute concerts",
+      "UK music",
+      "Freddie Mercury Tribute Concert",
+      "Song: Who Wants to Live Forever",
+      "Co-subject: Seal",
+      "Guest vocals",
+      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+      "Tribute"
     ],
     "dailyEligible": true,
-    "id": "music_19247"
+    "id": "music_19247",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tribute concerts",
+        "UK music",
+        "Freddie Mercury Tribute Concert",
+        "Song: Who Wants to Live Forever",
+        "Co-subject: Seal",
+        "Guest vocals",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "Tribute",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19412"
+    ]
   },
   {
     "category": "Music",
@@ -6240,11 +12124,32 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Tribute",
-      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      "Tribute concerts",
+      "UK music",
+      "Freddie Mercury Tribute Concert",
+      "Song: I Want to Break Free",
+      "Co-subject: Lisa Stansfield",
+      "Guest vocals",
+      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+      "Tribute"
     ],
     "dailyEligible": true,
-    "id": "music_19248"
+    "id": "music_19248",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tribute concerts",
+        "UK music",
+        "Freddie Mercury Tribute Concert",
+        "Song: I Want to Break Free",
+        "Co-subject: Lisa Stansfield",
+        "Guest vocals",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "Tribute",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6262,11 +12167,35 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Tribute",
-      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      "Tribute concerts",
+      "UK music",
+      "Freddie Mercury Tribute Concert",
+      "Song: Under Pressure",
+      "Co-subject: David Bowie",
+      "Co-subject: Annie Lennox",
+      "Guest vocals",
+      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+      "Tribute"
     ],
     "dailyEligible": true,
-    "id": "music_19249"
+    "id": "music_19249",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tribute concerts",
+        "UK music",
+        "Freddie Mercury Tribute Concert",
+        "Song: Under Pressure",
+        "Co-subject: David Bowie",
+        "Co-subject: Annie Lennox",
+        "Guest vocals",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "Tribute",
+        "Artist: Queen",
+        "Artist: David Bowie"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6284,11 +12213,37 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Tribute",
-      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      "Tribute concerts",
+      "UK music",
+      "Freddie Mercury Tribute Concert",
+      "Song: Somebody to Love",
+      "Co-subject: George Michael",
+      "Gospel choir",
+      "Guest vocals",
+      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+      "Tribute"
     ],
     "dailyEligible": true,
-    "id": "music_19250"
+    "id": "music_19250",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tribute concerts",
+        "UK music",
+        "Freddie Mercury Tribute Concert",
+        "Song: Somebody to Love",
+        "Co-subject: George Michael",
+        "Gospel choir",
+        "Guest vocals",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "Tribute",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19576"
+    ]
   },
   {
     "category": "Music",
@@ -6306,11 +12261,42 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Tribute",
-      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      "Tribute concerts",
+      "UK music",
+      "Freddie Mercury Tribute Concert",
+      "Song: Bohemian Rhapsody",
+      "Co-subject: Elton John",
+      "Co-subject: Axl Rose",
+      "Guest vocals",
+      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+      "Tribute"
     ],
     "dailyEligible": true,
-    "id": "music_19251"
+    "id": "music_19251",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tribute concerts",
+        "UK music",
+        "Freddie Mercury Tribute Concert",
+        "Song: Bohemian Rhapsody",
+        "Co-subject: Elton John",
+        "Co-subject: Axl Rose",
+        "Guest vocals",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "Tribute",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19178",
+      "music_19282",
+      "music_19387",
+      "music_19389",
+      "music_19446",
+      "music_19469"
+    ]
   },
   {
     "category": "Music",
@@ -6328,11 +12314,38 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Tribute",
-      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      "Tribute concerts",
+      "UK music",
+      "Freddie Mercury Tribute Concert",
+      "Song: We Are the Champions",
+      "Co-subject: Liza Minnelli",
+      "Concert finales",
+      "Guest vocals",
+      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+      "Tribute"
     ],
     "dailyEligible": true,
-    "id": "music_19252"
+    "id": "music_19252",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tribute concerts",
+        "UK music",
+        "Freddie Mercury Tribute Concert",
+        "Song: We Are the Champions",
+        "Co-subject: Liza Minnelli",
+        "Concert finales",
+        "Guest vocals",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "Tribute",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19084",
+      "music_19179"
+    ]
   },
   {
     "category": "Music",
@@ -6350,11 +12363,37 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Tribute",
-      "Source: https://www.queenonline.com/features/the-freddie-mercury-tribute-concert-25-years-on-by-jim-jenkins-1"
+      "Tribute concerts",
+      "UK music",
+      "1993",
+      "1990s",
+      "Freddie Mercury Tribute Concert",
+      "EP: Five Live",
+      "Co-subject: George Michael",
+      "Live recordings",
+      "Source: https://www.queenonline.com/features/the-freddie-mercury-tribute-concert-25-years-on-by-jim-jenkins-1",
+      "Tribute"
     ],
     "dailyEligible": true,
-    "id": "music_19253"
+    "id": "music_19253",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tribute concerts",
+        "UK music",
+        "1993",
+        "1990s",
+        "Freddie Mercury Tribute Concert",
+        "EP: Five Live",
+        "Co-subject: George Michael",
+        "Live recordings",
+        "Source: https://www.queenonline.com/features/the-freddie-mercury-tribute-concert-25-years-on-by-jim-jenkins-1",
+        "Tribute",
+        "Artist: Queen",
+        "Artist: George Michael"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6373,10 +12412,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Live albums",
+      "UK music",
+      "1986",
+      "1980s",
+      "Album: Live Magic",
+      "Release years",
       "Source: https://www.queenonline.com/queen"
     ],
     "dailyEligible": true,
-    "id": "music_19254"
+    "id": "music_19254",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live albums",
+        "UK music",
+        "1986",
+        "1980s",
+        "Album: Live Magic",
+        "Release years",
+        "Source: https://www.queenonline.com/queen",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6395,10 +12453,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Live albums",
+      "UK music",
+      "1992",
+      "1990s",
+      "Album: Live at Wembley '86",
+      "Release years",
       "Source: https://store-au.queenonline.com/collections/live-at-wembley-stadium"
     ],
     "dailyEligible": true,
-    "id": "music_19255"
+    "id": "music_19255",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live albums",
+        "UK music",
+        "1992",
+        "1990s",
+        "Album: Live at Wembley '86",
+        "Release years",
+        "Source: https://store-au.queenonline.com/collections/live-at-wembley-stadium",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6417,10 +12494,39 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Live albums",
+      "UK music",
+      "1981",
+      "1980s",
+      "Film: Queen Rock Montreal",
+      "Venue: Montreal Forum",
+      "Canadian concerts",
+      "Concert films",
       "Source: https://www.queenonline.com/news/press-release-queen-rock-montreal-exclusively-in-imax-cinemas-in-cinemas-today"
     ],
     "dailyEligible": true,
-    "id": "music_19256"
+    "id": "music_19256",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live albums",
+        "UK music",
+        "1981",
+        "1980s",
+        "Film: Queen Rock Montreal",
+        "Venue: Montreal Forum",
+        "Canadian concerts",
+        "Concert films",
+        "Source: https://www.queenonline.com/news/press-release-queen-rock-montreal-exclusively-in-imax-cinemas-in-cinemas-today",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "1981",
+        "1980s",
+        "Film: Queen Rock Montreal"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6439,10 +12545,39 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Live albums",
+      "UK music",
+      "2024",
+      "2020s",
+      "Film: Queen Rock Montreal",
+      "IMAX",
+      "Concert films",
+      "Remasters",
       "Source: https://www.queenonline.com/news/press-release-queen-rock-montreal-exclusively-in-imax-cinemas-in-cinemas-today"
     ],
     "dailyEligible": true,
-    "id": "music_19257"
+    "id": "music_19257",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live albums",
+        "UK music",
+        "2024",
+        "2020s",
+        "Film: Queen Rock Montreal",
+        "IMAX",
+        "Concert films",
+        "Remasters",
+        "Source: https://www.queenonline.com/news/press-release-queen-rock-montreal-exclusively-in-imax-cinemas-in-cinemas-today",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "2024",
+        "2020s",
+        "Film: Queen Rock Montreal"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6461,10 +12596,35 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Live albums",
+      "UK music",
+      "1982",
+      "2004",
+      "1980s",
+      "2000s",
+      "Album: Queen on Fire – Live at the Bowl",
+      "Milton Keynes",
+      "Concert recordings",
       "Source: https://www.queenonline.com/live/1982"
     ],
     "dailyEligible": true,
-    "id": "music_19258"
+    "id": "music_19258",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live albums",
+        "UK music",
+        "1982",
+        "2004",
+        "1980s",
+        "2000s",
+        "Album: Queen on Fire – Live at the Bowl",
+        "Milton Keynes",
+        "Concert recordings",
+        "Source: https://www.queenonline.com/live/1982",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6483,10 +12643,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Live albums",
+      "UK music",
+      "1986",
+      "1980s",
+      "Budapest",
+      "Venue: Népstadion",
+      "Hungarian concerts",
+      "Concert films",
       "Source: https://www.queenonline.com/news/queen-budapest-out-today"
     ],
     "dailyEligible": true,
-    "id": "music_19259"
+    "id": "music_19259",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live albums",
+        "UK music",
+        "1986",
+        "1980s",
+        "Budapest",
+        "Venue: Népstadion",
+        "Hungarian concerts",
+        "Concert films",
+        "Source: https://www.queenonline.com/news/queen-budapest-out-today",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6505,10 +12688,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Live albums",
+      "UK music",
+      "1986",
+      "1980s",
+      "Budapest",
+      "Song: Tavaszi szél vizet áraszt",
+      "Hungarian folk songs",
+      "Live performances",
       "Source: https://www.queenonline.com/news/queen-budapest-out-today"
     ],
     "dailyEligible": true,
-    "id": "music_19260"
+    "id": "music_19260",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live albums",
+        "UK music",
+        "1986",
+        "1980s",
+        "Budapest",
+        "Song: Tavaszi szél vizet áraszt",
+        "Hungarian folk songs",
+        "Live performances",
+        "Source: https://www.queenonline.com/news/queen-budapest-out-today",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6527,10 +12733,37 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Live albums",
+      "UK music",
+      "2026",
+      "2020s",
+      "Film: Queen Budapest",
+      "Anniversary editions",
+      "Release formats",
       "Source: https://www.queenonline.com/news/queen-budapest-out-today"
     ],
     "dailyEligible": true,
-    "id": "music_19261"
+    "id": "music_19261",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live albums",
+        "UK music",
+        "2026",
+        "2020s",
+        "Film: Queen Budapest",
+        "Anniversary editions",
+        "Release formats",
+        "Source: https://www.queenonline.com/news/queen-budapest-out-today",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "2026",
+        "2020s",
+        "Film: Queen Budapest"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6549,10 +12782,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Compilations",
+      "UK music",
+      "1981",
+      "1980s",
+      "Album: Greatest Hits",
+      "Release years",
       "Source: https://www.queenonline.com/news/queens-greatest-hits-by-the-numbers"
     ],
     "dailyEligible": true,
-    "id": "music_19262"
+    "id": "music_19262",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Compilations",
+        "UK music",
+        "1981",
+        "1980s",
+        "Album: Greatest Hits",
+        "Release years",
+        "Source: https://www.queenonline.com/news/queens-greatest-hits-by-the-numbers",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6571,10 +12823,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Compilations",
+      "UK music",
+      "1991",
+      "1990s",
+      "Album: Greatest Hits II",
+      "Release years",
       "Source: https://www.queenonline.com/news/queens-greatest-hits-by-the-numbers"
     ],
     "dailyEligible": true,
-    "id": "music_19263"
+    "id": "music_19263",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Compilations",
+        "UK music",
+        "1991",
+        "1990s",
+        "Album: Greatest Hits II",
+        "Release years",
+        "Source: https://www.queenonline.com/news/queens-greatest-hits-by-the-numbers",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6593,10 +12864,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Compilations",
+      "UK music",
+      "1999",
+      "1990s",
+      "Album: Greatest Hits III",
+      "Release years",
       "Source: https://www.queenonline.com/news/queens-greatest-hits-by-the-numbers"
     ],
     "dailyEligible": true,
-    "id": "music_19264"
+    "id": "music_19264",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Compilations",
+        "UK music",
+        "1999",
+        "1990s",
+        "Album: Greatest Hits III",
+        "Release years",
+        "Source: https://www.queenonline.com/news/queens-greatest-hits-by-the-numbers",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6614,11 +12904,36 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.queenonline.com/news/press-release-greatest-hits-becomes-first-album-to-reach-7-million-uk-chart-sales"
+      "Chart achievements",
+      "UK music",
+      "2022",
+      "2020s",
+      "Album: Greatest Hits",
+      "UK Albums Chart",
+      "Sales milestones",
+      "Compilations",
+      "Source: https://www.queenonline.com/news/press-release-greatest-hits-becomes-first-album-to-reach-7-million-uk-chart-sales",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19265"
+    "id": "music_19265",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "2022",
+        "2020s",
+        "Album: Greatest Hits",
+        "UK Albums Chart",
+        "Sales milestones",
+        "Compilations",
+        "Source: https://www.queenonline.com/news/press-release-greatest-hits-becomes-first-album-to-reach-7-million-uk-chart-sales",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6637,10 +12952,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Compilations",
+      "UK music",
+      "Album: The Platinum Collection",
+      "Album: Greatest Hits",
+      "Album: Greatest Hits II",
+      "Album: Greatest Hits III",
+      "Box sets",
       "Source: https://www.queenonline.com/news/out-today-the-platinum-collection-on-coloured-vinyl"
     ],
     "dailyEligible": true,
-    "id": "music_19266"
+    "id": "music_19266",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Compilations",
+        "UK music",
+        "Album: The Platinum Collection",
+        "Album: Greatest Hits",
+        "Album: Greatest Hits II",
+        "Album: Greatest Hits III",
+        "Box sets",
+        "Source: https://www.queenonline.com/news/out-today-the-platinum-collection-on-coloured-vinyl",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6659,10 +12995,37 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Collaborations",
+      "UK music",
+      "2005",
+      "2000s",
+      "Co-subject: Paul Rodgers",
+      "Member: Brian May",
+      "Member: Roger Taylor",
+      "Related act: Free",
+      "Related act: Bad Company",
+      "Tours",
       "Source: https://www.queenonline.com/queen"
     ],
     "dailyEligible": true,
-    "id": "music_19267"
+    "id": "music_19267",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Collaborations",
+        "UK music",
+        "2005",
+        "2000s",
+        "Co-subject: Paul Rodgers",
+        "Member: Brian May",
+        "Member: Roger Taylor",
+        "Related act: Free",
+        "Related act: Bad Company",
+        "Tours",
+        "Source: https://www.queenonline.com/queen",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6681,10 +13044,34 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Live albums",
+      "UK music",
+      "2005",
+      "2000s",
+      "Co-subject: Paul Rodgers",
+      "Album: Return of the Champions",
+      "Sheffield",
+      "Concert recordings",
       "Source: https://www.ultimatequeen.co.uk/queen-and-paul-rodgers/songs/the-cosmos-rocks.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19268"
+    "id": "music_19268",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live albums",
+        "UK music",
+        "2005",
+        "2000s",
+        "Co-subject: Paul Rodgers",
+        "Album: Return of the Champions",
+        "Sheffield",
+        "Concert recordings",
+        "Source: https://www.ultimatequeen.co.uk/queen-and-paul-rodgers/songs/the-cosmos-rocks.htm",
+        "Artist: Queen",
+        "Artist: Paul Rodgers"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6703,10 +13090,28 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Co-subject: Paul Rodgers",
+      "Album: The Cosmos Rocks",
+      "Studio albums",
       "Source: https://en.wikipedia.org/wiki/The_Cosmos_Rocks"
     ],
     "dailyEligible": true,
-    "id": "music_19269"
+    "id": "music_19269",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Co-subject: Paul Rodgers",
+        "Album: The Cosmos Rocks",
+        "Studio albums",
+        "Source: https://en.wikipedia.org/wiki/The_Cosmos_Rocks",
+        "Artist: Queen",
+        "Artist: Paul Rodgers"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6725,10 +13130,32 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "2008",
+      "2000s",
+      "Co-subject: Paul Rodgers",
+      "Album: The Cosmos Rocks",
+      "Release years",
       "Source: https://en.wikipedia.org/wiki/The_Cosmos_Rocks"
     ],
     "dailyEligible": true,
-    "id": "music_19270"
+    "id": "music_19270",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "2008",
+        "2000s",
+        "Co-subject: Paul Rodgers",
+        "Album: The Cosmos Rocks",
+        "Release years",
+        "Source: https://en.wikipedia.org/wiki/The_Cosmos_Rocks",
+        "Artist: Queen",
+        "Artist: Paul Rodgers"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6747,10 +13174,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Charity",
+      "UK music",
+      "Song: Say It's Not True",
+      "Songwriter: Roger Taylor",
+      "46664",
+      "Related person: Nelson Mandela",
+      "Charity songs",
       "Source: https://www.queenonline.com/news/queen-the-greatest-mandelas-call-episode-44"
     ],
     "dailyEligible": true,
-    "id": "music_19271"
+    "id": "music_19271",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Charity",
+        "UK music",
+        "Song: Say It's Not True",
+        "Songwriter: Roger Taylor",
+        "46664",
+        "Related person: Nelson Mandela",
+        "Charity songs",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-mandelas-call-episode-44",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6769,10 +13217,34 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Charity",
+      "UK music",
+      "2007",
+      "2000s",
+      "Co-subject: Paul Rodgers",
+      "Song: Say It's Not True",
+      "World AIDS Day",
+      "Charity singles",
       "Source: https://www.queenonline.com/news/queen-the-greatest-mandelas-call-episode-44"
     ],
     "dailyEligible": true,
-    "id": "music_19272"
+    "id": "music_19272",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Charity",
+        "UK music",
+        "2007",
+        "2000s",
+        "Co-subject: Paul Rodgers",
+        "Song: Say It's Not True",
+        "World AIDS Day",
+        "Charity singles",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-mandelas-call-episode-44",
+        "Artist: Queen",
+        "Artist: Paul Rodgers"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6791,10 +13263,36 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Tours",
+      "UK music",
+      "2008",
+      "2000s",
+      "Co-subject: Paul Rodgers",
+      "Kharkiv",
+      "Ukraine",
+      "Charity concerts",
+      "Free concerts",
       "Source: https://www.queenonline.com/news/now-streaming-queen-paul-rodgers-live-in-ukraine-2008-youtube-special-raising-funds-for-ukraine-relief"
     ],
     "dailyEligible": true,
-    "id": "music_19273"
+    "id": "music_19273",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tours",
+        "UK music",
+        "2008",
+        "2000s",
+        "Co-subject: Paul Rodgers",
+        "Kharkiv",
+        "Ukraine",
+        "Charity concerts",
+        "Free concerts",
+        "Source: https://www.queenonline.com/news/now-streaming-queen-paul-rodgers-live-in-ukraine-2008-youtube-special-raising-funds-for-ukraine-relief",
+        "Artist: Queen",
+        "Artist: Paul Rodgers"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6813,10 +13311,34 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Tours",
+      "UK music",
+      "2008",
+      "2000s",
+      "Co-subject: Paul Rodgers",
+      "Venue: Freedom Square",
+      "Kharkiv",
+      "Ukraine",
       "Source: https://www.queenonline.com/news/now-streaming-queen-paul-rodgers-live-in-ukraine-2008-youtube-special-raising-funds-for-ukraine-relief"
     ],
     "dailyEligible": true,
-    "id": "music_19274"
+    "id": "music_19274",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tours",
+        "UK music",
+        "2008",
+        "2000s",
+        "Co-subject: Paul Rodgers",
+        "Venue: Freedom Square",
+        "Kharkiv",
+        "Ukraine",
+        "Source: https://www.queenonline.com/news/now-streaming-queen-paul-rodgers-live-in-ukraine-2008-youtube-special-raising-funds-for-ukraine-relief",
+        "Artist: Queen",
+        "Artist: Paul Rodgers"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6835,10 +13357,30 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Collaborations",
+      "UK music",
+      "2012",
+      "2010s",
+      "Co-subject: Adam Lambert",
+      "Joint tours",
       "Source: https://www.queenonline.com/queen"
     ],
     "dailyEligible": true,
-    "id": "music_19275"
+    "id": "music_19275",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Collaborations",
+        "UK music",
+        "2012",
+        "2010s",
+        "Co-subject: Adam Lambert",
+        "Joint tours",
+        "Source: https://www.queenonline.com/queen",
+        "Artist: Queen",
+        "Artist: Adam Lambert"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6857,10 +13399,30 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Live albums",
+      "UK music",
+      "Co-subject: Adam Lambert",
+      "Album: Live Around the World",
+      "Concert recordings",
+      "Debut live albums",
       "Source: https://www.queenonline.com/news/out-now-queen-adam-lambert-live-around-the-world?prev_filter=10-2020"
     ],
     "dailyEligible": true,
-    "id": "music_19276"
+    "id": "music_19276",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live albums",
+        "UK music",
+        "Co-subject: Adam Lambert",
+        "Album: Live Around the World",
+        "Concert recordings",
+        "Debut live albums",
+        "Source: https://www.queenonline.com/news/out-now-queen-adam-lambert-live-around-the-world?prev_filter=10-2020",
+        "Artist: Queen",
+        "Artist: Adam Lambert"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6878,11 +13440,35 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.queenonline.com/news/queen-the-greatest-a-decade-of-queen-adam-lambert-part-2-episode-50"
+      "Chart achievements",
+      "UK music",
+      "2020",
+      "2020s",
+      "Co-subject: Adam Lambert",
+      "UK Albums Chart",
+      "Number-one albums",
+      "Source: https://www.queenonline.com/news/queen-the-greatest-a-decade-of-queen-adam-lambert-part-2-episode-50",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19277"
+    "id": "music_19277",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "2020",
+        "2020s",
+        "Co-subject: Adam Lambert",
+        "UK Albums Chart",
+        "Number-one albums",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-a-decade-of-queen-adam-lambert-part-2-episode-50",
+        "Charts",
+        "Artist: Queen",
+        "Artist: Adam Lambert"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6901,10 +13487,34 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Charity",
+      "UK music",
+      "2020",
+      "2020s",
+      "Co-subject: Adam Lambert",
+      "Fire Fight Australia",
+      "Live Aid",
+      "Charity concerts",
       "Source: https://www.queenonline.com/news/queen-the-greatest-a-decade-of-queen-adam-lambert-part-2-episode-50"
     ],
     "dailyEligible": true,
-    "id": "music_19278"
+    "id": "music_19278",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Charity",
+        "UK music",
+        "2020",
+        "2020s",
+        "Co-subject: Adam Lambert",
+        "Fire Fight Australia",
+        "Live Aid",
+        "Charity concerts",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-a-decade-of-queen-adam-lambert-part-2-episode-50",
+        "Artist: Queen",
+        "Artist: Adam Lambert"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6923,10 +13533,34 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Tours",
+      "UK music",
+      "2020",
+      "2020s",
+      "Co-subject: Adam Lambert",
+      "Tour: Rhapsody Tour",
+      "COVID-19",
+      "Tour postponements",
       "Source: https://www.queenonline.com/news/queen-the-greatest-a-decade-of-queen-adam-lambert-part-2-episode-50"
     ],
     "dailyEligible": true,
-    "id": "music_19279"
+    "id": "music_19279",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tours",
+        "UK music",
+        "2020",
+        "2020s",
+        "Co-subject: Adam Lambert",
+        "Tour: Rhapsody Tour",
+        "COVID-19",
+        "Tour postponements",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-a-decade-of-queen-adam-lambert-part-2-episode-50",
+        "Artist: Queen",
+        "Artist: Adam Lambert"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6945,10 +13579,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Compilations",
+      "UK music",
+      "2024",
+      "2020s",
+      "Album: Kizuna",
+      "Japanese releases",
+      "Fan voting",
       "Source: https://www.queenonline.com/news/kizuna-album-to-be-released-on-2lp-vinyl-plus-paper-sleeve-cd-titles"
     ],
     "dailyEligible": true,
-    "id": "music_19280"
+    "id": "music_19280",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Compilations",
+        "UK music",
+        "2024",
+        "2020s",
+        "Album: Kizuna",
+        "Japanese releases",
+        "Fan voting",
+        "Source: https://www.queenonline.com/news/kizuna-album-to-be-released-on-2lp-vinyl-plus-paper-sleeve-cd-titles",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6967,10 +13622,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "1977",
+      "1970s",
+      "Grammy Awards",
+      "Award nominations",
       "Source: https://www.grammy.com/artists/queen/16364/"
     ],
     "dailyEligible": true,
-    "id": "music_19281"
+    "id": "music_19281",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "1977",
+        "1970s",
+        "Grammy Awards",
+        "Award nominations",
+        "Source: https://www.grammy.com/artists/queen/16364/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -6989,10 +13663,53 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "1977",
+      "1970s",
+      "Song: Bohemian Rhapsody",
+      "Grammy Awards",
+      "Award nominations",
       "Source: https://www.grammy.com/artists/queen/16364/"
     ],
     "dailyEligible": true,
-    "id": "music_19282"
+    "id": "music_19282",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "1977",
+        "1970s",
+        "Song: Bohemian Rhapsody",
+        "Grammy Awards",
+        "Award nominations",
+        "Source: https://www.grammy.com/artists/queen/16364/",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19051",
+      "music_19058",
+      "music_19059",
+      "music_19060",
+      "music_19061",
+      "music_19062",
+      "music_19251",
+      "music_19287",
+      "music_19292",
+      "music_19305",
+      "music_19306",
+      "music_19364",
+      "music_19365",
+      "music_19390",
+      "music_19391",
+      "music_19406",
+      "music_19485",
+      "music_19486",
+      "music_19487",
+      "music_19489"
+    ]
   },
   {
     "category": "Music",
@@ -7011,10 +13728,42 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "1981",
+      "1980s",
+      "Song: Another One Bites the Dust",
+      "Grammy Awards",
+      "Best Rock Performance by a Duo or Group with Vocal",
+      "Award nominations",
       "Source: https://www.grammy.com/artists/queen/16364/"
     ],
     "dailyEligible": true,
-    "id": "music_19283"
+    "id": "music_19283",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "1981",
+        "1980s",
+        "Song: Another One Bites the Dust",
+        "Grammy Awards",
+        "Best Rock Performance by a Duo or Group with Vocal",
+        "Award nominations",
+        "Source: https://www.grammy.com/artists/queen/16364/",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19127",
+      "music_19129",
+      "music_19130",
+      "music_19132",
+      "music_19404",
+      "music_19488",
+      "music_19548"
+    ]
   },
   {
     "category": "Music",
@@ -7033,10 +13782,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "1981",
+      "1980s",
+      "Producer: Reinhold Mack",
+      "Grammy Awards",
+      "Producer of the Year, Non-Classical",
+      "Award nominations",
       "Source: https://www.grammy.com/artists/queen/16364/"
     ],
     "dailyEligible": true,
-    "id": "music_19284"
+    "id": "music_19284",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "1981",
+        "1980s",
+        "Producer: Reinhold Mack",
+        "Grammy Awards",
+        "Producer of the Year, Non-Classical",
+        "Award nominations",
+        "Source: https://www.grammy.com/artists/queen/16364/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -7055,10 +13827,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "Grammy Awards",
+      "Award nominations",
+      "Nomination counts",
       "Source: https://www.grammy.com/artists/queen/16364/"
     ],
     "dailyEligible": true,
-    "id": "music_19285"
+    "id": "music_19285",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "Grammy Awards",
+        "Award nominations",
+        "Nomination counts",
+        "Source: https://www.grammy.com/artists/queen/16364/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -7077,11 +13866,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "2018",
+      "2010s",
+      "Grammy Awards",
+      "Lifetime Achievement Award",
+      "Award winners",
       "Source: https://www.grammy.com/news/hal-blaine-neil-diamond-emmylou-harris-louis-jordan-meters-queen-and-tina-turner-be/",
       "Source: https://www.grammy.com/awards/lifetime-achievement-awards/"
     ],
     "dailyEligible": true,
-    "id": "music_19286"
+    "id": "music_19286",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "2018",
+        "2010s",
+        "Grammy Awards",
+        "Lifetime Achievement Award",
+        "Award winners",
+        "Source: https://www.grammy.com/news/hal-blaine-neil-diamond-emmylou-harris-louis-jordan-meters-queen-and-tina-turner-be/",
+        "Source: https://www.grammy.com/awards/lifetime-achievement-awards/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -7100,11 +13911,41 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "2004",
+      "2000s",
+      "Song: Bohemian Rhapsody",
+      "Grammy Hall of Fame",
+      "Inductions",
       "Source: https://www.grammy.com/news/list-night-opera-7-facts-queens-masterpiece-grammy-hall-fame/",
       "Source: https://www.grammy.com/awards/hall-of-fame-award/"
     ],
     "dailyEligible": true,
-    "id": "music_19287"
+    "id": "music_19287",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "2004",
+        "2000s",
+        "Song: Bohemian Rhapsody",
+        "Grammy Hall of Fame",
+        "Inductions",
+        "Source: https://www.grammy.com/news/list-night-opera-7-facts-queens-masterpiece-grammy-hall-fame/",
+        "Source: https://www.grammy.com/awards/hall-of-fame-award/",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19178",
+      "music_19282",
+      "music_19387",
+      "music_19389",
+      "music_19446",
+      "music_19469"
+    ]
   },
   {
     "category": "Music",
@@ -7123,11 +13964,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "2018",
+      "2010s",
+      "Album: A Night at the Opera",
+      "Grammy Hall of Fame",
+      "Inductions",
       "Source: https://www.grammy.com/news/list-night-opera-7-facts-queens-masterpiece-grammy-hall-fame/",
       "Source: https://www.grammy.com/awards/hall-of-fame-award/"
     ],
     "dailyEligible": true,
-    "id": "music_19288"
+    "id": "music_19288",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "2018",
+        "2010s",
+        "Album: A Night at the Opera",
+        "Grammy Hall of Fame",
+        "Inductions",
+        "Source: https://www.grammy.com/news/list-night-opera-7-facts-queens-masterpiece-grammy-hall-fame/",
+        "Source: https://www.grammy.com/awards/hall-of-fame-award/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -7146,10 +14009,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "1990",
+      "1990s",
+      "BRIT Awards",
+      "Outstanding Contribution to Music",
+      "Award winners",
       "Source: https://www.brits.co.uk/history/the-brits-1990/"
     ],
     "dailyEligible": true,
-    "id": "music_19289"
+    "id": "music_19289",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "1990",
+        "1990s",
+        "BRIT Awards",
+        "Outstanding Contribution to Music",
+        "Award winners",
+        "Source: https://www.brits.co.uk/history/the-brits-1990/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -7168,10 +14052,39 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "1992",
+      "1990s",
+      "Song: These Are the Days of Our Lives",
+      "BRIT Awards",
+      "Best British Single",
+      "Award winners",
       "Source: https://www.queenonline.com/news/queen-receive-global-icon-award-2011-mtv-ema?prev_filter=11-2011"
     ],
     "dailyEligible": true,
-    "id": "music_19290"
+    "id": "music_19290",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "1992",
+        "1990s",
+        "Song: These Are the Days of Our Lives",
+        "BRIT Awards",
+        "Best British Single",
+        "Award winners",
+        "Source: https://www.queenonline.com/news/queen-receive-global-icon-award-2011-mtv-ema?prev_filter=11-2011",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19364",
+      "music_19446",
+      "music_19562",
+      "music_19576"
+    ]
   },
   {
     "category": "Music",
@@ -7190,10 +14103,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "1992",
+      "1990s",
+      "Member: Freddie Mercury",
+      "BRIT Awards",
+      "Outstanding Contribution to Music",
+      "Posthumous awards",
       "Source: https://www.brits.co.uk/history/the-brits-1992/"
     ],
     "dailyEligible": true,
-    "id": "music_19291"
+    "id": "music_19291",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "1992",
+        "1990s",
+        "Member: Freddie Mercury",
+        "BRIT Awards",
+        "Outstanding Contribution to Music",
+        "Posthumous awards",
+        "Source: https://www.brits.co.uk/history/the-brits-1992/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -7212,11 +14148,44 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "1976",
+      "1970s",
+      "Song: Bohemian Rhapsody",
+      "Songwriter: Freddie Mercury",
+      "Ivor Novello Awards",
+      "Best Selling British Record",
       "Source: https://www.sothebys.com/en/buy/auction/2023/freddie-mercury-a-world-of-his-own-the-evening-sale/freddie-mercurys-ivor-novello-award-for-bohemian?locale=en",
       "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/70s/1976/Billboard%201976-05-29.pdf#page=76"
     ],
     "dailyEligible": true,
-    "id": "music_19292"
+    "id": "music_19292",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "1976",
+        "1970s",
+        "Song: Bohemian Rhapsody",
+        "Songwriter: Freddie Mercury",
+        "Ivor Novello Awards",
+        "Best Selling British Record",
+        "Source: https://www.sothebys.com/en/buy/auction/2023/freddie-mercury-a-world-of-his-own-the-evening-sale/freddie-mercurys-ivor-novello-award-for-bohemian?locale=en",
+        "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/70s/1976/Billboard%201976-05-29.pdf#page=76",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19178",
+      "music_19282",
+      "music_19387",
+      "music_19389",
+      "music_19446",
+      "music_19469",
+      "music_19487"
+    ]
   },
   {
     "category": "Music",
@@ -7235,10 +14204,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "2001",
+      "2000s",
+      "Rock & Roll Hall of Fame",
+      "Inductions",
       "Source: https://rockhall.com/inductees/queen/"
     ],
     "dailyEligible": true,
-    "id": "music_19293"
+    "id": "music_19293",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "2001",
+        "2000s",
+        "Rock & Roll Hall of Fame",
+        "Inductions",
+        "Source: https://rockhall.com/inductees/queen/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -7257,10 +14245,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "2003",
+      "2000s",
+      "Songwriters Hall of Fame",
+      "Inductions",
       "Source: https://www.songhall.org/shof-gala/2003-award-and-induction-ceremony"
     ],
     "dailyEligible": true,
-    "id": "music_19294"
+    "id": "music_19294",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "2003",
+        "2000s",
+        "Songwriters Hall of Fame",
+        "Inductions",
+        "Source: https://www.songhall.org/shof-gala/2003-award-and-induction-ceremony",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -7279,10 +14286,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "2003",
+      "2000s",
+      "Songwriters Hall of Fame",
+      "Group inductions",
       "Source: https://www.guinnessworldrecords.com/world-records/101509-first-group-inducted-into-the-songwriters-hall-of-fame"
     ],
     "dailyEligible": true,
-    "id": "music_19295"
+    "id": "music_19295",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "2003",
+        "2000s",
+        "Songwriters Hall of Fame",
+        "Group inductions",
+        "Source: https://www.guinnessworldrecords.com/world-records/101509-first-group-inducted-into-the-songwriters-hall-of-fame",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -7301,10 +14327,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "2011",
+      "2010s",
+      "MTV Europe Music Awards",
+      "Global Icon Award",
+      "Award winners",
       "Source: https://www.prnewswire.com/news-releases/lady-gaga-dominates-the-2011-mtv-ema-133330103.html"
     ],
     "dailyEligible": true,
-    "id": "music_19296"
+    "id": "music_19296",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "2011",
+        "2010s",
+        "MTV Europe Music Awards",
+        "Global Icon Award",
+        "Award winners",
+        "Source: https://www.prnewswire.com/news-releases/lady-gaga-dominates-the-2011-mtv-ema-133330103.html",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -7323,10 +14370,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "2011",
+      "2010s",
+      "MTV Europe Music Awards",
+      "Global Icon Award",
+      "Award presenters",
+      "Related artist: Katy Perry",
       "Source: https://www.prnewswire.com/news-releases/lady-gaga-dominates-the-2011-mtv-ema-133330103.html"
     ],
     "dailyEligible": true,
-    "id": "music_19297"
+    "id": "music_19297",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "2011",
+        "2010s",
+        "MTV Europe Music Awards",
+        "Global Icon Award",
+        "Award presenters",
+        "Related artist: Katy Perry",
+        "Source: https://www.prnewswire.com/news-releases/lady-gaga-dominates-the-2011-mtv-ema-133330103.html",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -7345,10 +14415,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "2011",
+      "2010s",
+      "MTV Europe Music Awards",
+      "Global Icon Award",
+      "Belfast",
       "Source: https://www.queenonline.com/news/queen-close-mtv-ema-show-adam-lambert?prev_filter=11-2011"
     ],
     "dailyEligible": true,
-    "id": "music_19298"
+    "id": "music_19298",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "2011",
+        "2010s",
+        "MTV Europe Music Awards",
+        "Global Icon Award",
+        "Belfast",
+        "Source: https://www.queenonline.com/news/queen-close-mtv-ema-show-adam-lambert?prev_filter=11-2011",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -7367,11 +14458,28 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Musicals",
+      "UK music",
+      "Musical: We Will Rock You",
+      "Writer: Ben Elton",
+      "Theatre",
       "Source: https://www.queenonline.com/wwry/about",
       "Source: https://officiallondontheatre.com/news/we-will-rock-you-wins-bbc-radio-2-audience-award-115083/"
     ],
     "dailyEligible": true,
-    "id": "music_19299"
+    "id": "music_19299",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Musicals",
+        "UK music",
+        "Musical: We Will Rock You",
+        "Writer: Ben Elton",
+        "Theatre",
+        "Source: https://www.queenonline.com/wwry/about",
+        "Source: https://officiallondontheatre.com/news/we-will-rock-you-wins-bbc-radio-2-audience-award-115083/"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -7390,11 +14498,34 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Musicals",
+      "UK music",
+      "2002",
+      "2000s",
+      "Musical: We Will Rock You",
+      "Venue: Dominion Theatre",
+      "West End",
+      "Theatre premieres",
       "Source: https://officiallondontheatre.com/news/queen-musical-celebrates-decade-of-rock-142332/",
       "Source: https://officiallondontheatre.com/news/we-will-rock-you-wins-bbc-radio-2-audience-award-115083/"
     ],
     "dailyEligible": true,
-    "id": "music_19300"
+    "id": "music_19300",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Musicals",
+        "UK music",
+        "2002",
+        "2000s",
+        "Musical: We Will Rock You",
+        "Venue: Dominion Theatre",
+        "West End",
+        "Theatre premieres",
+        "Source: https://officiallondontheatre.com/news/queen-musical-celebrates-decade-of-rock-142332/",
+        "Source: https://officiallondontheatre.com/news/we-will-rock-you-wins-bbc-radio-2-audience-award-115083/"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -7413,10 +14544,28 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Musicals",
+      "UK music",
+      "Musical: We Will Rock You",
+      "Member: Brian May",
+      "Member: Roger Taylor",
+      "Music supervision",
       "Source: https://www.queenonline.com/wwry/about"
     ],
     "dailyEligible": true,
-    "id": "music_19301"
+    "id": "music_19301",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Musicals",
+        "UK music",
+        "Musical: We Will Rock You",
+        "Member: Brian May",
+        "Member: Roger Taylor",
+        "Music supervision",
+        "Source: https://www.queenonline.com/wwry/about"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -7435,10 +14584,26 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Musicals",
+      "UK music",
+      "Musical: We Will Rock You",
+      "Group: The Bohemians",
+      "Storylines",
       "Source: https://officiallondontheatre.com/news/we-will-rock-you-wins-bbc-radio-2-audience-award-115083/"
     ],
     "dailyEligible": true,
-    "id": "music_19302"
+    "id": "music_19302",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Musicals",
+        "UK music",
+        "Musical: We Will Rock You",
+        "Group: The Bohemians",
+        "Storylines",
+        "Source: https://officiallondontheatre.com/news/we-will-rock-you-wins-bbc-radio-2-audience-award-115083/"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -7457,10 +14622,30 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Musicals",
+      "UK music",
+      "2011",
+      "2010s",
+      "Musical: We Will Rock You",
+      "Olivier Awards",
+      "BBC Radio 2 Audience Award",
       "Source: https://officiallondontheatre.com/news/we-will-rock-you-wins-bbc-radio-2-audience-award-115083/"
     ],
     "dailyEligible": true,
-    "id": "music_19303"
+    "id": "music_19303",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Musicals",
+        "UK music",
+        "2011",
+        "2010s",
+        "Musical: We Will Rock You",
+        "Olivier Awards",
+        "BBC Radio 2 Audience Award",
+        "Source: https://officiallondontheatre.com/news/we-will-rock-you-wins-bbc-radio-2-audience-award-115083/"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -7479,10 +14664,32 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Musicals",
+      "UK music",
+      "2014",
+      "2010s",
+      "Musical: We Will Rock You",
+      "Venue: Dominion Theatre",
+      "West End",
+      "Closing dates",
       "Source: https://officiallondontheatre.com/news/we-will-rock-you-to-close-in-may-222648/"
     ],
     "dailyEligible": true,
-    "id": "music_19304"
+    "id": "music_19304",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Musicals",
+        "UK music",
+        "2014",
+        "2010s",
+        "Musical: We Will Rock You",
+        "Venue: Dominion Theatre",
+        "West End",
+        "Closing dates",
+        "Source: https://officiallondontheatre.com/news/we-will-rock-you-to-close-in-may-222648/"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -7501,10 +14708,49 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Film",
+      "UK music",
+      "1992",
+      "1990s",
+      "Film: Wayne's World",
+      "Song: Bohemian Rhapsody",
+      "Film soundtracks",
+      "US charts",
       "Source: https://www.grammy.com/news/list-night-opera-7-facts-queens-masterpiece-grammy-hall-fame/"
     ],
     "dailyEligible": true,
-    "id": "music_19305"
+    "id": "music_19305",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Film",
+        "UK music",
+        "1992",
+        "1990s",
+        "Film: Wayne's World",
+        "Song: Bohemian Rhapsody",
+        "Film soundtracks",
+        "US charts",
+        "Source: https://www.grammy.com/news/list-night-opera-7-facts-queens-masterpiece-grammy-hall-fame/",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "1992",
+        "1990s",
+        "Film: Wayne's World",
+        "Film soundtracks"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19178",
+      "music_19282",
+      "music_19306",
+      "music_19387",
+      "music_19389",
+      "music_19446",
+      "music_19469"
+    ]
   },
   {
     "category": "Music",
@@ -7523,10 +14769,42 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Film",
+      "UK music",
+      "1992",
+      "1990s",
+      "Film: Wayne's World",
+      "Song: Bohemian Rhapsody",
+      "Billboard Hot 100",
+      "Chart positions",
       "Source: https://www.grammy.com/news/list-night-opera-7-facts-queens-masterpiece-grammy-hall-fame/"
     ],
     "dailyEligible": true,
-    "id": "music_19306"
+    "id": "music_19306",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Film",
+        "UK music",
+        "1992",
+        "1990s",
+        "Film: Wayne's World",
+        "Song: Bohemian Rhapsody",
+        "Billboard Hot 100",
+        "Chart positions",
+        "Source: https://www.grammy.com/news/list-night-opera-7-facts-queens-masterpiece-grammy-hall-fame/",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19178",
+      "music_19282",
+      "music_19305",
+      "music_19387",
+      "music_19389",
+      "music_19446",
+      "music_19469"
+    ]
   },
   {
     "category": "Music",
@@ -7545,10 +14823,41 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Film",
+      "2019",
+      "2010s",
+      "Film: Bohemian Rhapsody",
+      "Actor: Rami Malek",
+      "Character: Freddie Mercury",
+      "Academy Awards",
+      "Best Actor",
       "Source: https://www.oscars.org/oscars/ceremonies/2019"
     ],
     "dailyEligible": true,
-    "id": "music_19307"
+    "id": "music_19307",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Film",
+        "2019",
+        "2010s",
+        "Film: Bohemian Rhapsody",
+        "Actor: Rami Malek",
+        "Character: Freddie Mercury",
+        "Academy Awards",
+        "Best Actor",
+        "Source: https://www.oscars.org/oscars/ceremonies/2019"
+      ],
+      "Film": [
+        "Film",
+        "2019",
+        "2010s",
+        "Film: Bohemian Rhapsody",
+        "Actor: Rami Malek",
+        "Character: Freddie Mercury",
+        "Academy Awards"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -7567,10 +14876,35 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Film",
+      "2019",
+      "2010s",
+      "Film: Bohemian Rhapsody",
+      "Academy Awards",
+      "Award counts",
       "Source: https://www.oscars.org/oscars/ceremonies/2019"
     ],
     "dailyEligible": true,
-    "id": "music_19308"
+    "id": "music_19308",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Film",
+        "2019",
+        "2010s",
+        "Film: Bohemian Rhapsody",
+        "Academy Awards",
+        "Award counts",
+        "Source: https://www.oscars.org/oscars/ceremonies/2019"
+      ],
+      "Film": [
+        "Film",
+        "2019",
+        "2010s",
+        "Film: Bohemian Rhapsody",
+        "Academy Awards"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -7589,10 +14923,37 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Film",
+      "2019",
+      "2010s",
+      "Film: Bohemian Rhapsody",
+      "Related film: Green Book",
+      "Academy Awards",
+      "Best Picture",
       "Source: https://www.oscars.org/oscars/ceremonies/2019"
     ],
     "dailyEligible": true,
-    "id": "music_19309"
+    "id": "music_19309",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Film",
+        "2019",
+        "2010s",
+        "Film: Bohemian Rhapsody",
+        "Related film: Green Book",
+        "Academy Awards",
+        "Best Picture",
+        "Source: https://www.oscars.org/oscars/ceremonies/2019"
+      ],
+      "Film": [
+        "Film",
+        "2019",
+        "2010s",
+        "Film: Bohemian Rhapsody",
+        "Academy Awards"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -7611,10 +14972,32 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Film",
+      "Film: Bohemian Rhapsody",
+      "Editor: John Ottman",
+      "Academy Awards",
+      "Film Editing",
       "Source: https://www.oscars.org/oscars/ceremonies/2019"
     ],
     "dailyEligible": true,
-    "id": "music_19310"
+    "id": "music_19310",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Film",
+        "Film: Bohemian Rhapsody",
+        "Editor: John Ottman",
+        "Academy Awards",
+        "Film Editing",
+        "Source: https://www.oscars.org/oscars/ceremonies/2019"
+      ],
+      "Film": [
+        "Film",
+        "Film: Bohemian Rhapsody",
+        "Academy Awards",
+        "Film Editing"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -7633,10 +15016,37 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Film",
+      "2019",
+      "2010s",
+      "Film: Bohemian Rhapsody",
+      "BAFTA Awards",
+      "Award nominations",
+      "Nomination counts",
       "Source: https://www.bafta.org/media-centre/press-releases/nominations-announced-ee-british-academy-film-awards/"
     ],
     "dailyEligible": true,
-    "id": "music_19311"
+    "id": "music_19311",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Film",
+        "2019",
+        "2010s",
+        "Film: Bohemian Rhapsody",
+        "BAFTA Awards",
+        "Award nominations",
+        "Nomination counts",
+        "Source: https://www.bafta.org/media-centre/press-releases/nominations-announced-ee-british-academy-film-awards/"
+      ],
+      "Film": [
+        "Film",
+        "2019",
+        "2010s",
+        "Film: Bohemian Rhapsody",
+        "BAFTA Awards"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -7655,11 +15065,39 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Film",
+      "2019",
+      "2010s",
+      "Film: Bohemian Rhapsody",
+      "BAFTA Awards",
+      "Sound",
+      "Award winners",
       "Source: https://www.bafta.org/media-centre/press-releases/winners-announced-ee-british-academy-film-awards-in-2019/",
       "Source: https://www.bafta.org/awards/film/?award-year=2019"
     ],
     "dailyEligible": true,
-    "id": "music_19312"
+    "id": "music_19312",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Film",
+        "2019",
+        "2010s",
+        "Film: Bohemian Rhapsody",
+        "BAFTA Awards",
+        "Sound",
+        "Award winners",
+        "Source: https://www.bafta.org/media-centre/press-releases/winners-announced-ee-british-academy-film-awards-in-2019/",
+        "Source: https://www.bafta.org/awards/film/?award-year=2019"
+      ],
+      "Film": [
+        "Film",
+        "2019",
+        "2010s",
+        "Film: Bohemian Rhapsody",
+        "BAFTA Awards"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -7678,10 +15116,35 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Film",
+      "2019",
+      "2010s",
+      "Film: Bohemian Rhapsody",
+      "Golden Globe Awards",
+      "Best Motion Picture – Drama",
       "Source: https://goldenglobes.com/film/bohemian-rhapsody/"
     ],
     "dailyEligible": true,
-    "id": "music_19313"
+    "id": "music_19313",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Film",
+        "2019",
+        "2010s",
+        "Film: Bohemian Rhapsody",
+        "Golden Globe Awards",
+        "Best Motion Picture – Drama",
+        "Source: https://goldenglobes.com/film/bohemian-rhapsody/"
+      ],
+      "Film": [
+        "Film",
+        "2019",
+        "2010s",
+        "Film: Bohemian Rhapsody",
+        "Golden Globe Awards"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -7700,10 +15163,34 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Career",
+      "UK music",
+      "1997",
+      "1990s",
+      "Song: No-One But You (Only the Good Die Young)",
+      "Member: John Deacon",
+      "Final recordings",
       "Source: https://www.songhall.org/profiles/john-deacon"
     ],
     "dailyEligible": true,
-    "id": "music_19314"
+    "id": "music_19314",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Career",
+        "UK music",
+        "1997",
+        "1990s",
+        "Song: No-One But You (Only the Good Die Young)",
+        "Member: John Deacon",
+        "Final recordings",
+        "Source: https://www.songhall.org/profiles/john-deacon",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19315"
+    ]
   },
   {
     "category": "Music",
@@ -7722,10 +15209,28 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: No-One But You (Only the Good Die Young)",
+      "Songwriter: Brian May",
       "Source: https://www.songhall.org/profiles/john-deacon"
     ],
     "dailyEligible": true,
-    "id": "music_19315"
+    "id": "music_19315",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: No-One But You (Only the Good Die Young)",
+        "Songwriter: Brian May",
+        "Source: https://www.songhall.org/profiles/john-deacon",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19314"
+    ]
   },
   {
     "category": "Music",
@@ -7744,11 +15249,35 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: Don't Stop Me Now",
+      "Song: In Only Seven Days",
+      "B-sides",
+      "UK releases",
       "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles",
       "Source: https://www.queenpedia.com/index.php?title=Template%3ASingleography_1979"
     ],
     "dailyEligible": true,
-    "id": "music_19316"
+    "id": "music_19316",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: Don't Stop Me Now",
+        "Song: In Only Seven Days",
+        "B-sides",
+        "UK releases",
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles",
+        "Source: https://www.queenpedia.com/index.php?title=Template%3ASingleography_1979",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19111",
+      "music_19529"
+    ]
   },
   {
     "category": "Music",
@@ -7767,10 +15296,35 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: Keep Yourself Alive",
+      "Song: Son and Daughter",
+      "B-sides",
+      "UK releases",
       "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
     ],
     "dailyEligible": true,
-    "id": "music_19317"
+    "id": "music_19317",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: Keep Yourself Alive",
+        "Song: Son and Daughter",
+        "B-sides",
+        "UK releases",
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_18971",
+      "music_18972",
+      "music_19039",
+      "music_19329"
+    ]
   },
   {
     "category": "Music",
@@ -7789,10 +15343,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: Killer Queen",
+      "Song: Flick of the Wrist",
+      "Seven-inch singles",
+      "UK releases",
       "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
     ],
     "dailyEligible": true,
-    "id": "music_19318"
+    "id": "music_19318",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: Killer Queen",
+        "Song: Flick of the Wrist",
+        "Seven-inch singles",
+        "UK releases",
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19326",
+      "music_19429"
+    ]
   },
   {
     "category": "Music",
@@ -7811,10 +15388,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: Now I'm Here",
+      "Song: Lily of the Valley",
+      "B-sides",
+      "UK releases",
       "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
     ],
     "dailyEligible": true,
-    "id": "music_19319"
+    "id": "music_19319",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: Now I'm Here",
+        "Song: Lily of the Valley",
+        "B-sides",
+        "UK releases",
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19042",
+      "music_19504"
+    ]
   },
   {
     "category": "Music",
@@ -7833,10 +15433,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: Somebody to Love",
+      "Song: White Man",
+      "B-sides",
+      "UK releases",
       "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
     ],
     "dailyEligible": true,
-    "id": "music_19320"
+    "id": "music_19320",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: Somebody to Love",
+        "Song: White Man",
+        "B-sides",
+        "UK releases",
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -7855,10 +15474,34 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: Tie Your Mother Down",
+      "Song: You and I",
+      "B-sides",
+      "UK releases",
       "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
     ],
     "dailyEligible": true,
-    "id": "music_19321"
+    "id": "music_19321",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: Tie Your Mother Down",
+        "Song: You and I",
+        "B-sides",
+        "UK releases",
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19068",
+      "music_19069",
+      "music_19578"
+    ]
   },
   {
     "category": "Music",
@@ -7877,11 +15520,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: Crazy Little Thing Called Love",
+      "Song: We Will Rock You",
+      "B-sides",
+      "Live recordings",
+      "UK releases",
       "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles",
       "Source: https://www.queenconcerts.com/official-releases/singles.html"
     ],
     "dailyEligible": true,
-    "id": "music_19322"
+    "id": "music_19322",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: Crazy Little Thing Called Love",
+        "Song: We Will Rock You",
+        "B-sides",
+        "Live recordings",
+        "UK releases",
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles",
+        "Source: https://www.queenconcerts.com/official-releases/singles.html",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -7900,10 +15565,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: Flash",
+      "Song: Football Fight",
+      "Songwriter: Freddie Mercury",
+      "B-sides",
+      "UK releases",
       "Source: https://www.ultimatequeen.co.uk/queen/songs/flash-gordon.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19323"
+    "id": "music_19323",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: Flash",
+        "Song: Football Fight",
+        "Songwriter: Freddie Mercury",
+        "B-sides",
+        "UK releases",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/flash-gordon.htm",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -7922,10 +15608,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: Body Language",
+      "Song: Life Is Real (Song for Lennon)",
+      "B-sides",
+      "UK releases",
       "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
     ],
     "dailyEligible": true,
-    "id": "music_19324"
+    "id": "music_19324",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: Body Language",
+        "Song: Life Is Real (Song for Lennon)",
+        "B-sides",
+        "UK releases",
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -7944,10 +15649,34 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: Las Palabras de Amor (The Words of Love)",
+      "Song: Cool Cat",
+      "B-sides",
+      "UK releases",
       "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
     ],
     "dailyEligible": true,
-    "id": "music_19325"
+    "id": "music_19325",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: Las Palabras de Amor (The Words of Love)",
+        "Song: Cool Cat",
+        "B-sides",
+        "UK releases",
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19416",
+      "music_19417",
+      "music_19418"
+    ]
   },
   {
     "category": "Music",
@@ -7966,10 +15695,37 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: Who Wants to Live Forever",
+      "Song: Killer Queen",
+      "B-sides",
+      "UK releases",
       "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19326"
+    "id": "music_19326",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: Who Wants to Live Forever",
+        "Song: Killer Queen",
+        "B-sides",
+        "UK releases",
+        "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_18995",
+      "music_18996",
+      "music_19318",
+      "music_19412",
+      "music_19430",
+      "music_19463"
+    ]
   },
   {
     "category": "Music",
@@ -7988,12 +15744,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: I'm Going Slightly Mad",
+      "Song: The Hitman",
+      "B-sides",
+      "UK releases",
       "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm",
       "Source: https://www.queenpedia.com/index.php?title=I%27m_Going_Slightly_Mad_%28single%29",
       "Source: https://www.queenwiki.queenarchives.com/index.php?title=UK_7%22_Singles"
     ],
     "dailyEligible": true,
-    "id": "music_19327"
+    "id": "music_19327",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: I'm Going Slightly Mad",
+        "Song: The Hitman",
+        "B-sides",
+        "UK releases",
+        "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm",
+        "Source: https://www.queenpedia.com/index.php?title=I%27m_Going_Slightly_Mad_%28single%29",
+        "Source: https://www.queenwiki.queenarchives.com/index.php?title=UK_7%22_Singles",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8012,12 +15789,38 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: Headlong",
+      "Song: All God's People",
+      "B-sides",
+      "UK releases",
       "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm",
       "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles",
       "Source: https://www.queenwiki.queenarchives.com/index.php?title=UK_7%22_Singles"
     ],
     "dailyEligible": true,
-    "id": "music_19328"
+    "id": "music_19328",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: Headlong",
+        "Song: All God's People",
+        "B-sides",
+        "UK releases",
+        "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm",
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles",
+        "Source: https://www.queenwiki.queenarchives.com/index.php?title=UK_7%22_Singles",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19227",
+      "music_19516",
+      "music_19517"
+    ]
   },
   {
     "category": "Music",
@@ -8036,12 +15839,46 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "1973",
+      "1991",
+      "1970s",
+      "1990s",
+      "Song: The Show Must Go On",
+      "Song: Keep Yourself Alive",
+      "B-sides",
+      "UK releases",
       "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm",
       "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles",
       "Source: https://www.queenwiki.queenarchives.com/index.php?title=UK_7%22_Singles"
     ],
     "dailyEligible": true,
-    "id": "music_19329"
+    "id": "music_19329",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "1973",
+        "1991",
+        "1970s",
+        "1990s",
+        "Song: The Show Must Go On",
+        "Song: Keep Yourself Alive",
+        "B-sides",
+        "UK releases",
+        "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm",
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles",
+        "Source: https://www.queenwiki.queenarchives.com/index.php?title=UK_7%22_Singles",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19221",
+      "music_19317",
+      "music_19533"
+    ]
   },
   {
     "category": "Music",
@@ -8060,10 +15897,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Music videos",
+      "UK music",
+      "Song: I Want to Break Free",
+      "Related TV programme: Coronation Street",
+      "Parodies",
+      "Soap operas",
       "Source: https://ultimatequeen.org/queen/videos/promo-videos.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19330"
+    "id": "music_19330",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Music videos",
+        "UK music",
+        "Song: I Want to Break Free",
+        "Related TV programme: Coronation Street",
+        "Parodies",
+        "Soap operas",
+        "Source: https://ultimatequeen.org/queen/videos/promo-videos.htm",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8082,10 +15938,25 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Music videos",
+      "UK music",
+      "Song: I Want to Break Free",
+      "Director: David Mallet",
       "Source: https://ultimatequeen.org/queen/videos/promo-videos.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19331"
+    "id": "music_19331",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Music videos",
+        "UK music",
+        "Song: I Want to Break Free",
+        "Director: David Mallet",
+        "Source: https://ultimatequeen.org/queen/videos/promo-videos.htm",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8104,10 +15975,34 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Music videos",
+      "UK music",
+      "Song: Radio Ga Ga",
+      "Film: Metropolis",
+      "Director: Fritz Lang",
+      "Silent films",
       "Source: https://ultimatequeen.org/queen/videos/promo-videos.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19332"
+    "id": "music_19332",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Music videos",
+        "UK music",
+        "Song: Radio Ga Ga",
+        "Film: Metropolis",
+        "Director: Fritz Lang",
+        "Silent films",
+        "Source: https://ultimatequeen.org/queen/videos/promo-videos.htm",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "Film: Metropolis",
+        "Director: Fritz Lang"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8126,10 +16021,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Music videos",
+      "UK music",
+      "Song: Breakthru",
+      "The Miracle Express",
+      "Steam trains",
       "Source: https://ultimatequeen.org/queen/videos/promo-videos.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19333"
+    "id": "music_19333",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Music videos",
+        "UK music",
+        "Song: Breakthru",
+        "The Miracle Express",
+        "Steam trains",
+        "Source: https://ultimatequeen.org/queen/videos/promo-videos.htm",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8148,10 +16060,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Music videos",
+      "UK music",
+      "Song: The Miracle",
+      "Music video casting",
+      "Child performers",
       "Source: https://ultimatequeen.org/queen/videos/promo-videos.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19334"
+    "id": "music_19334",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Music videos",
+        "UK music",
+        "Song: The Miracle",
+        "Music video casting",
+        "Child performers",
+        "Source: https://ultimatequeen.org/queen/videos/promo-videos.htm",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19212",
+      "music_19525"
+    ]
   },
   {
     "category": "Music",
@@ -8169,11 +16102,36 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Rarities",
-      "Source: https://brianmay.com/queen-news/2014/09/press-release-queen-forever/"
+      "Rare recordings",
+      "UK music",
+      "2014",
+      "2010s",
+      "Album: Queen Forever",
+      "Archive releases",
+      "Compilations",
+      "Vocalist: Freddie Mercury",
+      "Source: https://brianmay.com/queen-news/2014/09/press-release-queen-forever/",
+      "Rarities"
     ],
     "dailyEligible": true,
-    "id": "music_19335"
+    "id": "music_19335",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Rare recordings",
+        "UK music",
+        "2014",
+        "2010s",
+        "Album: Queen Forever",
+        "Archive releases",
+        "Compilations",
+        "Vocalist: Freddie Mercury",
+        "Source: https://brianmay.com/queen-news/2014/09/press-release-queen-forever/",
+        "Rarities",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8191,12 +16149,36 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Rarities",
+      "Rare recordings",
+      "UK music",
+      "Album: Queen Forever",
+      "Song: There Must Be More to Life Than This",
+      "Co-subject: Michael Jackson",
+      "Vocalist: Freddie Mercury",
+      "Duets",
       "Source: https://www.prnewswire.com/news-releases/queen-forever-queen-bring-back-freddie-mercury-275710031.html",
-      "Source: https://brianmay.com/queen-news/2014/09/press-release-queen-forever/"
+      "Source: https://brianmay.com/queen-news/2014/09/press-release-queen-forever/",
+      "Rarities"
     ],
     "dailyEligible": true,
-    "id": "music_19336"
+    "id": "music_19336",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Rare recordings",
+        "UK music",
+        "Album: Queen Forever",
+        "Song: There Must Be More to Life Than This",
+        "Co-subject: Michael Jackson",
+        "Vocalist: Freddie Mercury",
+        "Duets",
+        "Source: https://www.prnewswire.com/news-releases/queen-forever-queen-bring-back-freddie-mercury-275710031.html",
+        "Source: https://brianmay.com/queen-news/2014/09/press-release-queen-forever/",
+        "Rarities",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8214,12 +16196,36 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Rarities",
+      "Rare recordings",
+      "UK music",
+      "2014",
+      "2010s",
+      "Album: Queen Forever",
+      "Song: There Must Be More to Life Than This",
+      "Producer: William Orbit",
       "Source: https://www.prnewswire.com/news-releases/queen-forever-queen-bring-back-freddie-mercury-275710031.html",
-      "Source: https://brianmay.com/queen-news/2014/09/press-release-queen-forever/"
+      "Source: https://brianmay.com/queen-news/2014/09/press-release-queen-forever/",
+      "Rarities"
     ],
     "dailyEligible": true,
-    "id": "music_19337"
+    "id": "music_19337",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Rare recordings",
+        "UK music",
+        "2014",
+        "2010s",
+        "Album: Queen Forever",
+        "Song: There Must Be More to Life Than This",
+        "Producer: William Orbit",
+        "Source: https://www.prnewswire.com/news-releases/queen-forever-queen-bring-back-freddie-mercury-275710031.html",
+        "Source: https://brianmay.com/queen-news/2014/09/press-release-queen-forever/",
+        "Rarities",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8237,11 +16243,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Rarities",
-      "Source: https://brianmay.com/queen-news/2014/09/press-release-queen-forever/"
+      "Rare recordings",
+      "UK music",
+      "Album: The Works",
+      "Song: Let Me in Your Heart Again",
+      "Recording sessions",
+      "Source: https://brianmay.com/queen-news/2014/09/press-release-queen-forever/",
+      "Rarities"
     ],
     "dailyEligible": true,
-    "id": "music_19338"
+    "id": "music_19338",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Rare recordings",
+        "UK music",
+        "Album: The Works",
+        "Song: Let Me in Your Heart Again",
+        "Recording sessions",
+        "Source: https://brianmay.com/queen-news/2014/09/press-release-queen-forever/",
+        "Rarities",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8259,11 +16284,34 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Rarities",
-      "Source: https://brianmay.com/queen-news/2014/09/press-release-queen-forever/"
+      "Rare recordings",
+      "UK music",
+      "Album: Queen Forever",
+      "Song: Love Kills",
+      "Related artist: Freddie Mercury",
+      "Alternate versions",
+      "Ballads",
+      "Source: https://brianmay.com/queen-news/2014/09/press-release-queen-forever/",
+      "Rarities"
     ],
     "dailyEligible": true,
-    "id": "music_19339"
+    "id": "music_19339",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Rare recordings",
+        "UK music",
+        "Album: Queen Forever",
+        "Song: Love Kills",
+        "Related artist: Freddie Mercury",
+        "Alternate versions",
+        "Ballads",
+        "Source: https://brianmay.com/queen-news/2014/09/press-release-queen-forever/",
+        "Rarities",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8281,11 +16329,34 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Rarities",
-      "Source: https://brianmay.com/queen-news/2016/09/press-release-queen-on-air-the-complete-radio-sessions/"
+      "Rare recordings",
+      "UK music",
+      "2016",
+      "2010s",
+      "Album: Queen On Air",
+      "BBC sessions",
+      "Radio recordings",
+      "Source: https://brianmay.com/queen-news/2016/09/press-release-queen-on-air-the-complete-radio-sessions/",
+      "Rarities"
     ],
     "dailyEligible": true,
-    "id": "music_19340"
+    "id": "music_19340",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Rare recordings",
+        "UK music",
+        "2016",
+        "2010s",
+        "Album: Queen On Air",
+        "BBC sessions",
+        "Radio recordings",
+        "Source: https://brianmay.com/queen-news/2016/09/press-release-queen-on-air-the-complete-radio-sessions/",
+        "Rarities",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8303,11 +16374,34 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Rarities",
-      "Source: https://brianmay.com/queen-news/2016/09/press-release-queen-on-air-the-complete-radio-sessions/"
+      "Rare recordings",
+      "UK music",
+      "1973–1977",
+      "1970s",
+      "BBC sessions",
+      "Radio recordings",
+      "Session counts",
+      "Source: https://brianmay.com/queen-news/2016/09/press-release-queen-on-air-the-complete-radio-sessions/",
+      "Rarities"
     ],
     "dailyEligible": true,
-    "id": "music_19341"
+    "id": "music_19341",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Rare recordings",
+        "UK music",
+        "1973–1977",
+        "1970s",
+        "BBC sessions",
+        "Radio recordings",
+        "Session counts",
+        "Source: https://brianmay.com/queen-news/2016/09/press-release-queen-on-air-the-complete-radio-sessions/",
+        "Rarities",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8326,10 +16420,34 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Radio",
+      "UK music",
+      "1973",
+      "1970s",
+      "Song: My Fairy King",
+      "BBC Radio",
+      "Radio DJ: John Peel",
       "Source: https://brianmay.com/queen-news/2016/09/press-release-queen-on-air-the-complete-radio-sessions/"
     ],
     "dailyEligible": true,
-    "id": "music_19342"
+    "id": "music_19342",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Radio",
+        "UK music",
+        "1973",
+        "1970s",
+        "Song: My Fairy King",
+        "BBC Radio",
+        "Radio DJ: John Peel",
+        "Source: https://brianmay.com/queen-news/2016/09/press-release-queen-on-air-the-complete-radio-sessions/",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19343"
+    ]
   },
   {
     "category": "Music",
@@ -8348,11 +16466,32 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Radio",
+      "UK music",
+      "Song: My Fairy King",
+      "Radio airplay",
+      "Early broadcasts",
       "Source: https://brianmay.com/queen-news/2016/09/press-release-queen-on-air-the-complete-radio-sessions/",
       "Source: https://brianmay.com/queen-news/2016/11/press-release-queen-relive-first-bbc-radio-performance-my-fairy-king/"
     ],
     "dailyEligible": true,
-    "id": "music_19343"
+    "id": "music_19343",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Radio",
+        "UK music",
+        "Song: My Fairy King",
+        "Radio airplay",
+        "Early broadcasts",
+        "Source: https://brianmay.com/queen-news/2016/09/press-release-queen-on-air-the-complete-radio-sessions/",
+        "Source: https://brianmay.com/queen-news/2016/11/press-release-queen-relive-first-bbc-radio-performance-my-fairy-king/",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19342"
+    ]
   },
   {
     "category": "Music",
@@ -8370,12 +16509,38 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Rarities",
+      "Rare recordings",
+      "UK music",
+      "2016",
+      "2010s",
+      "Album: Queen On Air",
+      "Deluxe editions",
+      "CD editions",
+      "Disc counts",
       "Source: https://www.ultimatequeen.co.uk/queen/songs/on-air-bbc-sessions.htm",
-      "Source: https://brianmay.com/queen-news/2016/09/press-release-queen-on-air-the-complete-radio-sessions/"
+      "Source: https://brianmay.com/queen-news/2016/09/press-release-queen-on-air-the-complete-radio-sessions/",
+      "Rarities"
     ],
     "dailyEligible": true,
-    "id": "music_19344"
+    "id": "music_19344",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Rare recordings",
+        "UK music",
+        "2016",
+        "2010s",
+        "Album: Queen On Air",
+        "Deluxe editions",
+        "CD editions",
+        "Disc counts",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/on-air-bbc-sessions.htm",
+        "Source: https://brianmay.com/queen-news/2016/09/press-release-queen-on-air-the-complete-radio-sessions/",
+        "Rarities",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8393,12 +16558,36 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Rarities",
+      "Rare recordings",
+      "UK music",
+      "2026",
+      "2020s",
+      "Box set: Queen II Collector's Edition",
+      "Vinyl editions",
+      "Disc counts",
       "Source: https://store.queenonline.com/products/queen-ii-collectors-boxset",
-      "Source: https://www.queenonline.com/news/queen-ii-out-now"
+      "Source: https://www.queenonline.com/news/queen-ii-out-now",
+      "Rarities"
     ],
     "dailyEligible": true,
-    "id": "music_19345"
+    "id": "music_19345",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Rare recordings",
+        "UK music",
+        "2026",
+        "2020s",
+        "Box set: Queen II Collector's Edition",
+        "Vinyl editions",
+        "Disc counts",
+        "Source: https://store.queenonline.com/products/queen-ii-collectors-boxset",
+        "Source: https://www.queenonline.com/news/queen-ii-out-now",
+        "Rarities",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8417,10 +16606,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Tours",
+      "UK music",
+      "1973",
+      "1970s",
+      "UK tours",
+      "Tour support",
+      "Related act: Mott the Hoople",
       "Source: https://www.queenconcerts.com/queenzone/1385995.html"
     ],
     "dailyEligible": true,
-    "id": "music_19346"
+    "id": "music_19346",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tours",
+        "UK music",
+        "1973",
+        "1970s",
+        "UK tours",
+        "Tour support",
+        "Related act: Mott the Hoople",
+        "Source: https://www.queenconcerts.com/queenzone/1385995.html",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8439,10 +16649,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Album: A Night at the Opera",
+      "Song: Sweet Lady",
+      "Songwriter: Brian May",
       "Source: https://en.wikipedia.org/wiki/A_Night_at_the_Opera_(Queen_album)"
     ],
     "dailyEligible": true,
-    "id": "music_19347"
+    "id": "music_19347",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Album: A Night at the Opera",
+        "Song: Sweet Lady",
+        "Songwriter: Brian May",
+        "Source: https://en.wikipedia.org/wiki/A_Night_at_the_Opera_(Queen_album)",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8461,10 +16688,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Seaside Rendezvous",
+      "Songwriter: Freddie Mercury",
       "Source: https://en.wikipedia.org/wiki/A_Night_at_the_Opera_(Queen_album)"
     ],
     "dailyEligible": true,
-    "id": "music_19348"
+    "id": "music_19348",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Seaside Rendezvous",
+        "Songwriter: Freddie Mercury",
+        "Source: https://en.wikipedia.org/wiki/A_Night_at_the_Opera_(Queen_album)",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19057",
+      "music_19350"
+    ]
   },
   {
     "category": "Music",
@@ -8483,10 +16729,28 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Lazing on a Sunday Afternoon",
+      "Songwriter: Freddie Mercury",
       "Source: https://en.wikipedia.org/wiki/A_Night_at_the_Opera_(Queen_album)"
     ],
     "dailyEligible": true,
-    "id": "music_19349"
+    "id": "music_19349",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Lazing on a Sunday Afternoon",
+        "Songwriter: Freddie Mercury",
+        "Source: https://en.wikipedia.org/wiki/A_Night_at_the_Opera_(Queen_album)",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19056"
+    ]
   },
   {
     "category": "Music",
@@ -8505,10 +16769,34 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: A Night at the Opera",
+      "Song: Sweet Lady",
+      "Song: Seaside Rendezvous",
+      "Vinyl editions",
+      "Track listings",
       "Source: https://store.queenonline.com/products/a-night-at-the-opera-cd"
     ],
     "dailyEligible": true,
-    "id": "music_19350"
+    "id": "music_19350",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: A Night at the Opera",
+        "Song: Sweet Lady",
+        "Song: Seaside Rendezvous",
+        "Vinyl editions",
+        "Track listings",
+        "Source: https://store.queenonline.com/products/a-night-at-the-opera-cd",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19348"
+    ]
   },
   {
     "category": "Music",
@@ -8527,10 +16815,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Jealousy",
+      "Songwriter: Freddie Mercury",
+      "Ballads",
       "Source: https://en.wikipedia.org/wiki/Jazz_(Queen_album)"
     ],
     "dailyEligible": true,
-    "id": "music_19351"
+    "id": "music_19351",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Jealousy",
+        "Songwriter: Freddie Mercury",
+        "Ballads",
+        "Source: https://en.wikipedia.org/wiki/Jazz_(Queen_album)",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8549,10 +16854,25 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Dreamer's Ball",
+      "Songwriter: Brian May",
       "Source: https://en.wikipedia.org/wiki/Jazz_(Queen_album)"
     ],
     "dailyEligible": true,
-    "id": "music_19352"
+    "id": "music_19352",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Dreamer's Ball",
+        "Songwriter: Brian May",
+        "Source: https://en.wikipedia.org/wiki/Jazz_(Queen_album)",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8571,10 +16891,30 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Album: Jazz",
+      "Song: Fun It",
+      "Songwriter: Roger Taylor",
       "Source: https://en.wikipedia.org/wiki/Jazz_(Queen_album)"
     ],
     "dailyEligible": true,
-    "id": "music_19353"
+    "id": "music_19353",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Album: Jazz",
+        "Song: Fun It",
+        "Songwriter: Roger Taylor",
+        "Source: https://en.wikipedia.org/wiki/Jazz_(Queen_album)",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19355"
+    ]
   },
   {
     "category": "Music",
@@ -8593,10 +16933,28 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: More of That Jazz",
+      "Songwriter: Roger Taylor",
       "Source: https://en.wikipedia.org/wiki/Jazz_(Queen_album)"
     ],
     "dailyEligible": true,
-    "id": "music_19354"
+    "id": "music_19354",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: More of That Jazz",
+        "Songwriter: Roger Taylor",
+        "Source: https://en.wikipedia.org/wiki/Jazz_(Queen_album)",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19113"
+    ]
   },
   {
     "category": "Music",
@@ -8615,10 +16973,30 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "Song: Jealousy",
+      "Song: Fun It",
+      "North American releases",
       "Source: https://www.uq1.uk/queen/songs/jazz.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19355"
+    "id": "music_19355",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "Song: Jealousy",
+        "Song: Fun It",
+        "North American releases",
+        "Source: https://www.uq1.uk/queen/songs/jazz.htm",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19353"
+    ]
   },
   {
     "category": "Music",
@@ -8637,10 +17015,30 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Album: The Works",
+      "Song: Tear It Up",
+      "Songwriter: Brian May",
       "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)"
     ],
     "dailyEligible": true,
-    "id": "music_19356"
+    "id": "music_19356",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Album: The Works",
+        "Song: Tear It Up",
+        "Songwriter: Brian May",
+        "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19168"
+    ]
   },
   {
     "category": "Music",
@@ -8659,10 +17057,25 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Man on the Prowl",
+      "Songwriter: Freddie Mercury",
       "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)"
     ],
     "dailyEligible": true,
-    "id": "music_19357"
+    "id": "music_19357",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Man on the Prowl",
+        "Songwriter: Freddie Mercury",
+        "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8680,11 +17093,32 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Production",
-      "Source: https://www.ultimatequeen.co.uk/queen/songs/the-works.htm"
+      "Recording credits",
+      "UK music",
+      "Album: The Works",
+      "Producer: Reinhold Mack",
+      "Alias: Mack",
+      "Co-production",
+      "Source: https://www.ultimatequeen.co.uk/queen/songs/the-works.htm",
+      "Production"
     ],
     "dailyEligible": true,
-    "id": "music_19358"
+    "id": "music_19358",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Album: The Works",
+        "Producer: Reinhold Mack",
+        "Alias: Mack",
+        "Co-production",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/the-works.htm",
+        "Production",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8703,10 +17137,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Instruments",
+      "UK music",
+      "Song: I Want to Break Free",
+      "Synthesiser",
+      "Guest musician: Fred Mandel",
+      "Single versions",
       "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)"
     ],
     "dailyEligible": true,
-    "id": "music_19359"
+    "id": "music_19359",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Instruments",
+        "UK music",
+        "Song: I Want to Break Free",
+        "Synthesiser",
+        "Guest musician: Fred Mandel",
+        "Single versions",
+        "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8724,11 +17177,36 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.ultimatequeen.co.uk/queen/songs/the-works.htm"
+      "Chart achievements",
+      "UK music",
+      "1984",
+      "1980s",
+      "Song: Thank God It's Christmas",
+      "UK Singles Chart",
+      "Chart positions",
+      "Christmas music",
+      "Source: https://www.ultimatequeen.co.uk/queen/songs/the-works.htm",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19360"
+    "id": "music_19360",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1984",
+        "1980s",
+        "Song: Thank God It's Christmas",
+        "UK Singles Chart",
+        "Chart positions",
+        "Christmas music",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/the-works.htm",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8747,12 +17225,35 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Christmas",
-      "christmas",
+      "UK music",
+      "2026",
+      "2020s",
+      "Song: Thank God It's Christmas… Again!",
+      "Digital releases",
+      "Christmas music",
+      "Re-recordings",
       "Source: https://www.sonymusic.com/legacy/queen-deliver-a-stunning-remake-of-their-christmas-classic-thank-god-its-christmas-again/",
       "Source: https://www.queenonline.com/news/press-release-thank-god-its-christmasagain"
     ],
     "dailyEligible": true,
-    "id": "music_19361"
+    "id": "music_19361",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Christmas",
+        "UK music",
+        "2026",
+        "2020s",
+        "Song: Thank God It's Christmas… Again!",
+        "Digital releases",
+        "Christmas music",
+        "Re-recordings",
+        "Source: https://www.sonymusic.com/legacy/queen-deliver-a-stunning-remake-of-their-christmas-classic-thank-god-its-christmas-again/",
+        "Source: https://www.queenonline.com/news/press-release-thank-god-its-christmasagain",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8771,11 +17272,35 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Christmas",
-      "christmas",
+      "UK music",
+      "2026",
+      "2020s",
+      "Song: Thank God It's Christmas… Again!",
+      "Vocalist: Brian May",
+      "Vocalist: Roger Taylor",
+      "Backing vocals",
+      "Christmas music",
       "Source: https://www.sonymusic.com/legacy/queen-deliver-a-stunning-remake-of-their-christmas-classic-thank-god-its-christmas-again/"
     ],
     "dailyEligible": true,
-    "id": "music_19362"
+    "id": "music_19362",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Christmas",
+        "UK music",
+        "2026",
+        "2020s",
+        "Song: Thank God It's Christmas… Again!",
+        "Vocalist: Brian May",
+        "Vocalist: Roger Taylor",
+        "Backing vocals",
+        "Christmas music",
+        "Source: https://www.sonymusic.com/legacy/queen-deliver-a-stunning-remake-of-their-christmas-classic-thank-god-its-christmas-again/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8794,11 +17319,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Christmas",
-      "christmas",
+      "UK music",
+      "1984",
+      "1980s",
+      "Song: Thank God It's Christmas",
+      "Release dates",
+      "Christmas music",
       "Source: https://www.sonymusic.com/legacy/queen-deliver-a-stunning-remake-of-their-christmas-classic-thank-god-its-christmas-again/"
     ],
     "dailyEligible": true,
-    "id": "music_19363"
+    "id": "music_19363",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Christmas",
+        "UK music",
+        "1984",
+        "1980s",
+        "Song: Thank God It's Christmas",
+        "Release dates",
+        "Christmas music",
+        "Source: https://www.sonymusic.com/legacy/queen-deliver-a-stunning-remake-of-their-christmas-classic-thank-god-its-christmas-again/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8816,11 +17361,49 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/songs/queen-bohemian-rhapsodythese-are-the-days-of-our-lives/"
+      "Chart achievements",
+      "UK music",
+      "1991",
+      "1990s",
+      "Song: Bohemian Rhapsody",
+      "Song: These Are the Days of Our Lives",
+      "UK Singles Chart",
+      "Number-one singles",
+      "Chart duration",
+      "Reissues",
+      "Source: https://www.officialcharts.com/songs/queen-bohemian-rhapsodythese-are-the-days-of-our-lives/",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19364"
+    "id": "music_19364",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1991",
+        "1990s",
+        "Song: Bohemian Rhapsody",
+        "Song: These Are the Days of Our Lives",
+        "UK Singles Chart",
+        "Number-one singles",
+        "Chart duration",
+        "Reissues",
+        "Source: https://www.officialcharts.com/songs/queen-bohemian-rhapsodythese-are-the-days-of-our-lives/",
+        "Charts",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19178",
+      "music_19282",
+      "music_19290",
+      "music_19387",
+      "music_19389",
+      "music_19446",
+      "music_19469"
+    ]
   },
   {
     "category": "Music",
@@ -8838,11 +17421,46 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/artist/21275/queen/"
+      "Chart achievements",
+      "UK music",
+      "1975",
+      "1991",
+      "1970s",
+      "1990s",
+      "Song: Bohemian Rhapsody",
+      "UK Singles Chart",
+      "Christmas number ones",
+      "Source: https://www.officialcharts.com/artist/21275/queen/",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19365"
+    "id": "music_19365",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1975",
+        "1991",
+        "1970s",
+        "1990s",
+        "Song: Bohemian Rhapsody",
+        "UK Singles Chart",
+        "Christmas number ones",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Charts",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19178",
+      "music_19282",
+      "music_19387",
+      "music_19389",
+      "music_19446",
+      "music_19469"
+    ]
   },
   {
     "category": "Music",
@@ -8860,11 +17478,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/artist/21275/queen/"
+      "Chart achievements",
+      "UK music",
+      "Song: I Want It All",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/artist/21275/queen/",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19366"
+    "id": "music_19366",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "Song: I Want It All",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8882,11 +17519,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/artist/21275/queen/"
+      "Chart achievements",
+      "UK music",
+      "Song: I Want to Break Free",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/artist/21275/queen/",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19367"
+    "id": "music_19367",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "Song: I Want to Break Free",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8904,11 +17560,32 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Rarities",
-      "Source: https://www.hollywoodrecords.com/press/queen/"
+      "Rare recordings",
+      "UK music",
+      "2026",
+      "2020s",
+      "Box set: Queen II Collector's Edition",
+      "Release dates",
+      "Source: https://www.hollywoodrecords.com/press/queen/",
+      "Rarities"
     ],
     "dailyEligible": true,
-    "id": "music_19368"
+    "id": "music_19368",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Rare recordings",
+        "UK music",
+        "2026",
+        "2020s",
+        "Box set: Queen II Collector's Edition",
+        "Release dates",
+        "Source: https://www.hollywoodrecords.com/press/queen/",
+        "Rarities",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8927,10 +17604,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Instruments",
+      "UK music",
+      "Song: Sheer Heart Attack",
+      "Song: Fight from the Inside",
+      "Member: Roger Taylor",
+      "Bass guitar",
       "Source: https://www.ultimatequeen.co.uk/miscellaneous/statistics/songs.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19369"
+    "id": "music_19369",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Instruments",
+        "UK music",
+        "Song: Sheer Heart Attack",
+        "Song: Fight from the Inside",
+        "Member: Roger Taylor",
+        "Bass guitar",
+        "Source: https://www.ultimatequeen.co.uk/miscellaneous/statistics/songs.htm",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19089",
+      "music_19094"
+    ]
   },
   {
     "category": "Music",
@@ -8949,11 +17649,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Tours",
+      "UK music",
+      "Truro",
+      "Cornwall",
+      "Early concerts",
+      "Band formation",
       "Source: https://www.queenonline.com/live/1970",
       "Source: https://queenonline.com/live"
     ],
     "dailyEligible": true,
-    "id": "music_19370"
+    "id": "music_19370",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tours",
+        "UK music",
+        "Truro",
+        "Cornwall",
+        "Early concerts",
+        "Band formation",
+        "Source: https://www.queenonline.com/live/1970",
+        "Source: https://queenonline.com/live",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8972,10 +17692,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Tours",
+      "UK music",
+      "1971",
+      "1970s",
+      "Cornwall",
+      "UK tours",
       "Source: https://www.queenonline.com/live/1971"
     ],
     "dailyEligible": true,
-    "id": "music_19371"
+    "id": "music_19371",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tours",
+        "UK music",
+        "1971",
+        "1970s",
+        "Cornwall",
+        "UK tours",
+        "Source: https://www.queenonline.com/live/1971",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -8994,10 +17733,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Career",
+      "UK music",
+      "Album: Queen (1973)",
+      "Member: John Deacon",
+      "Alias: Deacon John",
+      "Sleeve credits",
       "Source: https://www.queenonline.com/john_deacon"
     ],
     "dailyEligible": true,
-    "id": "music_19372"
+    "id": "music_19372",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Career",
+        "UK music",
+        "Album: Queen (1973)",
+        "Member: John Deacon",
+        "Alias: Deacon John",
+        "Sleeve credits",
+        "Source: https://www.queenonline.com/john_deacon",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -9016,11 +17774,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Tours",
+      "UK music",
+      "Germany",
+      "Luxembourg",
+      "International tours",
+      "Early concerts",
       "Source: https://www.queenonline.com/live/1973",
       "Source: https://www.queenconcerts.com/live/search.html?filter%5Btyp%5D%5B1%5D=on"
     ],
     "dailyEligible": true,
-    "id": "music_19373"
+    "id": "music_19373",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tours",
+        "UK music",
+        "Germany",
+        "Luxembourg",
+        "International tours",
+        "Early concerts",
+        "Source: https://www.queenonline.com/live/1973",
+        "Source: https://www.queenconcerts.com/live/search.html?filter%5Btyp%5D%5B1%5D=on",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -9039,10 +17817,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Tours",
+      "UK music",
+      "1975",
+      "1970s",
+      "Japanese tours",
       "Source: https://www.queenonline.com/live/1975"
     ],
     "dailyEligible": true,
-    "id": "music_19374"
+    "id": "music_19374",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tours",
+        "UK music",
+        "1975",
+        "1970s",
+        "Japanese tours",
+        "Source: https://www.queenonline.com/live/1975",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -9061,10 +17856,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Tours",
+      "UK music",
+      "1975",
+      "1970s",
+      "Venue: Liverpool Empire",
+      "Liverpool",
+      "UK tours",
       "Source: https://www.queenonline.com/live/1975"
     ],
     "dailyEligible": true,
-    "id": "music_19375"
+    "id": "music_19375",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tours",
+        "UK music",
+        "1975",
+        "1970s",
+        "Venue: Liverpool Empire",
+        "Liverpool",
+        "UK tours",
+        "Source: https://www.queenonline.com/live/1975",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -9083,10 +17899,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Tours",
+      "UK music",
+      "1977",
+      "1970s",
+      "Venue: Earls Court",
+      "Stage lighting",
+      "Lighting rig: Crown",
       "Source: https://www.queenonline.com/live/1977"
     ],
     "dailyEligible": true,
-    "id": "music_19376"
+    "id": "music_19376",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tours",
+        "UK music",
+        "1977",
+        "1970s",
+        "Venue: Earls Court",
+        "Stage lighting",
+        "Lighting rig: Crown",
+        "Source: https://www.queenonline.com/live/1977",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -9105,10 +17942,32 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Tours",
+      "UK music",
+      "Song: We Are the Champions",
+      "Venue: New London Theatre",
+      "London",
+      "Music videos",
       "Source: https://www.queenonline.com/live/1977"
     ],
     "dailyEligible": true,
-    "id": "music_19377"
+    "id": "music_19377",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tours",
+        "UK music",
+        "Song: We Are the Champions",
+        "Venue: New London Theatre",
+        "London",
+        "Music videos",
+        "Source: https://www.queenonline.com/live/1977",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19179"
+    ]
   },
   {
     "category": "Music",
@@ -9127,10 +17986,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Tours",
+      "UK music",
+      "1978",
+      "1970s",
+      "US tours",
+      "Stage lighting",
+      "Lighting rig: Pizza Oven",
       "Source: https://www.queenonline.com/live/1978"
     ],
     "dailyEligible": true,
-    "id": "music_19378"
+    "id": "music_19378",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tours",
+        "UK music",
+        "1978",
+        "1970s",
+        "US tours",
+        "Stage lighting",
+        "Lighting rig: Pizza Oven",
+        "Source: https://www.queenonline.com/live/1978",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -9148,11 +18028,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Artwork",
-      "Source: https://www.queenonline.com/news/live-killers-45-years-on"
+      "Album artwork",
+      "UK music",
+      "Album: Live Killers",
+      "Photography",
+      "Photographer: Koh Hasebe",
+      "Source: https://www.queenonline.com/news/live-killers-45-years-on",
+      "Artwork"
     ],
     "dailyEligible": true,
-    "id": "music_19379"
+    "id": "music_19379",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Album artwork",
+        "UK music",
+        "Album: Live Killers",
+        "Photography",
+        "Photographer: Koh Hasebe",
+        "Source: https://www.queenonline.com/news/live-killers-45-years-on",
+        "Artwork",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -9171,10 +18070,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Tours",
+      "UK music",
+      "1981",
+      "1980s",
+      "South American tours",
+      "Tour history",
       "Source: https://www.queenonline.com/live/1981"
     ],
     "dailyEligible": true,
-    "id": "music_19380"
+    "id": "music_19380",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tours",
+        "UK music",
+        "1981",
+        "1980s",
+        "South American tours",
+        "Tour history",
+        "Source: https://www.queenonline.com/live/1981",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -9193,10 +18111,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Tours",
+      "UK music",
+      "1981",
+      "1980s",
+      "South American tours",
+      "Argentina",
+      "Brazil",
       "Source: https://www.queenonline.com/live/1981"
     ],
     "dailyEligible": true,
-    "id": "music_19381"
+    "id": "music_19381",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tours",
+        "UK music",
+        "1981",
+        "1980s",
+        "South American tours",
+        "Argentina",
+        "Brazil",
+        "Source: https://www.queenonline.com/live/1981",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -9215,10 +18154,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Tours",
+      "UK music",
+      "1981",
+      "1980s",
+      "Venue: Budokan",
+      "Tokyo",
+      "Japanese concerts",
       "Source: https://www.queenonline.com/live/1981"
     ],
     "dailyEligible": true,
-    "id": "music_19382"
+    "id": "music_19382",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tours",
+        "UK music",
+        "1981",
+        "1980s",
+        "Venue: Budokan",
+        "Tokyo",
+        "Japanese concerts",
+        "Source: https://www.queenonline.com/live/1981",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -9237,10 +18197,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "2013",
+      "2010s",
+      "PRS for Music Heritage Award",
+      "Imperial College London",
+      "Commemorative plaques",
+      "Early concerts",
       "Source: https://www.queenonline.com/news/queen-to-be-honoured-with-prs-for-music-heritage-award"
     ],
     "dailyEligible": true,
-    "id": "music_19383"
+    "id": "music_19383",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "2013",
+        "2010s",
+        "PRS for Music Heritage Award",
+        "Imperial College London",
+        "Commemorative plaques",
+        "Early concerts",
+        "Source: https://www.queenonline.com/news/queen-to-be-honoured-with-prs-for-music-heritage-award",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -9259,10 +18242,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "2025",
+      "2020s",
+      "Polar Music Prize",
+      "Award winners",
       "Source: https://www.polarmusicprize.org/laureates/queen/"
     ],
     "dailyEligible": true,
-    "id": "music_19384"
+    "id": "music_19384",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "2025",
+        "2020s",
+        "Polar Music Prize",
+        "Award winners",
+        "Source: https://www.polarmusicprize.org/laureates/queen/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -9281,10 +18283,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "2025",
+      "2020s",
+      "Polar Music Prize",
+      "Related artist: Herbie Hancock",
+      "Related artist: Barbara Hannigan",
+      "Joint honourees",
       "Source: https://www.polarmusicprize.org/press/releases/pressrelease-english-announcement-of-the-2025-polar-music-prize-laureate/"
     ],
     "dailyEligible": true,
-    "id": "music_19385"
+    "id": "music_19385",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "2025",
+        "2020s",
+        "Polar Music Prize",
+        "Related artist: Herbie Hancock",
+        "Related artist: Barbara Hannigan",
+        "Joint honourees",
+        "Source: https://www.polarmusicprize.org/press/releases/pressrelease-english-announcement-of-the-2025-polar-music-prize-laureate/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -9303,10 +18328,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "2025",
+      "2020s",
+      "Polar Music Prize",
+      "Stockholm",
+      "Member: Brian May",
+      "Member: Roger Taylor",
       "Source: https://www.polarmusicprize.org/laureates/queen/"
     ],
     "dailyEligible": true,
-    "id": "music_19386"
+    "id": "music_19386",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "2025",
+        "2020s",
+        "Polar Music Prize",
+        "Stockholm",
+        "Member: Brian May",
+        "Member: Roger Taylor",
+        "Source: https://www.polarmusicprize.org/laureates/queen/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -9325,10 +18373,53 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "1977",
+      "1970s",
+      "Song: Bohemian Rhapsody",
+      "BRIT Awards",
+      "Best British Single",
       "Source: https://www.queenonline.com/news/press-release-queen-presented-with-a-brit-billion-award"
     ],
     "dailyEligible": true,
-    "id": "music_19387"
+    "id": "music_19387",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "1977",
+        "1970s",
+        "Song: Bohemian Rhapsody",
+        "BRIT Awards",
+        "Best British Single",
+        "Source: https://www.queenonline.com/news/press-release-queen-presented-with-a-brit-billion-award",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19051",
+      "music_19058",
+      "music_19059",
+      "music_19060",
+      "music_19061",
+      "music_19062",
+      "music_19251",
+      "music_19287",
+      "music_19292",
+      "music_19305",
+      "music_19306",
+      "music_19364",
+      "music_19365",
+      "music_19390",
+      "music_19391",
+      "music_19406",
+      "music_19485",
+      "music_19486",
+      "music_19487",
+      "music_19489"
+    ]
   },
   {
     "category": "Music",
@@ -9347,10 +18438,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "2023",
+      "2020s",
+      "BPI",
+      "BRIT Billion Award",
+      "Streaming milestones",
       "Source: https://www.queenonline.com/news/press-release-queen-presented-with-a-brit-billion-award"
     ],
     "dailyEligible": true,
-    "id": "music_19388"
+    "id": "music_19388",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "2023",
+        "2020s",
+        "BPI",
+        "BRIT Billion Award",
+        "Streaming milestones",
+        "Source: https://www.queenonline.com/news/press-release-queen-presented-with-a-brit-billion-award",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -9368,11 +18480,54 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/who-we-are/nineties/"
+      "Chart achievements",
+      "UK music",
+      "Song: Bohemian Rhapsody",
+      "UK Singles Chart",
+      "Number-one singles",
+      "Chart records",
+      "Source: https://www.officialcharts.com/who-we-are/nineties/",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19389"
+    "id": "music_19389",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "Song: Bohemian Rhapsody",
+        "UK Singles Chart",
+        "Number-one singles",
+        "Chart records",
+        "Source: https://www.officialcharts.com/who-we-are/nineties/",
+        "Charts",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19051",
+      "music_19058",
+      "music_19059",
+      "music_19060",
+      "music_19061",
+      "music_19062",
+      "music_19251",
+      "music_19287",
+      "music_19292",
+      "music_19305",
+      "music_19306",
+      "music_19364",
+      "music_19365",
+      "music_19390",
+      "music_19391",
+      "music_19406",
+      "music_19485",
+      "music_19486",
+      "music_19487",
+      "music_19489"
+    ]
   },
   {
     "category": "Music",
@@ -9390,11 +18545,46 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/chart-news/official-top-40-best-selling-songs-of-1991__33179/"
+      "Chart achievements",
+      "UK music",
+      "1991",
+      "1990s",
+      "Song: Bohemian Rhapsody",
+      "UK Singles Chart",
+      "Sales rankings",
+      "Related artist: Bryan Adams",
+      "Related song: (Everything I Do) I Do It for You",
+      "Source: https://www.officialcharts.com/chart-news/official-top-40-best-selling-songs-of-1991__33179/",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19390"
+    "id": "music_19390",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1991",
+        "1990s",
+        "Song: Bohemian Rhapsody",
+        "UK Singles Chart",
+        "Sales rankings",
+        "Related artist: Bryan Adams",
+        "Related song: (Everything I Do) I Do It for You",
+        "Source: https://www.officialcharts.com/chart-news/official-top-40-best-selling-songs-of-1991__33179/",
+        "Charts",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19178",
+      "music_19282",
+      "music_19387",
+      "music_19389",
+      "music_19446",
+      "music_19469"
+    ]
   },
   {
     "category": "Music",
@@ -9412,11 +18602,44 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/chart-news/every-artist-who-has-scored-the-official-uk-chart-double__26932/"
+      "Chart achievements",
+      "UK music",
+      "1991",
+      "1990s",
+      "Album: Greatest Hits II",
+      "Song: Bohemian Rhapsody",
+      "UK Albums Chart",
+      "Christmas number ones",
+      "Source: https://www.officialcharts.com/chart-news/every-artist-who-has-scored-the-official-uk-chart-double__26932/",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19391"
+    "id": "music_19391",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1991",
+        "1990s",
+        "Album: Greatest Hits II",
+        "Song: Bohemian Rhapsody",
+        "UK Albums Chart",
+        "Christmas number ones",
+        "Source: https://www.officialcharts.com/chart-news/every-artist-who-has-scored-the-official-uk-chart-double__26932/",
+        "Charts",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19178",
+      "music_19282",
+      "music_19387",
+      "music_19389",
+      "music_19446",
+      "music_19469"
+    ]
   },
   {
     "category": "Music",
@@ -9435,11 +18658,35 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "1976",
+      "1970s",
+      "Album: A Night at the Opera",
+      "RIAA",
+      "Gold certifications",
+      "US certifications",
       "Source: https://bestsellingalbums.org/album/37140",
       "Source: https://chartmasters.org/album/queen/a-night-at-the-opera/"
     ],
     "dailyEligible": true,
-    "id": "music_19392"
+    "id": "music_19392",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "1976",
+        "1970s",
+        "Album: A Night at the Opera",
+        "RIAA",
+        "Gold certifications",
+        "US certifications",
+        "Source: https://bestsellingalbums.org/album/37140",
+        "Source: https://chartmasters.org/album/queen/a-night-at-the-opera/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -9458,10 +18705,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Music videos",
+      "UK music",
+      "Song: We Will Rock You",
+      "Song: Spread Your Wings",
+      "Member: Roger Taylor",
+      "Filming locations",
       "Source: https://www.queenonline.com/news/press-release-days-our-lives-dvdblu-ray-release"
     ],
     "dailyEligible": true,
-    "id": "music_19393"
+    "id": "music_19393",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Music videos",
+        "UK music",
+        "Song: We Will Rock You",
+        "Song: Spread Your Wings",
+        "Member: Roger Taylor",
+        "Filming locations",
+        "Source: https://www.queenonline.com/news/press-release-days-our-lives-dvdblu-ray-release",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19085",
+      "music_19528"
+    ]
   },
   {
     "category": "Music",
@@ -9480,10 +18750,34 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "B-sides",
+      "UK music",
+      "Song: I'm Going Slightly Mad",
+      "Song: Lost Opportunity",
+      "Non-album tracks",
+      "12-inch singles",
+      "CD singles",
       "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger"
     ],
     "dailyEligible": true,
-    "id": "music_19394"
+    "id": "music_19394",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "B-sides",
+        "UK music",
+        "Song: I'm Going Slightly Mad",
+        "Song: Lost Opportunity",
+        "Non-album tracks",
+        "12-inch singles",
+        "CD singles",
+        "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19395"
+    ]
   },
   {
     "category": "Music",
@@ -9502,10 +18796,32 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Lost Opportunity",
+      "Songwriter: Brian May",
+      "Vocalist: Brian May",
+      "Non-album tracks",
       "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger"
     ],
     "dailyEligible": true,
-    "id": "music_19395"
+    "id": "music_19395",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Lost Opportunity",
+        "Songwriter: Brian May",
+        "Vocalist: Brian May",
+        "Non-album tracks",
+        "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19394"
+    ]
   },
   {
     "category": "Music",
@@ -9524,10 +18840,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "B-sides",
+      "UK music",
+      "1991",
+      "1990s",
+      "Song: Headlong",
+      "Song: Mad the Swine",
+      "Extended singles",
+      "Archive releases",
       "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger"
     ],
     "dailyEligible": true,
-    "id": "music_19396"
+    "id": "music_19396",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "B-sides",
+        "UK music",
+        "1991",
+        "1990s",
+        "Song: Headlong",
+        "Song: Mad the Swine",
+        "Extended singles",
+        "Archive releases",
+        "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -9546,10 +18885,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "B-sides",
+      "UK music",
+      "Song: A Winter's Tale",
+      "Song: Rock in Rio Blues",
+      "CD singles",
+      "Live recordings",
       "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger"
     ],
     "dailyEligible": true,
-    "id": "music_19397"
+    "id": "music_19397",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "B-sides",
+        "UK music",
+        "Song: A Winter's Tale",
+        "Song: Rock in Rio Blues",
+        "CD singles",
+        "Live recordings",
+        "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -9567,11 +18925,33 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Vocals",
-      "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger"
+      "Vocal credits",
+      "UK music",
+      "Song: Hijack My Heart",
+      "Lead vocals",
+      "Vocalist: Roger Taylor",
+      "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger",
+      "Vocals"
     ],
     "dailyEligible": true,
-    "id": "music_19398"
+    "id": "music_19398",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Vocal credits",
+        "UK music",
+        "Song: Hijack My Heart",
+        "Lead vocals",
+        "Vocalist: Roger Taylor",
+        "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger",
+        "Vocals",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19210"
+    ]
   },
   {
     "category": "Music",
@@ -9589,11 +18969,32 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Personnel",
-      "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger"
+      "Recording personnel",
+      "UK music",
+      "Song: Forever",
+      "Instrumentals",
+      "Synthesiser",
+      "Guest musician: Spike Edney",
+      "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger",
+      "Personnel"
     ],
     "dailyEligible": true,
-    "id": "music_19399"
+    "id": "music_19399",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording personnel",
+        "UK music",
+        "Song: Forever",
+        "Instrumentals",
+        "Synthesiser",
+        "Guest musician: Spike Edney",
+        "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger",
+        "Personnel",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -9611,11 +19012,34 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/artist/21275/queen/"
+      "Chart achievements",
+      "UK music",
+      "1989",
+      "1980s",
+      "Song: Breakthru",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/artist/21275/queen/",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19400"
+    "id": "music_19400",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1989",
+        "1980s",
+        "Song: Breakthru",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -9633,11 +19057,38 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/artist/21275/queen/"
+      "Chart achievements",
+      "UK music",
+      "1991",
+      "1990s",
+      "Song: The Show Must Go On",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/artist/21275/queen/",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19401"
+    "id": "music_19401",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1991",
+        "1990s",
+        "Song: The Show Must Go On",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Charts",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19221",
+      "music_19533"
+    ]
   },
   {
     "category": "Music",
@@ -9655,11 +19106,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/artist/21275/queen/"
+      "Chart achievements",
+      "UK music",
+      "Song: A Winter's Tale",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/artist/21275/queen/",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19402"
+    "id": "music_19402",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "Song: A Winter's Tale",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -9678,10 +19148,37 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Collaborations",
+      "UK music",
+      "2000",
+      "2000s",
+      "Song: We Will Rock You",
+      "Co-subject: Five",
+      "UK Singles Chart",
+      "Number-one singles",
       "Source: https://www.officialcharts.com/artist/21275/queen/"
     ],
     "dailyEligible": true,
-    "id": "music_19403"
+    "id": "music_19403",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Collaborations",
+        "UK music",
+        "2000",
+        "2000s",
+        "Song: We Will Rock You",
+        "Co-subject: Five",
+        "UK Singles Chart",
+        "Number-one singles",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19085",
+      "music_19528"
+    ]
   },
   {
     "category": "Music",
@@ -9700,10 +19197,43 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Collaborations",
+      "UK music",
+      "1998",
+      "1990s",
+      "Song: Another One Bites the Dust",
+      "Co-subject: Wyclef Jean",
+      "Co-subject: Pras",
+      "Co-subject: Free",
+      "Rap collaborations",
       "Source: https://www.officialcharts.com/artist/21275/queen/"
     ],
     "dailyEligible": true,
-    "id": "music_19404"
+    "id": "music_19404",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Collaborations",
+        "UK music",
+        "1998",
+        "1990s",
+        "Song: Another One Bites the Dust",
+        "Co-subject: Wyclef Jean",
+        "Co-subject: Pras",
+        "Co-subject: Free",
+        "Rap collaborations",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Artist: Queen",
+        "Artist: Pras",
+        "Artist: Free"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19283",
+      "music_19465",
+      "music_19484",
+      "music_19488"
+    ]
   },
   {
     "category": "Music",
@@ -9722,10 +19252,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Collaborations",
+      "UK music",
+      "2003",
+      "2000s",
+      "Song: Flash",
+      "Co-subject: Vanguard",
+      "UK Singles Chart",
       "Source: https://www.officialcharts.com/artist/21275/queen/"
     ],
     "dailyEligible": true,
-    "id": "music_19405"
+    "id": "music_19405",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Collaborations",
+        "UK music",
+        "2003",
+        "2000s",
+        "Song: Flash",
+        "Co-subject: Vanguard",
+        "UK Singles Chart",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -9744,10 +19295,39 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Collaborations",
+      "UK music",
+      "2009",
+      "2000s",
+      "Song: Bohemian Rhapsody",
+      "Co-subject: The Muppets",
+      "UK Singles Chart",
       "Source: https://www.officialcharts.com/artist/21275/queen/"
     ],
     "dailyEligible": true,
-    "id": "music_19406"
+    "id": "music_19406",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Collaborations",
+        "UK music",
+        "2009",
+        "2000s",
+        "Song: Bohemian Rhapsody",
+        "Co-subject: The Muppets",
+        "UK Singles Chart",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19178",
+      "music_19282",
+      "music_19387",
+      "music_19389",
+      "music_19446",
+      "music_19469"
+    ]
   },
   {
     "category": "Music",
@@ -9766,10 +19346,36 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "2004",
+      "2000s",
+      "Co-subject: Paul Rodgers",
+      "UK Music Hall of Fame",
+      "Award performances",
+      "Member: Brian May",
+      "Member: Roger Taylor",
       "Source: https://www.queenonline.com/brian_may"
     ],
     "dailyEligible": true,
-    "id": "music_19407"
+    "id": "music_19407",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "2004",
+        "2000s",
+        "Co-subject: Paul Rodgers",
+        "UK Music Hall of Fame",
+        "Award performances",
+        "Member: Brian May",
+        "Member: Roger Taylor",
+        "Source: https://www.queenonline.com/brian_may",
+        "Artist: Queen",
+        "Artist: Paul Rodgers"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -9787,11 +19393,37 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Live",
-      "Source: https://www.queenonline.com/news/queen-the-greatest-queen-paul-rodgers-episode-45"
+      "Live performances",
+      "UK music",
+      "2004",
+      "2000s",
+      "Co-subject: Paul Rodgers",
+      "Related act: Free",
+      "Song: All Right Now",
+      "UK Music Hall of Fame",
+      "Source: https://www.queenonline.com/news/queen-the-greatest-queen-paul-rodgers-episode-45",
+      "Live"
     ],
     "dailyEligible": true,
-    "id": "music_19408"
+    "id": "music_19408",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live performances",
+        "UK music",
+        "2004",
+        "2000s",
+        "Co-subject: Paul Rodgers",
+        "Related act: Free",
+        "Song: All Right Now",
+        "UK Music Hall of Fame",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-queen-paul-rodgers-episode-45",
+        "Live",
+        "Artist: Queen",
+        "Artist: Paul Rodgers"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -9809,11 +19441,41 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/artist/21275/queen/"
+      "Chart achievements",
+      "UK music",
+      "2008",
+      "2000s",
+      "Co-subject: Paul Rodgers",
+      "Song: C-lebrity",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/artist/21275/queen/",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19409"
+    "id": "music_19409",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "2008",
+        "2000s",
+        "Co-subject: Paul Rodgers",
+        "Song: C-lebrity",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Charts",
+        "Artist: Queen",
+        "Artist: Paul Rodgers"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19424",
+      "music_19534"
+    ]
   },
   {
     "category": "Music",
@@ -9832,10 +19494,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "2002",
+      "2000s",
+      "Hollywood Walk of Fame",
+      "Honours",
       "Source: https://walkoffame.com/queen/"
     ],
     "dailyEligible": true,
-    "id": "music_19410"
+    "id": "music_19410",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "2002",
+        "2000s",
+        "Hollywood Walk of Fame",
+        "Honours",
+        "Source: https://walkoffame.com/queen/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -9853,11 +19534,33 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/artist/21275/queen/"
+      "Chart achievements",
+      "UK music",
+      "Song: Heaven for Everyone",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/artist/21275/queen/",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19411"
+    "id": "music_19411",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "Song: Heaven for Everyone",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Charts",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19233"
+    ]
   },
   {
     "category": "Music",
@@ -9875,11 +19578,39 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Recording",
-      "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger"
+      "Recording credits",
+      "UK music",
+      "Song: Forever",
+      "Song: Who Wants to Live Forever",
+      "Instrumentals",
+      "Alternate versions",
+      "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger",
+      "Recording"
     ],
     "dailyEligible": true,
-    "id": "music_19412"
+    "id": "music_19412",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Song: Forever",
+        "Song: Who Wants to Live Forever",
+        "Instrumentals",
+        "Alternate versions",
+        "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger",
+        "Recording",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19188",
+      "music_19193",
+      "music_19196",
+      "music_19247",
+      "music_19326"
+    ]
   },
   {
     "category": "Music",
@@ -9897,11 +19628,36 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Recording",
-      "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger"
+      "Recording credits",
+      "UK music",
+      "Song: A Dozen Red Roses for My Darling",
+      "Song: Don't Lose Your Head",
+      "Instrumentals",
+      "Alternate versions",
+      "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger",
+      "Recording"
     ],
     "dailyEligible": true,
-    "id": "music_19413"
+    "id": "music_19413",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Song: A Dozen Red Roses for My Darling",
+        "Song: Don't Lose Your Head",
+        "Instrumentals",
+        "Alternate versions",
+        "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger",
+        "Recording",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19191",
+      "music_19472"
+    ]
   },
   {
     "category": "Music",
@@ -9920,10 +19676,27 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Album: Hot Space",
+      "Song: Dancer",
+      "Songwriter: Brian May",
       "Source: https://www.queenonline.com/news/hot-space-42-years-on"
     ],
     "dailyEligible": true,
-    "id": "music_19414"
+    "id": "music_19414",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Album: Hot Space",
+        "Song: Dancer",
+        "Songwriter: Brian May",
+        "Source: https://www.queenonline.com/news/hot-space-42-years-on",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -9942,10 +19715,25 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Put Out the Fire",
+      "Songwriter: Brian May",
       "Source: https://www.queenonline.com/news/hot-space-42-years-on"
     ],
     "dailyEligible": true,
-    "id": "music_19415"
+    "id": "music_19415",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Put Out the Fire",
+        "Songwriter: Brian May",
+        "Source: https://www.queenonline.com/news/hot-space-42-years-on",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -9963,11 +19751,36 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Recording",
-      "Source: https://www.queenonline.com/news/today-cool-cat-released-as-7-single-for-record-store-day"
+      "Recording credits",
+      "UK music",
+      "Song: Cool Cat",
+      "Songwriter: Freddie Mercury",
+      "Songwriter: John Deacon",
+      "Recording personnel",
+      "Source: https://www.queenonline.com/news/today-cool-cat-released-as-7-single-for-record-store-day",
+      "Recording"
     ],
     "dailyEligible": true,
-    "id": "music_19416"
+    "id": "music_19416",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Song: Cool Cat",
+        "Songwriter: Freddie Mercury",
+        "Songwriter: John Deacon",
+        "Recording personnel",
+        "Source: https://www.queenonline.com/news/today-cool-cat-released-as-7-single-for-record-store-day",
+        "Recording",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19155",
+      "music_19325"
+    ]
   },
   {
     "category": "Music",
@@ -9986,11 +19799,39 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Reissues",
+      "UK music",
+      "2024",
+      "2020s",
+      "Song: Cool Cat",
+      "Record Store Day",
+      "Coloured vinyl",
+      "Limited editions",
       "Source: https://www.queenonline.com/news/today-cool-cat-released-as-7-single-for-record-store-day",
       "Source: https://recordstoreday.com/SpecialRelease/17610"
     ],
     "dailyEligible": true,
-    "id": "music_19417"
+    "id": "music_19417",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Reissues",
+        "UK music",
+        "2024",
+        "2020s",
+        "Song: Cool Cat",
+        "Record Store Day",
+        "Coloured vinyl",
+        "Limited editions",
+        "Source: https://www.queenonline.com/news/today-cool-cat-released-as-7-single-for-record-store-day",
+        "Source: https://recordstoreday.com/SpecialRelease/17610",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19155",
+      "music_19325"
+    ]
   },
   {
     "category": "Music",
@@ -10009,16 +19850,44 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "B-sides",
+      "UK music",
+      "2024",
+      "2020s",
+      "Song: Cool Cat",
+      "Record Store Day",
+      "Instrumentals",
+      "Alternate versions",
       "Source: https://www.queenonline.com/news/today-cool-cat-released-as-7-single-for-record-store-day",
       "Source: https://recordstoreday.com/SpecialRelease/17610"
     ],
     "dailyEligible": true,
-    "id": "music_19418"
+    "id": "music_19418",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "B-sides",
+        "UK music",
+        "2024",
+        "2020s",
+        "Song: Cool Cat",
+        "Record Store Day",
+        "Instrumentals",
+        "Alternate versions",
+        "Source: https://www.queenonline.com/news/today-cool-cat-released-as-7-single-for-record-store-day",
+        "Source: https://recordstoreday.com/SpecialRelease/17610",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19155",
+      "music_19325"
+    ]
   },
   {
     "category": "Music",
     "topic": "Queen",
-    "question": "Who remixed Queen's Back Chat for its extended single version?",
+    "question": "Who remixed Queen’s Staying Power for its extended 1982 US promotional single version?",
     "answers": [
       "William Orbit",
       "David Richards",
@@ -10032,10 +19901,37 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Remixes",
-      "Source: https://www.queenonline.com/features/queen-remixed-john-luongo-fan-feature-by-adam-unger"
+      "UK music",
+      "Remix producer: John Luongo",
+      "Extended mixes",
+      "Source: https://www.queenonline.com/features/queen-remixed-john-luongo-fan-feature-by-adam-unger",
+      "Song: Staying Power",
+      "Album: Hot Space",
+      "1982",
+      "1980s",
+      "US releases",
+      "Promotional singles"
     ],
     "dailyEligible": true,
-    "id": "music_19419"
+    "id": "music_19419",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Remixes",
+        "UK music",
+        "Remix producer: John Luongo",
+        "Extended mixes",
+        "Source: https://www.queenonline.com/features/queen-remixed-john-luongo-fan-feature-by-adam-unger",
+        "Song: Staying Power",
+        "Album: Hot Space",
+        "1982",
+        "1980s",
+        "US releases",
+        "Promotional singles",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10054,10 +19950,35 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "2019",
+      "2020",
+      "2010s",
+      "2020s",
+      "Japan Gold Disc Awards",
+      "International Artist of the Year",
+      "Award winners",
       "Source: https://www.queenonline.com/news/japan-queen-win-international-artist-of-the-year-for-second-year-running"
     ],
     "dailyEligible": true,
-    "id": "music_19420"
+    "id": "music_19420",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "2019",
+        "2020",
+        "2010s",
+        "2020s",
+        "Japan Gold Disc Awards",
+        "International Artist of the Year",
+        "Award winners",
+        "Source: https://www.queenonline.com/news/japan-queen-win-international-artist-of-the-year-for-second-year-running",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10076,10 +19997,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "2020",
+      "2020s",
+      "Japan Gold Disc Awards",
+      "International Artist of the Year",
+      "Award counts",
       "Source: https://www.queenonline.com/news/japan-queen-win-international-artist-of-the-year-for-second-year-running"
     ],
     "dailyEligible": true,
-    "id": "music_19421"
+    "id": "music_19421",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "2020",
+        "2020s",
+        "Japan Gold Disc Awards",
+        "International Artist of the Year",
+        "Award counts",
+        "Source: https://www.queenonline.com/news/japan-queen-win-international-artist-of-the-year-for-second-year-running",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10098,10 +20040,30 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Co-subject: Paul Rodgers",
+      "Album: The Cosmos Rocks",
+      "Song: Cosmos Rockin'",
+      "Opening tracks",
       "Source: https://www.ultimatequeen.co.uk/queen-and-paul-rodgers/songs/the-cosmos-rocks.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19422"
+    "id": "music_19422",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Co-subject: Paul Rodgers",
+        "Album: The Cosmos Rocks",
+        "Song: Cosmos Rockin'",
+        "Opening tracks",
+        "Source: https://www.ultimatequeen.co.uk/queen-and-paul-rodgers/songs/the-cosmos-rocks.htm",
+        "Artist: Queen",
+        "Artist: Paul Rodgers"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10120,10 +20082,30 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Co-subject: Paul Rodgers",
+      "Album: The Cosmos Rocks",
+      "Song: Small",
+      "Reprises",
       "Source: https://www.ultimatequeen.co.uk/queen-and-paul-rodgers/songs/the-cosmos-rocks.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19423"
+    "id": "music_19423",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Co-subject: Paul Rodgers",
+        "Album: The Cosmos Rocks",
+        "Song: Small",
+        "Reprises",
+        "Source: https://www.ultimatequeen.co.uk/queen-and-paul-rodgers/songs/the-cosmos-rocks.htm",
+        "Artist: Queen",
+        "Artist: Paul Rodgers"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10142,10 +20124,36 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "B-sides",
+      "UK music",
+      "Co-subject: Paul Rodgers",
+      "Song: C-lebrity",
+      "Song: Fire and Water",
+      "Related act: Free",
+      "Live recordings",
       "Source: https://www.ultimatequeen.co.uk/queen-and-paul-rodgers/songs/the-cosmos-rocks.htm"
     ],
     "dailyEligible": true,
-    "id": "music_19424"
+    "id": "music_19424",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "B-sides",
+        "UK music",
+        "Co-subject: Paul Rodgers",
+        "Song: C-lebrity",
+        "Song: Fire and Water",
+        "Related act: Free",
+        "Live recordings",
+        "Source: https://www.ultimatequeen.co.uk/queen-and-paul-rodgers/songs/the-cosmos-rocks.htm",
+        "Artist: Queen",
+        "Artist: Paul Rodgers"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19409",
+      "music_19426"
+    ]
   },
   {
     "category": "Music",
@@ -10163,11 +20171,32 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Personnel",
-      "Source: https://www.queenconcerts.com/queenzone/1122310.html"
+      "Recording personnel",
+      "UK music",
+      "Co-subject: Paul Rodgers",
+      "Album: The Cosmos Rocks",
+      "Member: Brian May",
+      "Bass guitar",
+      "Source: https://www.queenconcerts.com/queenzone/1122310.html",
+      "Personnel"
     ],
     "dailyEligible": true,
-    "id": "music_19425"
+    "id": "music_19425",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording personnel",
+        "UK music",
+        "Co-subject: Paul Rodgers",
+        "Album: The Cosmos Rocks",
+        "Member: Brian May",
+        "Bass guitar",
+        "Source: https://www.queenconcerts.com/queenzone/1122310.html",
+        "Personnel",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10186,10 +20215,34 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Song meanings",
+      "UK music",
+      "Co-subject: Paul Rodgers",
+      "Song: C-lebrity",
+      "Celebrity culture",
+      "Satire",
       "Source: https://www.queenconcerts.com/queenzone/1122310.html"
     ],
     "dailyEligible": true,
-    "id": "music_19426"
+    "id": "music_19426",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Song meanings",
+        "UK music",
+        "Co-subject: Paul Rodgers",
+        "Song: C-lebrity",
+        "Celebrity culture",
+        "Satire",
+        "Source: https://www.queenconcerts.com/queenzone/1122310.html",
+        "Artist: Queen",
+        "Artist: Paul Rodgers"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19424",
+      "music_19534"
+    ]
   },
   {
     "category": "Music",
@@ -10207,11 +20260,31 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Missing title",
-      "Source: https://www.queenconcerts.com/queenzone/1122310.html"
+      "Missing words",
+      "UK music",
+      "Co-subject: Paul Rodgers",
+      "Song: Some Things That Glitter",
+      "Song titles",
+      "Source: https://www.queenconcerts.com/queenzone/1122310.html",
+      "Missing title"
     ],
     "dailyEligible": true,
-    "id": "music_19427"
+    "id": "music_19427",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Co-subject: Paul Rodgers",
+        "Song: Some Things That Glitter",
+        "Song titles",
+        "Source: https://www.queenconcerts.com/queenzone/1122310.html",
+        "Missing title",
+        "Artist: Queen",
+        "Artist: Paul Rodgers"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10229,11 +20302,31 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Missing title",
-      "Source: https://www.queenconcerts.com/queenzone/1122310.html"
+      "Missing words",
+      "UK music",
+      "Co-subject: Paul Rodgers",
+      "Song: Still Burnin'",
+      "Song titles",
+      "Source: https://www.queenconcerts.com/queenzone/1122310.html",
+      "Missing title"
     ],
     "dailyEligible": true,
-    "id": "music_19428"
+    "id": "music_19428",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Co-subject: Paul Rodgers",
+        "Song: Still Burnin'",
+        "Song titles",
+        "Source: https://www.queenconcerts.com/queenzone/1122310.html",
+        "Missing title",
+        "Artist: Queen",
+        "Artist: Paul Rodgers"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10252,10 +20345,38 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Award nominations",
+      "UK music",
+      "1975",
+      "1970s",
+      "Song: Killer Queen",
+      "Ivor Novello Awards",
+      "Best Pop Song",
       "Source: https://www.worldradiohistory.com/Archive-All-Music/Cash-Box/70s/1975/CB-1975-06-14.pdf#page=46"
     ],
     "dailyEligible": true,
-    "id": "music_19429"
+    "id": "music_19429",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Award nominations",
+        "UK music",
+        "1975",
+        "1970s",
+        "Song: Killer Queen",
+        "Ivor Novello Awards",
+        "Best Pop Song",
+        "Source: https://www.worldradiohistory.com/Archive-All-Music/Cash-Box/70s/1975/CB-1975-06-14.pdf#page=46",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_18995",
+      "music_18996",
+      "music_19318",
+      "music_19430",
+      "music_19463"
+    ]
   },
   {
     "category": "Music",
@@ -10274,10 +20395,39 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "1975",
+      "1970s",
+      "Song: Killer Queen",
+      "Ivor Novello Awards",
+      "Best Pop Song",
+      "Related artist: Carl Douglas",
+      "Related song: Kung Fu Fighting",
       "Source: https://www.worldradiohistory.com/Archive-All-Music/Cash-Box/70s/1975/CB-1975-06-14.pdf#page=46"
     ],
     "dailyEligible": true,
-    "id": "music_19430"
+    "id": "music_19430",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "1975",
+        "1970s",
+        "Song: Killer Queen",
+        "Ivor Novello Awards",
+        "Best Pop Song",
+        "Related artist: Carl Douglas",
+        "Related song: Kung Fu Fighting",
+        "Source: https://www.worldradiohistory.com/Archive-All-Music/Cash-Box/70s/1975/CB-1975-06-14.pdf#page=46",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19326",
+      "music_19429"
+    ]
   },
   {
     "category": "Music",
@@ -10296,10 +20446,31 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "1987",
+      "1980s",
+      "Ivor Novello Awards",
+      "Outstanding Contribution to British Music",
+      "Award winners",
       "Source: https://longlivevinyl.net/2023/02/17/how-many-ivor-novellos-for-best-song-have-queen-won/"
     ],
     "dailyEligible": true,
-    "id": "music_19431"
+    "id": "music_19431",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "1987",
+        "1980s",
+        "Ivor Novello Awards",
+        "Outstanding Contribution to British Music",
+        "Award winners",
+        "Source: https://longlivevinyl.net/2023/02/17/how-many-ivor-novellos-for-best-song-have-queen-won/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10318,12 +20489,35 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "2005",
+      "2000s",
+      "Ivor Novello Awards",
+      "Outstanding Song Collection",
+      "Award winners",
       "Source: https://longlivevinyl.net/2023/02/17/how-many-ivor-novellos-for-best-song-have-queen-won/",
       "Source: https://blabbermouth.net/news/queen-honored-at-britain-s-ivor-novello-awards",
       "Source: https://ivorsacademy.com/news/bloc-party-to-be-honoured-for-their-outstanding-song-collection-at-the-ivors/"
     ],
     "dailyEligible": true,
-    "id": "music_19432"
+    "id": "music_19432",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "2005",
+        "2000s",
+        "Ivor Novello Awards",
+        "Outstanding Song Collection",
+        "Award winners",
+        "Source: https://longlivevinyl.net/2023/02/17/how-many-ivor-novellos-for-best-song-have-queen-won/",
+        "Source: https://blabbermouth.net/news/queen-honored-at-britain-s-ivor-novello-awards",
+        "Source: https://ivorsacademy.com/news/bloc-party-to-be-honoured-for-their-outstanding-song-collection-at-the-ivors/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10341,11 +20535,32 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Recording",
-      "Source: https://www.queenonline.com/features/journey-back-light-part-1-fan-feature-patrick-lemieux"
+      "Recording credits",
+      "UK music",
+      "Song: Chinese Torture",
+      "Member: Brian May",
+      "Instrumentals",
+      "Bonus tracks",
+      "Source: https://www.queenonline.com/features/journey-back-light-part-1-fan-feature-patrick-lemieux",
+      "Recording"
     ],
     "dailyEligible": true,
-    "id": "music_19433"
+    "id": "music_19433",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Song: Chinese Torture",
+        "Member: Brian May",
+        "Instrumentals",
+        "Bonus tracks",
+        "Source: https://www.queenonline.com/features/journey-back-light-part-1-fan-feature-patrick-lemieux",
+        "Recording",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10364,10 +20579,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Bonus tracks",
+      "UK music",
+      "Album: The Miracle",
+      "Song: Chinese Torture",
+      "CD editions",
+      "Instrumentals",
       "Source: https://www.queenonline.com/features/journey-back-light-part-1-fan-feature-patrick-lemieux"
     ],
     "dailyEligible": true,
-    "id": "music_19434"
+    "id": "music_19434",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Bonus tracks",
+        "UK music",
+        "Album: The Miracle",
+        "Song: Chinese Torture",
+        "CD editions",
+        "Instrumentals",
+        "Source: https://www.queenonline.com/features/journey-back-light-part-1-fan-feature-patrick-lemieux",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10386,10 +20620,32 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Headlong",
+      "Songwriter: Brian May",
+      "Solo projects",
+      "Song development",
       "Source: https://www.queenonline.com/features/journey-back-light-part-1-fan-feature-patrick-lemieux"
     ],
     "dailyEligible": true,
-    "id": "music_19435"
+    "id": "music_19435",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Headlong",
+        "Songwriter: Brian May",
+        "Solo projects",
+        "Song development",
+        "Source: https://www.queenonline.com/features/journey-back-light-part-1-fan-feature-patrick-lemieux",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19436"
+    ]
   },
   {
     "category": "Music",
@@ -10408,10 +20664,34 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Album: Innuendo",
+      "Song: Headlong",
+      "Song: I Can't Live With You",
+      "Songwriter: Brian May",
+      "Solo projects",
       "Source: https://www.queenonline.com/features/journey-back-light-part-1-fan-feature-patrick-lemieux"
     ],
     "dailyEligible": true,
-    "id": "music_19436"
+    "id": "music_19436",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Album: Innuendo",
+        "Song: Headlong",
+        "Song: I Can't Live With You",
+        "Songwriter: Brian May",
+        "Solo projects",
+        "Source: https://www.queenonline.com/features/journey-back-light-part-1-fan-feature-patrick-lemieux",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19435"
+    ]
   },
   {
     "category": "Music",
@@ -10429,11 +20709,36 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Recording",
-      "Source: https://www.queenonline.com/features/journey-back-light-part-1-fan-feature-patrick-lemieux"
+      "Recording credits",
+      "UK music",
+      "Album: The Miracle",
+      "Recording studios",
+      "Olympic Studios",
+      "The Town House",
+      "Mountain Studios",
+      "London",
+      "Source: https://www.queenonline.com/features/journey-back-light-part-1-fan-feature-patrick-lemieux",
+      "Recording"
     ],
     "dailyEligible": true,
-    "id": "music_19437"
+    "id": "music_19437",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Album: The Miracle",
+        "Recording studios",
+        "Olympic Studios",
+        "The Town House",
+        "Mountain Studios",
+        "London",
+        "Source: https://www.queenonline.com/features/journey-back-light-part-1-fan-feature-patrick-lemieux",
+        "Recording",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10451,11 +20756,34 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Recording",
-      "Source: https://www.queenonline.com/news/innuendo-33-years-on"
+      "Recording credits",
+      "UK music",
+      "Album: Innuendo",
+      "Recording studios",
+      "Metropolis Studios",
+      "Mountain Studios",
+      "London",
+      "Source: https://www.queenonline.com/news/innuendo-33-years-on",
+      "Recording"
     ],
     "dailyEligible": true,
-    "id": "music_19438"
+    "id": "music_19438",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Album: Innuendo",
+        "Recording studios",
+        "Metropolis Studios",
+        "Mountain Studios",
+        "London",
+        "Source: https://www.queenonline.com/news/innuendo-33-years-on",
+        "Recording",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10473,11 +20801,32 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Artwork",
-      "Source: https://www.queenonline.com/news/made-in-heaven30-years-on"
+      "Album artwork",
+      "UK music",
+      "Album: Made in Heaven",
+      "Sculpture",
+      "Sculptor: Irena Sedlecká",
+      "Member: Freddie Mercury",
+      "Source: https://www.queenonline.com/news/made-in-heaven30-years-on",
+      "Artwork"
     ],
     "dailyEligible": true,
-    "id": "music_19439"
+    "id": "music_19439",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Album artwork",
+        "UK music",
+        "Album: Made in Heaven",
+        "Sculpture",
+        "Sculptor: Irena Sedlecká",
+        "Member: Freddie Mercury",
+        "Source: https://www.queenonline.com/news/made-in-heaven30-years-on",
+        "Artwork",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10495,11 +20844,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Artwork",
-      "Source: https://www.queenonline.com/news/made-in-heaven30-years-on"
+      "Album artwork",
+      "UK music",
+      "Album: Made in Heaven",
+      "Lake Geneva",
+      "Cover locations",
+      "Source: https://www.queenonline.com/news/made-in-heaven30-years-on",
+      "Artwork"
     ],
     "dailyEligible": true,
-    "id": "music_19440"
+    "id": "music_19440",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Album artwork",
+        "UK music",
+        "Album: Made in Heaven",
+        "Lake Geneva",
+        "Cover locations",
+        "Source: https://www.queenonline.com/news/made-in-heaven30-years-on",
+        "Artwork",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10517,11 +20885,30 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Artwork",
-      "Source: https://brianmay.com/queen-news/2015/11/happy-20th-birthday-to-queens-made-in-heaven-album/"
+      "Album artwork",
+      "UK music",
+      "Album: Made in Heaven",
+      "Designer: Richard Gray",
+      "Sleeve design",
+      "Source: https://brianmay.com/queen-news/2015/11/happy-20th-birthday-to-queens-made-in-heaven-album/",
+      "Artwork"
     ],
     "dailyEligible": true,
-    "id": "music_19441"
+    "id": "music_19441",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Album artwork",
+        "UK music",
+        "Album: Made in Heaven",
+        "Designer: Richard Gray",
+        "Sleeve design",
+        "Source: https://brianmay.com/queen-news/2015/11/happy-20th-birthday-to-queens-made-in-heaven-album/",
+        "Artwork",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10540,10 +20927,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Albums",
+      "UK music",
+      "Album: Made in Heaven",
+      "Song: Yeah",
+      "CD editions",
+      "Track listings",
       "Source: https://brianmay.com/queen-news/2015/11/happy-20th-birthday-to-queens-made-in-heaven-album/"
     ],
     "dailyEligible": true,
-    "id": "music_19442"
+    "id": "music_19442",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Albums",
+        "UK music",
+        "Album: Made in Heaven",
+        "Song: Yeah",
+        "CD editions",
+        "Track listings",
+        "Source: https://brianmay.com/queen-news/2015/11/happy-20th-birthday-to-queens-made-in-heaven-album/",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10561,11 +20967,32 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Recording",
-      "Source: https://www.ultimatequeen.co.uk/queen/songs/made-in-heaven.htm"
+      "Recording credits",
+      "UK music",
+      "Song: Let Me Live",
+      "Co-subject: Rod Stewart",
+      "Vocalist: Freddie Mercury",
+      "Early recordings",
+      "Source: https://www.ultimatequeen.co.uk/queen/songs/made-in-heaven.htm",
+      "Recording"
     ],
     "dailyEligible": true,
-    "id": "music_19443"
+    "id": "music_19443",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Song: Let Me Live",
+        "Co-subject: Rod Stewart",
+        "Vocalist: Freddie Mercury",
+        "Early recordings",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/made-in-heaven.htm",
+        "Recording",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10584,15 +21011,38 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Song: Too Much Love Will Kill You",
+      "Songwriter: Brian May",
+      "Songwriter: Frank Musker",
+      "Songwriter: Elizabeth Lamers",
       "Source: https://brianmay.com/brian-news/2021/07/press-release-too-much-love-will-kill-you/"
     ],
     "dailyEligible": true,
-    "id": "music_19444"
+    "id": "music_19444",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Too Much Love Will Kill You",
+        "Songwriter: Brian May",
+        "Songwriter: Frank Musker",
+        "Songwriter: Elizabeth Lamers",
+        "Source: https://brianmay.com/brian-news/2021/07/press-release-too-much-love-will-kill-you/",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19213",
+      "music_19445"
+    ]
   },
   {
     "category": "Music",
     "topic": "Queen",
-    "question": "Which Queen recording earned an Ivor Novello Award for Best Song Musically and Lyrically at the 1997 ceremony?",
+    "question": "Which song co-written by Brian May won Best Song Musically and Lyrically at the 1997 Ivor Novello Awards?",
     "answers": [
       "A Winter's Tale",
       "Too Much Love Will Kill You",
@@ -10606,11 +21056,47 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "1997",
+      "1990s",
+      "Song: Too Much Love Will Kill You",
+      "Ivor Novello Awards",
+      "Best Song Musically and Lyrically",
       "Source: https://brianmay.com/brian-news/2021/07/press-release-too-much-love-will-kill-you/",
-      "Source: https://brianmay.com/on-this-day/on-this-day-in-queen-history-30-may/"
+      "Source: https://brianmay.com/on-this-day/on-this-day-in-queen-history-30-may/",
+      "Songwriting awards",
+      "Songwriter: Brian May",
+      "Songwriter: Frank Musker",
+      "Songwriter: Elizabeth Lamers",
+      "Source: https://www.youtube.com/watch?v=qjYOpR1sKnU"
     ],
     "dailyEligible": true,
-    "id": "music_19445"
+    "id": "music_19445",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "1997",
+        "1990s",
+        "Song: Too Much Love Will Kill You",
+        "Ivor Novello Awards",
+        "Best Song Musically and Lyrically",
+        "Source: https://brianmay.com/brian-news/2021/07/press-release-too-much-love-will-kill-you/",
+        "Source: https://brianmay.com/on-this-day/on-this-day-in-queen-history-30-may/",
+        "Songwriting awards",
+        "Songwriter: Brian May",
+        "Songwriter: Frank Musker",
+        "Songwriter: Elizabeth Lamers",
+        "Source: https://www.youtube.com/watch?v=qjYOpR1sKnU",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19444",
+      "music_19501"
+    ]
   },
   {
     "category": "Music",
@@ -10629,12 +21115,60 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "1992",
+      "1990s",
+      "Song: Bohemian Rhapsody",
+      "Song: These Are the Days of Our Lives",
+      "Ivor Novello Awards",
+      "Best Selling A-Side",
       "Source: https://longlivevinyl.net/2023/02/17/how-many-ivor-novellos-for-best-song-have-queen-won/",
       "Source: https://ivorsacademy.com/awards-archive/?award-type=The+Ivors&date=1992",
       "Source: https://ivorsacademy.com/nominee/bohemian-rhapsody-these-are-the-days-of-our-lives/"
     ],
     "dailyEligible": true,
-    "id": "music_19446"
+    "id": "music_19446",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "1992",
+        "1990s",
+        "Song: Bohemian Rhapsody",
+        "Song: These Are the Days of Our Lives",
+        "Ivor Novello Awards",
+        "Best Selling A-Side",
+        "Source: https://longlivevinyl.net/2023/02/17/how-many-ivor-novellos-for-best-song-have-queen-won/",
+        "Source: https://ivorsacademy.com/awards-archive/?award-type=The+Ivors&date=1992",
+        "Source: https://ivorsacademy.com/nominee/bohemian-rhapsody-these-are-the-days-of-our-lives/",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19051",
+      "music_19058",
+      "music_19059",
+      "music_19060",
+      "music_19061",
+      "music_19062",
+      "music_19251",
+      "music_19287",
+      "music_19290",
+      "music_19292",
+      "music_19305",
+      "music_19306",
+      "music_19364",
+      "music_19365",
+      "music_19390",
+      "music_19391",
+      "music_19406",
+      "music_19485",
+      "music_19486",
+      "music_19487",
+      "music_19489"
+    ]
   },
   {
     "category": "Music",
@@ -10653,10 +21187,40 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Collaborations",
+      "UK music",
+      "2009",
+      "2000s",
+      "Co-subject: Adam Lambert",
+      "TV programme: American Idol",
+      "Talent competitions",
+      "US television",
       "Source: https://www.queenonline.com/news/queen-the-greatest-queen-adam-lambert-the-first-gig-episode-46"
     ],
     "dailyEligible": true,
-    "id": "music_19447"
+    "id": "music_19447",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Collaborations",
+        "UK music",
+        "2009",
+        "2000s",
+        "Co-subject: Adam Lambert",
+        "TV programme: American Idol",
+        "Talent competitions",
+        "US television",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-queen-adam-lambert-the-first-gig-episode-46",
+        "Artist: Queen",
+        "Artist: Adam Lambert"
+      ],
+      "Television": [
+        "Television",
+        "2009",
+        "2000s",
+        "TV programme: American Idol"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10674,12 +21238,39 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Live",
+      "Live performances",
+      "UK music",
+      "2012",
+      "2010s",
+      "Co-subject: Adam Lambert",
+      "Kyiv",
+      "Ukrainian concerts",
+      "First concerts",
       "Source: https://www.queenonline.com/news/queen-the-greatest-queen-adam-lambert-the-first-gig-episode-46",
-      "Source: https://www.queenconcerts.com/detail/live/1985/queen-adam-lambert-live-30-06-2012-maidan-nezalezhnosti-kiev-ukraine.html"
+      "Source: https://www.queenconcerts.com/detail/live/1985/queen-adam-lambert-live-30-06-2012-maidan-nezalezhnosti-kiev-ukraine.html",
+      "Live"
     ],
     "dailyEligible": true,
-    "id": "music_19448"
+    "id": "music_19448",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live performances",
+        "UK music",
+        "2012",
+        "2010s",
+        "Co-subject: Adam Lambert",
+        "Kyiv",
+        "Ukrainian concerts",
+        "First concerts",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-queen-adam-lambert-the-first-gig-episode-46",
+        "Source: https://www.queenconcerts.com/detail/live/1985/queen-adam-lambert-live-30-06-2012-maidan-nezalezhnosti-kiev-ukraine.html",
+        "Live",
+        "Artist: Queen",
+        "Artist: Adam Lambert"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10697,11 +21288,33 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Personnel",
-      "Source: https://www.queenonline.com/news/queen-the-greatest-queen-adam-lambert-the-first-gig-episode-46"
+      "Recording personnel",
+      "UK music",
+      "Co-subject: Adam Lambert",
+      "Live musician: Spike Edney",
+      "Musical directors",
+      "Keyboards",
+      "Source: https://www.queenonline.com/news/queen-the-greatest-queen-adam-lambert-the-first-gig-episode-46",
+      "Personnel"
     ],
     "dailyEligible": true,
-    "id": "music_19449"
+    "id": "music_19449",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording personnel",
+        "UK music",
+        "Co-subject: Adam Lambert",
+        "Live musician: Spike Edney",
+        "Musical directors",
+        "Keyboards",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-queen-adam-lambert-the-first-gig-episode-46",
+        "Personnel",
+        "Artist: Queen",
+        "Artist: Adam Lambert"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10719,11 +21332,35 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Personnel",
-      "Source: https://www.queenonline.com/news/press-release-queen-adam-lambert-to-play-further-uk-and-europe-shows"
+      "Recording personnel",
+      "UK music",
+      "2018",
+      "2010s",
+      "Co-subject: Adam Lambert",
+      "Live musician: Neil Fairclough",
+      "Bass guitar",
+      "Source: https://www.queenonline.com/news/press-release-queen-adam-lambert-to-play-further-uk-and-europe-shows",
+      "Personnel"
     ],
     "dailyEligible": true,
-    "id": "music_19450"
+    "id": "music_19450",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording personnel",
+        "UK music",
+        "2018",
+        "2010s",
+        "Co-subject: Adam Lambert",
+        "Live musician: Neil Fairclough",
+        "Bass guitar",
+        "Source: https://www.queenonline.com/news/press-release-queen-adam-lambert-to-play-further-uk-and-europe-shows",
+        "Personnel",
+        "Artist: Queen",
+        "Artist: Adam Lambert"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10741,11 +21378,35 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Personnel",
-      "Source: https://www.queenonline.com/news/press-release-queen-adam-lambert-to-play-further-uk-and-europe-shows"
+      "Recording personnel",
+      "UK music",
+      "2018",
+      "2010s",
+      "Co-subject: Adam Lambert",
+      "Live musician: Tyler Warren",
+      "Percussion",
+      "Source: https://www.queenonline.com/news/press-release-queen-adam-lambert-to-play-further-uk-and-europe-shows",
+      "Personnel"
     ],
     "dailyEligible": true,
-    "id": "music_19451"
+    "id": "music_19451",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording personnel",
+        "UK music",
+        "2018",
+        "2010s",
+        "Co-subject: Adam Lambert",
+        "Live musician: Tyler Warren",
+        "Percussion",
+        "Source: https://www.queenonline.com/news/press-release-queen-adam-lambert-to-play-further-uk-and-europe-shows",
+        "Personnel",
+        "Artist: Queen",
+        "Artist: Adam Lambert"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10764,10 +21425,32 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "2014",
+      "2010s",
+      "Co-subject: Adam Lambert",
+      "Classic Rock Roll of Honour",
+      "Band of the Year",
       "Source: https://www.queenonline.com/news/queen-adam-lambert-partner-with-twickets"
     ],
     "dailyEligible": true,
-    "id": "music_19452"
+    "id": "music_19452",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "2014",
+        "2010s",
+        "Co-subject: Adam Lambert",
+        "Classic Rock Roll of Honour",
+        "Band of the Year",
+        "Source: https://www.queenonline.com/news/queen-adam-lambert-partner-with-twickets",
+        "Artist: Queen",
+        "Artist: Adam Lambert"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10786,10 +21469,38 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Documentaries",
+      "UK music",
+      "2019",
+      "2010s",
+      "Co-subject: Adam Lambert",
+      "Film: The Show Must Go On",
+      "Music documentaries",
       "Source: https://www.queenonline.com/news/press-release-the-show-must-go-on-the-queen-adam-lambert-story"
     ],
     "dailyEligible": true,
-    "id": "music_19453"
+    "id": "music_19453",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Documentaries",
+        "UK music",
+        "2019",
+        "2010s",
+        "Co-subject: Adam Lambert",
+        "Film: The Show Must Go On",
+        "Music documentaries",
+        "Source: https://www.queenonline.com/news/press-release-the-show-must-go-on-the-queen-adam-lambert-story",
+        "Artist: Queen",
+        "Artist: Adam Lambert"
+      ],
+      "Film": [
+        "Film",
+        "2019",
+        "2010s",
+        "Film: The Show Must Go On"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10807,11 +21518,38 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Live",
-      "Source: https://www.queenonline.com/news/watch-queen-adam-lambert-rock-the-oscars"
+      "Live performances",
+      "UK music",
+      "2019",
+      "2010s",
+      "Song: We Will Rock You",
+      "Song: We Are the Champions",
+      "Academy Awards",
+      "Award performances",
+      "Medleys",
+      "Source: https://www.queenonline.com/news/watch-queen-adam-lambert-rock-the-oscars",
+      "Live"
     ],
     "dailyEligible": true,
-    "id": "music_19454"
+    "id": "music_19454",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live performances",
+        "UK music",
+        "2019",
+        "2010s",
+        "Song: We Will Rock You",
+        "Song: We Are the Champions",
+        "Academy Awards",
+        "Award performances",
+        "Medleys",
+        "Source: https://www.queenonline.com/news/watch-queen-adam-lambert-rock-the-oscars",
+        "Live",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10830,10 +21568,32 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Film",
+      "UK music",
+      "Film: Queen Rock Montreal",
+      "Director: Saul Swimmer",
+      "Concert films",
       "Source: https://www.queenonline.com/news/out-now-queen-rock-montreal"
     ],
     "dailyEligible": true,
-    "id": "music_19455"
+    "id": "music_19455",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Film",
+        "UK music",
+        "Film: Queen Rock Montreal",
+        "Director: Saul Swimmer",
+        "Concert films",
+        "Source: https://www.queenonline.com/news/out-now-queen-rock-montreal",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "Film: Queen Rock Montreal",
+        "Director: Saul Swimmer"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10852,10 +21612,39 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Film",
+      "UK music",
+      "2024",
+      "2020s",
+      "Film: Queen Rock Montreal",
+      "Dolby Atmos",
+      "4K releases",
+      "Audio formats",
       "Source: https://www.queenonline.com/news/out-now-queen-rock-montreal"
     ],
     "dailyEligible": true,
-    "id": "music_19456"
+    "id": "music_19456",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Film",
+        "UK music",
+        "2024",
+        "2020s",
+        "Film: Queen Rock Montreal",
+        "Dolby Atmos",
+        "4K releases",
+        "Audio formats",
+        "Source: https://www.queenonline.com/news/out-now-queen-rock-montreal",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "2024",
+        "2020s",
+        "Film: Queen Rock Montreal"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10873,11 +21662,42 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Live",
-      "Source: https://www.queenonline.com/news/out-now-queen-rock-montreal"
+      "Live performances",
+      "UK music",
+      "2024",
+      "2020s",
+      "Film: Queen Rock Montreal",
+      "Live Aid",
+      "Bonus footage",
+      "Concert films",
+      "Source: https://www.queenonline.com/news/out-now-queen-rock-montreal",
+      "Live"
     ],
     "dailyEligible": true,
-    "id": "music_19457"
+    "id": "music_19457",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live performances",
+        "UK music",
+        "2024",
+        "2020s",
+        "Film: Queen Rock Montreal",
+        "Live Aid",
+        "Bonus footage",
+        "Concert films",
+        "Source: https://www.queenonline.com/news/out-now-queen-rock-montreal",
+        "Live",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "2024",
+        "2020s",
+        "Film: Queen Rock Montreal"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10896,10 +21716,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Tours",
+      "UK music",
+      "1979",
+      "1970s",
+      "Album: Live Killers",
+      "Hamburg",
+      "European tours",
+      "Tour opening dates",
       "Source: https://www.queenonline.com/news/live-killers-45-years-on"
     ],
     "dailyEligible": true,
-    "id": "music_19458"
+    "id": "music_19458",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tours",
+        "UK music",
+        "1979",
+        "1970s",
+        "Album: Live Killers",
+        "Hamburg",
+        "European tours",
+        "Tour opening dates",
+        "Source: https://www.queenonline.com/news/live-killers-45-years-on",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10918,10 +21761,29 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
+      "UK music",
+      "Release: The Miracle Sessions",
+      "Song: You Know You Belong to Me",
+      "Songwriter: Brian May",
+      "Archive releases",
       "Source: https://www.queenonline.com/news/queen-the-miracle-collectors-edition-out-now"
     ],
     "dailyEligible": true,
-    "id": "music_19459"
+    "id": "music_19459",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Release: The Miracle Sessions",
+        "Song: You Know You Belong to Me",
+        "Songwriter: Brian May",
+        "Archive releases",
+        "Source: https://www.queenonline.com/news/queen-the-miracle-collectors-edition-out-now",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10939,11 +21801,34 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Rarities",
-      "Source: https://www.queenonline.com/news/queen-the-miracle-collectors-edition-out-now"
+      "Rare recordings",
+      "UK music",
+      "2022",
+      "2020s",
+      "Release: The Miracle Sessions",
+      "Song: I Guess We're Falling Out",
+      "Archive releases",
+      "Source: https://www.queenonline.com/news/queen-the-miracle-collectors-edition-out-now",
+      "Rarities"
     ],
     "dailyEligible": true,
-    "id": "music_19460"
+    "id": "music_19460",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Rare recordings",
+        "UK music",
+        "2022",
+        "2020s",
+        "Release: The Miracle Sessions",
+        "Song: I Guess We're Falling Out",
+        "Archive releases",
+        "Source: https://www.queenonline.com/news/queen-the-miracle-collectors-edition-out-now",
+        "Rarities",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10961,11 +21846,32 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Missing title",
-      "Source: https://www.queenonline.com/news/queen-the-miracle-collectors-edition-out-now"
+      "Missing words",
+      "UK music",
+      "Release: The Miracle Sessions",
+      "Song: When Love Breaks Up",
+      "Song titles",
+      "Archive releases",
+      "Source: https://www.queenonline.com/news/queen-the-miracle-collectors-edition-out-now",
+      "Missing title"
     ],
     "dailyEligible": true,
-    "id": "music_19461"
+    "id": "music_19461",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Release: The Miracle Sessions",
+        "Song: When Love Breaks Up",
+        "Song titles",
+        "Archive releases",
+        "Source: https://www.queenonline.com/news/queen-the-miracle-collectors-edition-out-now",
+        "Missing title",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -10984,10 +21890,34 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
+      "UK music",
+      "2022",
+      "2020s",
+      "Song: Face It Alone",
+      "Release dates",
+      "Archive releases",
       "Source: https://www.queenonline.com/news/press-release-new-single-face-it-alone-out-now?prev_filter=10-2022"
     ],
     "dailyEligible": true,
-    "id": "music_19462"
+    "id": "music_19462",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "2022",
+        "2020s",
+        "Song: Face It Alone",
+        "Release dates",
+        "Archive releases",
+        "Source: https://www.queenonline.com/news/press-release-new-single-face-it-alone-out-now?prev_filter=10-2022",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19214"
+    ]
   },
   {
     "category": "Music",
@@ -11006,10 +21936,39 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Television",
+      "UK music",
+      "Song: Killer Queen",
+      "TV programme: Top of the Pops",
+      "Related person: Dick Emery",
+      "Archive television",
+      "Recovered recordings",
       "Source: https://www.queenonline.com/news/press-release-days-our-lives-dvdblu-ray-release?prev_filter=11-2011"
     ],
     "dailyEligible": true,
-    "id": "music_19463"
+    "id": "music_19463",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Television",
+        "UK music",
+        "Song: Killer Queen",
+        "TV programme: Top of the Pops",
+        "Related person: Dick Emery",
+        "Archive television",
+        "Recovered recordings",
+        "Source: https://www.queenonline.com/news/press-release-days-our-lives-dvdblu-ray-release?prev_filter=11-2011",
+        "Artist: Queen"
+      ],
+      "Television": [
+        "Television",
+        "TV programme: Top of the Pops"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19326",
+      "music_19429"
+    ]
   },
   {
     "category": "Music",
@@ -11027,11 +21986,34 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/songs/queen-let-me-live/"
+      "Chart achievements",
+      "UK music",
+      "1996",
+      "1990s",
+      "Song: Let Me Live",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/songs/queen-let-me-live/",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19464"
+    "id": "music_19464",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1996",
+        "1990s",
+        "Song: Let Me Live",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/songs/queen-let-me-live/",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -11050,10 +22032,42 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
+      "UK music",
+      "1981",
+      "1980s",
+      "Song: Another One Bites the Dust",
+      "American Music Awards",
+      "Pop/Rock Single",
+      "Award winners",
       "Source: https://www.theamas.com/winners-database/?winnerKeyword=&winnerYear=1981"
     ],
     "dailyEligible": true,
-    "id": "music_19465"
+    "id": "music_19465",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "1981",
+        "1980s",
+        "Song: Another One Bites the Dust",
+        "American Music Awards",
+        "Pop/Rock Single",
+        "Award winners",
+        "Source: https://www.theamas.com/winners-database/?winnerKeyword=&winnerYear=1981",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19127",
+      "music_19129",
+      "music_19130",
+      "music_19132",
+      "music_19404",
+      "music_19488",
+      "music_19548"
+    ]
   },
   {
     "category": "Music",
@@ -11072,10 +22086,49 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Award nominations",
-      "Source: https://www.bafta.org/awards/film/?award-year=1981"
+      "UK music",
+      "1981",
+      "1980s",
+      "Film: Flash Gordon",
+      "Film soundtracks",
+      "BAFTA Awards",
+      "Original Film Music",
+      "Source: https://www.bafta.org/awards/film/?award-year=1981",
+      "Album: Flash Gordon",
+      "Film music awards",
+      "Cross-category: Film"
     ],
     "dailyEligible": true,
-    "id": "music_19466"
+    "id": "music_19466",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Award nominations",
+        "UK music",
+        "1981",
+        "1980s",
+        "Film: Flash Gordon",
+        "Film soundtracks",
+        "BAFTA Awards",
+        "Original Film Music",
+        "Source: https://www.bafta.org/awards/film/?award-year=1981",
+        "Album: Flash Gordon",
+        "Film music awards",
+        "Cross-category: Film",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "1981",
+        "1980s",
+        "Film: Flash Gordon",
+        "Film soundtracks",
+        "BAFTA Awards",
+        "Film music awards",
+        "Cross-category: Film"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -11094,10 +22147,48 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
-      "Source: https://www.bafta.org/awards/film/?award-year=1981"
+      "1981",
+      "1980s",
+      "Film: Flash Gordon",
+      "Related film: The Empire Strikes Back",
+      "Film scores",
+      "BAFTA Awards",
+      "Original Film Music",
+      "Source: https://www.bafta.org/awards/film/?award-year=1981",
+      "Film music awards",
+      "Cross-category: Film",
+      "Award competitors"
     ],
     "dailyEligible": true,
-    "id": "music_19467"
+    "id": "music_19467",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "1981",
+        "1980s",
+        "Film: Flash Gordon",
+        "Related film: The Empire Strikes Back",
+        "Film scores",
+        "BAFTA Awards",
+        "Original Film Music",
+        "Source: https://www.bafta.org/awards/film/?award-year=1981",
+        "Film music awards",
+        "Cross-category: Film",
+        "Award competitors"
+      ],
+      "Film": [
+        "Film",
+        "1981",
+        "1980s",
+        "Film: Flash Gordon",
+        "Film scores",
+        "BAFTA Awards",
+        "Film music awards",
+        "Cross-category: Film"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -11116,12 +22207,60 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Award nominations",
+      "UK music",
+      "1981",
+      "1980s",
+      "Film: Flash Gordon",
+      "Song: Flash",
+      "Songwriter: Brian May",
+      "Ivor Novello Awards",
+      "BAFTA Awards",
+      "Film soundtracks",
       "Source: https://www.queenonline.com/news/flash-gordon44-years-on",
       "Source: https://www.bafta.org/awards/film/?award-year=1981",
-      "Source: https://www.worldradiohistory.com/UK/Record-Business-UK/1981/Record-Business-1981-05-18.pdf#page=4"
+      "Source: https://www.worldradiohistory.com/UK/Record-Business-UK/1981/Record-Business-1981-05-18.pdf#page=4",
+      "Album: Flash Gordon",
+      "Film music awards",
+      "Cross-category: Film"
     ],
     "dailyEligible": true,
-    "id": "music_19468"
+    "id": "music_19468",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Award nominations",
+        "UK music",
+        "1981",
+        "1980s",
+        "Film: Flash Gordon",
+        "Song: Flash",
+        "Songwriter: Brian May",
+        "Ivor Novello Awards",
+        "BAFTA Awards",
+        "Film soundtracks",
+        "Source: https://www.queenonline.com/news/flash-gordon44-years-on",
+        "Source: https://www.bafta.org/awards/film/?award-year=1981",
+        "Source: https://www.worldradiohistory.com/UK/Record-Business-UK/1981/Record-Business-1981-05-18.pdf#page=4",
+        "Album: Flash Gordon",
+        "Film music awards",
+        "Cross-category: Film",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "1981",
+        "1980s",
+        "Film: Flash Gordon",
+        "BAFTA Awards",
+        "Film soundtracks",
+        "Film music awards",
+        "Cross-category: Film"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19519"
+    ]
   },
   {
     "category": "Music",
@@ -11140,10 +22279,57 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
-      "Source: https://blabbermouth.net/news/queen-honored-at-britain-s-ivor-novello-awards"
+      "UK music",
+      "2005",
+      "2000s",
+      "Song: Bohemian Rhapsody",
+      "Ivor Novello Awards",
+      "Song of the Decade",
+      "Source: https://blabbermouth.net/news/queen-honored-at-britain-s-ivor-novello-awards",
+      "Award winners",
+      "Award retrospectives"
     ],
     "dailyEligible": true,
-    "id": "music_19469"
+    "id": "music_19469",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "2005",
+        "2000s",
+        "Song: Bohemian Rhapsody",
+        "Ivor Novello Awards",
+        "Song of the Decade",
+        "Source: https://blabbermouth.net/news/queen-honored-at-britain-s-ivor-novello-awards",
+        "Award winners",
+        "Award retrospectives",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19051",
+      "music_19058",
+      "music_19059",
+      "music_19060",
+      "music_19061",
+      "music_19062",
+      "music_19251",
+      "music_19287",
+      "music_19292",
+      "music_19305",
+      "music_19306",
+      "music_19364",
+      "music_19365",
+      "music_19390",
+      "music_19391",
+      "music_19406",
+      "music_19485",
+      "music_19486",
+      "music_19487",
+      "music_19489"
+    ]
   },
   {
     "category": "Music",
@@ -11162,10 +22348,37 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
-      "Source: https://blabbermouth.net/news/queen-honored-at-britain-s-ivor-novello-awards"
+      "UK music",
+      "2005",
+      "2000s",
+      "Ivor Novello Awards",
+      "Outstanding Song Collection",
+      "Award presenters",
+      "Related artist: Guy Chambers",
+      "Source: https://blabbermouth.net/news/queen-honored-at-britain-s-ivor-novello-awards",
+      "Award winners",
+      "Award ceremonies"
     ],
     "dailyEligible": true,
-    "id": "music_19470"
+    "id": "music_19470",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "2005",
+        "2000s",
+        "Ivor Novello Awards",
+        "Outstanding Song Collection",
+        "Award presenters",
+        "Related artist: Guy Chambers",
+        "Source: https://blabbermouth.net/news/queen-honored-at-britain-s-ivor-novello-awards",
+        "Award winners",
+        "Award ceremonies",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -11183,11 +22396,40 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Personnel",
-      "Source: https://www.queenonline.com/features/on-the-spotsteve-gregory"
+      "Recording personnel",
+      "UK music",
+      "Song: One Year of Love",
+      "Saxophone",
+      "Guest musician: Steve Gregory",
+      "Source: https://www.queenonline.com/features/on-the-spotsteve-gregory",
+      "Album: A Kind of Magic",
+      "1986",
+      "1980s",
+      "Film: Highlander",
+      "Guest musicians",
+      "Personnel"
     ],
     "dailyEligible": true,
-    "id": "music_19471"
+    "id": "music_19471",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording personnel",
+        "UK music",
+        "Song: One Year of Love",
+        "Saxophone",
+        "Guest musician: Steve Gregory",
+        "Source: https://www.queenonline.com/features/on-the-spotsteve-gregory",
+        "Album: A Kind of Magic",
+        "1986",
+        "1980s",
+        "Film: Highlander",
+        "Guest musicians",
+        "Personnel",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -11205,11 +22447,43 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Personnel",
-      "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux"
+      "Recording personnel",
+      "UK music",
+      "Song: Don't Lose Your Head",
+      "Guest vocalist: Joan Armatrading",
+      "Vocal credits",
+      "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux",
+      "Album: A Kind of Magic",
+      "1986",
+      "1980s",
+      "Film: Highlander",
+      "Guest musicians",
+      "Personnel"
     ],
     "dailyEligible": true,
-    "id": "music_19472"
+    "id": "music_19472",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording personnel",
+        "UK music",
+        "Song: Don't Lose Your Head",
+        "Guest vocalist: Joan Armatrading",
+        "Vocal credits",
+        "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux",
+        "Album: A Kind of Magic",
+        "1986",
+        "1980s",
+        "Film: Highlander",
+        "Guest musicians",
+        "Personnel",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19413"
+    ]
   },
   {
     "category": "Music",
@@ -11228,10 +22502,33 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
-      "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux"
+      "UK music",
+      "Song: One Year of Love",
+      "Songwriter: John Deacon",
+      "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux",
+      "Album: A Kind of Magic",
+      "1986",
+      "1980s",
+      "Film: Highlander"
     ],
     "dailyEligible": true,
-    "id": "music_19473"
+    "id": "music_19473",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: One Year of Love",
+        "Songwriter: John Deacon",
+        "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux",
+        "Album: A Kind of Magic",
+        "1986",
+        "1980s",
+        "Film: Highlander",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -11250,10 +22547,35 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
-      "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux"
+      "UK music",
+      "Song: Pain Is So Close to Pleasure",
+      "Songwriter: Freddie Mercury",
+      "Songwriter: John Deacon",
+      "Joint songwriting",
+      "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux",
+      "Album: A Kind of Magic",
+      "1986",
+      "1980s"
     ],
     "dailyEligible": true,
-    "id": "music_19474"
+    "id": "music_19474",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Pain Is So Close to Pleasure",
+        "Songwriter: Freddie Mercury",
+        "Songwriter: John Deacon",
+        "Joint songwriting",
+        "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux",
+        "Album: A Kind of Magic",
+        "1986",
+        "1980s",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -11271,11 +22593,51 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Videos",
-      "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux"
+      "Music videos",
+      "UK music",
+      "Song: Princes of the Universe",
+      "Film: Highlander",
+      "Related actor: Christopher Lambert",
+      "Music video casting",
+      "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux",
+      "Album: A Kind of Magic",
+      "1986",
+      "1980s",
+      "Cross-category: Film",
+      "Videos"
     ],
     "dailyEligible": true,
-    "id": "music_19475"
+    "id": "music_19475",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Music videos",
+        "UK music",
+        "Song: Princes of the Universe",
+        "Film: Highlander",
+        "Related actor: Christopher Lambert",
+        "Music video casting",
+        "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux",
+        "Album: A Kind of Magic",
+        "1986",
+        "1980s",
+        "Cross-category: Film",
+        "Videos",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "Film: Highlander",
+        "1986",
+        "1980s",
+        "Cross-category: Film"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19186",
+      "music_19476"
+    ]
   },
   {
     "category": "Music",
@@ -11294,10 +22656,41 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Singles",
-      "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux"
+      "UK music",
+      "1986",
+      "1980s",
+      "Album: A Kind of Magic",
+      "Song: Princes of the Universe",
+      "North American releases",
+      "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux",
+      "Singles release chronology",
+      "International releases",
+      "Film: Highlander"
     ],
     "dailyEligible": true,
-    "id": "music_19476"
+    "id": "music_19476",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Singles",
+        "UK music",
+        "1986",
+        "1980s",
+        "Album: A Kind of Magic",
+        "Song: Princes of the Universe",
+        "North American releases",
+        "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux",
+        "Singles release chronology",
+        "International releases",
+        "Film: Highlander",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19189",
+      "music_19475"
+    ]
   },
   {
     "category": "Music",
@@ -11315,11 +22708,38 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux"
+      "Chart achievements",
+      "UK music",
+      "Song: Friends Will Be Friends",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux",
+      "Album: A Kind of Magic",
+      "1986",
+      "1980s",
+      "Singles",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19477"
+    "id": "music_19477",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "Song: Friends Will Be Friends",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux",
+        "Album: A Kind of Magic",
+        "1986",
+        "1980s",
+        "Singles",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -11337,11 +22757,40 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Recording",
-      "Source: https://www.queenonline.com/news/the-game-44-years-on"
+      "Recording credits",
+      "UK music",
+      "1979",
+      "1980",
+      "1970s",
+      "1980s",
+      "Album: The Game",
+      "Recording chronology",
+      "Source: https://www.queenonline.com/news/the-game-44-years-on",
+      "Studio albums",
+      "Recording sessions",
+      "Recording"
     ],
     "dailyEligible": true,
-    "id": "music_19478"
+    "id": "music_19478",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "1979",
+        "1980",
+        "1970s",
+        "1980s",
+        "Album: The Game",
+        "Recording chronology",
+        "Source: https://www.queenonline.com/news/the-game-44-years-on",
+        "Studio albums",
+        "Recording sessions",
+        "Recording",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -11359,11 +22808,49 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Recording",
-      "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-dragon-attack-episode-19"
+      "Recording credits",
+      "UK music",
+      "Song: Dragon Attack",
+      "Song inspiration",
+      "Venue: Sugar Shack",
+      "Munich",
+      "Nightclubs",
+      "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-dragon-attack-episode-19",
+      "Album: The Game",
+      "1980",
+      "1980s",
+      "Studio: Musicland Studios",
+      "Germany",
+      "B-sides",
+      "Recording"
     ],
     "dailyEligible": true,
-    "id": "music_19479"
+    "id": "music_19479",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Song: Dragon Attack",
+        "Song inspiration",
+        "Venue: Sugar Shack",
+        "Munich",
+        "Nightclubs",
+        "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-dragon-attack-episode-19",
+        "Album: The Game",
+        "1980",
+        "1980s",
+        "Studio: Musicland Studios",
+        "Germany",
+        "B-sides",
+        "Recording",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19129"
+    ]
   },
   {
     "category": "Music",
@@ -11381,11 +22868,38 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Videos",
-      "Source: https://www.queenonline.com/news/queens-greatest-hits-by-the-numbers"
+      "Music videos",
+      "UK music",
+      "1981",
+      "1980s",
+      "Album: Greatest Hits",
+      "Video compilation: Greatest Flix",
+      "Release history",
+      "Source: https://www.queenonline.com/news/queens-greatest-hits-by-the-numbers",
+      "Compilation albums",
+      "Home video",
+      "Videos"
     ],
     "dailyEligible": true,
-    "id": "music_19480"
+    "id": "music_19480",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Music videos",
+        "UK music",
+        "1981",
+        "1980s",
+        "Album: Greatest Hits",
+        "Video compilation: Greatest Flix",
+        "Release history",
+        "Source: https://www.queenonline.com/news/queens-greatest-hits-by-the-numbers",
+        "Compilation albums",
+        "Home video",
+        "Videos",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -11404,10 +22918,37 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Publications",
-      "Source: https://www.queenonline.com/news/queens-greatest-hits-by-the-numbers"
+      "UK music",
+      "1981",
+      "1980s",
+      "Book: Greatest Pix",
+      "Album: Greatest Hits",
+      "Video compilation: Greatest Flix",
+      "Photography books",
+      "Source: https://www.queenonline.com/news/queens-greatest-hits-by-the-numbers",
+      "Companion publications",
+      "Release history"
     ],
     "dailyEligible": true,
-    "id": "music_19481"
+    "id": "music_19481",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Publications",
+        "UK music",
+        "1981",
+        "1980s",
+        "Book: Greatest Pix",
+        "Album: Greatest Hits",
+        "Video compilation: Greatest Flix",
+        "Photography books",
+        "Source: https://www.queenonline.com/news/queens-greatest-hits-by-the-numbers",
+        "Companion publications",
+        "Release history",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -11425,11 +22966,36 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Artwork",
-      "Source: https://www.queenonline.com/news/watch-queen-the-greatest-greatest-hits-episode-21"
+      "Album artwork",
+      "UK music",
+      "Album: Greatest Hits",
+      "UK editions",
+      "Photography",
+      "Photographer: Lord Snowdon",
+      "Source: https://www.queenonline.com/news/watch-queen-the-greatest-greatest-hits-episode-21",
+      "Compilation albums",
+      "Album cover photography",
+      "Artwork"
     ],
     "dailyEligible": true,
-    "id": "music_19482"
+    "id": "music_19482",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Album artwork",
+        "UK music",
+        "Album: Greatest Hits",
+        "UK editions",
+        "Photography",
+        "Photographer: Lord Snowdon",
+        "Source: https://www.queenonline.com/news/watch-queen-the-greatest-greatest-hits-episode-21",
+        "Compilation albums",
+        "Album cover photography",
+        "Artwork",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -11448,11 +23014,39 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Award nominations",
+      "UK music",
+      "1981",
+      "1980s",
+      "Album: The Game",
+      "Juno Awards",
+      "International Album of the Year",
       "Source: https://junoawards.ca/artist-profile/queen/",
-      "Source: https://junoawards.ca/awards/past-winners-nominees/page/120/?sort=DESC&sortby=name"
+      "Source: https://junoawards.ca/awards/past-winners-nominees/page/120/?sort=DESC&sortby=name",
+      "Canada",
+      "International awards",
+      "Studio albums"
     ],
     "dailyEligible": true,
-    "id": "music_19483"
+    "id": "music_19483",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Award nominations",
+        "UK music",
+        "1981",
+        "1980s",
+        "Album: The Game",
+        "Juno Awards",
+        "International Album of the Year",
+        "Source: https://junoawards.ca/artist-profile/queen/",
+        "Source: https://junoawards.ca/awards/past-winners-nominees/page/120/?sort=DESC&sortby=name",
+        "Canada",
+        "International awards",
+        "Studio albums",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -11471,12 +23065,52 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Award nominations",
+      "UK music",
+      "1981",
+      "1980s",
+      "Song: Another One Bites the Dust",
+      "Juno Awards",
+      "International Single of the Year",
       "Source: https://junoawards.ca/artist-profile/queen/",
       "Source: https://junoawards.ca/awards/past-winners-nominees/page/431/?search_=&sort=DESC&sortby=category",
-      "Source: https://junoawards.ca/awards/past-winners-nominees/page/120/?sort=DESC&sortby=name"
+      "Source: https://junoawards.ca/awards/past-winners-nominees/page/120/?sort=DESC&sortby=name",
+      "Canada",
+      "International awards",
+      "Album: The Game",
+      "Singles"
     ],
     "dailyEligible": true,
-    "id": "music_19484"
+    "id": "music_19484",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Award nominations",
+        "UK music",
+        "1981",
+        "1980s",
+        "Song: Another One Bites the Dust",
+        "Juno Awards",
+        "International Single of the Year",
+        "Source: https://junoawards.ca/artist-profile/queen/",
+        "Source: https://junoawards.ca/awards/past-winners-nominees/page/431/?search_=&sort=DESC&sortby=category",
+        "Source: https://junoawards.ca/awards/past-winners-nominees/page/120/?sort=DESC&sortby=name",
+        "Canada",
+        "International awards",
+        "Album: The Game",
+        "Singles",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19127",
+      "music_19129",
+      "music_19130",
+      "music_19132",
+      "music_19404",
+      "music_19488",
+      "music_19548"
+    ]
   },
   {
     "category": "Music",
@@ -11495,10 +23129,54 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
-      "Source: https://www.sothebys.com/en/buy/auction/2023/freddie-mercury-a-world-of-his-own-on-stage/freddie-mercurys-mtv-video-music-award-1992"
+      "UK music",
+      "1992",
+      "1990s",
+      "Song: Bohemian Rhapsody",
+      "MTV Video Music Awards",
+      "Best Video from a Film",
+      "Source: https://www.sothebys.com/en/buy/auction/2023/freddie-mercury-a-world-of-his-own-on-stage/freddie-mercurys-mtv-video-music-award-1992",
+      "Film: Wayne's World",
+      "Cross-category: Film",
+      "Award winners",
+      "Music videos"
     ],
     "dailyEligible": true,
-    "id": "music_19485"
+    "id": "music_19485",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "1992",
+        "1990s",
+        "Song: Bohemian Rhapsody",
+        "MTV Video Music Awards",
+        "Best Video from a Film",
+        "Source: https://www.sothebys.com/en/buy/auction/2023/freddie-mercury-a-world-of-his-own-on-stage/freddie-mercurys-mtv-video-music-award-1992",
+        "Film: Wayne's World",
+        "Cross-category: Film",
+        "Award winners",
+        "Music videos",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "1992",
+        "1990s",
+        "Film: Wayne's World",
+        "Cross-category: Film"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19178",
+      "music_19282",
+      "music_19387",
+      "music_19389",
+      "music_19446",
+      "music_19469"
+    ]
   },
   {
     "category": "Music",
@@ -11517,10 +23195,46 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Award nominations",
-      "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/70s/1976/Billboard%201976-05-29.pdf#page=76"
+      "UK music",
+      "1976",
+      "1970s",
+      "Song: Bohemian Rhapsody",
+      "Ivor Novello Awards",
+      "Best Pop Song",
+      "Related act: 10cc",
+      "Related song: I'm Not in Love",
+      "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/70s/1976/Billboard%201976-05-29.pdf#page=76",
+      "Award winners",
+      "Award competitors"
     ],
     "dailyEligible": true,
-    "id": "music_19486"
+    "id": "music_19486",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Award nominations",
+        "UK music",
+        "1976",
+        "1970s",
+        "Song: Bohemian Rhapsody",
+        "Ivor Novello Awards",
+        "Best Pop Song",
+        "Related act: 10cc",
+        "Related song: I'm Not in Love",
+        "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/70s/1976/Billboard%201976-05-29.pdf#page=76",
+        "Award winners",
+        "Award competitors"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19178",
+      "music_19282",
+      "music_19387",
+      "music_19389",
+      "music_19446",
+      "music_19469"
+    ]
   },
   {
     "category": "Music",
@@ -11539,10 +23253,49 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
-      "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/70s/1976/Billboard%201976-05-29.pdf#page=76"
+      "UK music",
+      "1976",
+      "1970s",
+      "Song: Bohemian Rhapsody",
+      "Ivor Novello Awards",
+      "Best Selling British Record",
+      "Related artist: Rod Stewart",
+      "Related song: Sailing",
+      "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/70s/1976/Billboard%201976-05-29.pdf#page=76",
+      "Award runners-up",
+      "Award competitors",
+      "Singles"
     ],
     "dailyEligible": true,
-    "id": "music_19487"
+    "id": "music_19487",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "1976",
+        "1970s",
+        "Song: Bohemian Rhapsody",
+        "Ivor Novello Awards",
+        "Best Selling British Record",
+        "Related artist: Rod Stewart",
+        "Related song: Sailing",
+        "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/70s/1976/Billboard%201976-05-29.pdf#page=76",
+        "Award runners-up",
+        "Award competitors",
+        "Singles"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19178",
+      "music_19282",
+      "music_19292",
+      "music_19387",
+      "music_19389",
+      "music_19446",
+      "music_19469"
+    ]
   },
   {
     "category": "Music",
@@ -11560,11 +23313,55 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/artist/21275/queen/"
+      "Chart achievements",
+      "UK music",
+      "1998",
+      "1990s",
+      "Song: Another One Bites the Dust",
+      "Co-subject: Wyclef Jean",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/artist/21275/queen/",
+      "Co-subject: Pras",
+      "Co-subject: Free",
+      "Collaborations",
+      "Remixes",
+      "Singles",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19488"
+    "id": "music_19488",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1998",
+        "1990s",
+        "Song: Another One Bites the Dust",
+        "Co-subject: Wyclef Jean",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Co-subject: Pras",
+        "Co-subject: Free",
+        "Collaborations",
+        "Remixes",
+        "Singles",
+        "Charts",
+        "Artist: Queen",
+        "Artist: Wyclef Jean",
+        "Artist: Pras",
+        "Artist: Free"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19283",
+      "music_19404",
+      "music_19465",
+      "music_19484"
+    ]
   },
   {
     "category": "Music",
@@ -11582,11 +23379,52 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/artist/21275/queen/"
+      "Chart achievements",
+      "UK music",
+      "2009",
+      "2000s",
+      "Song: Bohemian Rhapsody",
+      "Co-subject: The Muppets",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/artist/21275/queen/",
+      "Collaborations",
+      "Singles",
+      "Cross-category: Television",
+      "Music videos",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19489"
+    "id": "music_19489",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "2009",
+        "2000s",
+        "Song: Bohemian Rhapsody",
+        "Co-subject: The Muppets",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Collaborations",
+        "Singles",
+        "Cross-category: Television",
+        "Music videos",
+        "Charts",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19178",
+      "music_19282",
+      "music_19387",
+      "music_19389",
+      "music_19446",
+      "music_19469"
+    ]
   },
   {
     "category": "Music",
@@ -11605,10 +23443,42 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Instruments",
-      "Source: https://www.queenonline.com/features/majestic-music-hall-fan-feature-by-nathan-hodges"
+      "UK music",
+      "Song: Bring Back That Leroy Brown",
+      "Member: Brian May",
+      "Ukulele-banjo",
+      "Recording personnel",
+      "Source: https://www.queenonline.com/features/majestic-music-hall-fan-feature-by-nathan-hodges",
+      "Album: Sheer Heart Attack",
+      "1974",
+      "1970s",
+      "Unusual instruments",
+      "Studio recordings"
     ],
     "dailyEligible": true,
-    "id": "music_19490"
+    "id": "music_19490",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Instruments",
+        "UK music",
+        "Song: Bring Back That Leroy Brown",
+        "Member: Brian May",
+        "Ukulele-banjo",
+        "Recording personnel",
+        "Source: https://www.queenonline.com/features/majestic-music-hall-fan-feature-by-nathan-hodges",
+        "Album: Sheer Heart Attack",
+        "1974",
+        "1970s",
+        "Unusual instruments",
+        "Studio recordings",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19001"
+    ]
   },
   {
     "category": "Music",
@@ -11627,10 +23497,40 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Instruments",
-      "Source: https://www.queenonline.com/features/majestic-music-hall-fan-feature-by-nathan-hodges"
+      "UK music",
+      "Song: Bring Back That Leroy Brown",
+      "Member: John Deacon",
+      "Double bass",
+      "Recording personnel",
+      "Source: https://www.queenonline.com/features/majestic-music-hall-fan-feature-by-nathan-hodges",
+      "Album: Sheer Heart Attack",
+      "1974",
+      "1970s",
+      "Studio recordings"
     ],
     "dailyEligible": true,
-    "id": "music_19491"
+    "id": "music_19491",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Instruments",
+        "UK music",
+        "Song: Bring Back That Leroy Brown",
+        "Member: John Deacon",
+        "Double bass",
+        "Recording personnel",
+        "Source: https://www.queenonline.com/features/majestic-music-hall-fan-feature-by-nathan-hodges",
+        "Album: Sheer Heart Attack",
+        "1974",
+        "1970s",
+        "Studio recordings",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19001"
+    ]
   },
   {
     "category": "Music",
@@ -11648,11 +23548,40 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Recording",
-      "Source: https://musicbrainz.org/release/638a9b4c-d756-4cc1-8243-db9164e34cc3"
+      "Recording credits",
+      "UK music",
+      "Song: Staying Power",
+      "Horn arrangements",
+      "Arranger: Arif Mardin",
+      "Source: https://musicbrainz.org/release/638a9b4c-d756-4cc1-8243-db9164e34cc3",
+      "Album: Hot Space",
+      "1982",
+      "1980s",
+      "Guest musicians",
+      "Brass instruments",
+      "Recording"
     ],
     "dailyEligible": true,
-    "id": "music_19492"
+    "id": "music_19492",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Song: Staying Power",
+        "Horn arrangements",
+        "Arranger: Arif Mardin",
+        "Source: https://musicbrainz.org/release/638a9b4c-d756-4cc1-8243-db9164e34cc3",
+        "Album: Hot Space",
+        "1982",
+        "1980s",
+        "Guest musicians",
+        "Brass instruments",
+        "Recording",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -11671,10 +23600,37 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Instruments",
-      "Source: https://mail.queenpedia.com/index.php?title=Staying_Power"
+      "UK music",
+      "Song: Staying Power",
+      "Member: John Deacon",
+      "Rhythm guitar",
+      "Recording personnel",
+      "Source: https://mail.queenpedia.com/index.php?title=Staying_Power",
+      "Album: Hot Space",
+      "1982",
+      "1980s",
+      "Studio recordings"
     ],
     "dailyEligible": true,
-    "id": "music_19493"
+    "id": "music_19493",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Instruments",
+        "UK music",
+        "Song: Staying Power",
+        "Member: John Deacon",
+        "Rhythm guitar",
+        "Recording personnel",
+        "Source: https://mail.queenpedia.com/index.php?title=Staying_Power",
+        "Album: Hot Space",
+        "1982",
+        "1980s",
+        "Studio recordings",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -11693,10 +23649,39 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
-      "Source: https://www.hollywoodrecords.com/press/queen-adam-lambert/"
+      "UK music",
+      "Song: Machines (Or Back to Humans)",
+      "Songwriter: Brian May",
+      "Songwriter: Roger Taylor",
+      "Joint songwriting",
+      "Source: https://www.hollywoodrecords.com/press/queen-adam-lambert/",
+      "Album: The Works",
+      "1984",
+      "1980s"
     ],
     "dailyEligible": true,
-    "id": "music_19494"
+    "id": "music_19494",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Machines (Or Back to Humans)",
+        "Songwriter: Brian May",
+        "Songwriter: Roger Taylor",
+        "Joint songwriting",
+        "Source: https://www.hollywoodrecords.com/press/queen-adam-lambert/",
+        "Album: The Works",
+        "1984",
+        "1980s",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19167",
+      "music_19495"
+    ]
   },
   {
     "category": "Music",
@@ -11715,10 +23700,50 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Tours",
-      "Source: https://www.hollywoodrecords.com/press/queen-adam-lambert/"
+      "UK music",
+      "1984",
+      "2023",
+      "1980s",
+      "2020s",
+      "Song: Machines (Or Back to Humans)",
+      "Tour: Rhapsody Tour",
+      "Opening songs",
+      "Alternate versions",
+      "Source: https://www.hollywoodrecords.com/press/queen-adam-lambert/",
+      "Album: The Works",
+      "Co-subject: Adam Lambert",
+      "Live performances",
+      "Digital singles",
+      "Concert setlists"
     ],
     "dailyEligible": true,
-    "id": "music_19495"
+    "id": "music_19495",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Tours",
+        "UK music",
+        "1984",
+        "2023",
+        "1980s",
+        "2020s",
+        "Song: Machines (Or Back to Humans)",
+        "Tour: Rhapsody Tour",
+        "Opening songs",
+        "Alternate versions",
+        "Source: https://www.hollywoodrecords.com/press/queen-adam-lambert/",
+        "Album: The Works",
+        "Co-subject: Adam Lambert",
+        "Live performances",
+        "Digital singles",
+        "Concert setlists",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19494"
+    ]
   },
   {
     "category": "Music",
@@ -11737,10 +23762,48 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Film",
-      "Source: https://www.queenpedia.com/index.php?title=Keep_Passing_The_Open_Windows"
+      "UK music",
+      "Song: Keep Passing the Open Windows",
+      "Film: The Hotel New Hampshire",
+      "Song origins",
+      "Source: https://www.queenpedia.com/index.php?title=Keep_Passing_The_Open_Windows",
+      "Album: The Works",
+      "1984",
+      "1980s",
+      "Cross-category: Film",
+      "Soundtrack commissions"
     ],
     "dailyEligible": true,
-    "id": "music_19496"
+    "id": "music_19496",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Film",
+        "UK music",
+        "Song: Keep Passing the Open Windows",
+        "Film: The Hotel New Hampshire",
+        "Song origins",
+        "Source: https://www.queenpedia.com/index.php?title=Keep_Passing_The_Open_Windows",
+        "Album: The Works",
+        "1984",
+        "1980s",
+        "Cross-category: Film",
+        "Soundtrack commissions",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "Film: The Hotel New Hampshire",
+        "1984",
+        "1980s",
+        "Cross-category: Film",
+        "Soundtrack commissions"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19171"
+    ]
   },
   {
     "category": "Music",
@@ -11758,12 +23821,42 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Personnel",
+      "Recording personnel",
+      "UK music",
+      "Song: Man on the Prowl",
+      "Piano",
+      "Guest musician: Fred Mandel",
       "Source: https://www.queenwiki.queenarchives.com/index.php?title=The_Works",
-      "Source: https://www.queenonline.com/features/on-the-spotfred-mandel"
+      "Source: https://www.queenonline.com/features/on-the-spotfred-mandel",
+      "Album: The Works",
+      "1984",
+      "1980s",
+      "Guest musicians",
+      "Studio recordings",
+      "Personnel"
     ],
     "dailyEligible": true,
-    "id": "music_19497"
+    "id": "music_19497",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording personnel",
+        "UK music",
+        "Song: Man on the Prowl",
+        "Piano",
+        "Guest musician: Fred Mandel",
+        "Source: https://www.queenwiki.queenarchives.com/index.php?title=The_Works",
+        "Source: https://www.queenonline.com/features/on-the-spotfred-mandel",
+        "Album: The Works",
+        "1984",
+        "1980s",
+        "Guest musicians",
+        "Studio recordings",
+        "Personnel",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -11781,11 +23874,38 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/songs/queen-its-a-hard-life/"
+      "Chart achievements",
+      "UK music",
+      "Song: It's a Hard Life",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/songs/queen-its-a-hard-life/",
+      "Album: The Works",
+      "1984",
+      "1980s",
+      "Singles",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19498"
+    "id": "music_19498",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "Song: It's a Hard Life",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/songs/queen-its-a-hard-life/",
+        "Album: The Works",
+        "1984",
+        "1980s",
+        "Singles",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -11804,10 +23924,45 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "B-sides",
-      "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
+      "UK music",
+      "Song: Let Me Live",
+      "Song: Fat Bottomed Girls",
+      "Song: Bicycle Race",
+      "Picture discs",
+      "Seven-inch singles",
+      "UK releases",
+      "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles",
+      "Album: Made in Heaven",
+      "1996",
+      "1990s",
+      "Vinyl releases",
+      "Physical formats",
+      "Double B-sides"
     ],
     "dailyEligible": true,
-    "id": "music_19499"
+    "id": "music_19499",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "B-sides",
+        "UK music",
+        "Song: Let Me Live",
+        "Song: Fat Bottomed Girls",
+        "Song: Bicycle Race",
+        "Picture discs",
+        "Seven-inch singles",
+        "UK releases",
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles",
+        "Album: Made in Heaven",
+        "1996",
+        "1990s",
+        "Vinyl releases",
+        "Physical formats",
+        "Double B-sides",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -11825,11 +23980,42 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/artist/21275/queen/"
+      "Chart achievements",
+      "UK music",
+      "1996",
+      "1990s",
+      "Song: You Don't Fool Me",
+      "Remixes",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/artist/21275/queen/",
+      "Album: Made in Heaven",
+      "Singles",
+      "Dance remixes",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19500"
+    "id": "music_19500",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1996",
+        "1990s",
+        "Song: You Don't Fool Me",
+        "Remixes",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Album: Made in Heaven",
+        "Singles",
+        "Dance remixes",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -11847,11 +24033,44 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/artist/21275/queen/"
+      "Chart achievements",
+      "UK music",
+      "1996",
+      "1990s",
+      "Song: Too Much Love Will Kill You",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/artist/21275/queen/",
+      "Album: Made in Heaven",
+      "Singles",
+      "Alternate versions",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19501"
+    "id": "music_19501",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1996",
+        "1990s",
+        "Song: Too Much Love Will Kill You",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Album: Made in Heaven",
+        "Singles",
+        "Alternate versions",
+        "Charts",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19213",
+      "music_19445"
+    ]
   },
   {
     "category": "Music",
@@ -11870,10 +24089,40 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "B-sides",
-      "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm"
+      "UK music",
+      "Song: It's a Hard Life",
+      "Song: Is This the World We Created...?",
+      "UK releases",
+      "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm",
+      "Album: The Works",
+      "1984",
+      "1980s",
+      "Singles",
+      "Vinyl releases"
     ],
     "dailyEligible": true,
-    "id": "music_19502"
+    "id": "music_19502",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "B-sides",
+        "UK music",
+        "Song: It's a Hard Life",
+        "Song: Is This the World We Created...?",
+        "UK releases",
+        "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm",
+        "Album: The Works",
+        "1984",
+        "1980s",
+        "Singles",
+        "Vinyl releases",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19170"
+    ]
   },
   {
     "category": "Music",
@@ -11892,10 +24141,41 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "B-sides",
-      "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm"
+      "UK music",
+      "Song: Friends Will Be Friends",
+      "Song: Seven Seas of Rhye",
+      "UK releases",
+      "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm",
+      "Album: A Kind of Magic",
+      "1986",
+      "1980s",
+      "Singles",
+      "Vinyl releases"
     ],
     "dailyEligible": true,
-    "id": "music_19503"
+    "id": "music_19503",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "B-sides",
+        "UK music",
+        "Song: Friends Will Be Friends",
+        "Song: Seven Seas of Rhye",
+        "UK releases",
+        "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm",
+        "Album: A Kind of Magic",
+        "1986",
+        "1980s",
+        "Singles",
+        "Vinyl releases",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_18992",
+      "music_18994"
+    ]
   },
   {
     "category": "Music",
@@ -11914,10 +24194,48 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "B-sides",
-      "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
+      "UK music",
+      "1979",
+      "1970s",
+      "Song: Love of My Life",
+      "Song: Now I'm Here",
+      "Live singles",
+      "UK releases",
+      "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles",
+      "Album: Live Killers",
+      "Singles",
+      "Vinyl releases",
+      "Live performances"
     ],
     "dailyEligible": true,
-    "id": "music_19504"
+    "id": "music_19504",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "B-sides",
+        "UK music",
+        "1979",
+        "1970s",
+        "Song: Love of My Life",
+        "Song: Now I'm Here",
+        "Live singles",
+        "UK releases",
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles",
+        "Album: Live Killers",
+        "Singles",
+        "Vinyl releases",
+        "Live performances",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_18997",
+      "music_19027",
+      "music_19119",
+      "music_19319",
+      "music_19572"
+    ]
   },
   {
     "category": "Music",
@@ -11935,11 +24253,38 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/artist/21275/queen/"
+      "Chart achievements",
+      "UK music",
+      "Song: You're My Best Friend",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/artist/21275/queen/",
+      "Album: A Night at the Opera",
+      "1976",
+      "1970s",
+      "Singles",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19505"
+    "id": "music_19505",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "Song: You're My Best Friend",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Album: A Night at the Opera",
+        "1976",
+        "1970s",
+        "Singles",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -11957,11 +24302,43 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/artist/21275/queen/"
+      "Chart achievements",
+      "UK music",
+      "Song: One Vision",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/artist/21275/queen/",
+      "Album: A Kind of Magic",
+      "1985",
+      "1980s",
+      "Singles",
+      "UK Top 10 singles",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19506"
+    "id": "music_19506",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "Song: One Vision",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Album: A Kind of Magic",
+        "1985",
+        "1980s",
+        "Singles",
+        "UK Top 10 singles",
+        "Charts",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19185"
+    ]
   },
   {
     "category": "Music",
@@ -11979,11 +24356,38 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/artist/21275/queen/"
+      "Chart achievements",
+      "UK music",
+      "Song: Hammer to Fall",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/artist/21275/queen/",
+      "Album: The Works",
+      "1984",
+      "1980s",
+      "Singles",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19507"
+    "id": "music_19507",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "Song: Hammer to Fall",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Album: The Works",
+        "1984",
+        "1980s",
+        "Singles",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -12001,11 +24405,38 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/artist/21275/queen/"
+      "Chart achievements",
+      "UK music",
+      "Song: The Invisible Man",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/artist/21275/queen/",
+      "Album: The Miracle",
+      "1989",
+      "1980s",
+      "Singles",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19508"
+    "id": "music_19508",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "Song: The Invisible Man",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Album: The Miracle",
+        "1989",
+        "1980s",
+        "Singles",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -12023,11 +24454,44 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/artist/21275/queen/"
+      "Chart achievements",
+      "UK music",
+      "1980",
+      "1980s",
+      "Song: Flash",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/artist/21275/queen/",
+      "Album: Flash Gordon",
+      "Film: Flash Gordon",
+      "Film soundtracks",
+      "Singles",
+      "UK Top 10 singles",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19509"
+    "id": "music_19509",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1980",
+        "1980s",
+        "Song: Flash",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Album: Flash Gordon",
+        "Film: Flash Gordon",
+        "Film soundtracks",
+        "Singles",
+        "UK Top 10 singles",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -12045,11 +24509,50 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/artist/21275/queen/"
+      "Chart achievements",
+      "UK music",
+      "1998",
+      "1990s",
+      "Song: No-One But You (Only the Good Die Young)",
+      "Song: Tie Your Mother Down",
+      "Double A-sides",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/artist/21275/queen/",
+      "Album: Queen Rocks",
+      "Singles",
+      "Compilation albums",
+      "Post-Freddie Mercury era",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19510"
+    "id": "music_19510",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1998",
+        "1990s",
+        "Song: No-One But You (Only the Good Die Young)",
+        "Song: Tie Your Mother Down",
+        "Double A-sides",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Album: Queen Rocks",
+        "Singles",
+        "Compilation albums",
+        "Post-Freddie Mercury era",
+        "Charts",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19068",
+      "music_19578"
+    ]
   },
   {
     "category": "Music",
@@ -12067,11 +24570,49 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/songs/queen-and-david-bowie-under-pressure-0/"
+      "Chart achievements",
+      "UK music",
+      "1999",
+      "1990s",
+      "Song: Under Pressure",
+      "Reissues",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/songs/queen-and-david-bowie-under-pressure-0/",
+      "Album: Greatest Hits III",
+      "Co-subject: David Bowie",
+      "Collaborations",
+      "Remixes",
+      "Singles",
+      "Song version: Rah Mix",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19511"
+    "id": "music_19511",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1999",
+        "1990s",
+        "Song: Under Pressure",
+        "Reissues",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/songs/queen-and-david-bowie-under-pressure-0/",
+        "Album: Greatest Hits III",
+        "Co-subject: David Bowie",
+        "Collaborations",
+        "Remixes",
+        "Singles",
+        "Song version: Rah Mix",
+        "Charts",
+        "Artist: Queen",
+        "Artist: David Bowie"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -12089,12 +24630,44 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Personnel",
+      "Recording personnel",
+      "UK music",
+      "1970",
+      "1970s",
+      "Early concerts",
+      "Bass guitar",
+      "Member: Mike Grose",
       "Source: https://www.queenonline.com/live/1970",
-      "Source: https://www.queenonline.com/live"
+      "Source: https://www.queenonline.com/live",
+      "Live performances",
+      "Early line-up",
+      "Band members",
+      "Bass players",
+      "Personnel"
     ],
     "dailyEligible": true,
-    "id": "music_19512"
+    "id": "music_19512",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording personnel",
+        "UK music",
+        "1970",
+        "1970s",
+        "Early concerts",
+        "Bass guitar",
+        "Member: Mike Grose",
+        "Source: https://www.queenonline.com/live/1970",
+        "Source: https://www.queenonline.com/live",
+        "Live performances",
+        "Early line-up",
+        "Band members",
+        "Bass players",
+        "Personnel",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -12112,11 +24685,44 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Personnel",
-      "Source: https://www.queenonline.com/live/1970"
+      "Recording personnel",
+      "UK music",
+      "1970",
+      "1970s",
+      "Line-up changes",
+      "Bass guitar",
+      "Member: Mike Grose",
+      "Member: Barry Mitchell",
+      "Source: https://www.queenonline.com/live/1970",
+      "Live performances",
+      "Early line-up",
+      "Band members",
+      "Bass players",
+      "Personnel"
     ],
     "dailyEligible": true,
-    "id": "music_19513"
+    "id": "music_19513",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording personnel",
+        "UK music",
+        "1970",
+        "1970s",
+        "Line-up changes",
+        "Bass guitar",
+        "Member: Mike Grose",
+        "Member: Barry Mitchell",
+        "Source: https://www.queenonline.com/live/1970",
+        "Live performances",
+        "Early line-up",
+        "Band members",
+        "Bass players",
+        "Personnel",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -12135,10 +24741,35 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
-      "Source: https://www.queenonline.com/news/queen-the-greatest-pop-up-store-handwritten-lyrics-display"
+      "UK music",
+      "Album: Hot Space",
+      "Song: Action This Day",
+      "Songwriter: Roger Taylor",
+      "Source: https://www.queenonline.com/news/queen-the-greatest-pop-up-store-handwritten-lyrics-display",
+      "1982",
+      "1980s",
+      "Member: Roger Taylor",
+      "Album tracks"
     ],
     "dailyEligible": true,
-    "id": "music_19514"
+    "id": "music_19514",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Album: Hot Space",
+        "Song: Action This Day",
+        "Songwriter: Roger Taylor",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-pop-up-store-handwritten-lyrics-display",
+        "1982",
+        "1980s",
+        "Member: Roger Taylor",
+        "Album tracks",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -12157,10 +24788,47 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Song origins",
-      "Source: https://www.queenonline.com/news/queen-the-greatest-pop-up-store-handwritten-lyrics-display"
+      "UK music",
+      "Song: Action This Day",
+      "Song inspiration",
+      "Related person: Winston Churchill",
+      "Source: https://www.queenonline.com/news/queen-the-greatest-pop-up-store-handwritten-lyrics-display",
+      "Album: Hot Space",
+      "1982",
+      "1980s",
+      "British history",
+      "Political figures",
+      "Songwriter: Roger Taylor",
+      "Cross-category: History"
     ],
     "dailyEligible": true,
-    "id": "music_19515"
+    "id": "music_19515",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Song origins",
+        "UK music",
+        "Song: Action This Day",
+        "Song inspiration",
+        "Related person: Winston Churchill",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-pop-up-store-handwritten-lyrics-display",
+        "Album: Hot Space",
+        "1982",
+        "1980s",
+        "British history",
+        "Political figures",
+        "Songwriter: Roger Taylor",
+        "Cross-category: History",
+        "Artist: Queen"
+      ],
+      "History": [
+        "History",
+        "1982",
+        "1980s",
+        "British history"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -12179,10 +24847,42 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
-      "Source: https://www.queenonline.com/news/innuendo-35-years-on"
+      "UK music",
+      "Song: All God's People",
+      "Songwriter: Mike Moran",
+      "Joint songwriting",
+      "Source: https://www.queenonline.com/news/innuendo-35-years-on",
+      "Album: Innuendo",
+      "1991",
+      "1990s",
+      "Collaborations",
+      "Guest songwriters",
+      "Related album: Barcelona"
     ],
     "dailyEligible": true,
-    "id": "music_19516"
+    "id": "music_19516",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: All God's People",
+        "Songwriter: Mike Moran",
+        "Joint songwriting",
+        "Source: https://www.queenonline.com/news/innuendo-35-years-on",
+        "Album: Innuendo",
+        "1991",
+        "1990s",
+        "Collaborations",
+        "Guest songwriters",
+        "Related album: Barcelona",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19328"
+    ]
   },
   {
     "category": "Music",
@@ -12200,11 +24900,48 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Recording",
-      "Source: https://www.queenonline.com/news/innuendo-35-years-on"
+      "Recording credits",
+      "UK music",
+      "Song: All God's People",
+      "Related album: Barcelona",
+      "Related artist: Freddie Mercury",
+      "Song development",
+      "Source: https://www.queenonline.com/news/innuendo-35-years-on",
+      "Album: Innuendo",
+      "1991",
+      "1990s",
+      "1988",
+      "Collaborations",
+      "Co-subject: Freddie Mercury",
+      "Songwriter: Mike Moran",
+      "Recording"
     ],
     "dailyEligible": true,
-    "id": "music_19517"
+    "id": "music_19517",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Song: All God's People",
+        "Related album: Barcelona",
+        "Related artist: Freddie Mercury",
+        "Song development",
+        "Source: https://www.queenonline.com/news/innuendo-35-years-on",
+        "Album: Innuendo",
+        "1991",
+        "1990s",
+        "1988",
+        "Collaborations",
+        "Co-subject: Freddie Mercury",
+        "Songwriter: Mike Moran",
+        "Recording"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19328"
+    ]
   },
   {
     "category": "Music",
@@ -12223,10 +24960,49 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Compilations",
-      "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
+      "UK music",
+      "Album: Queen at the Beeb",
+      "Album: Queen at the BBC",
+      "North American editions",
+      "Alternative album titles",
+      "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux",
+      "BBC",
+      "Radio sessions",
+      "Live recordings",
+      "1989",
+      "1995",
+      "1980s",
+      "1990s",
+      "International releases",
+      "United States",
+      "Canada"
     ],
     "dailyEligible": true,
-    "id": "music_19518"
+    "id": "music_19518",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Compilations",
+        "UK music",
+        "Album: Queen at the Beeb",
+        "Album: Queen at the BBC",
+        "North American editions",
+        "Alternative album titles",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux",
+        "BBC",
+        "Radio sessions",
+        "Live recordings",
+        "1989",
+        "1995",
+        "1980s",
+        "1990s",
+        "International releases",
+        "United States",
+        "Canada",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -12245,10 +25021,58 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Live albums",
-      "Source: https://www.hollywoodrecords.com/press/queen/"
+      "UK music",
+      "2024",
+      "2020s",
+      "Film: Queen Rock Montreal",
+      "Film: Flash Gordon",
+      "Song: Flash",
+      "Song: The Hero",
+      "Release formats",
+      "Source: https://www.hollywoodrecords.com/press/queen/",
+      "Album: Queen Rock Montreal",
+      "Album: Flash Gordon",
+      "Concert films",
+      "Live recordings",
+      "Audio formats",
+      "Cross-category: Film"
     ],
     "dailyEligible": true,
-    "id": "music_19519"
+    "id": "music_19519",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live albums",
+        "UK music",
+        "2024",
+        "2020s",
+        "Film: Queen Rock Montreal",
+        "Film: Flash Gordon",
+        "Song: Flash",
+        "Song: The Hero",
+        "Release formats",
+        "Source: https://www.hollywoodrecords.com/press/queen/",
+        "Album: Queen Rock Montreal",
+        "Album: Flash Gordon",
+        "Concert films",
+        "Live recordings",
+        "Audio formats",
+        "Cross-category: Film",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "2024",
+        "2020s",
+        "Film: Queen Rock Montreal",
+        "Film: Flash Gordon",
+        "Cross-category: Film"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19468"
+    ]
   },
   {
     "category": "Music",
@@ -12267,10 +25091,51 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Collaborations",
-      "Source: https://brianmay.com/queen-news/2026/01/pre-order-the-platinum-collection-on-black-vinyl/"
+      "UK music",
+      "1997",
+      "1990s",
+      "Album: Greatest Hits III",
+      "Song: The Show Must Go On",
+      "Co-subject: Elton John",
+      "Paris",
+      "Live performances",
+      "Source: https://brianmay.com/queen-news/2026/01/pre-order-the-platinum-collection-on-black-vinyl/",
+      "France",
+      "Ballet",
+      "Béjart Ballet for Life",
+      "Guest vocalists",
+      "Live recordings",
+      "Compilation albums"
     ],
     "dailyEligible": true,
-    "id": "music_19520"
+    "id": "music_19520",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Collaborations",
+        "UK music",
+        "1997",
+        "1990s",
+        "Album: Greatest Hits III",
+        "Song: The Show Must Go On",
+        "Co-subject: Elton John",
+        "Paris",
+        "Live performances",
+        "Source: https://brianmay.com/queen-news/2026/01/pre-order-the-platinum-collection-on-black-vinyl/",
+        "France",
+        "Ballet",
+        "Béjart Ballet for Life",
+        "Guest vocalists",
+        "Live recordings",
+        "Compilation albums",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19221",
+      "music_19533"
+    ]
   },
   {
     "category": "Music",
@@ -12289,10 +25154,46 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Record labels",
-      "Source: https://www.queenonline.com/news/press-release-thank-god-its-christmasagain"
+      "UK music",
+      "2026",
+      "2020s",
+      "Song: Thank God It's Christmas… Again!",
+      "Sony Music",
+      "Digital releases",
+      "Christmas music",
+      "Christmas",
+      "Source: https://www.queenonline.com/news/press-release-thank-god-its-christmasagain",
+      "Singles",
+      "Remakes",
+      "Song: Thank God It's Christmas",
+      "Holiday releases",
+      "Member: Brian May",
+      "Member: Roger Taylor"
     ],
     "dailyEligible": true,
-    "id": "music_19521"
+    "id": "music_19521",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Record labels",
+        "UK music",
+        "2026",
+        "2020s",
+        "Song: Thank God It's Christmas… Again!",
+        "Sony Music",
+        "Digital releases",
+        "Christmas music",
+        "Christmas",
+        "Source: https://www.queenonline.com/news/press-release-thank-god-its-christmasagain",
+        "Singles",
+        "Remakes",
+        "Song: Thank God It's Christmas",
+        "Holiday releases",
+        "Member: Brian May",
+        "Member: Roger Taylor"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -12310,11 +25211,38 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/artist/21275/queen/"
+      "Chart achievements",
+      "UK music",
+      "1978",
+      "1970s",
+      "Song: Spread Your Wings",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/artist/21275/queen/",
+      "Album: News of the World",
+      "Singles",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19522"
+    "id": "music_19522",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1978",
+        "1970s",
+        "Song: Spread Your Wings",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Album: News of the World",
+        "Singles",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -12332,11 +25260,38 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/artist/21275/queen/"
+      "Chart achievements",
+      "UK music",
+      "1991",
+      "1990s",
+      "Song: Headlong",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/artist/21275/queen/",
+      "Album: Innuendo",
+      "Singles",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19523"
+    "id": "music_19523",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1991",
+        "1990s",
+        "Song: Headlong",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Album: Innuendo",
+        "Singles",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -12354,11 +25309,38 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/artist/21275/queen/"
+      "Chart achievements",
+      "UK music",
+      "1989",
+      "1980s",
+      "Song: Scandal",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/artist/21275/queen/",
+      "Album: The Miracle",
+      "Singles",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19524"
+    "id": "music_19524",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1989",
+        "1980s",
+        "Song: Scandal",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Album: The Miracle",
+        "Singles",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -12376,11 +25358,43 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/artist/21275/queen/"
+      "Chart achievements",
+      "UK music",
+      "1989",
+      "1980s",
+      "Album: The Miracle",
+      "Song: The Miracle",
+      "UK Singles Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/artist/21275/queen/",
+      "Singles",
+      "Title tracks",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19525"
+    "id": "music_19525",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1989",
+        "1980s",
+        "Album: The Miracle",
+        "Song: The Miracle",
+        "UK Singles Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/artist/21275/queen/",
+        "Singles",
+        "Title tracks",
+        "Charts",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19334"
+    ]
   },
   {
     "category": "Music",
@@ -12398,11 +25412,53 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Soundtracks",
-      "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
+      "Film soundtracks",
+      "UK music",
+      "Film: Bohemian Rhapsody",
+      "20th Century Fox",
+      "Studio fanfares",
+      "Re-recordings",
+      "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/",
+      "2018",
+      "2010s",
+      "Album: Bohemian Rhapsody (soundtrack)",
+      "Cross-category: Film",
+      "Opening tracks",
+      "Instrumental music",
+      "Soundtracks"
     ],
     "dailyEligible": true,
-    "id": "music_19526"
+    "id": "music_19526",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Film soundtracks",
+        "UK music",
+        "Film: Bohemian Rhapsody",
+        "20th Century Fox",
+        "Studio fanfares",
+        "Re-recordings",
+        "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/",
+        "2018",
+        "2010s",
+        "Album: Bohemian Rhapsody (soundtrack)",
+        "Cross-category: Film",
+        "Opening tracks",
+        "Instrumental music",
+        "Soundtracks",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "Film soundtracks",
+        "Film: Bohemian Rhapsody",
+        "2018",
+        "2010s",
+        "Cross-category: Film",
+        "Soundtracks"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -12420,11 +25476,63 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Soundtracks",
-      "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
+      "Film soundtracks",
+      "UK music",
+      "Film: Bohemian Rhapsody",
+      "Song: Doing All Right",
+      "Related act: Smile",
+      "Recording studios",
+      "Abbey Road Studios",
+      "Re-recordings",
+      "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/",
+      "2018",
+      "2010s",
+      "Album: Bohemian Rhapsody (soundtrack)",
+      "Co-subject: Smile",
+      "Member: Brian May",
+      "Member: Roger Taylor",
+      "Member: Tim Staffell",
+      "London",
+      "Cross-category: Film",
+      "Soundtracks"
     ],
     "dailyEligible": true,
-    "id": "music_19527"
+    "id": "music_19527",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Film soundtracks",
+        "UK music",
+        "Film: Bohemian Rhapsody",
+        "Song: Doing All Right",
+        "Related act: Smile",
+        "Recording studios",
+        "Abbey Road Studios",
+        "Re-recordings",
+        "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/",
+        "2018",
+        "2010s",
+        "Album: Bohemian Rhapsody (soundtrack)",
+        "Co-subject: Smile",
+        "Member: Brian May",
+        "Member: Roger Taylor",
+        "Member: Tim Staffell",
+        "London",
+        "Cross-category: Film",
+        "Soundtracks",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "Film soundtracks",
+        "Film: Bohemian Rhapsody",
+        "2018",
+        "2010s",
+        "Cross-category: Film",
+        "Soundtracks"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -12442,11 +25550,59 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Soundtracks",
-      "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
+      "Film soundtracks",
+      "UK music",
+      "Film: Bohemian Rhapsody",
+      "Song: We Will Rock You",
+      "Alternate versions",
+      "Live recordings",
+      "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/",
+      "2018",
+      "2010s",
+      "Album: Bohemian Rhapsody (soundtrack)",
+      "Cross-category: Film",
+      "Movie mixes",
+      "Studio recordings",
+      "Soundtracks"
     ],
     "dailyEligible": true,
-    "id": "music_19528"
+    "id": "music_19528",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Film soundtracks",
+        "UK music",
+        "Film: Bohemian Rhapsody",
+        "Song: We Will Rock You",
+        "Alternate versions",
+        "Live recordings",
+        "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/",
+        "2018",
+        "2010s",
+        "Album: Bohemian Rhapsody (soundtrack)",
+        "Cross-category: Film",
+        "Movie mixes",
+        "Studio recordings",
+        "Soundtracks",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "Film soundtracks",
+        "Film: Bohemian Rhapsody",
+        "2018",
+        "2010s",
+        "Cross-category: Film",
+        "Soundtracks"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19083",
+      "music_19393",
+      "music_19403",
+      "music_19563"
+    ]
   },
   {
     "category": "Music",
@@ -12464,11 +25620,59 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Soundtracks",
-      "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
+      "Film soundtracks",
+      "UK music",
+      "2018",
+      "2010s",
+      "Film: Bohemian Rhapsody",
+      "Song: Don't Stop Me Now",
+      "Member: Brian May",
+      "Guitar",
+      "Re-recordings",
+      "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/",
+      "Album: Bohemian Rhapsody (soundtrack)",
+      "Cross-category: Film",
+      "Guitar overdubs",
+      "Alternate versions",
+      "Soundtracks"
     ],
     "dailyEligible": true,
-    "id": "music_19529"
+    "id": "music_19529",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Film soundtracks",
+        "UK music",
+        "2018",
+        "2010s",
+        "Film: Bohemian Rhapsody",
+        "Song: Don't Stop Me Now",
+        "Member: Brian May",
+        "Guitar",
+        "Re-recordings",
+        "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/",
+        "Album: Bohemian Rhapsody (soundtrack)",
+        "Cross-category: Film",
+        "Guitar overdubs",
+        "Alternate versions",
+        "Soundtracks",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "Film soundtracks",
+        "2018",
+        "2010s",
+        "Film: Bohemian Rhapsody",
+        "Cross-category: Film",
+        "Soundtracks"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19109",
+      "music_19316"
+    ]
   },
   {
     "category": "Music",
@@ -12486,11 +25690,64 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Soundtracks",
-      "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
+      "Film soundtracks",
+      "UK music",
+      "1979",
+      "1970s",
+      "Film: Bohemian Rhapsody",
+      "Song: Fat Bottomed Girls",
+      "Paris",
+      "Live recordings",
+      "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/",
+      "2018",
+      "2010s",
+      "Album: Bohemian Rhapsody (soundtrack)",
+      "Tour: Jazz Tour",
+      "France",
+      "Concert locations",
+      "Cross-category: Film",
+      "Soundtracks"
     ],
     "dailyEligible": true,
-    "id": "music_19530"
+    "id": "music_19530",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Film soundtracks",
+        "UK music",
+        "1979",
+        "1970s",
+        "Film: Bohemian Rhapsody",
+        "Song: Fat Bottomed Girls",
+        "Paris",
+        "Live recordings",
+        "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/",
+        "2018",
+        "2010s",
+        "Album: Bohemian Rhapsody (soundtrack)",
+        "Tour: Jazz Tour",
+        "France",
+        "Concert locations",
+        "Cross-category: Film",
+        "Soundtracks",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "Film soundtracks",
+        "1979",
+        "1970s",
+        "Film: Bohemian Rhapsody",
+        "2018",
+        "2010s",
+        "Cross-category: Film",
+        "Soundtracks"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19107"
+    ]
   },
   {
     "category": "Music",
@@ -12508,11 +25765,68 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Soundtracks",
-      "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
+      "Film soundtracks",
+      "UK music",
+      "Film: Bohemian Rhapsody",
+      "Song: Love of My Life",
+      "Rock in Rio",
+      "Live recordings",
+      "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/",
+      "1985",
+      "1980s",
+      "2018",
+      "2010s",
+      "Album: Bohemian Rhapsody (soundtrack)",
+      "Brazil",
+      "Rio de Janeiro",
+      "Music festivals",
+      "Member: Freddie Mercury",
+      "Member: Brian May",
+      "Cross-category: Film",
+      "Soundtracks"
     ],
     "dailyEligible": true,
-    "id": "music_19531"
+    "id": "music_19531",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Film soundtracks",
+        "UK music",
+        "Film: Bohemian Rhapsody",
+        "Song: Love of My Life",
+        "Rock in Rio",
+        "Live recordings",
+        "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/",
+        "1985",
+        "1980s",
+        "2018",
+        "2010s",
+        "Album: Bohemian Rhapsody (soundtrack)",
+        "Brazil",
+        "Rio de Janeiro",
+        "Music festivals",
+        "Member: Freddie Mercury",
+        "Member: Brian May",
+        "Cross-category: Film",
+        "Soundtracks",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "Film soundtracks",
+        "Film: Bohemian Rhapsody",
+        "1985",
+        "1980s",
+        "2018",
+        "2010s",
+        "Cross-category: Film",
+        "Soundtracks"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19119"
+    ]
   },
   {
     "category": "Music",
@@ -12530,11 +25844,54 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Production",
-      "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
+      "Recording credits",
+      "UK music",
+      "2018",
+      "2010s",
+      "Film: Bohemian Rhapsody",
+      "Film soundtracks",
+      "Producer: Brian May",
+      "Producer: Roger Taylor",
+      "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/",
+      "Album: Bohemian Rhapsody (soundtrack)",
+      "Cross-category: Film",
+      "Album production",
+      "Member: Brian May",
+      "Member: Roger Taylor",
+      "Production"
     ],
     "dailyEligible": true,
-    "id": "music_19532"
+    "id": "music_19532",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "2018",
+        "2010s",
+        "Film: Bohemian Rhapsody",
+        "Film soundtracks",
+        "Producer: Brian May",
+        "Producer: Roger Taylor",
+        "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/",
+        "Album: Bohemian Rhapsody (soundtrack)",
+        "Cross-category: Film",
+        "Album production",
+        "Member: Brian May",
+        "Member: Roger Taylor",
+        "Production",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "2018",
+        "2010s",
+        "Film: Bohemian Rhapsody",
+        "Film soundtracks",
+        "Cross-category: Film"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -12552,11 +25909,55 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Soundtracks",
-      "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
+      "Film soundtracks",
+      "UK music",
+      "2018",
+      "2010s",
+      "Film: Bohemian Rhapsody",
+      "Song: The Show Must Go On",
+      "Closing tracks",
+      "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/",
+      "Album: Bohemian Rhapsody (soundtrack)",
+      "Cross-category: Film",
+      "Track listings",
+      "Soundtracks"
     ],
     "dailyEligible": true,
-    "id": "music_19533"
+    "id": "music_19533",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Film soundtracks",
+        "UK music",
+        "2018",
+        "2010s",
+        "Film: Bohemian Rhapsody",
+        "Song: The Show Must Go On",
+        "Closing tracks",
+        "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/",
+        "Album: Bohemian Rhapsody (soundtrack)",
+        "Cross-category: Film",
+        "Track listings",
+        "Soundtracks",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "Film soundtracks",
+        "2018",
+        "2010s",
+        "Film: Bohemian Rhapsody",
+        "Cross-category: Film",
+        "Soundtracks"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19329",
+      "music_19401",
+      "music_19520",
+      "music_19577"
+    ]
   },
   {
     "category": "Music",
@@ -12575,10 +25976,57 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Television",
-      "Source: https://blabbermouth.net/news/queen-paul-rodgers-new-album-details-revealed"
+      "UK music",
+      "2008",
+      "2000s",
+      "Co-subject: Paul Rodgers",
+      "Song: C-lebrity",
+      "TV programme: Al Murray's Happy Hour",
+      "Television performances",
+      "Source: https://blabbermouth.net/news/queen-paul-rodgers-new-album-details-revealed",
+      "Album: The Cosmos Rocks",
+      "Singles",
+      "First performances",
+      "Cross-category: TV",
+      "Performer: Queen + Paul Rodgers",
+      "ITV"
     ],
     "dailyEligible": true,
-    "id": "music_19534"
+    "id": "music_19534",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Television",
+        "UK music",
+        "2008",
+        "2000s",
+        "Co-subject: Paul Rodgers",
+        "Song: C-lebrity",
+        "TV programme: Al Murray's Happy Hour",
+        "Television performances",
+        "Source: https://blabbermouth.net/news/queen-paul-rodgers-new-album-details-revealed",
+        "Album: The Cosmos Rocks",
+        "Singles",
+        "First performances",
+        "Cross-category: TV",
+        "Performer: Queen + Paul Rodgers",
+        "ITV",
+        "Artist: Queen",
+        "Artist: Paul Rodgers"
+      ],
+      "Television": [
+        "Television",
+        "2008",
+        "2000s",
+        "TV programme: Al Murray's Happy Hour",
+        "Television performances"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19409",
+      "music_19426"
+    ]
   },
   {
     "category": "Music",
@@ -12596,11 +26044,53 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Live",
-      "Source: https://blabbermouth.net/news/queen-paul-rodgers-new-album-details-revealed"
+      "Live performances",
+      "UK music",
+      "Co-subject: Paul Rodgers",
+      "Album: The Cosmos Rocks",
+      "Venue: Saitama Super Arena",
+      "Japanese concerts",
+      "Concert DVDs",
+      "Source: https://blabbermouth.net/news/queen-paul-rodgers-new-album-details-revealed",
+      "2005",
+      "2000s",
+      "2008",
+      "Special editions",
+      "Japan",
+      "Saitama",
+      "Concert locations",
+      "Performer: Queen + Paul Rodgers",
+      "Live recordings",
+      "Live"
     ],
     "dailyEligible": true,
-    "id": "music_19535"
+    "id": "music_19535",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live performances",
+        "UK music",
+        "Co-subject: Paul Rodgers",
+        "Album: The Cosmos Rocks",
+        "Venue: Saitama Super Arena",
+        "Japanese concerts",
+        "Concert DVDs",
+        "Source: https://blabbermouth.net/news/queen-paul-rodgers-new-album-details-revealed",
+        "2005",
+        "2000s",
+        "2008",
+        "Special editions",
+        "Japan",
+        "Saitama",
+        "Concert locations",
+        "Performer: Queen + Paul Rodgers",
+        "Live recordings",
+        "Live",
+        "Artist: Queen",
+        "Artist: Paul Rodgers"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -12619,10 +26109,46 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Catalogue",
-      "Source: https://www.ultimatequeen.co.uk/queen-and-paul-rodgers/discography.htm"
+      "UK music",
+      "Co-subject: Paul Rodgers",
+      "Album: The Cosmos Rocks",
+      "Song: Runaway",
+      "Related artist: Del Shannon",
+      "Cover versions",
+      "Digital bonus tracks",
+      "Source: https://www.ultimatequeen.co.uk/queen-and-paul-rodgers/discography.htm",
+      "2008",
+      "2000s",
+      "Co-subject: Del Shannon",
+      "Performer: Queen + Paul Rodgers",
+      "iTunes",
+      "Album bonus tracks"
     ],
     "dailyEligible": true,
-    "id": "music_19536"
+    "id": "music_19536",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Catalogue",
+        "UK music",
+        "Co-subject: Paul Rodgers",
+        "Album: The Cosmos Rocks",
+        "Song: Runaway",
+        "Related artist: Del Shannon",
+        "Cover versions",
+        "Digital bonus tracks",
+        "Source: https://www.ultimatequeen.co.uk/queen-and-paul-rodgers/discography.htm",
+        "2008",
+        "2000s",
+        "Co-subject: Del Shannon",
+        "Performer: Queen + Paul Rodgers",
+        "iTunes",
+        "Album bonus tracks",
+        "Artist: Queen",
+        "Artist: Paul Rodgers"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -12641,10 +26167,40 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Missing words",
-      "Source: https://blabbermouth.net/news/queen-paul-rodgers-new-album-details-revealed"
+      "UK music",
+      "Co-subject: Paul Rodgers",
+      "Song: Time to Shine",
+      "Song titles",
+      "Source: https://blabbermouth.net/news/queen-paul-rodgers-new-album-details-revealed",
+      "2008",
+      "2000s",
+      "Album: The Cosmos Rocks",
+      "Performer: Queen + Paul Rodgers",
+      "Missing title words",
+      "Track listings"
     ],
     "dailyEligible": true,
-    "id": "music_19537"
+    "id": "music_19537",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Co-subject: Paul Rodgers",
+        "Song: Time to Shine",
+        "Song titles",
+        "Source: https://blabbermouth.net/news/queen-paul-rodgers-new-album-details-revealed",
+        "2008",
+        "2000s",
+        "Album: The Cosmos Rocks",
+        "Performer: Queen + Paul Rodgers",
+        "Missing title words",
+        "Track listings",
+        "Artist: Queen",
+        "Artist: Paul Rodgers"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -12663,10 +26219,40 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Missing words",
-      "Source: https://blabbermouth.net/news/queen-paul-rodgers-new-album-details-revealed"
+      "UK music",
+      "Co-subject: Paul Rodgers",
+      "Song: Through the Night",
+      "Song titles",
+      "Source: https://blabbermouth.net/news/queen-paul-rodgers-new-album-details-revealed",
+      "2008",
+      "2000s",
+      "Album: The Cosmos Rocks",
+      "Performer: Queen + Paul Rodgers",
+      "Missing title words",
+      "Track listings"
     ],
     "dailyEligible": true,
-    "id": "music_19538"
+    "id": "music_19538",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Missing words",
+        "UK music",
+        "Co-subject: Paul Rodgers",
+        "Song: Through the Night",
+        "Song titles",
+        "Source: https://blabbermouth.net/news/queen-paul-rodgers-new-album-details-revealed",
+        "2008",
+        "2000s",
+        "Album: The Cosmos Rocks",
+        "Performer: Queen + Paul Rodgers",
+        "Missing title words",
+        "Track listings",
+        "Artist: Queen",
+        "Artist: Paul Rodgers"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -12685,10 +26271,49 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
-      "Source: https://www.theamas.com/2019/11/winners-announced-for-the-2019-amas/"
+      "UK music",
+      "2019",
+      "2010s",
+      "Film: Bohemian Rhapsody",
+      "Film soundtracks",
+      "American Music Awards",
+      "Favourite Soundtrack",
+      "Source: https://www.theamas.com/2019/11/winners-announced-for-the-2019-amas/",
+      "Album: Bohemian Rhapsody (soundtrack)",
+      "Award winners",
+      "US music awards",
+      "Cross-category: Film"
     ],
     "dailyEligible": true,
-    "id": "music_19539"
+    "id": "music_19539",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "2019",
+        "2010s",
+        "Film: Bohemian Rhapsody",
+        "Film soundtracks",
+        "American Music Awards",
+        "Favourite Soundtrack",
+        "Source: https://www.theamas.com/2019/11/winners-announced-for-the-2019-amas/",
+        "Album: Bohemian Rhapsody (soundtrack)",
+        "Award winners",
+        "US music awards",
+        "Cross-category: Film",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "2019",
+        "2010s",
+        "Film: Bohemian Rhapsody",
+        "Film soundtracks",
+        "Cross-category: Film"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -12707,10 +26332,52 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
-      "Source: https://www.billboardmusicawards.com/2019/05/winners-announced-for-the-2019-bbmas/"
+      "UK music",
+      "2019",
+      "2010s",
+      "Film: Bohemian Rhapsody",
+      "Related film: The Greatest Showman",
+      "Film soundtracks",
+      "Billboard Music Awards",
+      "Top Soundtrack",
+      "Source: https://www.billboardmusicawards.com/2019/05/winners-announced-for-the-2019-bbmas/",
+      "Album: Bohemian Rhapsody (soundtrack)",
+      "Award nominees",
+      "Award competitors",
+      "US music awards",
+      "Cross-category: Film"
     ],
     "dailyEligible": true,
-    "id": "music_19540"
+    "id": "music_19540",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "2019",
+        "2010s",
+        "Film: Bohemian Rhapsody",
+        "Related film: The Greatest Showman",
+        "Film soundtracks",
+        "Billboard Music Awards",
+        "Top Soundtrack",
+        "Source: https://www.billboardmusicawards.com/2019/05/winners-announced-for-the-2019-bbmas/",
+        "Album: Bohemian Rhapsody (soundtrack)",
+        "Award nominees",
+        "Award competitors",
+        "US music awards",
+        "Cross-category: Film"
+      ],
+      "Film": [
+        "Film",
+        "2019",
+        "2010s",
+        "Film: Bohemian Rhapsody",
+        "Film soundtracks",
+        "Cross-category: Film"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -12728,11 +26395,42 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/albums/queen-bohemian-rhapsody-ost/"
+      "Chart achievements",
+      "UK music",
+      "2018",
+      "2010s",
+      "Film: Bohemian Rhapsody",
+      "Film soundtracks",
+      "UK Albums Chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/albums/queen-bohemian-rhapsody-ost/",
+      "Album: Bohemian Rhapsody (soundtrack)",
+      "Cross-category: Film",
+      "Album charts",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19541"
+    "id": "music_19541",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "2018",
+        "2010s",
+        "Film: Bohemian Rhapsody",
+        "Film soundtracks",
+        "UK Albums Chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/albums/queen-bohemian-rhapsody-ost/",
+        "Album: Bohemian Rhapsody (soundtrack)",
+        "Cross-category: Film",
+        "Album charts",
+        "Charts",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -12751,11 +26449,52 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Charity",
-      "charity",
-      "Source: https://brianmay.com/queen-news/2020/05/press-release-you-are-the-champions-as-queen-adam-lambert-release-lockdown-version-oc-iconic-track/"
+      "UK music",
+      "2020",
+      "2020s",
+      "Co-subject: Adam Lambert",
+      "Song: We Are the Champions",
+      "Song: You Are the Champions",
+      "Charity singles",
+      "COVID-19",
+      "Alternate versions",
+      "Source: https://brianmay.com/queen-news/2020/05/press-release-you-are-the-champions-as-queen-adam-lambert-release-lockdown-version-oc-iconic-track/",
+      "Performer: Queen + Adam Lambert",
+      "Singles",
+      "Remote recording",
+      "Healthcare workers",
+      "Retitled songs"
     ],
     "dailyEligible": true,
-    "id": "music_19542"
+    "id": "music_19542",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Charity",
+        "UK music",
+        "2020",
+        "2020s",
+        "Co-subject: Adam Lambert",
+        "Song: We Are the Champions",
+        "Song: You Are the Champions",
+        "Charity singles",
+        "COVID-19",
+        "Alternate versions",
+        "Source: https://brianmay.com/queen-news/2020/05/press-release-you-are-the-champions-as-queen-adam-lambert-release-lockdown-version-oc-iconic-track/",
+        "Performer: Queen + Adam Lambert",
+        "Singles",
+        "Remote recording",
+        "Healthcare workers",
+        "Retitled songs",
+        "Artist: Queen",
+        "Artist: Adam Lambert"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19179",
+      "music_19543"
+    ]
   },
   {
     "category": "Music",
@@ -12774,11 +26513,47 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Charity",
-      "charity",
-      "Source: https://brianmay.com/queen-news/2020/08/press-release-qal-to-release-ltd-ed-you-are-the-champions-who-benefit-single/"
+      "UK music",
+      "Co-subject: Adam Lambert",
+      "Song: You Are the Champions",
+      "World Health Organization",
+      "COVID-19 Solidarity Response Fund",
+      "Charity singles",
+      "Source: https://brianmay.com/queen-news/2020/08/press-release-qal-to-release-ltd-ed-you-are-the-champions-who-benefit-single/",
+      "2020",
+      "2020s",
+      "Performer: Queen + Adam Lambert",
+      "Healthcare workers",
+      "Charity fundraising",
+      "International organisations"
     ],
     "dailyEligible": true,
-    "id": "music_19543"
+    "id": "music_19543",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Charity",
+        "UK music",
+        "Co-subject: Adam Lambert",
+        "Song: You Are the Champions",
+        "World Health Organization",
+        "COVID-19 Solidarity Response Fund",
+        "Charity singles",
+        "Source: https://brianmay.com/queen-news/2020/08/press-release-qal-to-release-ltd-ed-you-are-the-champions-who-benefit-single/",
+        "2020",
+        "2020s",
+        "Performer: Queen + Adam Lambert",
+        "Healthcare workers",
+        "Charity fundraising",
+        "International organisations",
+        "Artist: Queen",
+        "Artist: Adam Lambert"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19542"
+    ]
   },
   {
     "category": "Music",
@@ -12797,10 +26572,40 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Stage",
-      "Source: https://www.queenonline.com/news/queen-the-greatest-queen-bejart-ballet-for-the-masses-episode-42"
+      "Ballet: Ballet for Life",
+      "Choreographer: Maurice Béjart",
+      "Dance",
+      "Stage productions",
+      "Source: https://www.queenonline.com/news/queen-the-greatest-queen-bejart-ballet-for-the-masses-episode-42",
+      "1996",
+      "1990s",
+      "Ballet",
+      "Co-subject: Maurice Béjart",
+      "Co-subject: Wolfgang Amadeus Mozart",
+      "Cross-category: Performing arts",
+      "Freddie Mercury tributes"
     ],
     "dailyEligible": true,
-    "id": "music_19544"
+    "id": "music_19544",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Stage",
+        "Ballet: Ballet for Life",
+        "Choreographer: Maurice Béjart",
+        "Dance",
+        "Stage productions",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-queen-bejart-ballet-for-the-masses-episode-42",
+        "1996",
+        "1990s",
+        "Ballet",
+        "Co-subject: Maurice Béjart",
+        "Co-subject: Wolfgang Amadeus Mozart",
+        "Cross-category: Performing arts",
+        "Freddie Mercury tributes"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -12819,10 +26624,40 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Stage",
-      "Source: https://www.queenonline.com/news/queen-the-greatest-queen-bejart-ballet-for-the-masses-episode-42"
+      "Ballet: Ballet for Life",
+      "Related composer: Mozart",
+      "Classical music",
+      "Dance",
+      "Source: https://www.queenonline.com/news/queen-the-greatest-queen-bejart-ballet-for-the-masses-episode-42",
+      "1996",
+      "1990s",
+      "Ballet",
+      "Co-subject: Wolfgang Amadeus Mozart",
+      "Co-subject: Maurice Béjart",
+      "Cross-category: Performing arts",
+      "Freddie Mercury tributes"
     ],
     "dailyEligible": true,
-    "id": "music_19545"
+    "id": "music_19545",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Stage",
+        "Ballet: Ballet for Life",
+        "Related composer: Mozart",
+        "Classical music",
+        "Dance",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-queen-bejart-ballet-for-the-masses-episode-42",
+        "1996",
+        "1990s",
+        "Ballet",
+        "Co-subject: Wolfgang Amadeus Mozart",
+        "Co-subject: Maurice Béjart",
+        "Cross-category: Performing arts",
+        "Freddie Mercury tributes"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -12841,10 +26676,40 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Stage",
-      "Source: https://www.bejart.ch/en/produit/queen-bejart-ballet-for-life/"
+      "Ballet: Ballet for Life",
+      "Costume designer: Gianni Versace",
+      "Dance",
+      "Stage productions",
+      "Source: https://www.bejart.ch/en/produit/queen-bejart-ballet-for-life/",
+      "Fashion",
+      "Costume design",
+      "Cross-category: Performing arts",
+      "Cross-category: Fashion",
+      "Co-subject: Maurice Béjart",
+      "Freddie Mercury tributes",
+      "1990s"
     ],
     "dailyEligible": true,
-    "id": "music_19546"
+    "id": "music_19546",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Stage",
+        "Ballet: Ballet for Life",
+        "Costume designer: Gianni Versace",
+        "Dance",
+        "Stage productions",
+        "Source: https://www.bejart.ch/en/produit/queen-bejart-ballet-for-life/",
+        "Fashion",
+        "Costume design",
+        "Cross-category: Performing arts",
+        "Cross-category: Fashion",
+        "Co-subject: Maurice Béjart",
+        "Freddie Mercury tributes",
+        "1990s"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -12863,11 +26728,49 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Career",
+      "UK music",
+      "1997",
+      "1990s",
+      "Ballet: Ballet for Life",
+      "Member: John Deacon",
+      "Final performances",
       "Source: https://www.bejart.ch/en/dvd-queen-bejart-ballet-for-life/",
-      "Source: https://ultimatequeen.net/queen/live-4.htm"
+      "Source: https://ultimatequeen.net/queen/live-4.htm",
+      "Ballet",
+      "Cross-category: Performing arts",
+      "Paris",
+      "France",
+      "Guest artist: Elton John",
+      "Song: The Show Must Go On",
+      "Freddie Mercury tributes",
+      "Live performances"
     ],
     "dailyEligible": true,
-    "id": "music_19547"
+    "id": "music_19547",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Career",
+        "UK music",
+        "1997",
+        "1990s",
+        "Ballet: Ballet for Life",
+        "Member: John Deacon",
+        "Final performances",
+        "Source: https://www.bejart.ch/en/dvd-queen-bejart-ballet-for-life/",
+        "Source: https://ultimatequeen.net/queen/live-4.htm",
+        "Ballet",
+        "Cross-category: Performing arts",
+        "Paris",
+        "France",
+        "Guest artist: Elton John",
+        "Song: The Show Must Go On",
+        "Freddie Mercury tributes",
+        "Live performances",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -12886,10 +26789,46 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Catalogue",
-      "Source: https://www.officialcharts.com/songs/queen-vs-the-miami-project-another-one-bites-the-dust/"
+      "UK music",
+      "2006",
+      "2000s",
+      "Song: Another One Bites the Dust",
+      "Co-subject: The Miami Project",
+      "Remixes",
+      "Source: https://www.officialcharts.com/songs/queen-vs-the-miami-project-another-one-bites-the-dust/",
+      "Dance music",
+      "Dance remixes",
+      "Collaborations",
+      "UK singles chart",
+      "Single releases"
     ],
     "dailyEligible": true,
-    "id": "music_19548"
+    "id": "music_19548",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Catalogue",
+        "UK music",
+        "2006",
+        "2000s",
+        "Song: Another One Bites the Dust",
+        "Co-subject: The Miami Project",
+        "Remixes",
+        "Source: https://www.officialcharts.com/songs/queen-vs-the-miami-project-another-one-bites-the-dust/",
+        "Dance music",
+        "Dance remixes",
+        "Collaborations",
+        "UK singles chart",
+        "Single releases",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19283",
+      "music_19465",
+      "music_19484"
+    ]
   },
   {
     "category": "Music",
@@ -12908,10 +26847,42 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
-      "Source: https://www.queenonline.com/features/styles-and-tribulations-part-1-fan-feature-simon-mann"
+      "UK music",
+      "Album: The Game",
+      "Song: Dragon Attack",
+      "Songwriter: Brian May",
+      "Source: https://www.queenonline.com/features/styles-and-tribulations-part-1-fan-feature-simon-mann",
+      "1980",
+      "1980s",
+      "Album tracks",
+      "Songwriting credits",
+      "Member: Brian May",
+      "Studio albums"
     ],
     "dailyEligible": true,
-    "id": "music_19549"
+    "id": "music_19549",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Album: The Game",
+        "Song: Dragon Attack",
+        "Songwriter: Brian May",
+        "Source: https://www.queenonline.com/features/styles-and-tribulations-part-1-fan-feature-simon-mann",
+        "1980",
+        "1980s",
+        "Album tracks",
+        "Songwriting credits",
+        "Member: Brian May",
+        "Studio albums",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19129"
+    ]
   },
   {
     "category": "Music",
@@ -12930,10 +26901,39 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
-      "Source: https://www.youtube.com/watch?v=a-cUTFVIt7w"
+      "UK music",
+      "Album: The Game",
+      "Song: Coming Soon",
+      "Songwriter: Roger Taylor",
+      "Source: https://www.youtube.com/watch?v=a-cUTFVIt7w",
+      "1980",
+      "1980s",
+      "Album tracks",
+      "Songwriting credits",
+      "Member: Roger Taylor",
+      "Studio albums"
     ],
     "dailyEligible": true,
-    "id": "music_19550"
+    "id": "music_19550",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Album: The Game",
+        "Song: Coming Soon",
+        "Songwriter: Roger Taylor",
+        "Source: https://www.youtube.com/watch?v=a-cUTFVIt7w",
+        "1980",
+        "1980s",
+        "Album tracks",
+        "Songwriting credits",
+        "Member: Roger Taylor",
+        "Studio albums",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -12952,10 +26952,42 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
-      "Source: https://www.queenonline.com/features/styles-and-tribulations-part-1-fan-feature-simon-mann"
+      "UK music",
+      "Album: The Game",
+      "Song: Don't Try Suicide",
+      "Songwriter: Freddie Mercury",
+      "Source: https://www.queenonline.com/features/styles-and-tribulations-part-1-fan-feature-simon-mann",
+      "1980",
+      "1980s",
+      "Album tracks",
+      "Songwriting credits",
+      "Member: Freddie Mercury",
+      "Studio albums"
     ],
     "dailyEligible": true,
-    "id": "music_19551"
+    "id": "music_19551",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Album: The Game",
+        "Song: Don't Try Suicide",
+        "Songwriter: Freddie Mercury",
+        "Source: https://www.queenonline.com/features/styles-and-tribulations-part-1-fan-feature-simon-mann",
+        "1980",
+        "1980s",
+        "Album tracks",
+        "Songwriting credits",
+        "Member: Freddie Mercury",
+        "Studio albums",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19130"
+    ]
   },
   {
     "category": "Music",
@@ -12974,10 +27006,54 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
-      "Source: https://musicbrainz.org/release/1ae1ab6b-2be6-4a15-b129-50f5ff903803"
+      "UK music",
+      "Film: Flash Gordon",
+      "Song: Execution of Flash",
+      "Composer: John Deacon",
+      "Film soundtracks",
+      "Source: https://musicbrainz.org/release/1ae1ab6b-2be6-4a15-b129-50f5ff903803",
+      "1980",
+      "1980s",
+      "Album: Flash Gordon",
+      "Soundtrack composition",
+      "Cross-category: Film",
+      "Science fiction films",
+      "Member: John Deacon",
+      "Album tracks"
     ],
     "dailyEligible": true,
-    "id": "music_19552"
+    "id": "music_19552",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Film: Flash Gordon",
+        "Song: Execution of Flash",
+        "Composer: John Deacon",
+        "Film soundtracks",
+        "Source: https://musicbrainz.org/release/1ae1ab6b-2be6-4a15-b129-50f5ff903803",
+        "1980",
+        "1980s",
+        "Album: Flash Gordon",
+        "Soundtrack composition",
+        "Cross-category: Film",
+        "Science fiction films",
+        "Member: John Deacon",
+        "Album tracks",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "Film: Flash Gordon",
+        "Film soundtracks",
+        "1980",
+        "1980s",
+        "Soundtrack composition",
+        "Cross-category: Film"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -12996,10 +27072,54 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
-      "Source: https://musicbrainz.org/release/1ae1ab6b-2be6-4a15-b129-50f5ff903803"
+      "UK music",
+      "Film: Flash Gordon",
+      "Song: Escape from the Swamp",
+      "Composer: Roger Taylor",
+      "Film soundtracks",
+      "Source: https://musicbrainz.org/release/1ae1ab6b-2be6-4a15-b129-50f5ff903803",
+      "1980",
+      "1980s",
+      "Album: Flash Gordon",
+      "Soundtrack composition",
+      "Cross-category: Film",
+      "Science fiction films",
+      "Member: Roger Taylor",
+      "Album tracks"
     ],
     "dailyEligible": true,
-    "id": "music_19553"
+    "id": "music_19553",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Film: Flash Gordon",
+        "Song: Escape from the Swamp",
+        "Composer: Roger Taylor",
+        "Film soundtracks",
+        "Source: https://musicbrainz.org/release/1ae1ab6b-2be6-4a15-b129-50f5ff903803",
+        "1980",
+        "1980s",
+        "Album: Flash Gordon",
+        "Soundtrack composition",
+        "Cross-category: Film",
+        "Science fiction films",
+        "Member: Roger Taylor",
+        "Album tracks",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "Film: Flash Gordon",
+        "Film soundtracks",
+        "1980",
+        "1980s",
+        "Soundtrack composition",
+        "Cross-category: Film"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -13018,10 +27138,54 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
-      "Source: https://musicbrainz.org/release/1ae1ab6b-2be6-4a15-b129-50f5ff903803"
+      "UK music",
+      "Film: Flash Gordon",
+      "Song: Battle Theme",
+      "Composer: Brian May",
+      "Film soundtracks",
+      "Source: https://musicbrainz.org/release/1ae1ab6b-2be6-4a15-b129-50f5ff903803",
+      "1980",
+      "1980s",
+      "Album: Flash Gordon",
+      "Soundtrack composition",
+      "Cross-category: Film",
+      "Science fiction films",
+      "Member: Brian May",
+      "Album tracks"
     ],
     "dailyEligible": true,
-    "id": "music_19554"
+    "id": "music_19554",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Film: Flash Gordon",
+        "Song: Battle Theme",
+        "Composer: Brian May",
+        "Film soundtracks",
+        "Source: https://musicbrainz.org/release/1ae1ab6b-2be6-4a15-b129-50f5ff903803",
+        "1980",
+        "1980s",
+        "Album: Flash Gordon",
+        "Soundtrack composition",
+        "Cross-category: Film",
+        "Science fiction films",
+        "Member: Brian May",
+        "Album tracks",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "Film: Flash Gordon",
+        "Film soundtracks",
+        "1980",
+        "1980s",
+        "Soundtrack composition",
+        "Cross-category: Film"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -13040,10 +27204,57 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
-      "Source: https://musicbrainz.org/release/1ae1ab6b-2be6-4a15-b129-50f5ff903803"
+      "UK music",
+      "Film: Flash Gordon",
+      "Song: The Hero",
+      "Composer: Brian May",
+      "Film soundtracks",
+      "Source: https://musicbrainz.org/release/1ae1ab6b-2be6-4a15-b129-50f5ff903803",
+      "1980",
+      "1980s",
+      "Album: Flash Gordon",
+      "Soundtrack composition",
+      "Cross-category: Film",
+      "Science fiction films",
+      "Member: Brian May",
+      "Album tracks"
     ],
     "dailyEligible": true,
-    "id": "music_19555"
+    "id": "music_19555",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Film: Flash Gordon",
+        "Song: The Hero",
+        "Composer: Brian May",
+        "Film soundtracks",
+        "Source: https://musicbrainz.org/release/1ae1ab6b-2be6-4a15-b129-50f5ff903803",
+        "1980",
+        "1980s",
+        "Album: Flash Gordon",
+        "Soundtrack composition",
+        "Cross-category: Film",
+        "Science fiction films",
+        "Member: Brian May",
+        "Album tracks",
+        "Artist: Queen"
+      ],
+      "Film": [
+        "Film",
+        "Film: Flash Gordon",
+        "Film soundtracks",
+        "1980",
+        "1980s",
+        "Soundtrack composition",
+        "Cross-category: Film"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19143"
+    ]
   },
   {
     "category": "Music",
@@ -13062,10 +27273,45 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Songwriting",
-      "Source: https://www.queenonline.com/news/watch-somebody-to-love-you-tube-exclusive"
+      "UK music",
+      "Song: Somebody to Love",
+      "Songwriter: Freddie Mercury",
+      "Related artist: Aretha Franklin",
+      "Soul music",
+      "Song inspiration",
+      "Source: https://www.queenonline.com/news/watch-somebody-to-love-you-tube-exclusive",
+      "1976",
+      "1970s",
+      "Album: A Day at the Races",
+      "Gospel music",
+      "Co-subject: Aretha Franklin",
+      "Influences",
+      "UK singles"
     ],
     "dailyEligible": true,
-    "id": "music_19556"
+    "id": "music_19556",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Songwriting",
+        "UK music",
+        "Song: Somebody to Love",
+        "Songwriter: Freddie Mercury",
+        "Related artist: Aretha Franklin",
+        "Soul music",
+        "Song inspiration",
+        "Source: https://www.queenonline.com/news/watch-somebody-to-love-you-tube-exclusive",
+        "1976",
+        "1970s",
+        "Album: A Day at the Races",
+        "Gospel music",
+        "Co-subject: Aretha Franklin",
+        "Influences",
+        "UK singles",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -13083,11 +27329,50 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Production",
-      "Source: https://queenonline.com/news/a-day-at-the-races48-years-on"
+      "Recording credits",
+      "UK music",
+      "Song: Somebody to Love",
+      "Vocalist: Freddie Mercury",
+      "Vocalist: Brian May",
+      "Vocalist: Roger Taylor",
+      "Gospel-style vocals",
+      "Overdubbing",
+      "Source: https://queenonline.com/news/a-day-at-the-races48-years-on",
+      "1976",
+      "1970s",
+      "Album: A Day at the Races",
+      "Vocal harmonies",
+      "Recording techniques",
+      "Studio recordings",
+      "Gospel music",
+      "Production"
     ],
     "dailyEligible": true,
-    "id": "music_19557"
+    "id": "music_19557",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "UK music",
+        "Song: Somebody to Love",
+        "Vocalist: Freddie Mercury",
+        "Vocalist: Brian May",
+        "Vocalist: Roger Taylor",
+        "Gospel-style vocals",
+        "Overdubbing",
+        "Source: https://queenonline.com/news/a-day-at-the-races48-years-on",
+        "1976",
+        "1970s",
+        "Album: A Day at the Races",
+        "Vocal harmonies",
+        "Recording techniques",
+        "Studio recordings",
+        "Gospel music",
+        "Production",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -13105,11 +27390,59 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Live",
-      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      "Live performances",
+      "UK music",
+      "Freddie Mercury Tribute Concert",
+      "Song: Tie Your Mother Down",
+      "Co-subject: Joe Elliott",
+      "Co-subject: Slash",
+      "Related act: Def Leppard",
+      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+      "1992",
+      "1990s",
+      "Wembley Stadium",
+      "London",
+      "Charity concerts",
+      "Freddie Mercury tributes",
+      "Collaborations",
+      "Guest vocals",
+      "Guest guitar",
+      "Hard rock",
+      "Live"
     ],
     "dailyEligible": true,
-    "id": "music_19558"
+    "id": "music_19558",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live performances",
+        "UK music",
+        "Freddie Mercury Tribute Concert",
+        "Song: Tie Your Mother Down",
+        "Co-subject: Joe Elliott",
+        "Co-subject: Slash",
+        "Related act: Def Leppard",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "1992",
+        "1990s",
+        "Wembley Stadium",
+        "London",
+        "Charity concerts",
+        "Freddie Mercury tributes",
+        "Collaborations",
+        "Guest vocals",
+        "Guest guitar",
+        "Hard rock",
+        "Live",
+        "Artist: Queen",
+        "Artist: Slash"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19068",
+      "music_19578"
+    ]
   },
   {
     "category": "Music",
@@ -13127,11 +27460,50 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Live",
-      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      "Live performances",
+      "UK music",
+      "Freddie Mercury Tribute Concert",
+      "Song: Las Palabras de Amor (The Words of Love)",
+      "Co-subject: Zucchero",
+      "Guest vocals",
+      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+      "1992",
+      "1990s",
+      "Wembley Stadium",
+      "London",
+      "Charity concerts",
+      "Freddie Mercury tributes",
+      "Collaborations",
+      "Italian music",
+      "International collaborations",
+      "Live"
     ],
     "dailyEligible": true,
-    "id": "music_19559"
+    "id": "music_19559",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live performances",
+        "UK music",
+        "Freddie Mercury Tribute Concert",
+        "Song: Las Palabras de Amor (The Words of Love)",
+        "Co-subject: Zucchero",
+        "Guest vocals",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "1992",
+        "1990s",
+        "Wembley Stadium",
+        "London",
+        "Charity concerts",
+        "Freddie Mercury tributes",
+        "Collaborations",
+        "Italian music",
+        "International collaborations",
+        "Live",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -13149,11 +27521,55 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Live",
-      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      "Live performances",
+      "UK music",
+      "Freddie Mercury Tribute Concert",
+      "Song: Hammer to Fall",
+      "Co-subject: Gary Cherone",
+      "Related act: Extreme",
+      "Guest vocals",
+      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+      "1992",
+      "1990s",
+      "Wembley Stadium",
+      "London",
+      "Charity concerts",
+      "Freddie Mercury tributes",
+      "Collaborations",
+      "Co-subject: Tony Iommi",
+      "Guest guitar",
+      "Hard rock",
+      "Live"
     ],
     "dailyEligible": true,
-    "id": "music_19560"
+    "id": "music_19560",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live performances",
+        "UK music",
+        "Freddie Mercury Tribute Concert",
+        "Song: Hammer to Fall",
+        "Co-subject: Gary Cherone",
+        "Related act: Extreme",
+        "Guest vocals",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "1992",
+        "1990s",
+        "Wembley Stadium",
+        "London",
+        "Charity concerts",
+        "Freddie Mercury tributes",
+        "Collaborations",
+        "Co-subject: Tony Iommi",
+        "Guest guitar",
+        "Hard rock",
+        "Live",
+        "Artist: Queen",
+        "Artist: Tony Iommi"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -13171,11 +27587,55 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Live",
-      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      "Live performances",
+      "UK music",
+      "Freddie Mercury Tribute Concert",
+      "Song: Crazy Little Thing Called Love",
+      "Co-subject: Robert Plant",
+      "Related act: Led Zeppelin",
+      "Guest vocals",
+      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+      "1992",
+      "1990s",
+      "Wembley Stadium",
+      "London",
+      "Charity concerts",
+      "Freddie Mercury tributes",
+      "Collaborations",
+      "Hard rock",
+      "International collaborations",
+      "Live"
     ],
     "dailyEligible": true,
-    "id": "music_19561"
+    "id": "music_19561",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live performances",
+        "UK music",
+        "Freddie Mercury Tribute Concert",
+        "Song: Crazy Little Thing Called Love",
+        "Co-subject: Robert Plant",
+        "Related act: Led Zeppelin",
+        "Guest vocals",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "1992",
+        "1990s",
+        "Wembley Stadium",
+        "London",
+        "Charity concerts",
+        "Freddie Mercury tributes",
+        "Collaborations",
+        "Hard rock",
+        "International collaborations",
+        "Live",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19124"
+    ]
   },
   {
     "category": "Music",
@@ -13193,11 +27653,58 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Live",
-      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      "Live performances",
+      "UK music",
+      "Freddie Mercury Tribute Concert",
+      "Song: These Are the Days of Our Lives",
+      "Co-subject: George Michael",
+      "Co-subject: Lisa Stansfield",
+      "Guest vocals",
+      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+      "1992",
+      "1990s",
+      "Wembley Stadium",
+      "London",
+      "Charity concerts",
+      "Freddie Mercury tributes",
+      "Collaborations",
+      "Duets",
+      "Pop music",
+      "Soul music",
+      "Live"
     ],
     "dailyEligible": true,
-    "id": "music_19562"
+    "id": "music_19562",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live performances",
+        "UK music",
+        "Freddie Mercury Tribute Concert",
+        "Song: These Are the Days of Our Lives",
+        "Co-subject: George Michael",
+        "Co-subject: Lisa Stansfield",
+        "Guest vocals",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "1992",
+        "1990s",
+        "Wembley Stadium",
+        "London",
+        "Charity concerts",
+        "Freddie Mercury tributes",
+        "Collaborations",
+        "Duets",
+        "Pop music",
+        "Soul music",
+        "Live",
+        "Artist: Queen",
+        "Artist: George Michael"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19290"
+    ]
   },
   {
     "category": "Music",
@@ -13215,11 +27722,56 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Live",
-      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      "Live performances",
+      "UK music",
+      "Freddie Mercury Tribute Concert",
+      "Song: We Will Rock You",
+      "Co-subject: Axl Rose",
+      "Related act: Guns N' Roses",
+      "Guest vocals",
+      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+      "1992",
+      "1990s",
+      "Wembley Stadium",
+      "London",
+      "Charity concerts",
+      "Freddie Mercury tributes",
+      "Collaborations",
+      "Hard rock",
+      "International collaborations",
+      "Live"
     ],
     "dailyEligible": true,
-    "id": "music_19563"
+    "id": "music_19563",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live performances",
+        "UK music",
+        "Freddie Mercury Tribute Concert",
+        "Song: We Will Rock You",
+        "Co-subject: Axl Rose",
+        "Related act: Guns N' Roses",
+        "Guest vocals",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "1992",
+        "1990s",
+        "Wembley Stadium",
+        "London",
+        "Charity concerts",
+        "Freddie Mercury tributes",
+        "Collaborations",
+        "Hard rock",
+        "International collaborations",
+        "Live",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19085",
+      "music_19528"
+    ]
   },
   {
     "category": "Music",
@@ -13237,11 +27789,56 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Live",
-      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      "Live performances",
+      "UK music",
+      "Freddie Mercury Tribute Concert",
+      "Co-subject: Tony Iommi",
+      "Related act: Black Sabbath",
+      "Guest guitar",
+      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+      "1992",
+      "1990s",
+      "Wembley Stadium",
+      "London",
+      "Charity concerts",
+      "Freddie Mercury tributes",
+      "Collaborations",
+      "Heavy metal",
+      "Song: Hammer to Fall",
+      "Song: Stone Cold Crazy",
+      "Co-subject: Gary Cherone",
+      "Co-subject: James Hetfield",
+      "Live"
     ],
     "dailyEligible": true,
-    "id": "music_19564"
+    "id": "music_19564",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live performances",
+        "UK music",
+        "Freddie Mercury Tribute Concert",
+        "Co-subject: Tony Iommi",
+        "Related act: Black Sabbath",
+        "Guest guitar",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "1992",
+        "1990s",
+        "Wembley Stadium",
+        "London",
+        "Charity concerts",
+        "Freddie Mercury tributes",
+        "Collaborations",
+        "Heavy metal",
+        "Song: Hammer to Fall",
+        "Song: Stone Cold Crazy",
+        "Co-subject: Gary Cherone",
+        "Co-subject: James Hetfield",
+        "Live",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -13259,12 +27856,50 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Production",
-      "christmas",
-      "Source: https://www.queenonline.com/news/press-release-thank-god-its-christmasagain"
+      "Recording credits",
+      "Christmas",
+      "UK music",
+      "Song: Thank God It's Christmas",
+      "Vocalist: Freddie Mercury",
+      "Munich",
+      "Recording locations",
+      "Christmas music",
+      "Source: https://www.queenonline.com/news/press-release-thank-god-its-christmasagain",
+      "1984",
+      "1980s",
+      "Germany",
+      "Studio: Musicland Studios",
+      "Studio recordings",
+      "Seasonal singles",
+      "Recording sessions",
+      "Production"
     ],
     "dailyEligible": true,
-    "id": "music_19565"
+    "id": "music_19565",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "Christmas",
+        "UK music",
+        "Song: Thank God It's Christmas",
+        "Vocalist: Freddie Mercury",
+        "Munich",
+        "Recording locations",
+        "Christmas music",
+        "Source: https://www.queenonline.com/news/press-release-thank-god-its-christmasagain",
+        "1984",
+        "1980s",
+        "Germany",
+        "Studio: Musicland Studios",
+        "Studio recordings",
+        "Seasonal singles",
+        "Recording sessions",
+        "Production",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -13282,12 +27917,46 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Videos",
-      "christmas",
-      "Source: https://www.queenonline.com/news/press-release-thank-god-its-christmasagain"
+      "Music videos",
+      "Christmas",
+      "UK music",
+      "2019",
+      "2010s",
+      "Song: Thank God It's Christmas",
+      "Christmas music",
+      "Promotional videos",
+      "Source: https://www.queenonline.com/news/press-release-thank-god-its-christmasagain",
+      "Animation",
+      "Animated music videos",
+      "2019 music videos",
+      "1984",
+      "Seasonal singles",
+      "Videos"
     ],
     "dailyEligible": true,
-    "id": "music_19566"
+    "id": "music_19566",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Music videos",
+        "Christmas",
+        "UK music",
+        "2019",
+        "2010s",
+        "Song: Thank God It's Christmas",
+        "Christmas music",
+        "Promotional videos",
+        "Source: https://www.queenonline.com/news/press-release-thank-god-its-christmasagain",
+        "Animation",
+        "Animated music videos",
+        "2019 music videos",
+        "1984",
+        "Seasonal singles",
+        "Videos",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -13306,11 +27975,49 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Catalogue",
-      "christmas",
-      "Source: https://www.queenonline.com/news/press-release-thank-god-its-christmasagain"
+      "Christmas",
+      "UK music",
+      "1984",
+      "1980s",
+      "Song: Thank God It's Christmas",
+      "Song: I Dream of Christmas",
+      "Demos",
+      "Christmas music",
+      "Source: https://www.queenonline.com/news/press-release-thank-god-its-christmasagain",
+      "Home demos",
+      "Unreleased recordings",
+      "Songwriting",
+      "Recording sessions",
+      "Member: Brian May",
+      "Member: Roger Taylor",
+      "Member: John Deacon"
     ],
     "dailyEligible": true,
-    "id": "music_19567"
+    "id": "music_19567",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Catalogue",
+        "Christmas",
+        "UK music",
+        "1984",
+        "1980s",
+        "Song: Thank God It's Christmas",
+        "Song: I Dream of Christmas",
+        "Demos",
+        "Christmas music",
+        "Source: https://www.queenonline.com/news/press-release-thank-god-its-christmasagain",
+        "Home demos",
+        "Unreleased recordings",
+        "Songwriting",
+        "Recording sessions",
+        "Member: Brian May",
+        "Member: Roger Taylor",
+        "Member: John Deacon",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -13328,12 +28035,54 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Production",
-      "christmas",
-      "Source: https://www.queenonline.com/news/press-release-thank-god-its-christmasagain"
+      "Recording credits",
+      "Christmas",
+      "UK music",
+      "1984",
+      "1980s",
+      "Song: Thank God It's Christmas",
+      "Recording studios",
+      "Sarm West Studios",
+      "London",
+      "Christmas music",
+      "Source: https://www.queenonline.com/news/press-release-thank-god-its-christmasagain",
+      "Studio: Sarm West Studios",
+      "Notting Hill",
+      "England",
+      "Recording sessions",
+      "Member: Brian May",
+      "Member: Roger Taylor",
+      "Member: John Deacon",
+      "Production"
     ],
     "dailyEligible": true,
-    "id": "music_19568"
+    "id": "music_19568",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Recording credits",
+        "Christmas",
+        "UK music",
+        "1984",
+        "1980s",
+        "Song: Thank God It's Christmas",
+        "Recording studios",
+        "Sarm West Studios",
+        "London",
+        "Christmas music",
+        "Source: https://www.queenonline.com/news/press-release-thank-god-its-christmasagain",
+        "Studio: Sarm West Studios",
+        "Notting Hill",
+        "England",
+        "Recording sessions",
+        "Member: Brian May",
+        "Member: Roger Taylor",
+        "Member: John Deacon",
+        "Production",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -13352,10 +28101,45 @@ const questions = [
       "Queen",
       "Artist: Queen",
       "Awards",
-      "Source: https://www.grammy.com/awards/hall-of-fame-award/"
+      "UK music",
+      "2009",
+      "2000s",
+      "Song: We Are the Champions",
+      "Song: We Will Rock You",
+      "Grammy Hall of Fame",
+      "Inductions",
+      "Source: https://www.grammy.com/awards/hall-of-fame-award/",
+      "1977",
+      "1970s",
+      "Double A-sides",
+      "Rock music",
+      "Recording Academy",
+      "Award-winning recordings"
     ],
     "dailyEligible": true,
-    "id": "music_19569"
+    "id": "music_19569",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Awards",
+        "UK music",
+        "2009",
+        "2000s",
+        "Song: We Are the Champions",
+        "Song: We Will Rock You",
+        "Grammy Hall of Fame",
+        "Inductions",
+        "Source: https://www.grammy.com/awards/hall-of-fame-award/",
+        "1977",
+        "1970s",
+        "Double A-sides",
+        "Rock music",
+        "Recording Academy",
+        "Award-winning recordings",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -13373,12 +28157,49 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Live",
+      "Live performances",
+      "1992",
+      "1990s",
+      "Freddie Mercury Tribute Concert",
+      "Related actor: Elizabeth Taylor",
+      "Speeches",
       "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
-      "Source: https://www.queenonline.com/features/the-freddie-mercury-tribute-concert-by-queen-archivist-greg-brooks-and-gary-taylor-"
+      "Source: https://www.queenonline.com/features/the-freddie-mercury-tribute-concert-by-queen-archivist-greg-brooks-and-gary-taylor-",
+      "Wembley Stadium",
+      "London",
+      "Charity concerts",
+      "Freddie Mercury tributes",
+      "Co-subject: Elizabeth Taylor",
+      "AIDS awareness",
+      "Film actors",
+      "Public speaking",
+      "Live"
     ],
     "dailyEligible": true,
-    "id": "music_19570"
+    "id": "music_19570",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live performances",
+        "1992",
+        "1990s",
+        "Freddie Mercury Tribute Concert",
+        "Related actor: Elizabeth Taylor",
+        "Speeches",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "Source: https://www.queenonline.com/features/the-freddie-mercury-tribute-concert-by-queen-archivist-greg-brooks-and-gary-taylor-",
+        "Wembley Stadium",
+        "London",
+        "Charity concerts",
+        "Freddie Mercury tributes",
+        "Co-subject: Elizabeth Taylor",
+        "AIDS awareness",
+        "Film actors",
+        "Public speaking",
+        "Live"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -13396,12 +28217,54 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Live",
+      "Live performances",
+      "UK music",
+      "Freddie Mercury Tribute Concert",
+      "BRIT Awards",
+      "Concert announcements",
       "Source: https://www.queenonline.com/live/1992-present",
-      "Source: https://www.queenonline.com/features/the-freddie-mercury-tribute-concert-by-queen-archivist-greg-brooks-and-gary-taylor-"
+      "Source: https://www.queenonline.com/features/the-freddie-mercury-tribute-concert-by-queen-archivist-greg-brooks-and-gary-taylor-",
+      "1992",
+      "1990s",
+      "Wembley Stadium",
+      "London",
+      "Charity concerts",
+      "Freddie Mercury tributes",
+      "Awards",
+      "Award ceremonies",
+      "Outstanding Contribution to Music",
+      "Member: Roger Taylor",
+      "Member: Brian May",
+      "Live"
     ],
     "dailyEligible": true,
-    "id": "music_19571"
+    "id": "music_19571",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live performances",
+        "UK music",
+        "Freddie Mercury Tribute Concert",
+        "BRIT Awards",
+        "Concert announcements",
+        "Source: https://www.queenonline.com/live/1992-present",
+        "Source: https://www.queenonline.com/features/the-freddie-mercury-tribute-concert-by-queen-archivist-greg-brooks-and-gary-taylor-",
+        "1992",
+        "1990s",
+        "Wembley Stadium",
+        "London",
+        "Charity concerts",
+        "Freddie Mercury tributes",
+        "Awards",
+        "Award ceremonies",
+        "Outstanding Contribution to Music",
+        "Member: Roger Taylor",
+        "Member: Brian May",
+        "Live",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -13419,11 +28282,56 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Live",
-      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      "Live performances",
+      "UK music",
+      "Freddie Mercury Tribute Concert",
+      "Song: Now I'm Here",
+      "Co-subject: Def Leppard",
+      "Member: Brian May",
+      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+      "1992",
+      "1990s",
+      "Wembley Stadium",
+      "London",
+      "Charity concerts",
+      "Freddie Mercury tributes",
+      "Collaborations",
+      "Guest guitar",
+      "Hard rock",
+      "Opening performances",
+      "Live"
     ],
     "dailyEligible": true,
-    "id": "music_19572"
+    "id": "music_19572",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live performances",
+        "UK music",
+        "Freddie Mercury Tribute Concert",
+        "Song: Now I'm Here",
+        "Co-subject: Def Leppard",
+        "Member: Brian May",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "1992",
+        "1990s",
+        "Wembley Stadium",
+        "London",
+        "Charity concerts",
+        "Freddie Mercury tributes",
+        "Collaborations",
+        "Guest guitar",
+        "Hard rock",
+        "Opening performances",
+        "Live",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19027",
+      "music_19504"
+    ]
   },
   {
     "category": "Music",
@@ -13441,11 +28349,52 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Live",
-      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      "Live performances",
+      "UK music",
+      "Freddie Mercury Tribute Concert",
+      "Co-subject: Extreme",
+      "Medleys",
+      "Opening performances",
+      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+      "1992",
+      "1990s",
+      "Wembley Stadium",
+      "London",
+      "Charity concerts",
+      "Freddie Mercury tributes",
+      "Cover versions",
+      "Rock music",
+      "Tribute performances",
+      "Guest performers",
+      "Live"
     ],
     "dailyEligible": true,
-    "id": "music_19573"
+    "id": "music_19573",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live performances",
+        "UK music",
+        "Freddie Mercury Tribute Concert",
+        "Co-subject: Extreme",
+        "Medleys",
+        "Opening performances",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "1992",
+        "1990s",
+        "Wembley Stadium",
+        "London",
+        "Charity concerts",
+        "Freddie Mercury tributes",
+        "Cover versions",
+        "Rock music",
+        "Tribute performances",
+        "Guest performers",
+        "Live",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -13463,12 +28412,56 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Live",
+      "Live performances",
+      "UK music",
+      "Freddie Mercury Tribute Concert",
+      "Song: All the Young Dudes",
+      "Co-subject: Ian Hunter",
+      "Related act: Mott the Hoople",
       "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
-      "Source: https://www.ultimatequeen.co.uk/queen/live-4.htm"
+      "Source: https://www.ultimatequeen.co.uk/queen/live-4.htm",
+      "1992",
+      "1990s",
+      "Wembley Stadium",
+      "London",
+      "Charity concerts",
+      "Freddie Mercury tributes",
+      "Co-subject: David Bowie",
+      "Co-subject: Mick Ronson",
+      "Collaborations",
+      "Guest vocals",
+      "Rock music",
+      "Live"
     ],
     "dailyEligible": true,
-    "id": "music_19574"
+    "id": "music_19574",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live performances",
+        "UK music",
+        "Freddie Mercury Tribute Concert",
+        "Song: All the Young Dudes",
+        "Co-subject: Ian Hunter",
+        "Related act: Mott the Hoople",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "Source: https://www.ultimatequeen.co.uk/queen/live-4.htm",
+        "1992",
+        "1990s",
+        "Wembley Stadium",
+        "London",
+        "Charity concerts",
+        "Freddie Mercury tributes",
+        "Co-subject: David Bowie",
+        "Co-subject: Mick Ronson",
+        "Collaborations",
+        "Guest vocals",
+        "Rock music",
+        "Live",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -13486,11 +28479,53 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Live",
-      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      "Live performances",
+      "UK music",
+      "Freddie Mercury Tribute Concert",
+      "Song: Heroes",
+      "Co-subject: David Bowie",
+      "Co-subject: Mick Ronson",
+      "Guest guitar",
+      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+      "1992",
+      "1990s",
+      "Wembley Stadium",
+      "London",
+      "Charity concerts",
+      "Freddie Mercury tributes",
+      "Collaborations",
+      "Rock music",
+      "Guitarists",
+      "Live"
     ],
     "dailyEligible": true,
-    "id": "music_19575"
+    "id": "music_19575",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live performances",
+        "UK music",
+        "Freddie Mercury Tribute Concert",
+        "Song: Heroes",
+        "Co-subject: David Bowie",
+        "Co-subject: Mick Ronson",
+        "Guest guitar",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "1992",
+        "1990s",
+        "Wembley Stadium",
+        "London",
+        "Charity concerts",
+        "Freddie Mercury tributes",
+        "Collaborations",
+        "Rock music",
+        "Guitarists",
+        "Live",
+        "Artist: Queen",
+        "Artist: David Bowie"
+      ]
+    }
   },
   {
     "category": "Music",
@@ -13508,12 +28543,63 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Live",
+      "Live performances",
+      "UK music",
+      "Freddie Mercury Tribute Concert",
+      "Song: '39",
+      "Song: Somebody to Love",
+      "Song: These Are the Days of Our Lives",
+      "Co-subject: George Michael",
+      "Acoustic performances",
       "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
-      "Source: https://www.ultimatequeen.co.uk/queen/live-4.htm"
+      "Source: https://www.ultimatequeen.co.uk/queen/live-4.htm",
+      "1992",
+      "1990s",
+      "Wembley Stadium",
+      "London",
+      "Charity concerts",
+      "Freddie Mercury tributes",
+      "Guest vocals",
+      "Collaborations",
+      "Setlists",
+      "Folk rock",
+      "Live"
     ],
     "dailyEligible": true,
-    "id": "music_19576"
+    "id": "music_19576",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live performances",
+        "UK music",
+        "Freddie Mercury Tribute Concert",
+        "Song: '39",
+        "Song: Somebody to Love",
+        "Song: These Are the Days of Our Lives",
+        "Co-subject: George Michael",
+        "Acoustic performances",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "Source: https://www.ultimatequeen.co.uk/queen/live-4.htm",
+        "1992",
+        "1990s",
+        "Wembley Stadium",
+        "London",
+        "Charity concerts",
+        "Freddie Mercury tributes",
+        "Guest vocals",
+        "Collaborations",
+        "Setlists",
+        "Folk rock",
+        "Live",
+        "Artist: Queen",
+        "Artist: George Michael"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19250",
+      "music_19290"
+    ]
   },
   {
     "category": "Music",
@@ -13531,11 +28617,57 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Live",
-      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      "Live performances",
+      "UK music",
+      "Freddie Mercury Tribute Concert",
+      "Song: The Show Must Go On",
+      "Co-subject: Elton John",
+      "Co-subject: Tony Iommi",
+      "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+      "1992",
+      "1990s",
+      "Wembley Stadium",
+      "London",
+      "Charity concerts",
+      "Freddie Mercury tributes",
+      "Collaborations",
+      "Guest vocals",
+      "Guest guitar",
+      "Rock music",
+      "Live"
     ],
     "dailyEligible": true,
-    "id": "music_19577"
+    "id": "music_19577",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live performances",
+        "UK music",
+        "Freddie Mercury Tribute Concert",
+        "Song: The Show Must Go On",
+        "Co-subject: Elton John",
+        "Co-subject: Tony Iommi",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "1992",
+        "1990s",
+        "Wembley Stadium",
+        "London",
+        "Charity concerts",
+        "Freddie Mercury tributes",
+        "Collaborations",
+        "Guest vocals",
+        "Guest guitar",
+        "Rock music",
+        "Live",
+        "Artist: Queen",
+        "Artist: Tony Iommi"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19221",
+      "music_19533"
+    ]
   },
   {
     "category": "Music",
@@ -13553,12 +28685,59 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Live",
+      "Live performances",
+      "UK music",
+      "Freddie Mercury Tribute Concert",
+      "Song: Tie Your Mother Down",
+      "Opening songs",
+      "Setlists",
       "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
-      "Source: https://www.ultimatequeen.co.uk/queen/live-4.htm"
+      "Source: https://www.ultimatequeen.co.uk/queen/live-4.htm",
+      "1992",
+      "1990s",
+      "Wembley Stadium",
+      "London",
+      "Charity concerts",
+      "Freddie Mercury tributes",
+      "Guest vocals",
+      "Guest guitar",
+      "Co-subject: Joe Elliott",
+      "Co-subject: Slash",
+      "Live"
     ],
     "dailyEligible": true,
-    "id": "music_19578"
+    "id": "music_19578",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Live performances",
+        "UK music",
+        "Freddie Mercury Tribute Concert",
+        "Song: Tie Your Mother Down",
+        "Opening songs",
+        "Setlists",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "Source: https://www.ultimatequeen.co.uk/queen/live-4.htm",
+        "1992",
+        "1990s",
+        "Wembley Stadium",
+        "London",
+        "Charity concerts",
+        "Freddie Mercury tributes",
+        "Guest vocals",
+        "Guest guitar",
+        "Co-subject: Joe Elliott",
+        "Co-subject: Slash",
+        "Live",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19321",
+      "music_19510",
+      "music_19558"
+    ]
   },
   {
     "category": "Music",
@@ -13576,11 +28755,51 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/charts/singles-chart/19951029/7501/"
+      "Chart achievements",
+      "UK music",
+      "1995",
+      "1990s",
+      "Song: Heaven for Everyone",
+      "UK Singles Chart",
+      "Related artist: Coolio",
+      "Related artist: L.V.",
+      "Related song: Gangsta's Paradise",
+      "Source: https://www.officialcharts.com/charts/singles-chart/19951029/7501/",
+      "Chart rivals",
+      "UK number two singles",
+      "US hip hop",
+      "Rap music",
+      "October 1995",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19579"
+    "id": "music_19579",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1995",
+        "1990s",
+        "Song: Heaven for Everyone",
+        "UK Singles Chart",
+        "Related artist: Coolio",
+        "Related artist: L.V.",
+        "Related song: Gangsta's Paradise",
+        "Source: https://www.officialcharts.com/charts/singles-chart/19951029/7501/",
+        "Chart rivals",
+        "UK number two singles",
+        "US hip hop",
+        "Rap music",
+        "October 1995",
+        "Charts",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19233"
+    ]
   },
   {
     "category": "Music",
@@ -13598,11 +28817,51 @@ const questions = [
       "Music",
       "Queen",
       "Artist: Queen",
-      "Charts",
-      "Source: https://www.officialcharts.com/charts/singles-chart/19771127/7501/"
+      "Chart achievements",
+      "UK music",
+      "1977",
+      "1970s",
+      "Song: We Are the Champions",
+      "UK Singles Chart",
+      "Related act: Wings",
+      "Related song: Mull of Kintyre",
+      "Related song: Girls' School",
+      "Source: https://www.officialcharts.com/charts/singles-chart/19771127/7501/",
+      "Chart rivals",
+      "UK number two singles",
+      "Double A-sides",
+      "November 1977",
+      "British rock",
+      "Charts"
     ],
     "dailyEligible": true,
-    "id": "music_19580"
+    "id": "music_19580",
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Queen",
+        "Chart achievements",
+        "UK music",
+        "1977",
+        "1970s",
+        "Song: We Are the Champions",
+        "UK Singles Chart",
+        "Related act: Wings",
+        "Related song: Mull of Kintyre",
+        "Related song: Girls' School",
+        "Source: https://www.officialcharts.com/charts/singles-chart/19771127/7501/",
+        "Chart rivals",
+        "UK number two singles",
+        "Double A-sides",
+        "November 1977",
+        "British rock",
+        "Charts",
+        "Artist: Queen"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_19179"
+    ]
   },
   {
     "id": "musicpic_00001",
@@ -13622,12 +28881,35 @@ const questions = [
       "Music",
       "Picture Identification",
       "Artist: Queen",
-      "Picture Round"
+      "Picture Round",
+      "UK music",
+      "Band member identification",
+      "Depicted person: Brian May",
+      "Guitarists",
+      "Portrait photography",
+      "2015",
+      "2010s"
     ],
     "picture": {
       "file": "pp_09992cc44c5e.jpg"
     },
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Queen",
+        "Music",
+        "Picture Identification",
+        "Picture Round",
+        "UK music",
+        "Band member identification",
+        "Depicted person: Brian May",
+        "Guitarists",
+        "Portrait photography",
+        "2015",
+        "2010s",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "id": "musicpic_00002",
@@ -13647,12 +28929,41 @@ const questions = [
       "Music",
       "Picture Identification",
       "Artist: Queen",
-      "Picture Round"
+      "Picture Round",
+      "UK music",
+      "1977",
+      "1970s",
+      "Band member identification",
+      "Concert photography",
+      "Lead vocals",
+      "Depicted person: Freddie Mercury",
+      "Live performances",
+      "Vocalists",
+      "Rock music"
     ],
     "picture": {
       "file": "pp_9c491b3b9e07.jpg"
     },
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Queen",
+        "Music",
+        "Picture Identification",
+        "Picture Round",
+        "UK music",
+        "1977",
+        "1970s",
+        "Band member identification",
+        "Concert photography",
+        "Lead vocals",
+        "Depicted person: Freddie Mercury",
+        "Live performances",
+        "Vocalists",
+        "Rock music",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "id": "musicpic_00003",
@@ -13672,12 +28983,39 @@ const questions = [
       "Music",
       "Picture Identification",
       "Artist: Queen",
-      "Picture Round"
+      "Picture Round",
+      "UK music",
+      "Band member identification",
+      "Bass guitar",
+      "Depicted person: John Deacon",
+      "1977",
+      "1970s",
+      "Live performances",
+      "Concert photography",
+      "Bassists"
     ],
     "picture": {
       "file": "pp_922a421047d7.jpg"
     },
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Queen",
+        "Music",
+        "Picture Identification",
+        "Picture Round",
+        "UK music",
+        "Band member identification",
+        "Bass guitar",
+        "Depicted person: John Deacon",
+        "1977",
+        "1970s",
+        "Live performances",
+        "Concert photography",
+        "Bassists",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "id": "musicpic_00004",
@@ -13697,12 +29035,35 @@ const questions = [
       "Music",
       "Picture Identification",
       "Artist: Queen",
-      "Picture Round"
+      "Picture Round",
+      "UK music",
+      "Band member identification",
+      "Concert photography",
+      "Depicted person: Roger Taylor",
+      "Vocalists",
+      "Drummers",
+      "Live performances"
     ],
     "picture": {
       "file": "pp_4265ad80f769.jpg"
     },
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Queen",
+        "Music",
+        "Picture Identification",
+        "Picture Round",
+        "UK music",
+        "Band member identification",
+        "Concert photography",
+        "Depicted person: Roger Taylor",
+        "Vocalists",
+        "Drummers",
+        "Live performances",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "id": "musicpic_00005",
@@ -13718,16 +29079,45 @@ const questions = [
     "correctAnswer": "Queen",
     "difficulty": "Medium",
     "tags": [
-      "Queen",
       "Music",
       "Picture Identification",
-      "Artist: Queen",
-      "Picture Round"
+      "Picture Round",
+      "UK music",
+      "1980",
+      "1980s",
+      "Band identification",
+      "Concert photography",
+      "Oakland",
+      "Depicted band: Queen",
+      "Live performances",
+      "California",
+      "United States",
+      "Concert venues",
+      "Rock music"
     ],
     "picture": {
       "file": "pp_09ecda296e98.jpg"
     },
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Picture Identification",
+        "Picture Round",
+        "UK music",
+        "1980",
+        "1980s",
+        "Band identification",
+        "Concert photography",
+        "Oakland",
+        "Depicted band: Queen",
+        "Live performances",
+        "California",
+        "United States",
+        "Concert venues",
+        "Rock music"
+      ]
+    }
   },
   {
     "id": "musicpic_00006",
@@ -13743,16 +29133,49 @@ const questions = [
     "correctAnswer": "Tim Staffell",
     "difficulty": "Medium",
     "tags": [
-      "Queen",
       "Music",
       "Picture Identification",
-      "Artist: Queen",
-      "Picture Round"
+      "Picture Round",
+      "2019",
+      "2010s",
+      "Related act: Smile",
+      "Ealing Blues Festival",
+      "Musician identification",
+      "Depicted person: Tim Staffell",
+      "England",
+      "London",
+      "Music festivals",
+      "Bassists",
+      "Vocalists",
+      "Live performances",
+      "Concert photography",
+      "Related artist: Tim Staffell"
     ],
     "picture": {
       "file": "pp_89c873b70560.jpg"
     },
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Picture Identification",
+        "Picture Round",
+        "2019",
+        "2010s",
+        "Related act: Smile",
+        "Ealing Blues Festival",
+        "Musician identification",
+        "Depicted person: Tim Staffell",
+        "England",
+        "London",
+        "Music festivals",
+        "Bassists",
+        "Vocalists",
+        "Live performances",
+        "Concert photography",
+        "Related artist: Tim Staffell"
+      ]
+    }
   },
   {
     "id": "musicpic_00007",
@@ -13772,12 +29195,47 @@ const questions = [
       "Music",
       "Picture Identification",
       "Artist: Queen",
-      "Picture Round"
+      "Picture Round",
+      "UK music",
+      "2005",
+      "2000s",
+      "Member: Roger Taylor",
+      "Member: Brian May",
+      "Guest singer identification",
+      "Concert photography",
+      "Depicted person: Paul Rodgers",
+      "Collaborations",
+      "Related act: Queen + Paul Rodgers",
+      "Tour photography",
+      "Live performances",
+      "Vocalists"
     ],
     "picture": {
       "file": "pp_dddfe5321a26.jpg"
     },
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Queen",
+        "Music",
+        "Picture Identification",
+        "Picture Round",
+        "UK music",
+        "2005",
+        "2000s",
+        "Member: Roger Taylor",
+        "Member: Brian May",
+        "Guest singer identification",
+        "Concert photography",
+        "Depicted person: Paul Rodgers",
+        "Collaborations",
+        "Related act: Queen + Paul Rodgers",
+        "Tour photography",
+        "Live performances",
+        "Vocalists",
+        "Artist: Queen"
+      ]
+    }
   },
   {
     "id": "musicpic_00008",
@@ -13797,12 +29255,44 @@ const questions = [
       "Music",
       "Picture Identification",
       "Artist: Queen",
-      "Picture Round"
+      "Picture Round",
+      "UK music",
+      "Glasgow",
+      "Guest singer identification",
+      "Concert photography",
+      "Depicted person: Adam Lambert",
+      "2014",
+      "2010s",
+      "Scotland",
+      "Related act: Queen + Adam Lambert",
+      "Live performances",
+      "Vocalists",
+      "Collaborations"
     ],
     "picture": {
       "file": "pp_1d26cf4881e2.jpg"
     },
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Queen",
+        "Music",
+        "Picture Identification",
+        "Picture Round",
+        "UK music",
+        "Glasgow",
+        "Guest singer identification",
+        "Concert photography",
+        "Depicted person: Adam Lambert",
+        "2014",
+        "2010s",
+        "Scotland",
+        "Related act: Queen + Adam Lambert",
+        "Live performances",
+        "Vocalists",
+        "Collaborations",
+        "Artist: Queen"
+      ]
+    }
   }
 ];
-module.exports = questions;

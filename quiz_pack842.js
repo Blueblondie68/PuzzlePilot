@@ -1,6 +1,5 @@
-'use strict';
-
-const questions = [
+// QA candidate; not approved for production
+module.exports = [
   {
     "id": "music_22260",
     "category": "Music",
@@ -19,9 +18,30 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Early career",
-      "Source: https://www.allmusic.com/artist/madonna-mn0000237205/biography"
+      "Related artist: Breakfast Club",
+      "Related person: Dan Gilroy",
+      "Early bands",
+      "Pre-solo career",
+      "Source: https://www.allmusic.com/artist/madonna-mn0000237205/biography",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Early career",
+        "Related artist: Breakfast Club",
+        "Related person: Dan Gilroy",
+        "Early bands",
+        "Pre-solo career",
+        "Source: https://www.allmusic.com/artist/madonna-mn0000237205/biography",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22261",
@@ -41,9 +61,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Early career",
-      "Source: https://www.allmusic.com/artist/madonna-mn0000237205/biography"
+      "Related artist: Emmy",
+      "Early bands",
+      "Drums",
+      "1980",
+      "1980s",
+      "Source: https://www.allmusic.com/artist/madonna-mn0000237205/biography",
+      "Co-subject artist: Stephen Bray",
+      "Musician: Stephen Bray",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Early career",
+        "Related artist: Emmy",
+        "Early bands",
+        "Drums",
+        "1980",
+        "1980s",
+        "Source: https://www.allmusic.com/artist/madonna-mn0000237205/biography",
+        "Co-subject artist: Stephen Bray",
+        "Musician: Stephen Bray",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22262",
@@ -63,9 +110,30 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Early career",
-      "Source: https://www.allmusic.com/artist/madonna-mn0000237205/biography"
+      "Label: Sire",
+      "Recording contracts",
+      "1982",
+      "1980s",
+      "Source: https://www.allmusic.com/artist/madonna-mn0000237205/biography",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Early career",
+        "Label: Sire",
+        "Recording contracts",
+        "1982",
+        "1980s",
+        "Source: https://www.allmusic.com/artist/madonna-mn0000237205/biography",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22263",
@@ -85,10 +153,32 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Singles",
+      "Song: Everybody",
+      "Debut singles",
+      "Dance-pop",
+      "Early releases",
       "Source: https://www.madonna.com/products/everybody",
-      "Source: https://www.madonna.com/products/madonna"
+      "Source: https://www.madonna.com/products/madonna",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Singles",
+        "Song: Everybody",
+        "Debut singles",
+        "Dance-pop",
+        "Early releases",
+        "Source: https://www.madonna.com/products/everybody",
+        "Source: https://www.madonna.com/products/madonna",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22264",
@@ -108,9 +198,30 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
-      "Source: https://www.madonna.com/products/madonna"
+      "Song: Everybody",
+      "Producer: Mark Kamins",
+      "Debut singles",
+      "Recording credits",
+      "Source: https://www.madonna.com/products/madonna",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Song: Everybody",
+        "Producer: Mark Kamins",
+        "Debut singles",
+        "Recording credits",
+        "Source: https://www.madonna.com/products/madonna",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22265",
@@ -130,9 +241,32 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Albums",
-      "Source: https://www.madonna.com/products/madonna"
+      "Album: Madonna (1983)",
+      "Debut albums",
+      "Studio albums",
+      "1983",
+      "1980s",
+      "Source: https://www.madonna.com/products/madonna",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Albums",
+        "Album: Madonna (1983)",
+        "Debut albums",
+        "Studio albums",
+        "1983",
+        "1980s",
+        "Source: https://www.madonna.com/products/madonna",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22266",
@@ -152,9 +286,30 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
-      "Source: https://www.madonna.com/products/madonna"
+      "Album: Madonna (1983)",
+      "Producer: Reggie Lucas",
+      "Debut albums",
+      "Recording credits",
+      "Source: https://www.madonna.com/products/madonna",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Album: Madonna (1983)",
+        "Producer: Reggie Lucas",
+        "Debut albums",
+        "Recording credits",
+        "Source: https://www.madonna.com/products/madonna",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22267",
@@ -174,9 +329,32 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Singles",
-      "Source: https://www.madonna.com/products/madonna"
+      "Song: Burning Up",
+      "Song: Physical Attraction",
+      "Double A-sides",
+      "12-inch singles",
+      "US releases",
+      "Source: https://www.madonna.com/products/madonna",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Singles",
+        "Song: Burning Up",
+        "Song: Physical Attraction",
+        "Double A-sides",
+        "12-inch singles",
+        "US releases",
+        "Source: https://www.madonna.com/products/madonna",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22268",
@@ -196,10 +374,32 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Song: Holiday",
+      "Billboard Hot 100",
+      "Chart debuts",
+      "US Singles Chart",
       "Source: https://www.madonna.com/products/holiday",
-      "Source: https://www.madonna.com/products/madonna"
+      "Source: https://www.madonna.com/products/madonna",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "US charts",
+        "Song: Holiday",
+        "Billboard Hot 100",
+        "Chart debuts",
+        "US Singles Chart",
+        "Source: https://www.madonna.com/products/holiday",
+        "Source: https://www.madonna.com/products/madonna",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22269",
@@ -219,10 +419,30 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Song: Holiday",
+      "Producer: John 'Jellybean' Benitez",
+      "Recording credits",
       "Source: https://www.madonna.com/products/holiday",
-      "Source: https://music.apple.com/us/album/madonna/80815644"
+      "Source: https://music.apple.com/us/album/madonna/80815644",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Song: Holiday",
+        "Producer: John 'Jellybean' Benitez",
+        "Recording credits",
+        "Source: https://www.madonna.com/products/holiday",
+        "Source: https://music.apple.com/us/album/madonna/80815644",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22270",
@@ -242,9 +462,34 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
-      "Source: https://www.madonna.com/products/everybody"
+      "Song: Everybody",
+      "Related person: Christopher Ciccone",
+      "Dancers",
+      "Family",
+      "Music video credits",
+      "Source: https://www.madonna.com/products/everybody",
+      "Dancer: Christopher Ciccone",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Everybody",
+        "Related person: Christopher Ciccone",
+        "Dancers",
+        "Family",
+        "Music video credits",
+        "Source: https://www.madonna.com/products/everybody",
+        "Dancer: Christopher Ciccone",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22271",
@@ -264,9 +509,28 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
-      "Source: https://www.madonna.com/products/borderline"
+      "Song: Borderline",
+      "Director: Mary Lambert",
+      "Music video directors",
+      "Source: https://www.madonna.com/products/borderline",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Borderline",
+        "Director: Mary Lambert",
+        "Music video directors",
+        "Source: https://www.madonna.com/products/borderline",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22272",
@@ -286,10 +550,34 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Reissues",
+      "Album: Madonna (1983)",
+      "Album: The First Album",
+      "Alternative titles",
+      "International editions",
+      "Debut albums",
       "Source: https://musicbrainz.org/release/b9072913-2f3f-4865-8581-9722d7d50219",
-      "Source: https://musicbrainz.org/release/2ecd3a7f-e987-3faf-99f3-aa5161592818/details"
+      "Source: https://musicbrainz.org/release/2ecd3a7f-e987-3faf-99f3-aa5161592818/details",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Reissues",
+        "Album: Madonna (1983)",
+        "Album: The First Album",
+        "Alternative titles",
+        "International editions",
+        "Debut albums",
+        "Source: https://musicbrainz.org/release/b9072913-2f3f-4865-8581-9722d7d50219",
+        "Source: https://musicbrainz.org/release/2ecd3a7f-e987-3faf-99f3-aa5161592818/details",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22273",
@@ -309,9 +597,32 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/28948/madonna/"
+      "Song: Holiday",
+      "UK Singles Chart",
+      "Chart positions",
+      "1984",
+      "1980s",
+      "Source: https://www.officialcharts.com/artist/28948/madonna/",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Holiday",
+        "UK Singles Chart",
+        "Chart positions",
+        "1984",
+        "1980s",
+        "Source: https://www.officialcharts.com/artist/28948/madonna/",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22274",
@@ -331,9 +642,32 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/28948/madonna/"
+      "Song: Lucky Star",
+      "UK Singles Chart",
+      "Chart positions",
+      "1984",
+      "1980s",
+      "Source: https://www.officialcharts.com/artist/28948/madonna/",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Lucky Star",
+        "UK Singles Chart",
+        "Chart positions",
+        "1984",
+        "1980s",
+        "Source: https://www.officialcharts.com/artist/28948/madonna/",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22275",
@@ -353,9 +687,34 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/28948/madonna/"
+      "Song: Borderline",
+      "UK Singles Chart",
+      "Chart positions",
+      "Reissues",
+      "1986",
+      "1980s",
+      "Source: https://www.officialcharts.com/artist/28948/madonna/",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Borderline",
+        "UK Singles Chart",
+        "Chart positions",
+        "Reissues",
+        "1986",
+        "1980s",
+        "Source: https://www.officialcharts.com/artist/28948/madonna/",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22276",
@@ -375,10 +734,32 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Album: Like a Virgin",
+      "Producer: Nile Rodgers",
+      "Studio albums",
+      "Recording credits",
       "Source: https://www.madonna.com/products/like-a-virgin",
-      "Source: https://albumlinernotes.com/Like_A_Virgin.html"
+      "Source: https://albumlinernotes.com/Like_A_Virgin.html",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Album: Like a Virgin",
+        "Producer: Nile Rodgers",
+        "Studio albums",
+        "Recording credits",
+        "Source: https://www.madonna.com/products/like-a-virgin",
+        "Source: https://albumlinernotes.com/Like_A_Virgin.html",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22277",
@@ -398,10 +779,32 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Like a Virgin",
+      "Songwriter: Billy Steinberg",
+      "Songwriter: Tom Kelly",
+      "Songwriting partnerships",
       "Source: https://www.madonna.com/products/remixed-and-revisited-ep",
-      "Source: https://albumlinernotes.com/Like_A_Virgin.html"
+      "Source: https://albumlinernotes.com/Like_A_Virgin.html",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Like a Virgin",
+        "Songwriter: Billy Steinberg",
+        "Songwriter: Tom Kelly",
+        "Songwriting partnerships",
+        "Source: https://www.madonna.com/products/remixed-and-revisited-ep",
+        "Source: https://albumlinernotes.com/Like_A_Virgin.html",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22278",
@@ -421,10 +824,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Like a Virgin",
+      "Venice",
+      "Italy",
+      "Filming locations",
       "Source: https://www.madonna.com/products/single-like-a-virgin",
-      "Source: https://www.northcountrypublicradio.org/news/npr/639633766/like-a-virgin-lives-on-a-winking-anthem-for-women-getting-married"
+      "Source: https://www.northcountrypublicradio.org/news/npr/639633766/like-a-virgin-lives-on-a-winking-anthem-for-women-getting-married",
+      "Place: Venice",
+      "Place: Italy",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Like a Virgin",
+        "Venice",
+        "Italy",
+        "Filming locations",
+        "Source: https://www.madonna.com/products/single-like-a-virgin",
+        "Source: https://www.northcountrypublicradio.org/news/npr/639633766/like-a-virgin-lives-on-a-winking-anthem-for-women-getting-married",
+        "Place: Venice",
+        "Place: Italy",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22279",
@@ -444,10 +873,32 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Material Girl",
+      "Film: Gentlemen Prefer Blondes",
+      "Music video inspiration",
+      "Film references",
       "Source: https://www.madonna.com/products/material-girl",
-      "Source: https://www.madonna.com/products/single-material-girl"
+      "Source: https://www.madonna.com/products/single-material-girl",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Material Girl",
+        "Film: Gentlemen Prefer Blondes",
+        "Music video inspiration",
+        "Film references",
+        "Source: https://www.madonna.com/products/material-girl",
+        "Source: https://www.madonna.com/products/single-material-girl",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22280",
@@ -467,10 +918,32 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Material Girl",
+      "Related song: Diamonds Are a Girl's Best Friend",
+      "Music video inspiration",
+      "Film references",
       "Source: https://www.madonna.com/products/material-girl",
-      "Source: https://www.madonna.com/products/single-material-girl"
+      "Source: https://www.madonna.com/products/single-material-girl",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Material Girl",
+        "Related song: Diamonds Are a Girl's Best Friend",
+        "Music video inspiration",
+        "Film references",
+        "Source: https://www.madonna.com/products/material-girl",
+        "Source: https://www.madonna.com/products/single-material-girl",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22281",
@@ -490,10 +963,32 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Album tracks",
+      "Album: Like a Virgin",
+      "Album: Madonna (1983)",
+      "Song: Shoo-Bee-Doo",
+      "Studio albums",
       "Source: https://www.madonna.com/products/like-a-virgin",
-      "Source: https://albumlinernotes.com/Like_A_Virgin.html"
+      "Source: https://albumlinernotes.com/Like_A_Virgin.html",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Album tracks",
+        "Album: Like a Virgin",
+        "Album: Madonna (1983)",
+        "Song: Shoo-Bee-Doo",
+        "Studio albums",
+        "Source: https://www.madonna.com/products/like-a-virgin",
+        "Source: https://albumlinernotes.com/Like_A_Virgin.html",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22282",
@@ -513,10 +1008,32 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Into the Groove",
+      "UK Singles Chart",
+      "Number one singles",
+      "Chart milestones",
       "Source: https://www.officialcharts.com/artist/28948/madonna/",
-      "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/"
+      "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Into the Groove",
+        "UK Singles Chart",
+        "Number one singles",
+        "Chart milestones",
+        "Source: https://www.officialcharts.com/artist/28948/madonna/",
+        "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22283",
@@ -536,10 +1053,34 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Gambler",
+      "UK Singles Chart",
+      "Chart positions",
+      "1985",
+      "1980s",
       "Source: https://www.officialcharts.com/artist/28948/madonna/",
-      "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/"
+      "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Gambler",
+        "UK Singles Chart",
+        "Chart positions",
+        "1985",
+        "1980s",
+        "Source: https://www.officialcharts.com/artist/28948/madonna/",
+        "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22284",
@@ -559,10 +1100,34 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Crazy for You",
+      "UK Singles Chart",
+      "Chart positions",
+      "1985",
+      "1980s",
       "Source: https://www.officialcharts.com/artist/28948/madonna/",
-      "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/"
+      "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Crazy for You",
+        "UK Singles Chart",
+        "Chart positions",
+        "1985",
+        "1980s",
+        "Source: https://www.officialcharts.com/artist/28948/madonna/",
+        "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22285",
@@ -582,9 +1147,32 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
-      "Source: https://albumlinernotes.com/Madonna__1983_.html"
+      "Song: Borderline",
+      "Song: Physical Attraction",
+      "Album: Madonna (1983)",
+      "Songwriter: Reggie Lucas",
+      "Recording credits",
+      "Source: https://albumlinernotes.com/Madonna__1983_.html",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Borderline",
+        "Song: Physical Attraction",
+        "Album: Madonna (1983)",
+        "Songwriter: Reggie Lucas",
+        "Recording credits",
+        "Source: https://albumlinernotes.com/Madonna__1983_.html",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22286",
@@ -604,10 +1192,32 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Holiday",
+      "Songwriter: Curtis Hudson",
+      "Songwriter: Lisa Stevens",
+      "Songwriting partnerships",
       "Source: https://albumlinernotes.com/Madonna__1983_.html",
-      "Source: https://www.youtube.com/watch?v=uGdMBRZDEAY"
+      "Source: https://www.youtube.com/watch?v=uGdMBRZDEAY",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Holiday",
+        "Songwriter: Curtis Hudson",
+        "Songwriter: Lisa Stevens",
+        "Songwriting partnerships",
+        "Source: https://albumlinernotes.com/Madonna__1983_.html",
+        "Source: https://www.youtube.com/watch?v=uGdMBRZDEAY",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22287",
@@ -627,9 +1237,30 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
-      "Source: https://www.madonna.com/products/madonna"
+      "Album: Madonna (1983)",
+      "Debut albums",
+      "Writing credits",
+      "Album tracks",
+      "Source: https://www.madonna.com/products/madonna",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Album: Madonna (1983)",
+        "Debut albums",
+        "Writing credits",
+        "Album tracks",
+        "Source: https://www.madonna.com/products/madonna",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22288",
@@ -649,9 +1280,30 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
-      "Source: https://www.madonna.com/products/madonna"
+      "Album: Madonna (1983)",
+      "Billboard 200",
+      "US Albums Chart",
+      "Chart positions",
+      "Source: https://www.madonna.com/products/madonna",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "US charts",
+        "Album: Madonna (1983)",
+        "Billboard 200",
+        "US Albums Chart",
+        "Chart positions",
+        "Source: https://www.madonna.com/products/madonna",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22289",
@@ -671,9 +1323,30 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
-      "Source: https://www.madonna.com/products/madonna"
+      "Song: Holiday",
+      "Billboard Hot 100",
+      "US Singles Chart",
+      "Chart positions",
+      "Source: https://www.madonna.com/products/madonna",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "US charts",
+        "Song: Holiday",
+        "Billboard Hot 100",
+        "US Singles Chart",
+        "Chart positions",
+        "Source: https://www.madonna.com/products/madonna",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22290",
@@ -693,9 +1366,30 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
-      "Source: https://www.madonna.com/products/madonna"
+      "Song: Lucky Star",
+      "Billboard Hot 100",
+      "US Singles Chart",
+      "Chart positions",
+      "Source: https://www.madonna.com/products/madonna",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "US charts",
+        "Song: Lucky Star",
+        "Billboard Hot 100",
+        "US Singles Chart",
+        "Chart positions",
+        "Source: https://www.madonna.com/products/madonna",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22291",
@@ -715,9 +1409,34 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
-      "Source: https://www.madonna.com/products/borderline"
+      "Song: Borderline",
+      "MTV Video Music Awards",
+      "Nominations",
+      "Best New Artist in a Video",
+      "1984",
+      "1980s",
+      "Source: https://www.madonna.com/products/borderline",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Awards",
+        "Song: Borderline",
+        "MTV Video Music Awards",
+        "Nominations",
+        "Best New Artist in a Video",
+        "1984",
+        "1980s",
+        "Source: https://www.madonna.com/products/borderline",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22292",
@@ -737,9 +1456,30 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
-      "Source: https://albumlinernotes.com/Like_A_Virgin.html"
+      "Song: Material Girl",
+      "Songwriter: Peter Brown",
+      "Songwriter: Robert Rans",
+      "Songwriting partnerships",
+      "Source: https://albumlinernotes.com/Like_A_Virgin.html",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Material Girl",
+        "Songwriter: Peter Brown",
+        "Songwriter: Robert Rans",
+        "Songwriting partnerships",
+        "Source: https://albumlinernotes.com/Like_A_Virgin.html",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22293",
@@ -759,10 +1499,32 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Dress You Up",
+      "Songwriter: Andrea LaRusso",
+      "Songwriter: Peggy Stanziale",
+      "Songwriting partnerships",
       "Source: https://musicbrainz.org/release/9b30c4a2-92f9-42b0-bc0a-d1f694bfa10d",
-      "Source: https://albumlinernotes.com/Like_A_Virgin.html"
+      "Source: https://albumlinernotes.com/Like_A_Virgin.html",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Dress You Up",
+        "Songwriter: Andrea LaRusso",
+        "Songwriter: Peggy Stanziale",
+        "Songwriting partnerships",
+        "Source: https://musicbrainz.org/release/9b30c4a2-92f9-42b0-bc0a-d1f694bfa10d",
+        "Source: https://albumlinernotes.com/Like_A_Virgin.html",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22294",
@@ -782,9 +1544,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
-      "Source: https://albumlinernotes.com/Like_A_Virgin.html"
+      "Song: Angel",
+      "Song: Over and Over",
+      "Song: Pretender",
+      "Song: Stay",
+      "Songwriting partnerships",
+      "Source: https://albumlinernotes.com/Like_A_Virgin.html",
+      "Co-subject artist: Stephen Bray",
+      "Songwriter: Stephen Bray",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Angel",
+        "Song: Over and Over",
+        "Song: Pretender",
+        "Song: Stay",
+        "Songwriting partnerships",
+        "Source: https://albumlinernotes.com/Like_A_Virgin.html",
+        "Co-subject artist: Stephen Bray",
+        "Songwriter: Stephen Bray",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22295",
@@ -804,9 +1593,30 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
-      "Source: https://albumlinernotes.com/Like_A_Virgin.html"
+      "Song: Material Girl",
+      "Musician: Bernard Edwards",
+      "Bass guitar",
+      "Recording credits",
+      "Source: https://albumlinernotes.com/Like_A_Virgin.html",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Musicians",
+        "Song: Material Girl",
+        "Musician: Bernard Edwards",
+        "Bass guitar",
+        "Recording credits",
+        "Source: https://albumlinernotes.com/Like_A_Virgin.html",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22296",
@@ -826,10 +1636,34 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Song: Like a Virgin",
+      "Musician: Tony Thompson",
+      "Related artist: Chic",
+      "Drums",
+      "Recording credits",
       "Source: https://musicbrainz.org/release/9b30c4a2-92f9-42b0-bc0a-d1f694bfa10d",
-      "Source: https://albumlinernotes.com/Like_A_Virgin.html"
+      "Source: https://albumlinernotes.com/Like_A_Virgin.html",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Musicians",
+        "Song: Like a Virgin",
+        "Musician: Tony Thompson",
+        "Related artist: Chic",
+        "Drums",
+        "Recording credits",
+        "Source: https://musicbrainz.org/release/9b30c4a2-92f9-42b0-bc0a-d1f694bfa10d",
+        "Source: https://albumlinernotes.com/Like_A_Virgin.html",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22297",
@@ -849,9 +1683,30 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
-      "Source: https://albumlinernotes.com/Like_A_Virgin.html"
+      "Song: Shoo-Bee-Doo",
+      "Musician: Lenny Pickett",
+      "Saxophone",
+      "Recording credits",
+      "Source: https://albumlinernotes.com/Like_A_Virgin.html",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Musicians",
+        "Song: Shoo-Bee-Doo",
+        "Musician: Lenny Pickett",
+        "Saxophone",
+        "Recording credits",
+        "Source: https://albumlinernotes.com/Like_A_Virgin.html",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22298",
@@ -871,9 +1726,30 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
-      "Source: https://albumlinernotes.com/Like_A_Virgin.html"
+      "Song: Dress You Up",
+      "Musician: Jimmy Bralower",
+      "Drum machines",
+      "Recording credits",
+      "Source: https://albumlinernotes.com/Like_A_Virgin.html",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Song: Dress You Up",
+        "Musician: Jimmy Bralower",
+        "Drum machines",
+        "Recording credits",
+        "Source: https://albumlinernotes.com/Like_A_Virgin.html",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22299",
@@ -893,9 +1769,30 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
-      "Source: https://albumlinernotes.com/Like_A_Virgin.html"
+      "Album: Like a Virgin",
+      "Engineer: Jason Corsaro",
+      "Audio mixing",
+      "Recording credits",
+      "Source: https://albumlinernotes.com/Like_A_Virgin.html",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Album: Like a Virgin",
+        "Engineer: Jason Corsaro",
+        "Audio mixing",
+        "Recording credits",
+        "Source: https://albumlinernotes.com/Like_A_Virgin.html",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22300",
@@ -915,9 +1812,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Artwork",
-      "Source: https://albumlinernotes.com/Like_A_Virgin.html"
+      "Album: Like a Virgin",
+      "Photographer: Steven Meisel",
+      "Album artwork",
+      "Photography",
+      "Source: https://albumlinernotes.com/Like_A_Virgin.html",
+      "1984",
+      "1980s",
+      "Photography credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Artwork",
+        "Album: Like a Virgin",
+        "Photographer: Steven Meisel",
+        "Album artwork",
+        "Photography",
+        "Source: https://albumlinernotes.com/Like_A_Virgin.html",
+        "1984",
+        "1980s",
+        "Photography credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22301",
@@ -937,9 +1861,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Album tracks",
-      "Source: https://albumlinernotes.com/Like_A_Virgin.html"
+      "Album: Like a Virgin",
+      "Song: Stay",
+      "Track sequencing",
+      "Vinyl albums",
+      "Source: https://albumlinernotes.com/Like_A_Virgin.html",
+      "1984",
+      "1980s",
+      "Album closing tracks",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Album tracks",
+        "Album: Like a Virgin",
+        "Song: Stay",
+        "Track sequencing",
+        "Vinyl albums",
+        "Source: https://albumlinernotes.com/Like_A_Virgin.html",
+        "1984",
+        "1980s",
+        "Album closing tracks",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22302",
@@ -959,10 +1910,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Song: Crazy for You",
+      "Grammy Awards",
+      "Award nominations",
+      "Career milestones",
       "Source: https://www.madonna.com/products/crazy-for-you",
-      "Source: https://www.grammy.com/news/madonna-albums-songs-celebration-tour-queen-of-pop-legacy-40th-anniversary/"
+      "Source: https://www.grammy.com/news/madonna-albums-songs-celebration-tour-queen-of-pop-legacy-40th-anniversary/",
+      "Grammy nominations",
+      "Singles",
+      "1980s",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Awards",
+        "Song: Crazy for You",
+        "Grammy Awards",
+        "Award nominations",
+        "Career milestones",
+        "Source: https://www.madonna.com/products/crazy-for-you",
+        "Source: https://www.grammy.com/news/madonna-albums-songs-celebration-tour-queen-of-pop-legacy-40th-anniversary/",
+        "Grammy nominations",
+        "Singles",
+        "1980s",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22303",
@@ -982,10 +1961,53 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Soundtracks",
+      "Film: Vision Quest",
+      "Song: Crazy for You",
+      "Song: Gambler",
+      "Film soundtracks",
+      "1985",
+      "1980s",
       "Source: https://www.madonna.com/products/gambler",
-      "Source: https://drownedmadonna.com/singles/gambler"
+      "Source: https://drownedmadonna.com/singles/gambler",
+      "Soundtrack contributions",
+      "Film music",
+      "Cross-category: Film",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Soundtracks",
+        "Film: Vision Quest",
+        "Song: Crazy for You",
+        "Song: Gambler",
+        "Film soundtracks",
+        "1985",
+        "1980s",
+        "Source: https://www.madonna.com/products/gambler",
+        "Source: https://drownedmadonna.com/singles/gambler",
+        "Soundtrack contributions",
+        "Film music",
+        "Cross-category: Film",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ],
+      "Film": [
+        "Film",
+        "Soundtracks",
+        "Film: Vision Quest",
+        "Film soundtracks",
+        "1985",
+        "1980s",
+        "Soundtrack contributions",
+        "Film music",
+        "Cross-category: Film"
+      ]
+    }
   },
   {
     "id": "music_22304",
@@ -1005,10 +2027,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Song: Gambler",
+      "Producer: John 'Jellybean' Benitez",
+      "Recording credits",
+      "1985",
+      "1980s",
       "Source: https://www.madonna.com/products/gambler",
-      "Source: https://drownedmadonna.com/singles/gambler"
+      "Source: https://drownedmadonna.com/singles/gambler",
+      "Singles",
+      "Soundtrack recordings",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Song: Gambler",
+        "Producer: John 'Jellybean' Benitez",
+        "Recording credits",
+        "1985",
+        "1980s",
+        "Source: https://www.madonna.com/products/gambler",
+        "Source: https://drownedmadonna.com/singles/gambler",
+        "Singles",
+        "Soundtrack recordings",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22305",
@@ -1028,10 +2078,43 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Desperately Seeking Susan",
+      "Director: Susan Seidelman",
+      "Film directors",
+      "Acting career",
       "Source: https://www.bfi.org.uk/film/762b8fa4-a376-5524-9724-465c9348e960/desperately-seeking-susan",
-      "Source: https://catalog.afi.com/Film/67288-DESPERATELY-SEEKING-SUSAN"
+      "Source: https://catalog.afi.com/Film/67288-DESPERATELY-SEEKING-SUSAN",
+      "Primary subject: Desperately Seeking Susan",
+      "Related actor: Madonna",
+      "Cross-category: Film",
+      "Film production"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film",
+        "Film: Desperately Seeking Susan",
+        "Director: Susan Seidelman",
+        "Film directors",
+        "Acting career",
+        "Source: https://www.bfi.org.uk/film/762b8fa4-a376-5524-9724-465c9348e960/desperately-seeking-susan",
+        "Source: https://catalog.afi.com/Film/67288-DESPERATELY-SEEKING-SUSAN",
+        "Primary subject: Desperately Seeking Susan",
+        "Related actor: Madonna",
+        "Cross-category: Film",
+        "Film production"
+      ],
+      "Film": [
+        "Film",
+        "Film: Desperately Seeking Susan",
+        "Director: Susan Seidelman",
+        "Film directors",
+        "Cross-category: Film",
+        "Film production"
+      ]
+    }
   },
   {
     "id": "music_22306",
@@ -1051,10 +2134,45 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Desperately Seeking Susan",
+      "Related actor: Rosanna Arquette",
+      "Character: Roberta Glass",
+      "Film casts",
+      "Acting career",
       "Source: https://catalog.afi.com/Catalog/moviedetails/67288/",
-      "Source: https://catalog.afi.com/Film/67288-DESPERATELY-SEEKING-SUSAN"
+      "Source: https://catalog.afi.com/Film/67288-DESPERATELY-SEEKING-SUSAN",
+      "Primary subject: Desperately Seeking Susan",
+      "Related actor: Madonna",
+      "Cross-category: Film",
+      "Actor-character identification"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film",
+        "Film: Desperately Seeking Susan",
+        "Related actor: Rosanna Arquette",
+        "Character: Roberta Glass",
+        "Film casts",
+        "Acting career",
+        "Source: https://catalog.afi.com/Catalog/moviedetails/67288/",
+        "Source: https://catalog.afi.com/Film/67288-DESPERATELY-SEEKING-SUSAN",
+        "Primary subject: Desperately Seeking Susan",
+        "Related actor: Madonna",
+        "Cross-category: Film",
+        "Actor-character identification"
+      ],
+      "Film": [
+        "Film",
+        "Film: Desperately Seeking Susan",
+        "Character: Roberta Glass",
+        "Film casts",
+        "Cross-category: Film",
+        "Actor-character identification"
+      ]
+    }
   },
   {
     "id": "music_22307",
@@ -1074,10 +2192,45 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Desperately Seeking Susan",
+      "Related actor: Aidan Quinn",
+      "Character: Dez",
+      "Film casts",
+      "Acting career",
       "Source: https://catalog.afi.com/Catalog/moviedetails/67288/",
-      "Source: https://catalog.afi.com/Film/67288-DESPERATELY-SEEKING-SUSAN"
+      "Source: https://catalog.afi.com/Film/67288-DESPERATELY-SEEKING-SUSAN",
+      "Primary subject: Desperately Seeking Susan",
+      "Related actor: Madonna",
+      "Cross-category: Film",
+      "Actor-character identification"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film",
+        "Film: Desperately Seeking Susan",
+        "Related actor: Aidan Quinn",
+        "Character: Dez",
+        "Film casts",
+        "Acting career",
+        "Source: https://catalog.afi.com/Catalog/moviedetails/67288/",
+        "Source: https://catalog.afi.com/Film/67288-DESPERATELY-SEEKING-SUSAN",
+        "Primary subject: Desperately Seeking Susan",
+        "Related actor: Madonna",
+        "Cross-category: Film",
+        "Actor-character identification"
+      ],
+      "Film": [
+        "Film",
+        "Film: Desperately Seeking Susan",
+        "Character: Dez",
+        "Film casts",
+        "Cross-category: Film",
+        "Actor-character identification"
+      ]
+    }
   },
   {
     "id": "music_22308",
@@ -1097,10 +2250,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: The Virgin Tour",
+      "Related act: Beastie Boys",
+      "Support acts",
+      "1985",
+      "1980s",
       "Source: https://www.seattlemet.com/arts-and-culture/2012/09/before-they-were-stars-madonnas-virgin-tour-in-seattle-october-2012",
-      "Source: https://www.kiro7.com/news/seattleinsider/246269409/"
+      "Source: https://www.kiro7.com/news/seattleinsider/246269409/",
+      "Related artist: Beastie Boys",
+      "Tour support: Beastie Boys",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: The Virgin Tour",
+        "Related act: Beastie Boys",
+        "Support acts",
+        "1985",
+        "1980s",
+        "Source: https://www.seattlemet.com/arts-and-culture/2012/09/before-they-were-stars-madonnas-virgin-tour-in-seattle-october-2012",
+        "Source: https://www.kiro7.com/news/seattleinsider/246269409/",
+        "Related artist: Beastie Boys",
+        "Tour support: Beastie Boys",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22309",
@@ -1120,9 +2303,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
-      "Source: https://www.kiro7.com/news/seattleinsider/246269409/"
+      "Tour: The Virgin Tour",
+      "Seattle",
+      "United States",
+      "Tour opening shows",
+      "Source: https://www.kiro7.com/news/seattleinsider/246269409/",
+      "1985",
+      "1980s",
+      "Tour locations",
+      "Opening concerts",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: The Virgin Tour",
+        "Seattle",
+        "United States",
+        "Tour opening shows",
+        "Source: https://www.kiro7.com/news/seattleinsider/246269409/",
+        "1985",
+        "1980s",
+        "Tour locations",
+        "Opening concerts",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22310",
@@ -1142,9 +2354,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
-      "Source: https://www.kiro7.com/news/seattleinsider/246269409/"
+      "Tour: The Virgin Tour",
+      "Song: Dress You Up",
+      "Setlists",
+      "Opening songs",
+      "Source: https://www.kiro7.com/news/seattleinsider/246269409/",
+      "1985",
+      "1980s",
+      "Live performances",
+      "Tour opening songs",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: The Virgin Tour",
+        "Song: Dress You Up",
+        "Setlists",
+        "Opening songs",
+        "Source: https://www.kiro7.com/news/seattleinsider/246269409/",
+        "1985",
+        "1980s",
+        "Live performances",
+        "Tour opening songs",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22311",
@@ -1164,10 +2405,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Concert films",
+      "Film: Madonna Live: The Virgin Tour",
+      "Tour: The Virgin Tour",
+      "Detroit",
+      "United States",
+      "Filming locations",
       "Source: https://drownedmadonna.com/home-videos/the-virgin-tour",
-      "Source: https://drownedmadonna.com/videos/dress-you-up"
+      "Source: https://drownedmadonna.com/videos/dress-you-up",
+      "1985",
+      "1980s",
+      "Live performances",
+      "Cross-category: Film",
+      "Concert recordings",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Concert films",
+        "Film: Madonna Live: The Virgin Tour",
+        "Tour: The Virgin Tour",
+        "Detroit",
+        "United States",
+        "Filming locations",
+        "Source: https://drownedmadonna.com/home-videos/the-virgin-tour",
+        "Source: https://drownedmadonna.com/videos/dress-you-up",
+        "1985",
+        "1980s",
+        "Live performances",
+        "Cross-category: Film",
+        "Concert recordings",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22312",
@@ -1187,10 +2462,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Dress You Up",
+      "Director: Danny Kleinman",
+      "Live performances",
+      "Music video directors",
       "Source: https://www.madonna.com/products/single-dress-you-up",
-      "Source: https://drownedmadonna.com/videos/dress-you-up"
+      "Source: https://drownedmadonna.com/videos/dress-you-up",
+      "1980s",
+      "Concert footage",
+      "Directing credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Dress You Up",
+        "Director: Danny Kleinman",
+        "Live performances",
+        "Music video directors",
+        "Source: https://www.madonna.com/products/single-dress-you-up",
+        "Source: https://drownedmadonna.com/videos/dress-you-up",
+        "1980s",
+        "Concert footage",
+        "Directing credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22313",
@@ -1210,10 +2513,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: The Virgin Tour",
+      "Musician: Patrick Leonard",
+      "Musical directors",
+      "Live performances",
       "Source: https://en.wikipedia.org/wiki/The_Virgin_Tour",
-      "Source: https://www.musicradar.com/artists/i-hired-all-the-musicians-and-the-engineers-and-pretty-much-made-the-record-songwriter-and-producer-patrick-leonard-discusses-his-role-on-madonnas-like-a-prayer-and-says-that-he-hasnt-listened-to-any-of-her-later-albums"
+      "Source: https://www.musicradar.com/artists/i-hired-all-the-musicians-and-the-engineers-and-pretty-much-made-the-record-songwriter-and-producer-patrick-leonard-discusses-his-role-on-madonnas-like-a-prayer-and-says-that-he-hasnt-listened-to-any-of-her-later-albums",
+      "1985",
+      "1980s",
+      "Musical director: Patrick Leonard",
+      "Tour personnel",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: The Virgin Tour",
+        "Musician: Patrick Leonard",
+        "Musical directors",
+        "Live performances",
+        "Source: https://en.wikipedia.org/wiki/The_Virgin_Tour",
+        "Source: https://www.musicradar.com/artists/i-hired-all-the-musicians-and-the-engineers-and-pretty-much-made-the-record-songwriter-and-producer-patrick-leonard-discusses-his-role-on-madonnas-like-a-prayer-and-says-that-he-hasnt-listened-to-any-of-her-later-albums",
+        "1985",
+        "1980s",
+        "Musical director: Patrick Leonard",
+        "Tour personnel",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22314",
@@ -1233,9 +2566,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
-      "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      "Song: Into the Groove",
+      "Song: Everybody",
+      "Song: Shoo-Bee-Doo",
+      "12-inch singles",
+      "UK releases",
+      "Source: https://www.45cat.com/12single/artist/madonna/uk",
+      "1980s",
+      "Physical singles",
+      "UK singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "B-sides",
+        "Song: Into the Groove",
+        "Song: Everybody",
+        "Song: Shoo-Bee-Doo",
+        "12-inch singles",
+        "UK releases",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk",
+        "1980s",
+        "Physical singles",
+        "UK singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22315",
@@ -1255,9 +2617,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
-      "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      "Song: Holiday",
+      "Song: Think of Me",
+      "12-inch singles",
+      "UK releases",
+      "Reissues",
+      "1985",
+      "1980s",
+      "Source: https://www.45cat.com/12single/artist/madonna/uk",
+      "Physical singles",
+      "UK singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "B-sides",
+        "Song: Holiday",
+        "Song: Think of Me",
+        "12-inch singles",
+        "UK releases",
+        "Reissues",
+        "1985",
+        "1980s",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk",
+        "Physical singles",
+        "UK singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22316",
@@ -1277,9 +2670,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
-      "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      "Song: Angel",
+      "Song: Burning Up",
+      "12-inch singles",
+      "UK releases",
+      "Source: https://www.45cat.com/12single/artist/madonna/uk",
+      "1980s",
+      "Physical singles",
+      "Catalogue number: W 8881 T",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "B-sides",
+        "Song: Angel",
+        "Song: Burning Up",
+        "12-inch singles",
+        "UK releases",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk",
+        "1980s",
+        "Physical singles",
+        "Catalogue number: W 8881 T",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22317",
@@ -1299,9 +2719,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
-      "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      "Song: Dress You Up",
+      "Remix: The 12-inch Formal Mix",
+      "12-inch singles",
+      "UK releases",
+      "Extended mixes",
+      "Source: https://www.45cat.com/12single/artist/madonna/uk",
+      "1980s",
+      "Physical singles",
+      "Catalogue number: W 8848 T",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Remixes",
+        "Song: Dress You Up",
+        "Remix: The 12-inch Formal Mix",
+        "12-inch singles",
+        "UK releases",
+        "Extended mixes",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk",
+        "1980s",
+        "Physical singles",
+        "Catalogue number: W 8848 T",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22318",
@@ -1321,9 +2770,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
-      "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      "Song: Dress You Up",
+      "Song: I Know It",
+      "12-inch singles",
+      "UK releases",
+      "Instrumental mixes",
+      "Source: https://www.45cat.com/12single/artist/madonna/uk",
+      "1980s",
+      "Physical singles",
+      "UK singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "B-sides",
+        "Song: Dress You Up",
+        "Song: I Know It",
+        "12-inch singles",
+        "UK releases",
+        "Instrumental mixes",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk",
+        "1980s",
+        "Physical singles",
+        "UK singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22319",
@@ -1343,9 +2821,37 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
-      "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      "Song: Gambler",
+      "Related song: Nature of the Beach",
+      "Related act: Black 'N Blue",
+      "12-inch singles",
+      "UK releases",
+      "Source: https://www.45cat.com/12single/artist/madonna/uk",
+      "Related artist: Black 'N Blue",
+      "Incidental artist: Black 'N Blue",
+      "Other-artist B-sides",
+      "Soundtrack releases",
+      "Primary subject: Black 'N Blue"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "B-sides",
+        "Song: Gambler",
+        "Related song: Nature of the Beach",
+        "Related act: Black 'N Blue",
+        "12-inch singles",
+        "UK releases",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk",
+        "Related artist: Black 'N Blue",
+        "Incidental artist: Black 'N Blue",
+        "Other-artist B-sides",
+        "Soundtrack releases",
+        "Primary subject: Black 'N Blue"
+      ]
+    }
   },
   {
     "id": "music_22320",
@@ -1365,9 +2871,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Record labels",
-      "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      "Song: Gambler",
+      "Record label: Geffen",
+      "UK releases",
+      "Singles",
+      "Source: https://www.45cat.com/12single/artist/madonna/uk",
+      "Label: Geffen",
+      "1980s",
+      "UK singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Record labels",
+        "Song: Gambler",
+        "Record label: Geffen",
+        "UK releases",
+        "Singles",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk",
+        "Label: Geffen",
+        "1980s",
+        "UK singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22321",
@@ -1387,9 +2920,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Singles",
-      "Source: https://www.madonna.com/products/true-blue"
+      "Song: Live to Tell",
+      "Album: True Blue",
+      "Lead singles",
+      "Studio albums",
+      "Source: https://www.madonna.com/products/true-blue",
+      "1986",
+      "1980s",
+      "Album release campaigns",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Singles",
+        "Song: Live to Tell",
+        "Album: True Blue",
+        "Lead singles",
+        "Studio albums",
+        "Source: https://www.madonna.com/products/true-blue",
+        "1986",
+        "1980s",
+        "Album release campaigns",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22322",
@@ -1409,10 +2969,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Live to Tell",
+      "Co-subject: Patrick Leonard",
+      "Songwriting partnerships",
       "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
-      "Source: https://albumlinernotes.com/True_Blue.html"
+      "Source: https://albumlinernotes.com/True_Blue.html",
+      "1986",
+      "1980s",
+      "Co-subject artist: Patrick Leonard",
+      "Songwriter: Patrick Leonard",
+      "Co-writing",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Live to Tell",
+        "Co-subject: Patrick Leonard",
+        "Songwriting partnerships",
+        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
+        "Source: https://albumlinernotes.com/True_Blue.html",
+        "1986",
+        "1980s",
+        "Co-subject artist: Patrick Leonard",
+        "Songwriter: Patrick Leonard",
+        "Co-writing",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22323",
@@ -1432,10 +3022,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Song: Live to Tell",
+      "Musician: Jonathan Moffett",
+      "Drums",
+      "Recording credits",
       "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
-      "Source: https://albumlinernotes.com/True_Blue.html"
+      "Source: https://albumlinernotes.com/True_Blue.html",
+      "1986",
+      "1980s",
+      "Drummer: Jonathan Moffett",
+      "Session musicians",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Musicians",
+        "Song: Live to Tell",
+        "Musician: Jonathan Moffett",
+        "Drums",
+        "Recording credits",
+        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
+        "Source: https://albumlinernotes.com/True_Blue.html",
+        "1986",
+        "1980s",
+        "Drummer: Jonathan Moffett",
+        "Session musicians",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22324",
@@ -1455,10 +3075,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Song: Live to Tell",
+      "Musician: Bruce Gaitsch",
+      "Guitar",
+      "Recording credits",
       "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
-      "Source: https://albumlinernotes.com/True_Blue.html"
+      "Source: https://albumlinernotes.com/True_Blue.html",
+      "1986",
+      "1980s",
+      "Guitarist: Bruce Gaitsch",
+      "Session musicians",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Musicians",
+        "Song: Live to Tell",
+        "Musician: Bruce Gaitsch",
+        "Guitar",
+        "Recording credits",
+        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
+        "Source: https://albumlinernotes.com/True_Blue.html",
+        "1986",
+        "1980s",
+        "Guitarist: Bruce Gaitsch",
+        "Session musicians",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22325",
@@ -1478,10 +3128,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Song: Live to Tell",
+      "Engineer: Michael Verdick",
+      "Audio mixing",
+      "Recording credits",
       "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
-      "Source: https://albumlinernotes.com/True_Blue.html"
+      "Source: https://albumlinernotes.com/True_Blue.html",
+      "1986",
+      "1980s",
+      "Mixing engineer: Michael Verdick",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Song: Live to Tell",
+        "Engineer: Michael Verdick",
+        "Audio mixing",
+        "Recording credits",
+        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
+        "Source: https://albumlinernotes.com/True_Blue.html",
+        "1986",
+        "1980s",
+        "Mixing engineer: Michael Verdick",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22326",
@@ -1501,10 +3179,52 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Album: True Blue",
+      "Song: Where's the Party",
+      "Co-subject: Patrick Leonard",
+      "Co-subject: Stephen Bray",
+      "Co-production",
       "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
-      "Source: https://albumlinernotes.com/True_Blue.html"
+      "Source: https://albumlinernotes.com/True_Blue.html",
+      "1986",
+      "1980s",
+      "Co-subject artist: Patrick Leonard",
+      "Co-subject artist: Stephen Bray",
+      "Songwriter: Patrick Leonard",
+      "Songwriter: Stephen Bray",
+      "Producer: Patrick Leonard",
+      "Producer: Stephen Bray",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Album: True Blue",
+        "Song: Where's the Party",
+        "Co-subject: Patrick Leonard",
+        "Co-subject: Stephen Bray",
+        "Co-production",
+        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
+        "Source: https://albumlinernotes.com/True_Blue.html",
+        "1986",
+        "1980s",
+        "Co-subject artist: Patrick Leonard",
+        "Co-subject artist: Stephen Bray",
+        "Songwriter: Patrick Leonard",
+        "Songwriter: Stephen Bray",
+        "Producer: Patrick Leonard",
+        "Producer: Stephen Bray",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Patrick Leonard",
+        "Artist: Stephen Bray"
+      ]
+    }
   },
   {
     "id": "music_22327",
@@ -1524,10 +3244,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Album tracks",
+      "Album: True Blue",
+      "Song: Love Makes the World Go Round",
+      "Track sequencing",
+      "Studio albums",
       "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
-      "Source: https://www.madonna.com/products/true-blue"
+      "Source: https://www.madonna.com/products/true-blue",
+      "1986",
+      "1980s",
+      "Album closing tracks",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Album tracks",
+        "Album: True Blue",
+        "Song: Love Makes the World Go Round",
+        "Track sequencing",
+        "Studio albums",
+        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
+        "Source: https://www.madonna.com/products/true-blue",
+        "1986",
+        "1980s",
+        "Album closing tracks",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22328",
@@ -1547,9 +3295,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
-      "Source: https://www.madonna.com/products/true-blue"
+      "Song: True Blue",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
+      "Source: https://www.madonna.com/products/true-blue",
+      "1986",
+      "1980s",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "US charts",
+        "Song: True Blue",
+        "Billboard Hot 100",
+        "US singles chart",
+        "Chart positions",
+        "Source: https://www.madonna.com/products/true-blue",
+        "1986",
+        "1980s",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22329",
@@ -1569,10 +3344,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Live to Tell",
+      "UK singles chart",
+      "Chart positions",
+      "1986",
+      "1980s",
       "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
-      "Source: https://www.officialcharts.com/artist/28948/madonna/"
+      "Source: https://www.officialcharts.com/artist/28948/madonna/",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Live to Tell",
+        "UK singles chart",
+        "Chart positions",
+        "1986",
+        "1980s",
+        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+        "Source: https://www.officialcharts.com/artist/28948/madonna/",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22330",
@@ -1592,10 +3393,34 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Open Your Heart",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
-      "Source: https://www.officialcharts.com/artist/28948/madonna/"
+      "Source: https://www.officialcharts.com/artist/28948/madonna/",
+      "1980s",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Open Your Heart",
+        "UK singles chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+        "Source: https://www.officialcharts.com/artist/28948/madonna/",
+        "1980s",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22331",
@@ -1615,9 +3440,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
-      "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      "Song: Papa Don't Preach",
+      "Song: Ain't No Big Deal",
+      "12-inch singles",
+      "UK releases",
+      "Extended mixes",
+      "Source: https://www.45cat.com/12single/artist/madonna/uk",
+      "1986",
+      "1980s",
+      "Physical singles",
+      "UK singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "B-sides",
+        "Song: Papa Don't Preach",
+        "Song: Ain't No Big Deal",
+        "12-inch singles",
+        "UK releases",
+        "Extended mixes",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk",
+        "1986",
+        "1980s",
+        "Physical singles",
+        "UK singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22332",
@@ -1637,9 +3493,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
-      "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      "Song: True Blue",
+      "Song: Holiday",
+      "12-inch singles",
+      "UK releases",
+      "Source: https://www.45cat.com/12single/artist/madonna/uk",
+      "1986",
+      "1980s",
+      "Physical singles",
+      "UK singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "B-sides",
+        "Song: True Blue",
+        "Song: Holiday",
+        "12-inch singles",
+        "UK releases",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk",
+        "1986",
+        "1980s",
+        "Physical singles",
+        "UK singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22333",
@@ -1659,9 +3544,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
-      "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      "Song: Open Your Heart",
+      "Song: Lucky Star",
+      "12-inch singles",
+      "UK releases",
+      "Source: https://www.45cat.com/12single/artist/madonna/uk",
+      "1980s",
+      "Physical singles",
+      "UK singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "B-sides",
+        "Song: Open Your Heart",
+        "Song: Lucky Star",
+        "12-inch singles",
+        "UK releases",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk",
+        "1980s",
+        "Physical singles",
+        "UK singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22334",
@@ -1681,9 +3593,32 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
-      "Source: https://www.youtube.com/watch?v=snsTmi9N9Gs"
+      "Song: Open Your Heart",
+      "Director: Jean-Baptiste Mondino",
+      "Music video directors",
+      "Source: https://www.youtube.com/watch?v=snsTmi9N9Gs",
+      "1980s",
+      "Directing credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Open Your Heart",
+        "Director: Jean-Baptiste Mondino",
+        "Music video directors",
+        "Source: https://www.youtube.com/watch?v=snsTmi9N9Gs",
+        "1980s",
+        "Directing credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22335",
@@ -1703,10 +3638,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
+      "Song: True Blue",
+      "Remix: The Color Mix",
+      "Remixer: Shep Pettibone",
+      "Extended mixes",
       "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
-      "Source: https://musicbrainz.org/release/4f430f03-75ff-329c-9c0d-8feb51eb13d3"
+      "Source: https://musicbrainz.org/release/4f430f03-75ff-329c-9c0d-8feb51eb13d3",
+      "1986",
+      "1980s",
+      "Remixing credits",
+      "12-inch mixes",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Remixes",
+        "Song: True Blue",
+        "Remix: The Color Mix",
+        "Remixer: Shep Pettibone",
+        "Extended mixes",
+        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
+        "Source: https://musicbrainz.org/release/4f430f03-75ff-329c-9c0d-8feb51eb13d3",
+        "1986",
+        "1980s",
+        "Remixing credits",
+        "12-inch mixes",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22336",
@@ -1726,10 +3691,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
+      "Song: La Isla Bonita",
+      "Album: True Blue",
+      "Remixer: Chris Lord-Alge",
+      "Reissues",
+      "2001",
+      "2000s",
       "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
-      "Source: https://musicbrainz.org/release/4f430f03-75ff-329c-9c0d-8feb51eb13d3"
+      "Source: https://musicbrainz.org/release/4f430f03-75ff-329c-9c0d-8feb51eb13d3",
+      "Remixing credits",
+      "Expanded editions",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Remixes",
+        "Song: La Isla Bonita",
+        "Album: True Blue",
+        "Remixer: Chris Lord-Alge",
+        "Reissues",
+        "2001",
+        "2000s",
+        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
+        "Source: https://musicbrainz.org/release/4f430f03-75ff-329c-9c0d-8feb51eb13d3",
+        "Remixing credits",
+        "Expanded editions",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22337",
@@ -1749,9 +3744,34 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
-      "Source: https://www.madonna.com/products/true-blue"
+      "Song: La Isla Bonita",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
+      "Source: https://www.madonna.com/products/true-blue",
+      "1980s",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "US charts",
+        "Song: La Isla Bonita",
+        "Billboard Hot 100",
+        "US singles chart",
+        "Chart positions",
+        "Source: https://www.madonna.com/products/true-blue",
+        "1980s",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22338",
@@ -1771,9 +3791,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Artwork",
-      "Source: https://albumlinernotes.com/True_Blue.html"
+      "Album: True Blue",
+      "Photographer: Herb Ritts",
+      "Album artwork",
+      "Photography",
+      "Source: https://albumlinernotes.com/True_Blue.html",
+      "1986",
+      "1980s",
+      "Photography credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Artwork",
+        "Album: True Blue",
+        "Photographer: Herb Ritts",
+        "Album artwork",
+        "Photography",
+        "Source: https://albumlinernotes.com/True_Blue.html",
+        "1986",
+        "1980s",
+        "Photography credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22339",
@@ -1793,9 +3840,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
-      "Source: https://albumlinernotes.com/True_Blue.html"
+      "Song: Papa Don't Preach",
+      "Songwriter: Brian Elliot",
+      "Writing credits",
+      "Source: https://albumlinernotes.com/True_Blue.html",
+      "1986",
+      "1980s",
+      "Co-subject artist: Brian Elliot",
+      "Lyric writing",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Papa Don't Preach",
+        "Songwriter: Brian Elliot",
+        "Writing credits",
+        "Source: https://albumlinernotes.com/True_Blue.html",
+        "1986",
+        "1980s",
+        "Co-subject artist: Brian Elliot",
+        "Lyric writing",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22340",
@@ -1815,9 +3889,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
-      "Source: https://albumlinernotes.com/True_Blue.html"
+      "Song: Open Your Heart",
+      "Songwriter: Gardner Cole",
+      "Songwriter: Peter Rafelson",
+      "Songwriting partnerships",
+      "Source: https://albumlinernotes.com/True_Blue.html",
+      "1986",
+      "1980s",
+      "Co-subject artist: Gardner Cole",
+      "Co-subject artist: Peter Rafelson",
+      "Co-writing",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Open Your Heart",
+        "Songwriter: Gardner Cole",
+        "Songwriter: Peter Rafelson",
+        "Songwriting partnerships",
+        "Source: https://albumlinernotes.com/True_Blue.html",
+        "1986",
+        "1980s",
+        "Co-subject artist: Gardner Cole",
+        "Co-subject artist: Peter Rafelson",
+        "Co-writing",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22341",
@@ -1837,9 +3942,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Album tracks",
-      "Source: https://albumlinernotes.com/True_Blue.html"
+      "Album: True Blue",
+      "Song: White Heat",
+      "Related actor: James Cagney",
+      "Dedications",
+      "Liner notes",
+      "Source: https://albumlinernotes.com/True_Blue.html",
+      "1986",
+      "1980s",
+      "Cross-category: Film",
+      "Album dedications",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Album tracks",
+        "Album: True Blue",
+        "Song: White Heat",
+        "Related actor: James Cagney",
+        "Dedications",
+        "Liner notes",
+        "Source: https://albumlinernotes.com/True_Blue.html",
+        "1986",
+        "1980s",
+        "Cross-category: Film",
+        "Album dedications",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22342",
@@ -1859,9 +3995,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
-      "Source: https://albumlinernotes.com/True_Blue.html"
+      "Song: White Heat",
+      "Guest vocalist: Jackie Jackson",
+      "Backing vocals",
+      "Recording credits",
+      "Source: https://albumlinernotes.com/True_Blue.html",
+      "1986",
+      "1980s",
+      "Vocalist: Jackie Jackson",
+      "Session vocals",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Musicians",
+        "Song: White Heat",
+        "Guest vocalist: Jackie Jackson",
+        "Backing vocals",
+        "Recording credits",
+        "Source: https://albumlinernotes.com/True_Blue.html",
+        "1986",
+        "1980s",
+        "Vocalist: Jackie Jackson",
+        "Session vocals",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22343",
@@ -1881,9 +4046,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
-      "Source: https://albumlinernotes.com/True_Blue.html"
+      "Song: White Heat",
+      "Guest vocalist: Richard Marx",
+      "Related song: Right Here Waiting",
+      "Backing vocals",
+      "Recording credits",
+      "Source: https://albumlinernotes.com/True_Blue.html",
+      "1986",
+      "1980s",
+      "Vocalist: Richard Marx",
+      "Session vocals",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Musicians",
+        "Song: White Heat",
+        "Guest vocalist: Richard Marx",
+        "Related song: Right Here Waiting",
+        "Backing vocals",
+        "Recording credits",
+        "Source: https://albumlinernotes.com/True_Blue.html",
+        "1986",
+        "1980s",
+        "Vocalist: Richard Marx",
+        "Session vocals",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22344",
@@ -1903,9 +4099,43 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
-      "Source: https://albumlinernotes.com/True_Blue.html"
+      "Song: La Isla Bonita",
+      "Co-subject: Patrick Leonard",
+      "Songwriter: Bruce Gaitsch",
+      "Guitar",
+      "Songwriting partnerships",
+      "Source: https://albumlinernotes.com/True_Blue.html",
+      "1980s",
+      "Co-subject artist: Patrick Leonard",
+      "Co-subject artist: Bruce Gaitsch",
+      "Songwriter: Patrick Leonard",
+      "Co-writing",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: La Isla Bonita",
+        "Co-subject: Patrick Leonard",
+        "Songwriter: Bruce Gaitsch",
+        "Guitar",
+        "Songwriting partnerships",
+        "Source: https://albumlinernotes.com/True_Blue.html",
+        "1980s",
+        "Co-subject artist: Patrick Leonard",
+        "Co-subject artist: Bruce Gaitsch",
+        "Songwriter: Patrick Leonard",
+        "Co-writing",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Patrick Leonard"
+      ]
+    }
   },
   {
     "id": "music_22345",
@@ -1925,9 +4155,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
-      "Source: https://albumlinernotes.com/True_Blue.html"
+      "Song: La Isla Bonita",
+      "Song: Open Your Heart",
+      "Musician: Paulinho da Costa",
+      "Percussion",
+      "Recording credits",
+      "Source: https://albumlinernotes.com/True_Blue.html",
+      "1980s",
+      "Percussionist: Paulinho da Costa",
+      "Session musicians",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Musicians",
+        "Song: La Isla Bonita",
+        "Song: Open Your Heart",
+        "Musician: Paulinho da Costa",
+        "Percussion",
+        "Recording credits",
+        "Source: https://albumlinernotes.com/True_Blue.html",
+        "1980s",
+        "Percussionist: Paulinho da Costa",
+        "Session musicians",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22346",
@@ -1947,9 +4206,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
-      "Source: https://albumlinernotes.com/True_Blue.html"
+      "Song: Papa Don't Preach",
+      "Album: True Blue",
+      "Arranger: Billy Meyers",
+      "String arrangements",
+      "Recording credits",
+      "Source: https://albumlinernotes.com/True_Blue.html",
+      "1986",
+      "1980s",
+      "Orchestral arrangements",
+      "Liner notes",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Song: Papa Don't Preach",
+        "Album: True Blue",
+        "Arranger: Billy Meyers",
+        "String arrangements",
+        "Recording credits",
+        "Source: https://albumlinernotes.com/True_Blue.html",
+        "1986",
+        "1980s",
+        "Orchestral arrangements",
+        "Liner notes",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22347",
@@ -1969,9 +4259,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Recording studios",
-      "Source: https://albumlinernotes.com/True_Blue.html"
+      "Album: True Blue",
+      "Recording studio: Channel Recording",
+      "Recording sessions",
+      "Liner notes",
+      "Source: https://albumlinernotes.com/True_Blue.html",
+      "1986",
+      "1980s",
+      "Studio recording",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Recording studios",
+        "Album: True Blue",
+        "Recording studio: Channel Recording",
+        "Recording sessions",
+        "Liner notes",
+        "Source: https://albumlinernotes.com/True_Blue.html",
+        "1986",
+        "1980s",
+        "Studio recording",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22348",
@@ -1991,9 +4308,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
-      "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/"
+      "Song: Papa Don't Preach",
+      "Related actor: Danny Aiello",
+      "Music video casts",
+      "Acting",
+      "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/",
+      "1986",
+      "1980s",
+      "Actor: Danny Aiello",
+      "Music video roles",
+      "Cross-category: Film",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Papa Don't Preach",
+        "Related actor: Danny Aiello",
+        "Music video casts",
+        "Acting",
+        "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/",
+        "1986",
+        "1980s",
+        "Actor: Danny Aiello",
+        "Music video roles",
+        "Cross-category: Film",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22349",
@@ -2013,10 +4361,45 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Who's That Girl",
+      "Working titles",
+      "Acting career",
+      "1987",
+      "1980s",
       "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
-      "Source: https://catalog.afi.com/Catalog/MovieDetails/57884"
+      "Source: https://catalog.afi.com/Catalog/MovieDetails/57884",
+      "Cross-category: Film",
+      "Related actor: Madonna",
+      "Film production",
+      "Primary subject: Who's That Girl (film)"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film",
+        "Film: Who's That Girl",
+        "Working titles",
+        "Acting career",
+        "1987",
+        "1980s",
+        "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+        "Source: https://catalog.afi.com/Catalog/MovieDetails/57884",
+        "Cross-category: Film",
+        "Related actor: Madonna",
+        "Film production",
+        "Primary subject: Who's That Girl (film)"
+      ],
+      "Film": [
+        "Film",
+        "Film: Who's That Girl",
+        "1987",
+        "1980s",
+        "Cross-category: Film",
+        "Film production"
+      ]
+    }
   },
   {
     "id": "music_22350",
@@ -2036,9 +4419,46 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
-      "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL"
+      "Film: Who's That Girl",
+      "Director: James Foley",
+      "Film directors",
+      "Acting career",
+      "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+      "1987",
+      "1980s",
+      "Cross-category: Film",
+      "Related actor: Madonna",
+      "Directing credits",
+      "Primary subject: Who's That Girl (film)"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film",
+        "Film: Who's That Girl",
+        "Director: James Foley",
+        "Film directors",
+        "Acting career",
+        "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+        "1987",
+        "1980s",
+        "Cross-category: Film",
+        "Related actor: Madonna",
+        "Directing credits",
+        "Primary subject: Who's That Girl (film)"
+      ],
+      "Film": [
+        "Film",
+        "Film: Who's That Girl",
+        "Director: James Foley",
+        "Film directors",
+        "1987",
+        "1980s",
+        "Cross-category: Film"
+      ]
+    }
   },
   {
     "id": "music_22351",
@@ -2058,9 +4478,50 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
-      "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL"
+      "Film: Who's That Girl",
+      "Related actor: Griffin Dunne",
+      "Character: Loudon Trott",
+      "Character: Nikki Finn",
+      "Film casts",
+      "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+      "1987",
+      "1980s",
+      "Cross-category: Film",
+      "Related actor: Madonna",
+      "Actor-character identification",
+      "Primary subject: Who's That Girl (film)"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film",
+        "Film: Who's That Girl",
+        "Related actor: Griffin Dunne",
+        "Character: Loudon Trott",
+        "Character: Nikki Finn",
+        "Film casts",
+        "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+        "1987",
+        "1980s",
+        "Cross-category: Film",
+        "Related actor: Madonna",
+        "Actor-character identification",
+        "Primary subject: Who's That Girl (film)"
+      ],
+      "Film": [
+        "Film",
+        "Film: Who's That Girl",
+        "Character: Loudon Trott",
+        "Character: Nikki Finn",
+        "Film casts",
+        "1987",
+        "1980s",
+        "Cross-category: Film",
+        "Actor-character identification"
+      ]
+    }
   },
   {
     "id": "music_22352",
@@ -2080,9 +4541,49 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film production",
-      "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL"
+      "Film: Who's That Girl",
+      "Cinematographer: Jan de Bont",
+      "Cinematography",
+      "Film credits",
+      "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+      "1987",
+      "1980s",
+      "Cross-category: Film",
+      "Related actor: Madonna",
+      "Film crew",
+      "Primary subject: Who's That Girl (film)"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film production",
+        "Film: Who's That Girl",
+        "Cinematographer: Jan de Bont",
+        "Cinematography",
+        "Film credits",
+        "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+        "1987",
+        "1980s",
+        "Cross-category: Film",
+        "Related actor: Madonna",
+        "Film crew",
+        "Primary subject: Who's That Girl (film)"
+      ],
+      "Film": [
+        "Film",
+        "Film production",
+        "Film: Who's That Girl",
+        "Cinematographer: Jan de Bont",
+        "Cinematography",
+        "Film credits",
+        "1987",
+        "1980s",
+        "Cross-category: Film",
+        "Film crew"
+      ]
+    }
   },
   {
     "id": "music_22353",
@@ -2102,15 +4603,54 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
-      "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL"
+      "Film: Who's That Girl",
+      "Character: Nikki Finn",
+      "Acting career",
+      "Film roles",
+      "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+      "1987",
+      "1980s",
+      "Cross-category: Film",
+      "Actor: Madonna",
+      "Actor-character identification",
+      "Primary subject: Who's That Girl (film)"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film",
+        "Film: Who's That Girl",
+        "Character: Nikki Finn",
+        "Acting career",
+        "Film roles",
+        "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+        "1987",
+        "1980s",
+        "Cross-category: Film",
+        "Actor: Madonna",
+        "Actor-character identification",
+        "Primary subject: Who's That Girl (film)"
+      ],
+      "Film": [
+        "Film",
+        "Film: Who's That Girl",
+        "Character: Nikki Finn",
+        "Film roles",
+        "1987",
+        "1980s",
+        "Cross-category: Film",
+        "Actor: Madonna",
+        "Actor-character identification"
+      ]
+    }
   },
   {
     "id": "music_22354",
     "category": "Music",
     "topic": "Madonna",
-    "question": "Which Madonna song from the Who's That Girl soundtrack was nominated for a Grammy in the film or television songwriting category?",
+    "question": "Which song from Madonna's 1987 film soundtrack earned a 1988 Grammy nomination for songwriting specifically for a motion picture or television?",
     "answers": [
       "Who's That Girl",
       "Can't Stop",
@@ -2124,9 +4664,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
-      "Source: https://www.madonna.com/products/whos-that-girl"
+      "Song: Who's That Girl",
+      "Film: Who's That Girl",
+      "Grammy Awards",
+      "Award nominations",
+      "Film soundtracks",
+      "Source: https://www.madonna.com/products/whos-that-girl",
+      "1980s",
+      "Film music",
+      "Cross-category: Film",
+      "Songwriting awards",
+      "Primary subject: Madonna",
+      "US music",
+      "Source: https://www.grammy.com/songs/whos-that-girl-from-whos-that-girl/"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Awards",
+        "Song: Who's That Girl",
+        "Film: Who's That Girl",
+        "Grammy Awards",
+        "Award nominations",
+        "Film soundtracks",
+        "Source: https://www.madonna.com/products/whos-that-girl",
+        "1980s",
+        "Film music",
+        "Cross-category: Film",
+        "Songwriting awards",
+        "Primary subject: Madonna",
+        "US music",
+        "Source: https://www.grammy.com/songs/whos-that-girl-from-whos-that-girl/",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22355",
@@ -2146,9 +4719,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
-      "Source: https://www.madonna.com/products/whos-that-girl"
+      "Song: The Look of Love",
+      "Film: Who's That Girl",
+      "UK singles chart",
+      "Chart positions",
+      "Film soundtracks",
+      "Source: https://www.madonna.com/products/whos-that-girl",
+      "1987",
+      "1980s",
+      "Soundtrack singles",
+      "Cross-category: Film",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: The Look of Love",
+        "Film: Who's That Girl",
+        "UK singles chart",
+        "Chart positions",
+        "Film soundtracks",
+        "Source: https://www.madonna.com/products/whos-that-girl",
+        "1987",
+        "1980s",
+        "Soundtrack singles",
+        "Cross-category: Film",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22356",
@@ -2168,9 +4772,34 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
-      "Source: https://www.officialcharts.com/songs/madonna-causing-a-commotion/"
+      "Song: Causing a Commotion",
+      "UK singles chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/songs/madonna-causing-a-commotion/",
+      "1987",
+      "1980s",
+      "Soundtrack singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Causing a Commotion",
+        "UK singles chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/songs/madonna-causing-a-commotion/",
+        "1987",
+        "1980s",
+        "Soundtrack singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22357",
@@ -2190,9 +4819,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
-      "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL"
+      "Song: Causing a Commotion",
+      "Song: Can't Stop",
+      "Co-subject: Stephen Bray",
+      "Songwriting partnerships",
+      "Co-production",
+      "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+      "1987",
+      "1980s",
+      "Co-subject artist: Stephen Bray",
+      "Songwriter: Stephen Bray",
+      "Producer: Stephen Bray",
+      "Soundtrack recordings",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Causing a Commotion",
+        "Song: Can't Stop",
+        "Co-subject: Stephen Bray",
+        "Songwriting partnerships",
+        "Co-production",
+        "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+        "1987",
+        "1980s",
+        "Co-subject artist: Stephen Bray",
+        "Songwriter: Stephen Bray",
+        "Producer: Stephen Bray",
+        "Soundtrack recordings",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22358",
@@ -2212,10 +4876,49 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Soundtracks",
+      "Film: Who's That Girl",
+      "Related song: Best Thing Ever",
+      "Related act: Scritti Politti",
+      "Film soundtracks",
       "Source: https://www.allmusic.com/album/whos-that-girl-original-motion-picture-soundtrack--mw0000196749/credits",
-      "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL"
+      "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+      "1987",
+      "1980s",
+      "Related artist: Scritti Politti",
+      "Soundtrack performers",
+      "Cross-category: Film",
+      "Primary subject: Scritti Politti"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Soundtracks",
+        "Film: Who's That Girl",
+        "Related song: Best Thing Ever",
+        "Related act: Scritti Politti",
+        "Film soundtracks",
+        "Source: https://www.allmusic.com/album/whos-that-girl-original-motion-picture-soundtrack--mw0000196749/credits",
+        "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+        "1987",
+        "1980s",
+        "Related artist: Scritti Politti",
+        "Soundtrack performers",
+        "Cross-category: Film",
+        "Primary subject: Scritti Politti"
+      ],
+      "Film": [
+        "Film",
+        "Soundtracks",
+        "Film: Who's That Girl",
+        "Film soundtracks",
+        "1987",
+        "1980s",
+        "Soundtrack performers",
+        "Cross-category: Film"
+      ]
+    }
   },
   {
     "id": "music_22359",
@@ -2235,9 +4938,45 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Soundtracks",
-      "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL"
+      "Film: Who's That Girl",
+      "Related song: 24 Hours",
+      "Related artist: Duncan Faure",
+      "Film soundtracks",
+      "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+      "1987",
+      "1980s",
+      "Soundtrack performers",
+      "Cross-category: Film",
+      "Primary subject: Duncan Faure"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Soundtracks",
+        "Film: Who's That Girl",
+        "Related song: 24 Hours",
+        "Related artist: Duncan Faure",
+        "Film soundtracks",
+        "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+        "1987",
+        "1980s",
+        "Soundtrack performers",
+        "Cross-category: Film",
+        "Primary subject: Duncan Faure"
+      ],
+      "Film": [
+        "Film",
+        "Soundtracks",
+        "Film: Who's That Girl",
+        "Film soundtracks",
+        "1987",
+        "1980s",
+        "Soundtrack performers",
+        "Cross-category: Film"
+      ]
+    }
   },
   {
     "id": "music_22360",
@@ -2257,9 +4996,50 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
-      "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL"
+      "Film: Who's That Girl",
+      "Related song: Turn It Up",
+      "Related artist: Michael Davidson",
+      "Producer: Stock Aitken Waterman",
+      "Film soundtracks",
+      "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+      "1987",
+      "1980s",
+      "Artist: Michael Davidson",
+      "Co-subject artist: Stock Aitken Waterman",
+      "Soundtrack production",
+      "Cross-category: Film",
+      "Primary subject: Michael Davidson"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Film: Who's That Girl",
+        "Related song: Turn It Up",
+        "Related artist: Michael Davidson",
+        "Producer: Stock Aitken Waterman",
+        "Film soundtracks",
+        "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+        "1987",
+        "1980s",
+        "Co-subject artist: Stock Aitken Waterman",
+        "Soundtrack production",
+        "Cross-category: Film",
+        "Primary subject: Michael Davidson",
+        "Artist: Michael Davidson"
+      ],
+      "Film": [
+        "Film",
+        "Film: Who's That Girl",
+        "Film soundtracks",
+        "1987",
+        "1980s",
+        "Soundtrack production",
+        "Cross-category: Film"
+      ]
+    }
   },
   {
     "id": "music_22361",
@@ -2279,9 +5059,57 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film and music",
-      "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL"
+      "Film: Who's That Girl",
+      "Related artist: Coati Mundi",
+      "Character: Raoul",
+      "Related song: El Coco Loco",
+      "Film soundtracks",
+      "Film casts",
+      "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+      "1987",
+      "1980s",
+      "Actor: Coati Mundi",
+      "Soundtrack performers",
+      "Cross-category: Film",
+      "Actor-character identification",
+      "Primary subject: Coati Mundi"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film and music",
+        "Film: Who's That Girl",
+        "Related artist: Coati Mundi",
+        "Character: Raoul",
+        "Related song: El Coco Loco",
+        "Film soundtracks",
+        "Film casts",
+        "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+        "1987",
+        "1980s",
+        "Actor: Coati Mundi",
+        "Soundtrack performers",
+        "Cross-category: Film",
+        "Actor-character identification",
+        "Primary subject: Coati Mundi"
+      ],
+      "Film": [
+        "Film",
+        "Film and music",
+        "Film: Who's That Girl",
+        "Character: Raoul",
+        "Film soundtracks",
+        "Film casts",
+        "1987",
+        "1980s",
+        "Actor: Coati Mundi",
+        "Soundtrack performers",
+        "Cross-category: Film",
+        "Actor-character identification"
+      ]
+    }
   },
   {
     "id": "music_22362",
@@ -2301,9 +5129,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remix albums",
-      "Source: https://www.madonna.com/products/you-can-dance"
+      "Album: You Can Dance",
+      "Song: Spotlight",
+      "Previously unreleased songs",
+      "1987",
+      "1980s",
+      "Source: https://www.madonna.com/products/you-can-dance",
+      "Dance music",
+      "Compilation albums",
+      "Release history",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Remix albums",
+        "Album: You Can Dance",
+        "Song: Spotlight",
+        "Previously unreleased songs",
+        "1987",
+        "1980s",
+        "Source: https://www.madonna.com/products/you-can-dance",
+        "Dance music",
+        "Compilation albums",
+        "Release history",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22363",
@@ -2323,9 +5180,48 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
-      "Source: https://catalog.afi.com/Film/57470-SHANGHAI-SURPRISE"
+      "Film: Shanghai Surprise",
+      "Character: Gloria Tatlock",
+      "Acting career",
+      "Film roles",
+      "Source: https://catalog.afi.com/Film/57470-SHANGHAI-SURPRISE",
+      "1986",
+      "1980s",
+      "Cross-category: Film",
+      "Actor: Madonna",
+      "Actor-character identification",
+      "Primary subject: Shanghai Surprise"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film",
+        "Film: Shanghai Surprise",
+        "Character: Gloria Tatlock",
+        "Acting career",
+        "Film roles",
+        "Source: https://catalog.afi.com/Film/57470-SHANGHAI-SURPRISE",
+        "1986",
+        "1980s",
+        "Cross-category: Film",
+        "Actor: Madonna",
+        "Actor-character identification",
+        "Primary subject: Shanghai Surprise"
+      ],
+      "Film": [
+        "Film",
+        "Film: Shanghai Surprise",
+        "Character: Gloria Tatlock",
+        "Film roles",
+        "1986",
+        "1980s",
+        "Cross-category: Film",
+        "Actor: Madonna",
+        "Actor-character identification"
+      ]
+    }
   },
   {
     "id": "music_22364",
@@ -2345,9 +5241,47 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
-      "Source: https://catalog.afi.com/Film/57470-SHANGHAI-SURPRISE"
+      "Film: Shanghai Surprise",
+      "Director: Jim Goddard",
+      "Film directors",
+      "Film credits",
+      "Source: https://catalog.afi.com/Film/57470-SHANGHAI-SURPRISE",
+      "1986",
+      "1980s",
+      "Cross-category: Film",
+      "Related actor: Madonna",
+      "Directing credits",
+      "Primary subject: Shanghai Surprise"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film",
+        "Film: Shanghai Surprise",
+        "Director: Jim Goddard",
+        "Film directors",
+        "Film credits",
+        "Source: https://catalog.afi.com/Film/57470-SHANGHAI-SURPRISE",
+        "1986",
+        "1980s",
+        "Cross-category: Film",
+        "Related actor: Madonna",
+        "Directing credits",
+        "Primary subject: Shanghai Surprise"
+      ],
+      "Film": [
+        "Film",
+        "Film: Shanghai Surprise",
+        "Director: Jim Goddard",
+        "Film directors",
+        "Film credits",
+        "1986",
+        "1980s",
+        "Cross-category: Film"
+      ]
+    }
   },
   {
     "id": "music_22365",
@@ -2367,9 +5301,56 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
-      "Source: https://catalog.afi.com/Film/57470-SHANGHAI-SURPRISE"
+      "Film: Shanghai Surprise",
+      "Book: Faraday's Flowers",
+      "Author: Tony Kenrick",
+      "Literary adaptations",
+      "Source: https://catalog.afi.com/Film/57470-SHANGHAI-SURPRISE",
+      "Cross-category: Film",
+      "Cross-category: Books",
+      "Related actor: Madonna",
+      "Adapted novels",
+      "Primary subject: Shanghai Surprise"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film",
+        "Film: Shanghai Surprise",
+        "Book: Faraday's Flowers",
+        "Author: Tony Kenrick",
+        "Literary adaptations",
+        "Source: https://catalog.afi.com/Film/57470-SHANGHAI-SURPRISE",
+        "Cross-category: Film",
+        "Cross-category: Books",
+        "Related actor: Madonna",
+        "Adapted novels",
+        "Primary subject: Shanghai Surprise"
+      ],
+      "Film": [
+        "Film",
+        "Film: Shanghai Surprise",
+        "Cross-category: Film"
+      ],
+      "Literature": [
+        "Literature",
+        "Music",
+        "Madonna",
+        "Film",
+        "Film: Shanghai Surprise",
+        "Book: Faraday's Flowers",
+        "Author: Tony Kenrick",
+        "Literary adaptations",
+        "Source: https://catalog.afi.com/Film/57470-SHANGHAI-SURPRISE",
+        "Cross-category: Film",
+        "Cross-category: Books",
+        "Related actor: Madonna",
+        "Adapted novels",
+        "Primary subject: Shanghai Surprise"
+      ]
+    }
   },
   {
     "id": "music_22366",
@@ -2389,10 +5370,52 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Soundtracks",
+      "Film: Shanghai Surprise",
+      "Related song: Shanghai Surprise",
+      "Related artist: George Harrison",
+      "Related artist: Vicki Brown",
+      "Duets",
+      "Film soundtracks",
       "Source: https://catalog.afi.com/Film/57470-SHANGHAI-SURPRISE",
-      "Source: https://www.michaelkamen.com/catalogue/shanghai-surprise"
+      "Source: https://www.michaelkamen.com/catalogue/shanghai-surprise",
+      "Cross-category: Film",
+      "Soundtrack performers",
+      "Co-subject artist: George Harrison",
+      "Co-subject artist: Vicki Brown",
+      "Vocal collaborations",
+      "Primary subject: George Harrison"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Soundtracks",
+        "Film: Shanghai Surprise",
+        "Related song: Shanghai Surprise",
+        "Related artist: George Harrison",
+        "Related artist: Vicki Brown",
+        "Duets",
+        "Film soundtracks",
+        "Source: https://catalog.afi.com/Film/57470-SHANGHAI-SURPRISE",
+        "Source: https://www.michaelkamen.com/catalogue/shanghai-surprise",
+        "Cross-category: Film",
+        "Soundtrack performers",
+        "Co-subject artist: George Harrison",
+        "Co-subject artist: Vicki Brown",
+        "Vocal collaborations",
+        "Primary subject: George Harrison",
+        "Artist: George Harrison"
+      ],
+      "Film": [
+        "Film",
+        "Soundtracks",
+        "Film: Shanghai Surprise",
+        "Film soundtracks",
+        "Cross-category: Film",
+        "Soundtrack performers"
+      ]
+    }
   },
   {
     "id": "music_22367",
@@ -2412,9 +5435,49 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Soundtracks",
-      "Source: https://www.michaelkamen.com/catalogue/shanghai-surprise"
+      "Film: Shanghai Surprise",
+      "Related composer: Michael Kamen",
+      "Related artist: George Harrison",
+      "Film scores",
+      "Film soundtracks",
+      "Source: https://www.michaelkamen.com/catalogue/shanghai-surprise",
+      "Cross-category: Film",
+      "Film composers",
+      "Co-subject artist: George Harrison",
+      "Co-subject artist: Michael Kamen",
+      "Composer: Michael Kamen",
+      "Primary subject: George Harrison"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Soundtracks",
+        "Film: Shanghai Surprise",
+        "Related composer: Michael Kamen",
+        "Related artist: George Harrison",
+        "Film scores",
+        "Film soundtracks",
+        "Source: https://www.michaelkamen.com/catalogue/shanghai-surprise",
+        "Cross-category: Film",
+        "Film composers",
+        "Co-subject artist: George Harrison",
+        "Co-subject artist: Michael Kamen",
+        "Composer: Michael Kamen",
+        "Primary subject: George Harrison",
+        "Artist: George Harrison"
+      ],
+      "Film": [
+        "Film",
+        "Soundtracks",
+        "Film: Shanghai Surprise",
+        "Film scores",
+        "Film soundtracks",
+        "Cross-category: Film",
+        "Film composers"
+      ]
+    }
   },
   {
     "id": "music_22368",
@@ -2434,9 +5497,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
-      "Source: https://drownedmadonna.com/tours/whos-that-girl-tour"
+      "Tour: Who's That Girl World Tour",
+      "Japan",
+      "Tour opening shows",
+      "1987",
+      "1980s",
+      "Source: https://drownedmadonna.com/tours/whos-that-girl-tour",
+      "Tour locations",
+      "Live performances",
+      "International concerts",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Who's That Girl World Tour",
+        "Japan",
+        "Tour opening shows",
+        "1987",
+        "1980s",
+        "Source: https://drownedmadonna.com/tours/whos-that-girl-tour",
+        "Tour locations",
+        "Live performances",
+        "International concerts",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22369",
@@ -2456,9 +5548,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
-      "Source: https://drownedmadonna.com/tours/whos-that-girl-tour"
+      "Tour: Who's That Girl World Tour",
+      "Venue: Roundhay Park",
+      "UK concerts",
+      "1987",
+      "1980s",
+      "Source: https://drownedmadonna.com/tours/whos-that-girl-tour",
+      "Leeds",
+      "Tour locations",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Who's That Girl World Tour",
+        "Venue: Roundhay Park",
+        "UK concerts",
+        "1987",
+        "1980s",
+        "Source: https://drownedmadonna.com/tours/whos-that-girl-tour",
+        "Leeds",
+        "Tour locations",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22370",
@@ -2478,10 +5599,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Who's That Girl World Tour",
+      "Venue: Wembley Stadium",
+      "London",
+      "UK concerts",
+      "1987",
+      "1980s",
       "Source: https://mlvc.co.uk/performance-live/whos-that-girl-tour/",
-      "Source: https://drownedmadonna.com/tours/whos-that-girl-tour"
+      "Source: https://drownedmadonna.com/tours/whos-that-girl-tour",
+      "Live performances",
+      "Tour locations",
+      "Concert venues",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Who's That Girl World Tour",
+        "Venue: Wembley Stadium",
+        "London",
+        "UK concerts",
+        "1987",
+        "1980s",
+        "Source: https://mlvc.co.uk/performance-live/whos-that-girl-tour/",
+        "Source: https://drownedmadonna.com/tours/whos-that-girl-tour",
+        "Live performances",
+        "Tour locations",
+        "Concert venues",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22371",
@@ -2501,9 +5654,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
-      "Source: https://drownedmadonna.com/tours/whos-that-girl-tour"
+      "Tour: Who's That Girl World Tour",
+      "Song: Open Your Heart",
+      "Setlists",
+      "Opening songs",
+      "Source: https://drownedmadonna.com/tours/whos-that-girl-tour",
+      "1987",
+      "1980s",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Who's That Girl World Tour",
+        "Song: Open Your Heart",
+        "Setlists",
+        "Opening songs",
+        "Source: https://drownedmadonna.com/tours/whos-that-girl-tour",
+        "1987",
+        "1980s",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22372",
@@ -2523,9 +5703,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
-      "Source: https://drownedmadonna.com/tours/whos-that-girl-tour"
+      "Tour: Who's That Girl World Tour",
+      "Song: Holiday",
+      "Setlists",
+      "Closing songs",
+      "1987",
+      "1980s",
+      "Source: https://drownedmadonna.com/tours/whos-that-girl-tour",
+      "Live performances",
+      "Tour closing songs",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Who's That Girl World Tour",
+        "Song: Holiday",
+        "Setlists",
+        "Closing songs",
+        "1987",
+        "1980s",
+        "Source: https://drownedmadonna.com/tours/whos-that-girl-tour",
+        "Live performances",
+        "Tour closing songs",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22373",
@@ -2545,9 +5754,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Concert films",
-      "Source: https://drownedmadonna.com/tours/whos-that-girl-tour"
+      "Video release: Ciao Italia: Live from Italy",
+      "Tour: Who's That Girl World Tour",
+      "Italy",
+      "Live performances",
+      "1988",
+      "1980s",
+      "Source: https://drownedmadonna.com/tours/whos-that-girl-tour",
+      "Cross-category: Film",
+      "Concert recordings",
+      "Home video",
+      "1987",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Concert films",
+        "Video release: Ciao Italia: Live from Italy",
+        "Tour: Who's That Girl World Tour",
+        "Italy",
+        "Live performances",
+        "1988",
+        "1980s",
+        "Source: https://drownedmadonna.com/tours/whos-that-girl-tour",
+        "Cross-category: Film",
+        "Concert recordings",
+        "Home video",
+        "1987",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22374",
@@ -2567,9 +5809,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Concert films",
-      "Source: https://drownedmadonna.com/tours/whos-that-girl-tour"
+      "Video release: Who's That Girl: Live in Japan",
+      "Tour: Who's That Girl World Tour",
+      "Tokyo",
+      "Japan",
+      "Filming locations",
+      "Source: https://drownedmadonna.com/tours/whos-that-girl-tour",
+      "1987",
+      "1980s",
+      "Cross-category: Film",
+      "Concert recordings",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Concert films",
+        "Video release: Who's That Girl: Live in Japan",
+        "Tour: Who's That Girl World Tour",
+        "Tokyo",
+        "Japan",
+        "Filming locations",
+        "Source: https://drownedmadonna.com/tours/whos-that-girl-tour",
+        "1987",
+        "1980s",
+        "Cross-category: Film",
+        "Concert recordings",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22375",
@@ -2589,9 +5864,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Concert films",
-      "Source: https://drownedmadonna.com/tours/whos-that-girl-tour"
+      "Video release: Ciao Italia: Live from Italy",
+      "Tour: Who's That Girl World Tour",
+      "Turin",
+      "Florence",
+      "Italy",
+      "Filming locations",
+      "Source: https://drownedmadonna.com/tours/whos-that-girl-tour",
+      "1987",
+      "1980s",
+      "Cross-category: Film",
+      "Concert recordings",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Concert films",
+        "Video release: Ciao Italia: Live from Italy",
+        "Tour: Who's That Girl World Tour",
+        "Turin",
+        "Florence",
+        "Italy",
+        "Filming locations",
+        "Source: https://drownedmadonna.com/tours/whos-that-girl-tour",
+        "1987",
+        "1980s",
+        "Cross-category: Film",
+        "Concert recordings",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22376",
@@ -2611,9 +5921,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
-      "Source: https://drownedmadonna.com/albums/you-can-dance"
+      "Album: You Can Dance",
+      "Song: Everybody",
+      "Remixer: Bruce Forest",
+      "Remixer: Frank Heller",
+      "Recording credits",
+      "Source: https://drownedmadonna.com/albums/you-can-dance",
+      "1987",
+      "1980s",
+      "Remixing credits",
+      "Remix albums",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Remixes",
+        "Album: You Can Dance",
+        "Song: Everybody",
+        "Remixer: Bruce Forest",
+        "Remixer: Frank Heller",
+        "Recording credits",
+        "Source: https://drownedmadonna.com/albums/you-can-dance",
+        "1987",
+        "1980s",
+        "Remixing credits",
+        "Remix albums",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22377",
@@ -2633,9 +5974,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
-      "Source: https://drownedmadonna.com/albums/you-can-dance"
+      "Album: You Can Dance",
+      "Song: Over and Over",
+      "Remixer: Steve Thompson",
+      "Remixer: Michael Barbiero",
+      "Audio mixing",
+      "Source: https://drownedmadonna.com/albums/you-can-dance",
+      "1987",
+      "1980s",
+      "Mixing credits",
+      "Remix albums",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Remixes",
+        "Album: You Can Dance",
+        "Song: Over and Over",
+        "Remixer: Steve Thompson",
+        "Remixer: Michael Barbiero",
+        "Audio mixing",
+        "Source: https://drownedmadonna.com/albums/you-can-dance",
+        "1987",
+        "1980s",
+        "Mixing credits",
+        "Remix albums",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22378",
@@ -2655,9 +6027,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
-      "Source: https://drownedmadonna.com/albums/you-can-dance"
+      "Album: You Can Dance",
+      "Song: Physical Attraction",
+      "12-inch singles",
+      "Extended mixes",
+      "Source: https://drownedmadonna.com/albums/you-can-dance",
+      "1987",
+      "1980s",
+      "Remix albums",
+      "Physical singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Remixes",
+        "Album: You Can Dance",
+        "Song: Physical Attraction",
+        "12-inch singles",
+        "Extended mixes",
+        "Source: https://drownedmadonna.com/albums/you-can-dance",
+        "1987",
+        "1980s",
+        "Remix albums",
+        "Physical singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22379",
@@ -2677,9 +6078,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
-      "Source: https://drownedmadonna.com/albums/you-can-dance"
+      "Song: Everybody",
+      "Album: You Can Dance",
+      "Musician: David Cole",
+      "Keyboards",
+      "Recording credits",
+      "1987",
+      "1980s",
+      "Source: https://drownedmadonna.com/albums/you-can-dance",
+      "Keyboardist: David Cole",
+      "Session musicians",
+      "Remix recording credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Musicians",
+        "Song: Everybody",
+        "Album: You Can Dance",
+        "Musician: David Cole",
+        "Keyboards",
+        "Recording credits",
+        "1987",
+        "1980s",
+        "Source: https://drownedmadonna.com/albums/you-can-dance",
+        "Keyboardist: David Cole",
+        "Session musicians",
+        "Remix recording credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22380",
@@ -2699,9 +6133,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Artwork",
-      "Source: https://drownedmadonna.com/albums/you-can-dance"
+      "Album: You Can Dance",
+      "Writer: Brian Chin",
+      "Liner notes",
+      "Remix albums",
+      "Source: https://drownedmadonna.com/albums/you-can-dance",
+      "1987",
+      "1980s",
+      "Album credits",
+      "Liner note writer: Brian Chin",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Artwork",
+        "Album: You Can Dance",
+        "Writer: Brian Chin",
+        "Liner notes",
+        "Remix albums",
+        "Source: https://drownedmadonna.com/albums/you-can-dance",
+        "1987",
+        "1980s",
+        "Album credits",
+        "Liner note writer: Brian Chin",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22381",
@@ -2721,9 +6184,43 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
-      "Source: https://drownedmadonna.com/albums/you-can-dance"
+      "Song: Spotlight",
+      "Songwriter: Curtis Hudson",
+      "Co-subject: Stephen Bray",
+      "Songwriting partnerships",
+      "Source: https://drownedmadonna.com/albums/you-can-dance",
+      "1987",
+      "1980s",
+      "Co-subject artist: Curtis Hudson",
+      "Co-subject artist: Stephen Bray",
+      "Songwriter: Stephen Bray",
+      "Co-writing",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Spotlight",
+        "Songwriter: Curtis Hudson",
+        "Co-subject: Stephen Bray",
+        "Songwriting partnerships",
+        "Source: https://drownedmadonna.com/albums/you-can-dance",
+        "1987",
+        "1980s",
+        "Co-subject artist: Curtis Hudson",
+        "Co-subject artist: Stephen Bray",
+        "Songwriter: Stephen Bray",
+        "Co-writing",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Stephen Bray"
+      ]
+    }
   },
   {
     "id": "music_22382",
@@ -2743,10 +6240,47 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Album: Like a Prayer",
+      "Song: Love Song",
+      "Co-subject: Prince",
+      "Songwriting partnerships",
+      "Collaborations",
       "Source: https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200034762",
-      "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
+      "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+      "1989",
+      "1980s",
+      "Co-subject artist: Prince",
+      "Songwriter: Prince",
+      "Duets",
+      "Co-writing",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Album: Like a Prayer",
+        "Song: Love Song",
+        "Co-subject: Prince",
+        "Songwriting partnerships",
+        "Collaborations",
+        "Source: https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200034762",
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+        "1989",
+        "1980s",
+        "Co-subject artist: Prince",
+        "Songwriter: Prince",
+        "Duets",
+        "Co-writing",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Prince"
+      ]
+    }
   },
   {
     "id": "music_22383",
@@ -2766,9 +6300,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
-      "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/"
+      "Song: Like a Prayer",
+      "UK singles chart",
+      "Number-one singles",
+      "Chart duration",
+      "1989",
+      "1980s",
+      "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/",
+      "Singles",
+      "UK number ones",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Like a Prayer",
+        "UK singles chart",
+        "Number-one singles",
+        "Chart duration",
+        "1989",
+        "1980s",
+        "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/",
+        "Singles",
+        "UK number ones",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22384",
@@ -2788,9 +6351,34 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
-      "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/"
+      "Song: Express Yourself",
+      "UK singles chart",
+      "Chart positions",
+      "1989",
+      "1980s",
+      "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Express Yourself",
+        "UK singles chart",
+        "Chart positions",
+        "1989",
+        "1980s",
+        "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22385",
@@ -2810,9 +6398,34 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
-      "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/"
+      "Song: Cherish",
+      "UK singles chart",
+      "Chart positions",
+      "1989",
+      "1980s",
+      "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Cherish",
+        "UK singles chart",
+        "Chart positions",
+        "1989",
+        "1980s",
+        "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22386",
@@ -2832,9 +6445,34 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
-      "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/"
+      "Song: Dear Jessie",
+      "UK singles chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/",
+      "1989",
+      "1980s",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Dear Jessie",
+        "UK singles chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/",
+        "1989",
+        "1980s",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22387",
@@ -2854,9 +6492,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
-      "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/"
+      "Song: Oh Father",
+      "Album: Like a Prayer",
+      "UK singles chart",
+      "Top 20 singles",
+      "1996",
+      "1990s",
+      "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/",
+      "Singles",
+      "UK releases",
+      "1989",
+      "1980s",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Oh Father",
+        "Album: Like a Prayer",
+        "UK singles chart",
+        "Top 20 singles",
+        "1996",
+        "1990s",
+        "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/",
+        "Singles",
+        "UK releases",
+        "1989",
+        "1980s",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22388",
@@ -2876,9 +6547,43 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
-      "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
+      "Album: Like a Prayer",
+      "Song: Express Yourself",
+      "Song: Keep It Together",
+      "Co-subject: Stephen Bray",
+      "Writing credits",
+      "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+      "1989",
+      "1980s",
+      "Co-subject artist: Stephen Bray",
+      "Songwriter: Stephen Bray",
+      "Co-writing",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Album: Like a Prayer",
+        "Song: Express Yourself",
+        "Song: Keep It Together",
+        "Co-subject: Stephen Bray",
+        "Writing credits",
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+        "1989",
+        "1980s",
+        "Co-subject artist: Stephen Bray",
+        "Songwriter: Stephen Bray",
+        "Co-writing",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Stephen Bray"
+      ]
+    }
   },
   {
     "id": "music_22389",
@@ -2898,9 +6603,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Album tracks",
-      "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
+      "Album: Like a Prayer",
+      "Song: Promise to Try",
+      "Song meanings",
+      "Family",
+      "Bereavement",
+      "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+      "1989",
+      "1980s",
+      "Personal relationships",
+      "Song themes",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Album tracks",
+        "Album: Like a Prayer",
+        "Song: Promise to Try",
+        "Song meanings",
+        "Family",
+        "Bereavement",
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+        "1989",
+        "1980s",
+        "Personal relationships",
+        "Song themes",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22390",
@@ -2920,9 +6656,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Album tracks",
-      "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
+      "Song: Oh Father",
+      "Song meanings",
+      "Family",
+      "Personal relationships",
+      "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+      "Album: Like a Prayer",
+      "1989",
+      "1980s",
+      "Song themes",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Album tracks",
+        "Song: Oh Father",
+        "Song meanings",
+        "Family",
+        "Personal relationships",
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+        "Album: Like a Prayer",
+        "1989",
+        "1980s",
+        "Song themes",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22391",
@@ -2942,10 +6707,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Album: Like a Prayer",
+      "Guest act: Andraé Crouch Choir",
+      "Gospel",
+      "Backing vocals",
+      "Recording credits",
       "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
-      "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738"
+      "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738",
+      "1989",
+      "1980s",
+      "Guest artist: Andraé Crouch Choir",
+      "Choir vocals",
+      "Session vocals",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Musicians",
+        "Album: Like a Prayer",
+        "Guest act: Andraé Crouch Choir",
+        "Gospel",
+        "Backing vocals",
+        "Recording credits",
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+        "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738",
+        "1989",
+        "1980s",
+        "Guest artist: Andraé Crouch Choir",
+        "Choir vocals",
+        "Session vocals",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22392",
@@ -2965,11 +6764,48 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Album: Like a Prayer",
+      "Musician: Guy Pratt",
+      "Related act: Pink Floyd",
+      "Bass guitar",
+      "Recording credits",
       "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
       "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738",
-      "Source: https://au.rollingstone.com/music/music-features/guy-pratt-bassist-interview-pink-floyd-madonna-smiths-16992/"
+      "Source: https://au.rollingstone.com/music/music-features/guy-pratt-bassist-interview-pink-floyd-madonna-smiths-16992/",
+      "1989",
+      "1980s",
+      "Bassist: Guy Pratt",
+      "Related artist: Pink Floyd",
+      "Session musicians",
+      "Touring musicians",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Musicians",
+        "Album: Like a Prayer",
+        "Musician: Guy Pratt",
+        "Related act: Pink Floyd",
+        "Bass guitar",
+        "Recording credits",
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+        "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738",
+        "Source: https://au.rollingstone.com/music/music-features/guy-pratt-bassist-interview-pink-floyd-madonna-smiths-16992/",
+        "1989",
+        "1980s",
+        "Bassist: Guy Pratt",
+        "Related artist: Pink Floyd",
+        "Session musicians",
+        "Touring musicians",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22393",
@@ -2989,10 +6825,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Album: Like a Prayer",
+      "Musician: Larry Corbett",
+      "Cello",
+      "Recording credits",
       "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
-      "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738"
+      "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738",
+      "1989",
+      "1980s",
+      "Cellist: Larry Corbett",
+      "Session musicians",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Musicians",
+        "Album: Like a Prayer",
+        "Musician: Larry Corbett",
+        "Cello",
+        "Recording credits",
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+        "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738",
+        "1989",
+        "1980s",
+        "Cellist: Larry Corbett",
+        "Session musicians",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22394",
@@ -3012,10 +6878,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Album: Like a Prayer",
+      "Arranger: Chuck Findley",
+      "Horn arrangements",
+      "Recording credits",
       "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
-      "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738"
+      "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738",
+      "1989",
+      "1980s",
+      "Brass arrangements",
+      "Arrangement credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Album: Like a Prayer",
+        "Arranger: Chuck Findley",
+        "Horn arrangements",
+        "Recording credits",
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+        "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738",
+        "1989",
+        "1980s",
+        "Brass arrangements",
+        "Arrangement credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22395",
@@ -3035,10 +6931,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Album: Like a Prayer",
+      "Engineer: Bill Bottrell",
+      "Audio mixing",
+      "Recording credits",
       "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
-      "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738"
+      "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738",
+      "1989",
+      "1980s",
+      "Mixing engineer: Bill Bottrell",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Album: Like a Prayer",
+        "Engineer: Bill Bottrell",
+        "Audio mixing",
+        "Recording credits",
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+        "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738",
+        "1989",
+        "1980s",
+        "Mixing engineer: Bill Bottrell",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22396",
@@ -3058,10 +6982,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Album: Like a Prayer",
+      "Engineer: Bob Ludwig",
+      "Audio mastering",
+      "Recording credits",
       "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
-      "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738"
+      "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738",
+      "1989",
+      "1980s",
+      "Mastering engineer: Bob Ludwig",
+      "Original editions",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Album: Like a Prayer",
+        "Engineer: Bob Ludwig",
+        "Audio mastering",
+        "Recording credits",
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+        "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738",
+        "1989",
+        "1980s",
+        "Mastering engineer: Bob Ludwig",
+        "Original editions",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22397",
@@ -3081,9 +7035,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Artwork",
-      "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
+      "Album: Like a Prayer",
+      "Designer: Jeri Heiden",
+      "Art direction",
+      "Album artwork",
+      "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+      "1989",
+      "1980s",
+      "Art director: Jeri Heiden",
+      "Design credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Artwork",
+        "Album: Like a Prayer",
+        "Designer: Jeri Heiden",
+        "Art direction",
+        "Album artwork",
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+        "1989",
+        "1980s",
+        "Art director: Jeri Heiden",
+        "Design credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22398",
@@ -3103,9 +7086,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Artwork",
-      "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
+      "Album: Like a Prayer",
+      "Designer: Margo Chase",
+      "Logo design",
+      "Album artwork",
+      "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+      "1989",
+      "1980s",
+      "Graphic design",
+      "Design credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Artwork",
+        "Album: Like a Prayer",
+        "Designer: Margo Chase",
+        "Logo design",
+        "Album artwork",
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+        "1989",
+        "1980s",
+        "Graphic design",
+        "Design credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22399",
@@ -3125,10 +7137,50 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Advertising",
+      "Song: Like a Prayer",
+      "Related brand: Pepsi",
+      "Television adverts",
+      "1989",
+      "1980s",
       "Source: https://www.latimes.com/archives/la-xpm-1989-03-08-mn-363-story.html",
-      "Source: https://www.classicpopmag.com/features/classic-album/the-making-of-madonnas-like-a-prayer/"
+      "Source: https://www.classicpopmag.com/features/classic-album/the-making-of-madonnas-like-a-prayer/",
+      "Cross-category: Television",
+      "Cross-category: Advertising",
+      "Brand: Pepsi",
+      "Music in advertising",
+      "Soft drinks",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Advertising",
+        "Song: Like a Prayer",
+        "Related brand: Pepsi",
+        "Television adverts",
+        "1989",
+        "1980s",
+        "Source: https://www.latimes.com/archives/la-xpm-1989-03-08-mn-363-story.html",
+        "Source: https://www.classicpopmag.com/features/classic-album/the-making-of-madonnas-like-a-prayer/",
+        "Cross-category: Television",
+        "Cross-category: Advertising",
+        "Brand: Pepsi",
+        "Music in advertising",
+        "Soft drinks",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ],
+      "Television": [
+        "Television",
+        "Television adverts",
+        "1989",
+        "1980s"
+      ]
+    }
   },
   {
     "id": "music_22400",
@@ -3148,10 +7200,45 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Advertising",
+      "Advertisement: Make a Wish",
+      "Related brand: Pepsi",
+      "Television adverts",
+      "1989",
+      "1980s",
       "Source: https://www.latimes.com/archives/la-xpm-1989-03-08-mn-363-story.html",
-      "Source: https://www.classicpopmag.com/features/classic-album/the-making-of-madonnas-like-a-prayer/"
+      "Source: https://www.classicpopmag.com/features/classic-album/the-making-of-madonnas-like-a-prayer/",
+      "Cross-category: Television",
+      "Cross-category: Advertising",
+      "Brand: Pepsi",
+      "Celebrity endorsements",
+      "Primary subject: Make a Wish (advertisement)"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Advertising",
+        "Advertisement: Make a Wish",
+        "Related brand: Pepsi",
+        "Television adverts",
+        "1989",
+        "1980s",
+        "Source: https://www.latimes.com/archives/la-xpm-1989-03-08-mn-363-story.html",
+        "Source: https://www.classicpopmag.com/features/classic-album/the-making-of-madonnas-like-a-prayer/",
+        "Cross-category: Television",
+        "Cross-category: Advertising",
+        "Brand: Pepsi",
+        "Celebrity endorsements",
+        "Primary subject: Make a Wish (advertisement)"
+      ],
+      "Television": [
+        "Television",
+        "Television adverts",
+        "1989",
+        "1980s"
+      ]
+    }
   },
   {
     "id": "music_22401",
@@ -3171,9 +7258,34 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
-      "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/"
+      "Song: Like a Prayer",
+      "Director: Mary Lambert",
+      "Music video directors",
+      "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/",
+      "1989",
+      "1980s",
+      "Directing credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Like a Prayer",
+        "Director: Mary Lambert",
+        "Music video directors",
+        "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/",
+        "1989",
+        "1980s",
+        "Directing credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22402",
@@ -3193,10 +7305,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Song: Like a Prayer",
+      "MTV Video Music Awards",
+      "Award winners",
+      "Viewer's Choice",
+      "1989",
+      "1980s",
       "Source: https://drownedmadonna.com/videos/like-a-prayer",
-      "Source: https://en.wikipedia.org/wiki/MTV_Video_Music_Award_%E2%80%93_Viewer%27s_Choice"
+      "Source: https://en.wikipedia.org/wiki/MTV_Video_Music_Award_%E2%80%93_Viewer%27s_Choice",
+      "Music video awards",
+      "Awards: MTV VMAs",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Awards",
+        "Song: Like a Prayer",
+        "MTV Video Music Awards",
+        "Award winners",
+        "Viewer's Choice",
+        "1989",
+        "1980s",
+        "Source: https://drownedmadonna.com/videos/like-a-prayer",
+        "Source: https://en.wikipedia.org/wiki/MTV_Video_Music_Award_%E2%80%93_Viewer%27s_Choice",
+        "Music video awards",
+        "Awards: MTV VMAs",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22403",
@@ -3216,10 +7358,53 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Express Yourself",
+      "Film: Metropolis",
+      "Related director: Fritz Lang",
+      "Music video inspiration",
+      "Film references",
       "Source: https://en.wikipedia.org/wiki/Madonna_videography",
-      "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/"
+      "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/",
+      "1989",
+      "1980s",
+      "Cross-category: Film",
+      "Director: Fritz Lang",
+      "Silent films",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Express Yourself",
+        "Film: Metropolis",
+        "Related director: Fritz Lang",
+        "Music video inspiration",
+        "Film references",
+        "Source: https://en.wikipedia.org/wiki/Madonna_videography",
+        "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/",
+        "1989",
+        "1980s",
+        "Cross-category: Film",
+        "Director: Fritz Lang",
+        "Silent films",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ],
+      "Film": [
+        "Film",
+        "Film: Metropolis",
+        "Film references",
+        "1989",
+        "1980s",
+        "Cross-category: Film",
+        "Director: Fritz Lang"
+      ]
+    }
   },
   {
     "id": "music_22404",
@@ -3239,10 +7424,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Express Yourself",
+      "Director: David Fincher",
+      "Music video directors",
       "Source: https://en.wikipedia.org/wiki/Madonna_videography",
-      "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/"
+      "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/",
+      "1989",
+      "1980s",
+      "Directing credits",
+      "Cross-category: Film",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Express Yourself",
+        "Director: David Fincher",
+        "Music video directors",
+        "Source: https://en.wikipedia.org/wiki/Madonna_videography",
+        "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/",
+        "1989",
+        "1980s",
+        "Directing credits",
+        "Cross-category: Film",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22405",
@@ -3262,10 +7475,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Cherish",
+      "Director: Herb Ritts",
+      "Music video directors",
+      "Photography",
       "Source: https://en.wikipedia.org/wiki/Madonna_videography",
-      "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/"
+      "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/",
+      "1989",
+      "1980s",
+      "Photographer: Herb Ritts",
+      "Directing credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Cherish",
+        "Director: Herb Ritts",
+        "Music video directors",
+        "Photography",
+        "Source: https://en.wikipedia.org/wiki/Madonna_videography",
+        "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/",
+        "1989",
+        "1980s",
+        "Photographer: Herb Ritts",
+        "Directing credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22406",
@@ -3285,10 +7528,46 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Live performances",
+      "Song: Express Yourself",
+      "MTV Video Music Awards",
+      "Opening songs",
+      "1989",
+      "1980s",
       "Source: https://www.youtube.com/watch?v=pehMBaHgpWE",
-      "Source: https://en.wikipedia.org/wiki/Like_a_Prayer_(album)"
+      "Source: https://en.wikipedia.org/wiki/Like_a_Prayer_(album)",
+      "Awards ceremony performances",
+      "Television performances",
+      "Cross-category: Television",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Live performances",
+        "Song: Express Yourself",
+        "MTV Video Music Awards",
+        "Opening songs",
+        "1989",
+        "1980s",
+        "Source: https://www.youtube.com/watch?v=pehMBaHgpWE",
+        "Source: https://en.wikipedia.org/wiki/Like_a_Prayer_(album)",
+        "Awards ceremony performances",
+        "Television performances",
+        "Cross-category: Television",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ],
+      "Television": [
+        "Television",
+        "1989",
+        "1980s",
+        "Television performances"
+      ]
+    }
   },
   {
     "id": "music_22407",
@@ -3308,9 +7587,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Singles",
-      "Source: https://www.madonna.com/products/im-breathless"
+      "Song: Vogue",
+      "Song: Keep It Together",
+      "B-sides",
+      "Release history",
+      "Source: https://www.madonna.com/products/im-breathless",
+      "1990",
+      "1990s",
+      "Single release planning",
+      "Physical singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Singles",
+        "Song: Vogue",
+        "Song: Keep It Together",
+        "B-sides",
+        "Release history",
+        "Source: https://www.madonna.com/products/im-breathless",
+        "1990",
+        "1990s",
+        "Single release planning",
+        "Physical singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22408",
@@ -3330,9 +7638,34 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
-      "Source: https://www.madonna.com/products/im-breathless"
+      "Song: Hanky Panky",
+      "UK singles chart",
+      "Chart positions",
+      "Source: https://www.madonna.com/products/im-breathless",
+      "1990",
+      "1990s",
+      "Soundtrack-related singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Hanky Panky",
+        "UK singles chart",
+        "Chart positions",
+        "Source: https://www.madonna.com/products/im-breathless",
+        "1990",
+        "1990s",
+        "Soundtrack-related singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22409",
@@ -3352,9 +7685,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
-      "Source: https://www.madonna.com/products/im-breathless"
+      "Song: Hanky Panky",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
+      "Source: https://www.madonna.com/products/im-breathless",
+      "1990",
+      "1990s",
+      "Soundtrack-related singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "US charts",
+        "Song: Hanky Panky",
+        "Billboard Hot 100",
+        "US singles chart",
+        "Chart positions",
+        "Source: https://www.madonna.com/products/im-breathless",
+        "1990",
+        "1990s",
+        "Soundtrack-related singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22410",
@@ -3374,9 +7734,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Album tracks",
-      "Source: https://www.madonna.com/products/im-breathless"
+      "Album: I'm Breathless",
+      "Song: He's a Man",
+      "Track sequencing",
+      "Opening tracks",
+      "Source: https://www.madonna.com/products/im-breathless",
+      "1990",
+      "1990s",
+      "Album opening tracks",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Album tracks",
+        "Album: I'm Breathless",
+        "Song: He's a Man",
+        "Track sequencing",
+        "Opening tracks",
+        "Source: https://www.madonna.com/products/im-breathless",
+        "1990",
+        "1990s",
+        "Album opening tracks",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22411",
@@ -3396,9 +7783,49 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Soundtracks",
-      "Source: https://www.madonna.com/products/im-breathless"
+      "Album: I'm Breathless",
+      "Film: Dick Tracy",
+      "Film songs",
+      "Soundtrack contributions",
+      "Source: https://www.madonna.com/products/im-breathless",
+      "1990",
+      "1990s",
+      "Film music",
+      "Cross-category: Film",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Soundtracks",
+        "Album: I'm Breathless",
+        "Film: Dick Tracy",
+        "Film songs",
+        "Soundtrack contributions",
+        "Source: https://www.madonna.com/products/im-breathless",
+        "1990",
+        "1990s",
+        "Film music",
+        "Cross-category: Film",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ],
+      "Film": [
+        "Film",
+        "Soundtracks",
+        "Film: Dick Tracy",
+        "Film songs",
+        "Soundtrack contributions",
+        "1990",
+        "1990s",
+        "Film music",
+        "Cross-category: Film"
+      ]
+    }
   },
   {
     "id": "music_22412",
@@ -3418,9 +7845,48 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Soundtracks",
-      "Source: https://www.madonna.com/products/im-breathless"
+      "Album: I'm Breathless",
+      "Film: Dick Tracy",
+      "Song: More",
+      "Film songs",
+      "Source: https://www.madonna.com/products/im-breathless",
+      "1990",
+      "1990s",
+      "Film music",
+      "Cross-category: Film",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Soundtracks",
+        "Album: I'm Breathless",
+        "Film: Dick Tracy",
+        "Song: More",
+        "Film songs",
+        "Source: https://www.madonna.com/products/im-breathless",
+        "1990",
+        "1990s",
+        "Film music",
+        "Cross-category: Film",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ],
+      "Film": [
+        "Film",
+        "Soundtracks",
+        "Film: Dick Tracy",
+        "Film songs",
+        "1990",
+        "1990s",
+        "Film music",
+        "Cross-category: Film"
+      ]
+    }
   },
   {
     "id": "music_22413",
@@ -3440,9 +7906,48 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
-      "Source: https://www.tcm.com/articles/66916/dick-tracy-1990-dick-tracy"
+      "Film: Dick Tracy",
+      "Character: Breathless Mahoney",
+      "Acting career",
+      "Film roles",
+      "1990",
+      "1990s",
+      "Source: https://www.tcm.com/articles/66916/dick-tracy-1990-dick-tracy",
+      "Cross-category: Film",
+      "Actor: Madonna",
+      "Actor-character identification",
+      "Primary subject: Dick Tracy"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film",
+        "Film: Dick Tracy",
+        "Character: Breathless Mahoney",
+        "Acting career",
+        "Film roles",
+        "1990",
+        "1990s",
+        "Source: https://www.tcm.com/articles/66916/dick-tracy-1990-dick-tracy",
+        "Cross-category: Film",
+        "Actor: Madonna",
+        "Actor-character identification",
+        "Primary subject: Dick Tracy"
+      ],
+      "Film": [
+        "Film",
+        "Film: Dick Tracy",
+        "Character: Breathless Mahoney",
+        "Film roles",
+        "1990",
+        "1990s",
+        "Cross-category: Film",
+        "Actor: Madonna",
+        "Actor-character identification"
+      ]
+    }
   },
   {
     "id": "music_22414",
@@ -3462,9 +7967,50 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
-      "Source: https://www.tcm.com/articles/66916/dick-tracy-1990-dick-tracy"
+      "Film: Dick Tracy",
+      "Related actor: Glenne Headly",
+      "Related actor: Warren Beatty",
+      "Character: Tess Trueheart",
+      "Film casts",
+      "Source: https://www.tcm.com/articles/66916/dick-tracy-1990-dick-tracy",
+      "1990",
+      "1990s",
+      "Cross-category: Film",
+      "Actor: Warren Beatty",
+      "Actor-character identification",
+      "Primary subject: Dick Tracy"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film",
+        "Film: Dick Tracy",
+        "Related actor: Glenne Headly",
+        "Related actor: Warren Beatty",
+        "Character: Tess Trueheart",
+        "Film casts",
+        "Source: https://www.tcm.com/articles/66916/dick-tracy-1990-dick-tracy",
+        "1990",
+        "1990s",
+        "Cross-category: Film",
+        "Actor: Warren Beatty",
+        "Actor-character identification",
+        "Primary subject: Dick Tracy"
+      ],
+      "Film": [
+        "Film",
+        "Film: Dick Tracy",
+        "Character: Tess Trueheart",
+        "Film casts",
+        "1990",
+        "1990s",
+        "Cross-category: Film",
+        "Actor: Warren Beatty",
+        "Actor-character identification"
+      ]
+    }
   },
   {
     "id": "music_22415",
@@ -3484,10 +8030,49 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Soundtracks",
+      "Film: Dick Tracy",
+      "Related composer: Danny Elfman",
+      "Film scores",
+      "Orchestral music",
       "Source: https://moviemusicuk.us/2020/06/11/dick-tracy-danny-elfman/",
-      "Source: https://www.tcm.com/articles/66916/dick-tracy-1990-dick-tracy"
+      "Source: https://www.tcm.com/articles/66916/dick-tracy-1990-dick-tracy",
+      "1990",
+      "1990s",
+      "Cross-category: Film",
+      "Composer: Danny Elfman",
+      "Film composers",
+      "Primary subject: Dick Tracy"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Soundtracks",
+        "Film: Dick Tracy",
+        "Related composer: Danny Elfman",
+        "Film scores",
+        "Orchestral music",
+        "Source: https://moviemusicuk.us/2020/06/11/dick-tracy-danny-elfman/",
+        "Source: https://www.tcm.com/articles/66916/dick-tracy-1990-dick-tracy",
+        "1990",
+        "1990s",
+        "Cross-category: Film",
+        "Composer: Danny Elfman",
+        "Film composers",
+        "Primary subject: Dick Tracy"
+      ],
+      "Film": [
+        "Film",
+        "Soundtracks",
+        "Film: Dick Tracy",
+        "Film scores",
+        "1990",
+        "1990s",
+        "Cross-category: Film",
+        "Film composers"
+      ]
+    }
   },
   {
     "id": "music_22416",
@@ -3507,10 +8092,53 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Film: Dick Tracy",
+      "Song: Sooner or Later (I Always Get My Man)",
+      "Academy Awards",
+      "Best Original Song",
+      "Award winners",
       "Source: https://www.oscars.org/oscars/ceremonies/1991/R",
-      "Source: https://www.oscars.org/oscars/ceremonies/1991"
+      "Source: https://www.oscars.org/oscars/ceremonies/1991",
+      "Film music",
+      "Cross-category: Film",
+      "1990",
+      "1990s",
+      "Songwriting awards",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Awards",
+        "Film: Dick Tracy",
+        "Song: Sooner or Later (I Always Get My Man)",
+        "Academy Awards",
+        "Best Original Song",
+        "Award winners",
+        "Source: https://www.oscars.org/oscars/ceremonies/1991/R",
+        "Source: https://www.oscars.org/oscars/ceremonies/1991",
+        "Film music",
+        "Cross-category: Film",
+        "1990",
+        "1990s",
+        "Songwriting awards",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ],
+      "Film": [
+        "Film",
+        "Film: Dick Tracy",
+        "Academy Awards",
+        "Film music",
+        "Cross-category: Film",
+        "1990",
+        "1990s"
+      ]
+    }
   },
   {
     "id": "music_22417",
@@ -3530,10 +8158,52 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Film: Dick Tracy",
+      "Song: Sooner or Later (I Always Get My Man)",
+      "Songwriter: Stephen Sondheim",
+      "Academy Awards",
+      "Best Original Song",
       "Source: https://www.oscars.org/oscars/ceremonies/1991/R",
-      "Source: https://www.oscars.org/oscars/ceremonies/1991"
+      "Source: https://www.oscars.org/oscars/ceremonies/1991",
+      "Cross-category: Film",
+      "Co-subject artist: Stephen Sondheim",
+      "Film music",
+      "Songwriting awards",
+      "1990s",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Awards",
+        "Film: Dick Tracy",
+        "Song: Sooner or Later (I Always Get My Man)",
+        "Songwriter: Stephen Sondheim",
+        "Academy Awards",
+        "Best Original Song",
+        "Source: https://www.oscars.org/oscars/ceremonies/1991/R",
+        "Source: https://www.oscars.org/oscars/ceremonies/1991",
+        "Cross-category: Film",
+        "Co-subject artist: Stephen Sondheim",
+        "Film music",
+        "Songwriting awards",
+        "1990s",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ],
+      "Film": [
+        "Film",
+        "Film: Dick Tracy",
+        "Academy Awards",
+        "Cross-category: Film",
+        "Film music",
+        "1990s"
+      ]
+    }
   },
   {
     "id": "music_22418",
@@ -3553,9 +8223,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Recording studios",
-      "Source: https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200018847"
+      "Album: I'm Breathless",
+      "Recording studio: Ocean Way Studios",
+      "Recording studio: Johnny Yuma Recording",
+      "Los Angeles",
+      "Recording credits",
+      "Source: https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200018847",
+      "1990",
+      "1990s",
+      "Studio recording",
+      "Album credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Recording studios",
+        "Album: I'm Breathless",
+        "Recording studio: Ocean Way Studios",
+        "Recording studio: Johnny Yuma Recording",
+        "Los Angeles",
+        "Recording credits",
+        "Source: https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200018847",
+        "1990",
+        "1990s",
+        "Studio recording",
+        "Album credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22419",
@@ -3575,10 +8276,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Hanky Panky",
+      "Co-subject: Patrick Leonard",
+      "Songwriting partnerships",
       "Source: https://musicbrainz.org/release/8a842b28-28a4-4e5b-8fd7-7db736dd21d2",
-      "Source: https://www.qobuz.com/us-en/album/im-breathless-madonna/0075992620963"
+      "Source: https://www.qobuz.com/us-en/album/im-breathless-madonna/0075992620963",
+      "1990",
+      "1990s",
+      "Co-subject artist: Patrick Leonard",
+      "Songwriter: Patrick Leonard",
+      "Co-writing",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Hanky Panky",
+        "Co-subject: Patrick Leonard",
+        "Songwriting partnerships",
+        "Source: https://musicbrainz.org/release/8a842b28-28a4-4e5b-8fd7-7db736dd21d2",
+        "Source: https://www.qobuz.com/us-en/album/im-breathless-madonna/0075992620963",
+        "1990",
+        "1990s",
+        "Co-subject artist: Patrick Leonard",
+        "Songwriter: Patrick Leonard",
+        "Co-writing",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22420",
@@ -3598,10 +8329,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Vogue",
+      "Co-subject: Shep Pettibone",
+      "Songwriting partnerships",
+      "Co-production",
       "Source: https://madonnaunderground.com/madonna-live/album-promo/im-breathless/",
-      "Source: https://www.qobuz.com/us-en/album/im-breathless-madonna/0075992620963"
+      "Source: https://www.qobuz.com/us-en/album/im-breathless-madonna/0075992620963",
+      "1990",
+      "1990s",
+      "Co-subject artist: Shep Pettibone",
+      "Songwriter: Shep Pettibone",
+      "Producer: Shep Pettibone",
+      "Co-writing",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Vogue",
+        "Co-subject: Shep Pettibone",
+        "Songwriting partnerships",
+        "Co-production",
+        "Source: https://madonnaunderground.com/madonna-live/album-promo/im-breathless/",
+        "Source: https://www.qobuz.com/us-en/album/im-breathless-madonna/0075992620963",
+        "1990",
+        "1990s",
+        "Co-subject artist: Shep Pettibone",
+        "Songwriter: Shep Pettibone",
+        "Producer: Shep Pettibone",
+        "Co-writing",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22421",
@@ -3621,10 +8386,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Blond Ambition World Tour",
+      "Working titles",
+      "Tour history",
       "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/",
-      "Source: https://en.wikipedia.org/wiki/Like_a_Prayer_(album)"
+      "Source: https://en.wikipedia.org/wiki/Like_a_Prayer_(album)",
+      "1990",
+      "1990s",
+      "Tour planning",
+      "Tour names",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Blond Ambition World Tour",
+        "Working titles",
+        "Tour history",
+        "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/",
+        "Source: https://en.wikipedia.org/wiki/Like_a_Prayer_(album)",
+        "1990",
+        "1990s",
+        "Tour planning",
+        "Tour names",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22422",
@@ -3644,9 +8437,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
-      "Source: https://mad-eyes.net/tours/blond-ambition-tour/schedule.htm"
+      "Tour: Blond Ambition World Tour",
+      "Makuhari",
+      "Chiba",
+      "Japan",
+      "Tour opening shows",
+      "1990",
+      "1990s",
+      "Source: https://mad-eyes.net/tours/blond-ambition-tour/schedule.htm",
+      "Live performances",
+      "Tour locations",
+      "International concerts",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Blond Ambition World Tour",
+        "Makuhari",
+        "Chiba",
+        "Japan",
+        "Tour opening shows",
+        "1990",
+        "1990s",
+        "Source: https://mad-eyes.net/tours/blond-ambition-tour/schedule.htm",
+        "Live performances",
+        "Tour locations",
+        "International concerts",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22423",
@@ -3666,9 +8492,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
-      "Source: https://mad-eyes.net/tours/blond-ambition-tour/schedule.htm"
+      "Tour: Blond Ambition World Tour",
+      "Related act: Technotronic",
+      "Support acts",
+      "Dance music",
+      "1990",
+      "1990s",
+      "Source: https://mad-eyes.net/tours/blond-ambition-tour/schedule.htm",
+      "Related artist: Technotronic",
+      "Tour support: Technotronic",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Blond Ambition World Tour",
+        "Related act: Technotronic",
+        "Support acts",
+        "Dance music",
+        "1990",
+        "1990s",
+        "Source: https://mad-eyes.net/tours/blond-ambition-tour/schedule.htm",
+        "Related artist: Technotronic",
+        "Tour support: Technotronic",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22424",
@@ -3688,10 +8545,46 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Concert films",
+      "Tour: Blond Ambition World Tour",
+      "Nice",
+      "France",
+      "LaserDisc",
+      "Video releases",
       "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/",
-      "Source: https://drownedmadonna.com/home-videos/blond-ambition-world-tour-live"
+      "Source: https://drownedmadonna.com/home-videos/blond-ambition-world-tour-live",
+      "1990",
+      "1990s",
+      "Cross-category: Film",
+      "Concert recordings",
+      "Home video",
+      "Filming locations",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Concert films",
+        "Tour: Blond Ambition World Tour",
+        "Nice",
+        "France",
+        "LaserDisc",
+        "Video releases",
+        "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/",
+        "Source: https://drownedmadonna.com/home-videos/blond-ambition-world-tour-live",
+        "1990",
+        "1990s",
+        "Cross-category: Film",
+        "Concert recordings",
+        "Home video",
+        "Filming locations",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22425",
@@ -3711,10 +8604,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Grammy Awards",
+      "Best Music Video, Long Form",
+      "Award winners",
+      "Career milestones",
+      "1992",
+      "1990s",
       "Source: https://www.grammy.com/news/grammy-rewind-watch-madonna-win-best-pop-album-ray-light-1999/",
-      "Source: https://www.grammy.com/awards/34th-annual-grammy-awards/"
+      "Source: https://www.grammy.com/awards/34th-annual-grammy-awards/",
+      "Music video awards",
+      "Long-form music videos",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Awards",
+        "Grammy Awards",
+        "Best Music Video, Long Form",
+        "Award winners",
+        "Career milestones",
+        "1992",
+        "1990s",
+        "Source: https://www.grammy.com/news/grammy-rewind-watch-madonna-win-best-pop-album-ray-light-1999/",
+        "Source: https://www.grammy.com/awards/34th-annual-grammy-awards/",
+        "Music video awards",
+        "Long-form music videos",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22426",
@@ -3734,10 +8657,51 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Documentaries",
+      "Film: In Bed with Madonna",
+      "Director: Alek Keshishian",
+      "Documentary directors",
+      "Concert documentaries",
       "Source: https://en.wikipedia.org/wiki/Blond_Ambition_World_Tour",
-      "Source: https://catalog.afi.com/Catalog/MovieDetails/58912"
+      "Source: https://catalog.afi.com/Catalog/MovieDetails/58912",
+      "1991",
+      "1990s",
+      "Cross-category: Film",
+      "Music documentaries",
+      "Film: Madonna: Truth or Dare",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Documentaries",
+        "Film: In Bed with Madonna",
+        "Director: Alek Keshishian",
+        "Documentary directors",
+        "Concert documentaries",
+        "Source: https://en.wikipedia.org/wiki/Blond_Ambition_World_Tour",
+        "Source: https://catalog.afi.com/Catalog/MovieDetails/58912",
+        "1991",
+        "1990s",
+        "Cross-category: Film",
+        "Music documentaries",
+        "Film: Madonna: Truth or Dare",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ],
+      "Film": [
+        "Film",
+        "Film: In Bed with Madonna",
+        "Director: Alek Keshishian",
+        "1991",
+        "1990s",
+        "Cross-category: Film",
+        "Film: Madonna: Truth or Dare"
+      ]
+    }
   },
   {
     "id": "music_22427",
@@ -3757,10 +8721,48 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Documentaries",
+      "Film: In Bed with Madonna",
+      "Cinema releases",
+      "Concert documentaries",
+      "1991",
+      "1990s",
       "Source: https://en.wikipedia.org/wiki/Blond_Ambition_World_Tour",
-      "Source: https://catalog.afi.com/Catalog/MovieDetails/58912"
+      "Source: https://catalog.afi.com/Catalog/MovieDetails/58912",
+      "Cross-category: Film",
+      "Music documentaries",
+      "Film: Madonna: Truth or Dare",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Documentaries",
+        "Film: In Bed with Madonna",
+        "Cinema releases",
+        "Concert documentaries",
+        "1991",
+        "1990s",
+        "Source: https://en.wikipedia.org/wiki/Blond_Ambition_World_Tour",
+        "Source: https://catalog.afi.com/Catalog/MovieDetails/58912",
+        "Cross-category: Film",
+        "Music documentaries",
+        "Film: Madonna: Truth or Dare",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ],
+      "Film": [
+        "Film",
+        "Film: In Bed with Madonna",
+        "1991",
+        "1990s",
+        "Cross-category: Film",
+        "Film: Madonna: Truth or Dare"
+      ]
+    }
   },
   {
     "id": "music_22428",
@@ -3780,9 +8782,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
-      "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm"
+      "Tour: Blond Ambition World Tour",
+      "Related person: Christopher Ciccone",
+      "Artistic directors",
+      "Tour production",
+      "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm",
+      "1990",
+      "1990s",
+      "Artistic director: Christopher Ciccone",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Blond Ambition World Tour",
+        "Related person: Christopher Ciccone",
+        "Artistic directors",
+        "Tour production",
+        "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm",
+        "1990",
+        "1990s",
+        "Artistic director: Christopher Ciccone",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22429",
@@ -3802,9 +8833,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
-      "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm"
+      "Tour: Blond Ambition World Tour",
+      "Musician: Jai Winding",
+      "Musical directors",
+      "Keyboards",
+      "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm",
+      "1990",
+      "1990s",
+      "Musical director: Jai Winding",
+      "Keyboardist: Jai Winding",
+      "Tour personnel",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Blond Ambition World Tour",
+        "Musician: Jai Winding",
+        "Musical directors",
+        "Keyboards",
+        "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm",
+        "1990",
+        "1990s",
+        "Musical director: Jai Winding",
+        "Keyboardist: Jai Winding",
+        "Tour personnel",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22430",
@@ -3824,10 +8886,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Tour: Blond Ambition World Tour",
+      "Musician: Darryl Jones",
+      "Related act: The Rolling Stones",
+      "Bass guitar",
+      "Touring musicians",
       "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm",
-      "Source: https://darryljones.com/biography/"
+      "Source: https://darryljones.com/biography/",
+      "1990",
+      "1990s",
+      "Bassist: Darryl Jones",
+      "Related artist: The Rolling Stones",
+      "Tour personnel",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Musicians",
+        "Tour: Blond Ambition World Tour",
+        "Musician: Darryl Jones",
+        "Related act: The Rolling Stones",
+        "Bass guitar",
+        "Touring musicians",
+        "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm",
+        "Source: https://darryljones.com/biography/",
+        "1990",
+        "1990s",
+        "Bassist: Darryl Jones",
+        "Related artist: The Rolling Stones",
+        "Tour personnel",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22431",
@@ -3847,9 +8943,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
-      "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm"
+      "Tour: Blond Ambition World Tour",
+      "Musician: Jonathan Moffett",
+      "Drums",
+      "Touring musicians",
+      "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm",
+      "1990",
+      "1990s",
+      "Drummer: Jonathan Moffett",
+      "Tour personnel",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Musicians",
+        "Tour: Blond Ambition World Tour",
+        "Musician: Jonathan Moffett",
+        "Drums",
+        "Touring musicians",
+        "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm",
+        "1990",
+        "1990s",
+        "Drummer: Jonathan Moffett",
+        "Tour personnel",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22432",
@@ -3869,9 +8994,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
-      "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm"
+      "Tour: Blond Ambition World Tour",
+      "Musician: Luis Conte",
+      "Percussion",
+      "Touring musicians",
+      "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm",
+      "1990",
+      "1990s",
+      "Percussionist: Luis Conte",
+      "Tour personnel",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Musicians",
+        "Tour: Blond Ambition World Tour",
+        "Musician: Luis Conte",
+        "Percussion",
+        "Touring musicians",
+        "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm",
+        "1990",
+        "1990s",
+        "Percussionist: Luis Conte",
+        "Tour personnel",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22433",
@@ -3891,11 +9045,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Costumes",
+      "Tour: Blond Ambition World Tour",
+      "Costume designer: Jean Paul Gaultier",
+      "Stage costumes",
+      "Fashion",
       "Source: https://www.classicpopmag.com/features/madonna-blond-ambition-tour/",
       "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm",
-      "Source: https://www.vogue.com/article/madonna-blonde-ambition-jean-paul-gaultier-cone-bra"
+      "Source: https://www.vogue.com/article/madonna-blonde-ambition-jean-paul-gaultier-cone-bra",
+      "1990",
+      "1990s",
+      "Cross-category: Fashion",
+      "Live performances",
+      "Stage wardrobe",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Costumes",
+        "Tour: Blond Ambition World Tour",
+        "Costume designer: Jean Paul Gaultier",
+        "Stage costumes",
+        "Fashion",
+        "Source: https://www.classicpopmag.com/features/madonna-blond-ambition-tour/",
+        "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm",
+        "Source: https://www.vogue.com/article/madonna-blonde-ambition-jean-paul-gaultier-cone-bra",
+        "1990",
+        "1990s",
+        "Cross-category: Fashion",
+        "Live performances",
+        "Stage wardrobe",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22434",
@@ -3915,10 +9102,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Blond Ambition World Tour",
+      "Director: Vincent Paterson",
+      "Choreography",
+      "Tour production",
       "Source: https://drownedmadonna.com/tours/blond-ambition-tour",
-      "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm"
+      "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm",
+      "1990",
+      "1990s",
+      "Choreographer: Vincent Paterson",
+      "Tour direction",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Blond Ambition World Tour",
+        "Director: Vincent Paterson",
+        "Choreography",
+        "Tour production",
+        "Source: https://drownedmadonna.com/tours/blond-ambition-tour",
+        "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm",
+        "1990",
+        "1990s",
+        "Choreographer: Vincent Paterson",
+        "Tour direction",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22435",
@@ -3938,10 +9157,41 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Blond Ambition World Tour",
+      "Related brand: Pioneer",
+      "Tour sponsorship",
+      "Electronics",
       "Source: https://www.classicpopmag.com/features/madonna-blond-ambition-tour/",
-      "Source: https://www.latimes.com/archives/la-xpm-1990-12-15-ca-5774-story.html"
+      "Source: https://www.latimes.com/archives/la-xpm-1990-12-15-ca-5774-story.html",
+      "1990",
+      "1990s",
+      "Cross-category: Advertising",
+      "Brand: Pioneer",
+      "Commercial sponsorship",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Blond Ambition World Tour",
+        "Related brand: Pioneer",
+        "Tour sponsorship",
+        "Electronics",
+        "Source: https://www.classicpopmag.com/features/madonna-blond-ambition-tour/",
+        "Source: https://www.latimes.com/archives/la-xpm-1990-12-15-ca-5774-story.html",
+        "1990",
+        "1990s",
+        "Cross-category: Advertising",
+        "Brand: Pioneer",
+        "Commercial sponsorship",
+        "Primary subject: Madonna",
+        "US music"
+      ]
+    }
   },
   {
     "id": "music_22436",
@@ -3961,9 +9211,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Compilations",
-      "Source: https://www.madonna.com/products/the-immaculate-collection"
+      "Album: The Immaculate Collection",
+      "Song: Justify My Love",
+      "Song: Rescue Me",
+      "Compilation albums",
+      "New recordings",
+      "Source: https://www.madonna.com/products/the-immaculate-collection",
+      "1990",
+      "1990s",
+      "Greatest hits albums",
+      "Compilation track listings",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Compilations",
+        "Album: The Immaculate Collection",
+        "Song: Justify My Love",
+        "Song: Rescue Me",
+        "Compilation albums",
+        "New recordings",
+        "Source: https://www.madonna.com/products/the-immaculate-collection",
+        "1990",
+        "1990s",
+        "Greatest hits albums",
+        "Compilation track listings",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22437",
@@ -3983,10 +9264,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Album: The Immaculate Collection",
+      "UK albums chart",
+      "Number-one albums",
+      "Chart duration",
       "Source: https://www.officialcharts.com/chart-news/madonnas-official-biggest-selling-albums__26462/",
-      "Source: https://www.madonna.com/products/the-immaculate-collection"
+      "Source: https://www.madonna.com/products/the-immaculate-collection",
+      "1990",
+      "1990s",
+      "UK number ones",
+      "Compilation albums",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Album: The Immaculate Collection",
+        "UK albums chart",
+        "Number-one albums",
+        "Chart duration",
+        "Source: https://www.officialcharts.com/chart-news/madonnas-official-biggest-selling-albums__26462/",
+        "Source: https://www.madonna.com/products/the-immaculate-collection",
+        "1990",
+        "1990s",
+        "UK number ones",
+        "Compilation albums",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22438",
@@ -4006,10 +9317,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Album: The Immaculate Collection",
+      "Audio technology: QSound",
+      "Audio mixing",
+      "Spatial audio",
+      "Remixes",
       "Source: https://drownedmadonna.com/albums/the-immaculate-collection",
-      "Source: https://mlvc.co.uk/immaculate-story/"
+      "Source: https://mlvc.co.uk/immaculate-story/",
+      "1990",
+      "1990s",
+      "Compilation albums",
+      "Recording technology",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Album: The Immaculate Collection",
+        "Audio technology: QSound",
+        "Audio mixing",
+        "Spatial audio",
+        "Remixes",
+        "Source: https://drownedmadonna.com/albums/the-immaculate-collection",
+        "Source: https://mlvc.co.uk/immaculate-story/",
+        "1990",
+        "1990s",
+        "Compilation albums",
+        "Recording technology",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22439",
@@ -4029,11 +9372,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Song: Justify My Love",
+      "Producer: Lenny Kravitz",
+      "Recording credits",
       "Source: https://drownedmadonna.com/albums/the-immaculate-collection",
       "Source: https://drownedmadonna.com/singles/justify-my-love",
-      "Source: https://www.madonna.com/products/justify-my-love"
+      "Source: https://www.madonna.com/products/justify-my-love",
+      "1990",
+      "1990s",
+      "Co-subject artist: Lenny Kravitz",
+      "Production credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Song: Justify My Love",
+        "Producer: Lenny Kravitz",
+        "Recording credits",
+        "Source: https://drownedmadonna.com/albums/the-immaculate-collection",
+        "Source: https://drownedmadonna.com/singles/justify-my-love",
+        "Source: https://www.madonna.com/products/justify-my-love",
+        "1990",
+        "1990s",
+        "Co-subject artist: Lenny Kravitz",
+        "Production credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22440",
@@ -4053,10 +9425,45 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Samples",
+      "Song: Justify My Love",
+      "Related act: Public Enemy",
+      "Related song: Security of the First World",
+      "Sampling",
+      "Hip hop",
       "Source: https://drownedmadonna.com/albums/the-immaculate-collection",
-      "Source: https://drownedmadonna.com/singles/justify-my-love"
+      "Source: https://drownedmadonna.com/singles/justify-my-love",
+      "1990",
+      "1990s",
+      "Sampled artist: Public Enemy",
+      "Sampled song: Security of the First World",
+      "Cross-category: Hip hop",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Samples",
+        "Song: Justify My Love",
+        "Related act: Public Enemy",
+        "Related song: Security of the First World",
+        "Sampling",
+        "Hip hop",
+        "Source: https://drownedmadonna.com/albums/the-immaculate-collection",
+        "Source: https://drownedmadonna.com/singles/justify-my-love",
+        "1990",
+        "1990s",
+        "Sampled artist: Public Enemy",
+        "Sampled song: Security of the First World",
+        "Cross-category: Hip hop",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Public Enemy"
+      ]
+    }
   },
   {
     "id": "music_22441",
@@ -4076,10 +9483,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Justify My Love",
+      "Director: Jean-Baptiste Mondino",
+      "Music video directors",
       "Source: https://drownedmadonna.com/albums/the-immaculate-collection",
-      "Source: https://drownedmadonna.com/singles/justify-my-love"
+      "Source: https://drownedmadonna.com/singles/justify-my-love",
+      "1990",
+      "1990s",
+      "Directing credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Justify My Love",
+        "Director: Jean-Baptiste Mondino",
+        "Music video directors",
+        "Source: https://drownedmadonna.com/albums/the-immaculate-collection",
+        "Source: https://drownedmadonna.com/singles/justify-my-love",
+        "1990",
+        "1990s",
+        "Directing credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22442",
@@ -4099,9 +9532,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
-      "Source: https://drownedmadonna.com/albums/the-immaculate-collection"
+      "Song: Rescue Me",
+      "Co-subject: Shep Pettibone",
+      "Co-production",
+      "Recording credits",
+      "Source: https://drownedmadonna.com/albums/the-immaculate-collection",
+      "1990s",
+      "Co-subject artist: Shep Pettibone",
+      "Producer: Shep Pettibone",
+      "Production partnerships",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Song: Rescue Me",
+        "Co-subject: Shep Pettibone",
+        "Co-production",
+        "Recording credits",
+        "Source: https://drownedmadonna.com/albums/the-immaculate-collection",
+        "1990s",
+        "Co-subject artist: Shep Pettibone",
+        "Producer: Shep Pettibone",
+        "Production partnerships",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22443",
@@ -4121,9 +9583,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
-      "Source: https://drownedmadonna.com/albums/the-immaculate-collection"
+      "Album: The Immaculate Collection",
+      "Engineer: Ted Jensen",
+      "Recording studio: Sterling Sound",
+      "Audio mastering",
+      "1990",
+      "1990s",
+      "Source: https://drownedmadonna.com/albums/the-immaculate-collection",
+      "Mastering engineer: Ted Jensen",
+      "Original editions",
+      "Studio mastering",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Album: The Immaculate Collection",
+        "Engineer: Ted Jensen",
+        "Recording studio: Sterling Sound",
+        "Audio mastering",
+        "1990",
+        "1990s",
+        "Source: https://drownedmadonna.com/albums/the-immaculate-collection",
+        "Mastering engineer: Ted Jensen",
+        "Original editions",
+        "Studio mastering",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22444",
@@ -4143,10 +9636,34 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Justify My Love",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
-      "Source: https://www.officialcharts.com/songs/madonna-justify-my-love/"
+      "Source: https://www.officialcharts.com/songs/madonna-justify-my-love/",
+      "1990s",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Justify My Love",
+        "UK singles chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+        "Source: https://www.officialcharts.com/songs/madonna-justify-my-love/",
+        "1990s",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22445",
@@ -4166,10 +9683,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Rescue Me",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
-      "Source: https://www.officialcharts.com/songs/madonna-rescue-me/"
+      "Source: https://www.officialcharts.com/songs/madonna-rescue-me/",
+      "1991",
+      "1990s",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Rescue Me",
+        "UK singles chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+        "Source: https://www.officialcharts.com/songs/madonna-rescue-me/",
+        "1991",
+        "1990s",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22446",
@@ -4189,9 +9732,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Record labels",
-      "Source: https://www.madonna.com/products/erotica"
+      "Album: Erotica",
+      "Record label: Maverick",
+      "Studio albums",
+      "Label history",
+      "Source: https://www.madonna.com/products/erotica",
+      "1992",
+      "1990s",
+      "Label: Maverick",
+      "Artist-owned labels",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Record labels",
+        "Album: Erotica",
+        "Record label: Maverick",
+        "Studio albums",
+        "Label history",
+        "Source: https://www.madonna.com/products/erotica",
+        "1992",
+        "1990s",
+        "Label: Maverick",
+        "Artist-owned labels",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22447",
@@ -4211,9 +9783,43 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
-      "Source: https://www.madonna.com/products/erotica"
+      "Album: Erotica",
+      "Producer: Andre Betts",
+      "Co-subject: Shep Pettibone",
+      "Co-production",
+      "Recording credits",
+      "Source: https://www.madonna.com/products/erotica",
+      "1992",
+      "1990s",
+      "Co-subject artist: Shep Pettibone",
+      "Co-subject artist: Andre Betts",
+      "Producer: Shep Pettibone",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Album: Erotica",
+        "Producer: Andre Betts",
+        "Co-subject: Shep Pettibone",
+        "Co-production",
+        "Recording credits",
+        "Source: https://www.madonna.com/products/erotica",
+        "1992",
+        "1990s",
+        "Co-subject artist: Shep Pettibone",
+        "Co-subject artist: Andre Betts",
+        "Producer: Shep Pettibone",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Shep Pettibone"
+      ]
+    }
   },
   {
     "id": "music_22448",
@@ -4233,9 +9839,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Album tracks",
-      "Source: https://www.madonna.com/products/erotica"
+      "Album: Erotica",
+      "Song: Secret Garden",
+      "Track sequencing",
+      "Closing tracks",
+      "Album editions",
+      "Source: https://www.madonna.com/products/erotica",
+      "1992",
+      "1990s",
+      "Original editions",
+      "Unedited albums",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Album tracks",
+        "Album: Erotica",
+        "Song: Secret Garden",
+        "Track sequencing",
+        "Closing tracks",
+        "Album editions",
+        "Source: https://www.madonna.com/products/erotica",
+        "1992",
+        "1990s",
+        "Original editions",
+        "Unedited albums",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22449",
@@ -4255,10 +9892,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Album: Erotica",
+      "Song: Fever",
+      "UK singles chart",
+      "Chart debuts",
+      "1993",
+      "1990s",
       "Source: https://www.madonna.com/products/erotica",
-      "Source: https://www.officialcharts.com/songs/madonna-fever/"
+      "Source: https://www.officialcharts.com/songs/madonna-fever/",
+      "Singles",
+      "Chart entry dates",
+      "April",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Album: Erotica",
+        "Song: Fever",
+        "UK singles chart",
+        "Chart debuts",
+        "1993",
+        "1990s",
+        "Source: https://www.madonna.com/products/erotica",
+        "Source: https://www.officialcharts.com/songs/madonna-fever/",
+        "Singles",
+        "Chart entry dates",
+        "April",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22450",
@@ -4278,9 +9947,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
-      "Source: https://www.madonna.com/products/erotica"
+      "Album: Erotica",
+      "Billboard 200",
+      "US albums chart",
+      "Chart positions",
+      "Source: https://www.madonna.com/products/erotica",
+      "1992",
+      "1990s",
+      "Studio albums",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "US charts",
+        "Album: Erotica",
+        "Billboard 200",
+        "US albums chart",
+        "Chart positions",
+        "Source: https://www.madonna.com/products/erotica",
+        "1992",
+        "1990s",
+        "Studio albums",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22451",
@@ -4300,9 +9996,34 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
-      "Source: https://www.madonna.com/products/erotica"
+      "Song: Deeper and Deeper",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
+      "Source: https://www.madonna.com/products/erotica",
+      "1990s",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "US charts",
+        "Song: Deeper and Deeper",
+        "Billboard Hot 100",
+        "US singles chart",
+        "Chart positions",
+        "Source: https://www.madonna.com/products/erotica",
+        "1990s",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22452",
@@ -4322,9 +10043,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
-      "Source: https://www.madonna.com/products/erotica"
+      "Song: Bad Girl",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
+      "Source: https://www.madonna.com/products/erotica",
+      "1993",
+      "1990s",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "US charts",
+        "Song: Bad Girl",
+        "Billboard Hot 100",
+        "US singles chart",
+        "Chart positions",
+        "Source: https://www.madonna.com/products/erotica",
+        "1993",
+        "1990s",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22453",
@@ -4344,10 +10092,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Bad Girl",
+      "UK singles chart",
+      "Chart positions",
+      "1993",
+      "1990s",
       "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
-      "Source: https://www.madonna.com/products/bad-girl"
+      "Source: https://www.madonna.com/products/bad-girl",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Bad Girl",
+        "UK singles chart",
+        "Chart positions",
+        "1993",
+        "1990s",
+        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+        "Source: https://www.madonna.com/products/bad-girl",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22454",
@@ -4367,9 +10141,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
-      "Source: https://www.madonna.com/products/erotica"
+      "Song: Rain",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
+      "Source: https://www.madonna.com/products/erotica",
+      "1993",
+      "1990s",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "US charts",
+        "Song: Rain",
+        "Billboard Hot 100",
+        "US singles chart",
+        "Chart positions",
+        "Source: https://www.madonna.com/products/erotica",
+        "1993",
+        "1990s",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22455",
@@ -4389,9 +10190,34 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
-      "Source: https://www.madonna.com/products/single-erotica"
+      "Song: Erotica",
+      "Director: Fabien Baron",
+      "Music video directors",
+      "Source: https://www.madonna.com/products/single-erotica",
+      "1992",
+      "1990s",
+      "Directing credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Erotica",
+        "Director: Fabien Baron",
+        "Music video directors",
+        "Source: https://www.madonna.com/products/single-erotica",
+        "1992",
+        "1990s",
+        "Directing credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22456",
@@ -4411,10 +10237,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Deeper and Deeper",
+      "Director: Bobby Woods",
+      "Music video directors",
       "Source: https://www.madonna.com/products/deeper-and-deeper",
-      "Source: https://www.madonna.com/products/single-deeper-and-deeper"
+      "Source: https://www.madonna.com/products/single-deeper-and-deeper",
+      "1992",
+      "1990s",
+      "Directing credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Deeper and Deeper",
+        "Director: Bobby Woods",
+        "Music video directors",
+        "Source: https://www.madonna.com/products/deeper-and-deeper",
+        "Source: https://www.madonna.com/products/single-deeper-and-deeper",
+        "1992",
+        "1990s",
+        "Directing credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22457",
@@ -4434,10 +10286,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Deeper and Deeper",
+      "Related actor: Debi Mazar",
+      "Music video casts",
       "Source: https://www.madonna.com/products/deeper-and-deeper",
-      "Source: https://www.madonna.com/products/single-deeper-and-deeper"
+      "Source: https://www.madonna.com/products/single-deeper-and-deeper",
+      "1992",
+      "1990s",
+      "Actor: Debi Mazar",
+      "Cross-category: Film",
+      "Music video roles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Deeper and Deeper",
+        "Related actor: Debi Mazar",
+        "Music video casts",
+        "Source: https://www.madonna.com/products/deeper-and-deeper",
+        "Source: https://www.madonna.com/products/single-deeper-and-deeper",
+        "1992",
+        "1990s",
+        "Actor: Debi Mazar",
+        "Cross-category: Film",
+        "Music video roles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22458",
@@ -4457,9 +10339,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
-      "Source: https://www.madonna.com/products/bad-girl"
+      "Song: Bad Girl",
+      "Director: David Fincher",
+      "Music video directors",
+      "Source: https://www.madonna.com/products/bad-girl",
+      "1993",
+      "1990s",
+      "Directing credits",
+      "Cross-category: Film",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Bad Girl",
+        "Director: David Fincher",
+        "Music video directors",
+        "Source: https://www.madonna.com/products/bad-girl",
+        "1993",
+        "1990s",
+        "Directing credits",
+        "Cross-category: Film",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22459",
@@ -4479,9 +10388,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
-      "Source: https://www.madonna.com/products/bad-girl"
+      "Song: Bad Girl",
+      "Song: Fever",
+      "US releases",
+      "Single releases",
+      "Source: https://www.madonna.com/products/bad-girl",
+      "1993",
+      "1990s",
+      "Physical singles",
+      "US singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "B-sides",
+        "Song: Bad Girl",
+        "Song: Fever",
+        "US releases",
+        "Single releases",
+        "Source: https://www.madonna.com/products/bad-girl",
+        "1993",
+        "1990s",
+        "Physical singles",
+        "US singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22460",
@@ -4501,9 +10439,34 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
-      "Source: https://www.madonna.com/products/rain"
+      "Song: Rain",
+      "Director: Mark Romanek",
+      "Music video directors",
+      "Source: https://www.madonna.com/products/rain",
+      "1993",
+      "1990s",
+      "Directing credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Rain",
+        "Director: Mark Romanek",
+        "Music video directors",
+        "Source: https://www.madonna.com/products/rain",
+        "1993",
+        "1990s",
+        "Directing credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22461",
@@ -4523,9 +10486,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
-      "Source: https://www.madonna.com/products/rain"
+      "Song: Rain",
+      "MTV Video Music Awards",
+      "Award winners",
+      "Art direction",
+      "Cinematography",
+      "1993",
+      "1990s",
+      "Source: https://www.madonna.com/products/rain",
+      "Music video awards",
+      "Awards: MTV VMAs",
+      "Technical awards",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Awards",
+        "Song: Rain",
+        "MTV Video Music Awards",
+        "Award winners",
+        "Art direction",
+        "Cinematography",
+        "1993",
+        "1990s",
+        "Source: https://www.madonna.com/products/rain",
+        "Music video awards",
+        "Awards: MTV VMAs",
+        "Technical awards",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22462",
@@ -4545,10 +10541,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: The Girlie Show",
+      "Venue: Wembley Stadium",
+      "London",
+      "Tour opening shows",
+      "1993",
+      "1990s",
       "Source: https://www.latimes.com/archives/la-xpm-1993-09-27-ca-39494-story.html",
-      "Source: https://mlvc.co.uk/performance-live/the-girlie-show/"
+      "Source: https://mlvc.co.uk/performance-live/the-girlie-show/",
+      "UK concerts",
+      "Tour locations",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: The Girlie Show",
+        "Venue: Wembley Stadium",
+        "London",
+        "Tour opening shows",
+        "1993",
+        "1990s",
+        "Source: https://www.latimes.com/archives/la-xpm-1993-09-27-ca-39494-story.html",
+        "Source: https://mlvc.co.uk/performance-live/the-girlie-show/",
+        "UK concerts",
+        "Tour locations",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22463",
@@ -4568,10 +10596,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: The Girlie Show",
+      "Related artist: Edward Hopper",
+      "Painting",
+      "Tour name inspiration",
       "Source: https://www.mad-eyes.net/tours/girlie-show/",
-      "Source: https://mlvc.co.uk/performance-live/the-girlie-show/"
+      "Source: https://mlvc.co.uk/performance-live/the-girlie-show/",
+      "1993",
+      "1990s",
+      "Cross-category: Art",
+      "Painter: Edward Hopper",
+      "Visual art inspiration",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: The Girlie Show",
+        "Related artist: Edward Hopper",
+        "Painting",
+        "Tour name inspiration",
+        "Source: https://www.mad-eyes.net/tours/girlie-show/",
+        "Source: https://mlvc.co.uk/performance-live/the-girlie-show/",
+        "1993",
+        "1990s",
+        "Cross-category: Art",
+        "Painter: Edward Hopper",
+        "Visual art inspiration",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22464",
@@ -4591,9 +10651,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Costumes",
-      "Source: https://mlvc.co.uk/performance-live/the-girlie-show/"
+      "Tour: The Girlie Show",
+      "Costume designer: Dolce & Gabbana",
+      "Stage costumes",
+      "Fashion",
+      "Source: https://mlvc.co.uk/performance-live/the-girlie-show/",
+      "1993",
+      "1990s",
+      "Cross-category: Fashion",
+      "Brand: Dolce & Gabbana",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Costumes",
+        "Tour: The Girlie Show",
+        "Costume designer: Dolce & Gabbana",
+        "Stage costumes",
+        "Fashion",
+        "Source: https://mlvc.co.uk/performance-live/the-girlie-show/",
+        "1993",
+        "1990s",
+        "Cross-category: Fashion",
+        "Brand: Dolce & Gabbana",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22465",
@@ -4613,9 +10704,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
-      "Source: https://mlvc.co.uk/performance-live/the-girlie-show/"
+      "Tour: The Girlie Show",
+      "Director: Christopher Ciccone",
+      "Family",
+      "Tour production",
+      "1993",
+      "1990s",
+      "Source: https://mlvc.co.uk/performance-live/the-girlie-show/",
+      "Tour direction",
+      "Live performances",
+      "Related person: Christopher Ciccone",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: The Girlie Show",
+        "Director: Christopher Ciccone",
+        "Family",
+        "Tour production",
+        "1993",
+        "1990s",
+        "Source: https://mlvc.co.uk/performance-live/the-girlie-show/",
+        "Tour direction",
+        "Live performances",
+        "Related person: Christopher Ciccone",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22466",
@@ -4635,10 +10757,46 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Concert films",
+      "Video release: The Girlie Show: Live Down Under",
+      "Tour: The Girlie Show",
+      "Venue: Sydney Cricket Ground",
+      "Australia",
+      "Filming locations",
       "Source: https://en.wikipedia.org/wiki/The_Girlie_Show%3A_Live_Down_Under",
-      "Source: https://drownedmadonna.com/tours/girlie-show"
+      "Source: https://drownedmadonna.com/tours/girlie-show",
+      "1993",
+      "1990s",
+      "Sydney",
+      "Cross-category: Film",
+      "Concert recordings",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Concert films",
+        "Video release: The Girlie Show: Live Down Under",
+        "Tour: The Girlie Show",
+        "Venue: Sydney Cricket Ground",
+        "Australia",
+        "Filming locations",
+        "Source: https://en.wikipedia.org/wiki/The_Girlie_Show%3A_Live_Down_Under",
+        "Source: https://drownedmadonna.com/tours/girlie-show",
+        "1993",
+        "1990s",
+        "Sydney",
+        "Cross-category: Film",
+        "Concert recordings",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22467",
@@ -4658,9 +10816,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Concert films",
-      "Source: https://www.mad-eyes.net/tours/girlie-show/"
+      "Video release: The Girlie Show: Live Down Under",
+      "Director: Mark Aldo Miceli",
+      "Concert film directors",
+      "Source: https://www.mad-eyes.net/tours/girlie-show/",
+      "1990s",
+      "Cross-category: Film",
+      "Directing credits",
+      "Concert recordings",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Concert films",
+        "Video release: The Girlie Show: Live Down Under",
+        "Director: Mark Aldo Miceli",
+        "Concert film directors",
+        "Source: https://www.mad-eyes.net/tours/girlie-show/",
+        "1990s",
+        "Cross-category: Film",
+        "Directing credits",
+        "Concert recordings",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22468",
@@ -4680,9 +10865,48 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Concert films",
-      "Source: https://www.mad-eyes.net/tours/girlie-show/"
+      "Tour: The Girlie Show",
+      "Fukuoka",
+      "Japan",
+      "Television specials",
+      "1993",
+      "1990s",
+      "Source: https://www.mad-eyes.net/tours/girlie-show/",
+      "Cross-category: Television",
+      "Concert recordings",
+      "Live performances",
+      "Filming locations",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Concert films",
+        "Tour: The Girlie Show",
+        "Fukuoka",
+        "Japan",
+        "Television specials",
+        "1993",
+        "1990s",
+        "Source: https://www.mad-eyes.net/tours/girlie-show/",
+        "Cross-category: Television",
+        "Concert recordings",
+        "Live performances",
+        "Filming locations",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ],
+      "Television": [
+        "Television",
+        "Television specials",
+        "1993",
+        "1990s"
+      ]
+    }
   },
   {
     "id": "music_22469",
@@ -4702,10 +10926,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Video release: The Girlie Show: Live Down Under",
+      "Grammy Awards",
+      "Award nominations",
+      "Best Music Video, Long Form",
+      "1995",
+      "1990s",
       "Source: https://www.mad-eyes.net/tours/girlie-show/",
-      "Source: https://www.grammy.com/songs/the-girlie-show-live-down-under-video/"
+      "Source: https://www.grammy.com/songs/the-girlie-show-live-down-under-video/",
+      "Music video awards",
+      "Long-form music videos",
+      "Concert recordings",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Awards",
+        "Video release: The Girlie Show: Live Down Under",
+        "Grammy Awards",
+        "Award nominations",
+        "Best Music Video, Long Form",
+        "1995",
+        "1990s",
+        "Source: https://www.mad-eyes.net/tours/girlie-show/",
+        "Source: https://www.grammy.com/songs/the-girlie-show-live-down-under-video/",
+        "Music video awards",
+        "Long-form music videos",
+        "Concert recordings",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22470",
@@ -4725,10 +10981,45 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Deeper and Deeper",
+      "Songwriter: Tony Shimkin",
+      "Co-subject: Shep Pettibone",
+      "Songwriting partnerships",
       "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3",
-      "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt"
+      "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt",
+      "1992",
+      "1990s",
+      "Co-subject artist: Tony Shimkin",
+      "Co-subject artist: Shep Pettibone",
+      "Songwriter: Shep Pettibone",
+      "Co-writing",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Deeper and Deeper",
+        "Songwriter: Tony Shimkin",
+        "Co-subject: Shep Pettibone",
+        "Songwriting partnerships",
+        "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3",
+        "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt",
+        "1992",
+        "1990s",
+        "Co-subject artist: Tony Shimkin",
+        "Co-subject artist: Shep Pettibone",
+        "Songwriter: Shep Pettibone",
+        "Co-writing",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Shep Pettibone"
+      ]
+    }
   },
   {
     "id": "music_22471",
@@ -4748,11 +11039,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Samples",
+      "Song: Deeper and Deeper",
+      "Song: Vogue",
+      "Song references",
+      "Interpolations",
       "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3",
       "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt",
-      "Source: https://mlvc.co.uk/tracks/deeper-and-deeper/"
+      "Source: https://mlvc.co.uk/tracks/deeper-and-deeper/",
+      "1992",
+      "1990s",
+      "Self-interpolation",
+      "Songwriting",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Samples",
+        "Song: Deeper and Deeper",
+        "Song: Vogue",
+        "Song references",
+        "Interpolations",
+        "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3",
+        "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt",
+        "Source: https://mlvc.co.uk/tracks/deeper-and-deeper/",
+        "1992",
+        "1990s",
+        "Self-interpolation",
+        "Songwriting",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22472",
@@ -4772,10 +11094,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Song: Where Life Begins",
+      "Musician: Danny Wilensky",
+      "Alto saxophone",
+      "Recording credits",
       "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3",
-      "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt"
+      "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt",
+      "1992",
+      "1990s",
+      "Saxophonist: Danny Wilensky",
+      "Session musicians",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Musicians",
+        "Song: Where Life Begins",
+        "Musician: Danny Wilensky",
+        "Alto saxophone",
+        "Recording credits",
+        "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3",
+        "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt",
+        "1992",
+        "1990s",
+        "Saxophonist: Danny Wilensky",
+        "Session musicians",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22473",
@@ -4795,10 +11147,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Song: Where Life Begins",
+      "Musician: James Preston",
+      "Piano",
+      "Recording credits",
       "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3",
-      "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt"
+      "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt",
+      "1992",
+      "1990s",
+      "Pianist: James Preston",
+      "Session musicians",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Musicians",
+        "Song: Where Life Begins",
+        "Musician: James Preston",
+        "Piano",
+        "Recording credits",
+        "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3",
+        "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt",
+        "1992",
+        "1990s",
+        "Pianist: James Preston",
+        "Session musicians",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22474",
@@ -4818,10 +11200,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Song: Where Life Begins",
+      "Engineer: George Karras",
+      "Audio mixing",
+      "Recording credits",
       "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3",
-      "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt"
+      "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt",
+      "1992",
+      "1990s",
+      "Mixing engineer: George Karras",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Song: Where Life Begins",
+        "Engineer: George Karras",
+        "Audio mixing",
+        "Recording credits",
+        "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3",
+        "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt",
+        "1992",
+        "1990s",
+        "Mixing engineer: George Karras",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22475",
@@ -4841,11 +11251,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Song: Deeper and Deeper",
+      "Musician: Paul Pesco",
+      "Guitar",
+      "Recording credits",
       "Source: https://www.youtube.com/watch?v=MvWVvA7Zmk8",
       "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt",
-      "Source: https://www.qobuz.com/us-en/album/erotica-madonna/0093624503163"
+      "Source: https://www.qobuz.com/us-en/album/erotica-madonna/0093624503163",
+      "1992",
+      "1990s",
+      "Guitarist: Paul Pesco",
+      "Session musicians",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Musicians",
+        "Song: Deeper and Deeper",
+        "Musician: Paul Pesco",
+        "Guitar",
+        "Recording credits",
+        "Source: https://www.youtube.com/watch?v=MvWVvA7Zmk8",
+        "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt",
+        "Source: https://www.qobuz.com/us-en/album/erotica-madonna/0093624503163",
+        "1992",
+        "1990s",
+        "Guitarist: Paul Pesco",
+        "Session musicians",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22476",
@@ -4865,15 +11306,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
-      "Source: https://mad-eyes.net/tours/girlie-show/setlist.htm"
+      "Tour: The Girlie Show",
+      "Song: Everybody",
+      "Setlists",
+      "Closing songs",
+      "Source: https://mad-eyes.net/tours/girlie-show/setlist.htm",
+      "1993",
+      "1990s",
+      "Live performances",
+      "Tour closing songs",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: The Girlie Show",
+        "Song: Everybody",
+        "Setlists",
+        "Closing songs",
+        "Source: https://mad-eyes.net/tours/girlie-show/setlist.htm",
+        "1993",
+        "1990s",
+        "Live performances",
+        "Tour closing songs",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22477",
     "category": "Music",
     "topic": "Madonna",
-    "question": "Which song from Erotica opened the Girlie Show tour?",
+    "question": "Which track from Madonna's 1992 studio album was the first song she performed on the Girlie Show tour?",
     "answers": [
       "Deeper and Deeper",
       "Erotica",
@@ -4887,9 +11357,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
-      "Source: https://mad-eyes.net/tours/girlie-show/setlist.htm"
+      "Tour: The Girlie Show",
+      "Album: Erotica",
+      "Song: Erotica",
+      "Setlists",
+      "Opening songs",
+      "Source: https://mad-eyes.net/tours/girlie-show/setlist.htm",
+      "1993",
+      "1990s",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music",
+      "Source: https://www.setlist.fm/setlist/madonna/1993/wembley-stadium-london-england-33d4e85d.html",
+      "Source: https://www.setlist.fm/stats/average-setlist/madonna-bd6bdbe.html?tour=73d6b605"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: The Girlie Show",
+        "Album: Erotica",
+        "Song: Erotica",
+        "Setlists",
+        "Opening songs",
+        "Source: https://mad-eyes.net/tours/girlie-show/setlist.htm",
+        "1993",
+        "1990s",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Source: https://www.setlist.fm/setlist/madonna/1993/wembley-stadium-london-england-33d4e85d.html",
+        "Source: https://www.setlist.fm/stats/average-setlist/madonna-bd6bdbe.html?tour=73d6b605",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22478",
@@ -4909,10 +11412,46 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: This Used to Be My Playground",
+      "Co-subject: Shep Pettibone",
+      "Songwriting partnerships",
       "Source: https://www.madonna.com/products/single-this-used-to-be-my-playground",
-      "Source: https://www.rhino.com/article/once-upon-a-time-in-the-top-spot-madonna-this-used-to-be-my-playground"
+      "Source: https://www.rhino.com/article/once-upon-a-time-in-the-top-spot-madonna-this-used-to-be-my-playground",
+      "1992",
+      "1990s",
+      "Co-subject artist: Shep Pettibone",
+      "Songwriter: Shep Pettibone",
+      "Co-writing",
+      "Film: A League of Their Own",
+      "Cross-category: Film",
+      "Film music",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: This Used to Be My Playground",
+        "Co-subject: Shep Pettibone",
+        "Songwriting partnerships",
+        "Source: https://www.madonna.com/products/single-this-used-to-be-my-playground",
+        "Source: https://www.rhino.com/article/once-upon-a-time-in-the-top-spot-madonna-this-used-to-be-my-playground",
+        "1992",
+        "1990s",
+        "Co-subject artist: Shep Pettibone",
+        "Songwriter: Shep Pettibone",
+        "Co-writing",
+        "Film: A League of Their Own",
+        "Cross-category: Film",
+        "Film music",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22479",
@@ -4932,9 +11471,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
-      "Source: https://www.rhino.com/article/once-upon-a-time-in-the-top-spot-madonna-this-used-to-be-my-playground"
+      "Song: This Used to Be My Playground",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Number-one singles",
+      "Source: https://www.rhino.com/article/once-upon-a-time-in-the-top-spot-madonna-this-used-to-be-my-playground",
+      "1992",
+      "1990s",
+      "US number ones",
+      "Film: A League of Their Own",
+      "Cross-category: Film",
+      "Film music",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "US charts",
+        "Song: This Used to Be My Playground",
+        "Billboard Hot 100",
+        "US singles chart",
+        "Number-one singles",
+        "Source: https://www.rhino.com/article/once-upon-a-time-in-the-top-spot-madonna-this-used-to-be-my-playground",
+        "1992",
+        "1990s",
+        "US number ones",
+        "Film: A League of Their Own",
+        "Cross-category: Film",
+        "Film music",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22480",
@@ -4954,10 +11526,50 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Song: This Used to Be My Playground",
+      "Golden Globe Awards",
+      "Best Original Song",
+      "Award nominations",
       "Source: https://goldenglobes.com/person/madonna/",
-      "Source: https://goldenglobes.com/film/league-of-their-own-a/"
+      "Source: https://goldenglobes.com/film/league-of-their-own-a/",
+      "1990s",
+      "Film: A League of Their Own",
+      "Cross-category: Film",
+      "Film music",
+      "Songwriting awards",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Awards",
+        "Song: This Used to Be My Playground",
+        "Golden Globe Awards",
+        "Best Original Song",
+        "Award nominations",
+        "Source: https://goldenglobes.com/person/madonna/",
+        "Source: https://goldenglobes.com/film/league-of-their-own-a/",
+        "1990s",
+        "Film: A League of Their Own",
+        "Cross-category: Film",
+        "Film music",
+        "Songwriting awards",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ],
+      "Film": [
+        "Film",
+        "Golden Globe Awards",
+        "1990s",
+        "Film: A League of Their Own",
+        "Cross-category: Film",
+        "Film music"
+      ]
+    }
   },
   {
     "id": "music_22481",
@@ -4977,10 +11589,54 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: A League of Their Own",
+      "Character: Mae Mordabito",
+      "Acting career",
+      "Film roles",
+      "1992",
+      "1990s",
       "Source: https://catalog.afi.com/Catalog/moviedetails/59298",
-      "Source: https://catalog.afi.com/Person/184567-Madonna"
+      "Source: https://catalog.afi.com/Person/184567-Madonna",
+      "Cross-category: Film",
+      "Actor: Madonna",
+      "Actor-character identification",
+      "Sports films",
+      "Baseball",
+      "Primary subject: A League of Their Own"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film",
+        "Film: A League of Their Own",
+        "Character: Mae Mordabito",
+        "Acting career",
+        "Film roles",
+        "1992",
+        "1990s",
+        "Source: https://catalog.afi.com/Catalog/moviedetails/59298",
+        "Source: https://catalog.afi.com/Person/184567-Madonna",
+        "Cross-category: Film",
+        "Actor: Madonna",
+        "Actor-character identification",
+        "Sports films",
+        "Baseball",
+        "Primary subject: A League of Their Own"
+      ],
+      "Film": [
+        "Film",
+        "Film: A League of Their Own",
+        "Character: Mae Mordabito",
+        "Film roles",
+        "1992",
+        "1990s",
+        "Cross-category: Film",
+        "Actor: Madonna",
+        "Actor-character identification"
+      ]
+    }
   },
   {
     "id": "music_22482",
@@ -5000,10 +11656,50 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: A League of Their Own",
+      "Director: Penny Marshall",
+      "Film directors",
+      "Acting career",
       "Source: https://catalog.afi.com/Catalog/moviedetails/59298",
-      "Source: https://goldenglobes.com/film/league-of-their-own-a/"
+      "Source: https://goldenglobes.com/film/league-of-their-own-a/",
+      "1992",
+      "1990s",
+      "Cross-category: Film",
+      "Related actor: Madonna",
+      "Directing credits",
+      "Sports films",
+      "Primary subject: A League of Their Own"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film",
+        "Film: A League of Their Own",
+        "Director: Penny Marshall",
+        "Film directors",
+        "Acting career",
+        "Source: https://catalog.afi.com/Catalog/moviedetails/59298",
+        "Source: https://goldenglobes.com/film/league-of-their-own-a/",
+        "1992",
+        "1990s",
+        "Cross-category: Film",
+        "Related actor: Madonna",
+        "Directing credits",
+        "Sports films",
+        "Primary subject: A League of Their Own"
+      ],
+      "Film": [
+        "Film",
+        "Film: A League of Their Own",
+        "Director: Penny Marshall",
+        "Film directors",
+        "1992",
+        "1990s",
+        "Cross-category: Film"
+      ]
+    }
   },
   {
     "id": "music_22483",
@@ -5023,9 +11719,48 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
-      "Source: https://catalog.afi.com/Film/59468-BODY-OF-EVIDENCE"
+      "Film: Body of Evidence",
+      "Character: Rebecca Carlson",
+      "Acting career",
+      "Film roles",
+      "Source: https://catalog.afi.com/Film/59468-BODY-OF-EVIDENCE",
+      "1993",
+      "1990s",
+      "Cross-category: Film",
+      "Actor: Madonna",
+      "Actor-character identification",
+      "Primary subject: Body of Evidence"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film",
+        "Film: Body of Evidence",
+        "Character: Rebecca Carlson",
+        "Acting career",
+        "Film roles",
+        "Source: https://catalog.afi.com/Film/59468-BODY-OF-EVIDENCE",
+        "1993",
+        "1990s",
+        "Cross-category: Film",
+        "Actor: Madonna",
+        "Actor-character identification",
+        "Primary subject: Body of Evidence"
+      ],
+      "Film": [
+        "Film",
+        "Film: Body of Evidence",
+        "Character: Rebecca Carlson",
+        "Film roles",
+        "1993",
+        "1990s",
+        "Cross-category: Film",
+        "Actor: Madonna",
+        "Actor-character identification"
+      ]
+    }
   },
   {
     "id": "music_22484",
@@ -5045,9 +11780,46 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
-      "Source: https://catalog.afi.com/Film/59468-BODY-OF-EVIDENCE"
+      "Film: Body of Evidence",
+      "Director: Uli Edel",
+      "Film directors",
+      "Acting career",
+      "Source: https://catalog.afi.com/Film/59468-BODY-OF-EVIDENCE",
+      "1993",
+      "1990s",
+      "Cross-category: Film",
+      "Related actor: Madonna",
+      "Directing credits",
+      "Primary subject: Body of Evidence"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film",
+        "Film: Body of Evidence",
+        "Director: Uli Edel",
+        "Film directors",
+        "Acting career",
+        "Source: https://catalog.afi.com/Film/59468-BODY-OF-EVIDENCE",
+        "1993",
+        "1990s",
+        "Cross-category: Film",
+        "Related actor: Madonna",
+        "Directing credits",
+        "Primary subject: Body of Evidence"
+      ],
+      "Film": [
+        "Film",
+        "Film: Body of Evidence",
+        "Director: Uli Edel",
+        "Film directors",
+        "1993",
+        "1990s",
+        "Cross-category: Film"
+      ]
+    }
   },
   {
     "id": "music_22485",
@@ -5067,9 +11839,45 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film production",
-      "Source: https://catalog.afi.com/Film/59468-BODY-OF-EVIDENCE"
+      "Film: Body of Evidence",
+      "Screenwriter: Brad Mirman",
+      "Screenplays",
+      "Film credits",
+      "Source: https://catalog.afi.com/Film/59468-BODY-OF-EVIDENCE",
+      "1993",
+      "1990s",
+      "Cross-category: Film",
+      "Screenwriting",
+      "Primary subject: Body of Evidence"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film production",
+        "Film: Body of Evidence",
+        "Screenwriter: Brad Mirman",
+        "Screenplays",
+        "Film credits",
+        "Source: https://catalog.afi.com/Film/59468-BODY-OF-EVIDENCE",
+        "1993",
+        "1990s",
+        "Cross-category: Film",
+        "Screenwriting",
+        "Primary subject: Body of Evidence"
+      ],
+      "Film": [
+        "Film",
+        "Film production",
+        "Film: Body of Evidence",
+        "Screenplays",
+        "Film credits",
+        "1993",
+        "1990s",
+        "Cross-category: Film"
+      ]
+    }
   },
   {
     "id": "music_22486",
@@ -5089,10 +11897,54 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Dangerous Game",
+      "Director: Abel Ferrara",
+      "Character: Sarah Jennings",
+      "Film directors",
+      "Acting career",
       "Source: https://www.moma.org/calendar/events/5491",
-      "Source: https://catalog.afi.com/Film/59779-DANGEROUS-GAME"
+      "Source: https://catalog.afi.com/Film/59779-DANGEROUS-GAME",
+      "1993",
+      "1990s",
+      "Cross-category: Film",
+      "Actor: Madonna",
+      "Casting",
+      "Directing credits",
+      "Primary subject: Dangerous Game"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film",
+        "Film: Dangerous Game",
+        "Director: Abel Ferrara",
+        "Character: Sarah Jennings",
+        "Film directors",
+        "Acting career",
+        "Source: https://www.moma.org/calendar/events/5491",
+        "Source: https://catalog.afi.com/Film/59779-DANGEROUS-GAME",
+        "1993",
+        "1990s",
+        "Cross-category: Film",
+        "Actor: Madonna",
+        "Casting",
+        "Directing credits",
+        "Primary subject: Dangerous Game"
+      ],
+      "Film": [
+        "Film",
+        "Film: Dangerous Game",
+        "Director: Abel Ferrara",
+        "Character: Sarah Jennings",
+        "Film directors",
+        "1993",
+        "1990s",
+        "Cross-category: Film",
+        "Actor: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22487",
@@ -5112,10 +11964,50 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Dangerous Game",
+      "Character: Sarah Jennings",
+      "Acting career",
+      "Film roles",
       "Source: https://www.moma.org/calendar/events/5491",
-      "Source: https://catalog.afi.com/Film/59779-DANGEROUS-GAME"
+      "Source: https://catalog.afi.com/Film/59779-DANGEROUS-GAME",
+      "1993",
+      "1990s",
+      "Cross-category: Film",
+      "Actor: Madonna",
+      "Actor-character identification",
+      "Primary subject: Dangerous Game"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film",
+        "Film: Dangerous Game",
+        "Character: Sarah Jennings",
+        "Acting career",
+        "Film roles",
+        "Source: https://www.moma.org/calendar/events/5491",
+        "Source: https://catalog.afi.com/Film/59779-DANGEROUS-GAME",
+        "1993",
+        "1990s",
+        "Cross-category: Film",
+        "Actor: Madonna",
+        "Actor-character identification",
+        "Primary subject: Dangerous Game"
+      ],
+      "Film": [
+        "Film",
+        "Film: Dangerous Game",
+        "Character: Sarah Jennings",
+        "Film roles",
+        "1993",
+        "1990s",
+        "Cross-category: Film",
+        "Actor: Madonna",
+        "Actor-character identification"
+      ]
+    }
   },
   {
     "id": "music_22488",
@@ -5135,9 +12027,49 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Soundtracks",
-      "Source: https://www.madonna.com/products/ill-remember"
+      "Song: I'll Remember",
+      "Film: With Honors",
+      "Film songs",
+      "1994",
+      "1990s",
+      "Source: https://www.madonna.com/products/ill-remember",
+      "Cross-category: Film",
+      "Film music",
+      "Soundtrack singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Soundtracks",
+        "Song: I'll Remember",
+        "Film: With Honors",
+        "Film songs",
+        "1994",
+        "1990s",
+        "Source: https://www.madonna.com/products/ill-remember",
+        "Cross-category: Film",
+        "Film music",
+        "Soundtrack singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ],
+      "Film": [
+        "Film",
+        "Soundtracks",
+        "Film: With Honors",
+        "Film songs",
+        "1994",
+        "1990s",
+        "Cross-category: Film",
+        "Film music",
+        "Soundtrack singles"
+      ]
+    }
   },
   {
     "id": "music_22489",
@@ -5157,10 +12089,49 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: I'll Remember",
+      "Songwriter: Richard Page",
+      "Co-subject: Patrick Leonard",
+      "Related act: Mr. Mister",
+      "Songwriting partnerships",
       "Source: https://www.grammy.com/songs/ill-remember-theme-from-with-honors/",
-      "Source: https://www.madonna.com/products/ill-remember"
+      "Source: https://www.madonna.com/products/ill-remember",
+      "1994",
+      "1990s",
+      "Co-subject artist: Richard Page",
+      "Co-subject artist: Patrick Leonard",
+      "Songwriter: Patrick Leonard",
+      "Related artist: Mr. Mister",
+      "Co-writing",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: I'll Remember",
+        "Songwriter: Richard Page",
+        "Co-subject: Patrick Leonard",
+        "Related act: Mr. Mister",
+        "Songwriting partnerships",
+        "Source: https://www.grammy.com/songs/ill-remember-theme-from-with-honors/",
+        "Source: https://www.madonna.com/products/ill-remember",
+        "1994",
+        "1990s",
+        "Co-subject artist: Richard Page",
+        "Co-subject artist: Patrick Leonard",
+        "Songwriter: Patrick Leonard",
+        "Related artist: Mr. Mister",
+        "Co-writing",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Patrick Leonard"
+      ]
+    }
   },
   {
     "id": "music_22490",
@@ -5180,10 +12151,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Song: I'll Remember",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/ill-remember",
-      "Source: https://www.grammy.com/songs/ill-remember-theme-from-with-honors/"
+      "Source: https://www.grammy.com/songs/ill-remember-theme-from-with-honors/",
+      "1994",
+      "1990s",
+      "Soundtrack singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "US charts",
+        "Song: I'll Remember",
+        "Billboard Hot 100",
+        "US singles chart",
+        "Chart positions",
+        "Source: https://www.madonna.com/products/ill-remember",
+        "Source: https://www.grammy.com/songs/ill-remember-theme-from-with-honors/",
+        "1994",
+        "1990s",
+        "Soundtrack singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22491",
@@ -5203,9 +12202,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
-      "Source: https://www.grammy.com/songs/ill-remember-theme-from-with-honors/"
+      "Song: I'll Remember",
+      "Grammy Awards",
+      "Award nominations",
+      "Film soundtracks",
+      "1995",
+      "1990s",
+      "Source: https://www.grammy.com/songs/ill-remember-theme-from-with-honors/",
+      "Cross-category: Film",
+      "Songwriting awards",
+      "Film music",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Awards",
+        "Song: I'll Remember",
+        "Grammy Awards",
+        "Award nominations",
+        "Film soundtracks",
+        "1995",
+        "1990s",
+        "Source: https://www.grammy.com/songs/ill-remember-theme-from-with-honors/",
+        "Cross-category: Film",
+        "Songwriting awards",
+        "Film music",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22492",
@@ -5225,9 +12255,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Album tracks",
-      "Source: https://www.madonna.com/products/bedtime-stories"
+      "Album: Bedtime Stories",
+      "Song: Survival",
+      "Track sequencing",
+      "Opening tracks",
+      "Source: https://www.madonna.com/products/bedtime-stories",
+      "1994",
+      "1990s",
+      "Original editions",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Album tracks",
+        "Album: Bedtime Stories",
+        "Song: Survival",
+        "Track sequencing",
+        "Opening tracks",
+        "Source: https://www.madonna.com/products/bedtime-stories",
+        "1994",
+        "1990s",
+        "Original editions",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22493",
@@ -5247,9 +12304,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Albums",
-      "Source: https://www.madonna.com/products/bedtime-stories"
+      "Album: Bedtime Stories",
+      "Track counts",
+      "Studio albums",
+      "1994",
+      "1990s",
+      "Source: https://www.madonna.com/products/bedtime-stories",
+      "Original editions",
+      "Album track listings",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Albums",
+        "Album: Bedtime Stories",
+        "Track counts",
+        "Studio albums",
+        "1994",
+        "1990s",
+        "Source: https://www.madonna.com/products/bedtime-stories",
+        "Original editions",
+        "Album track listings",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22494",
@@ -5269,10 +12353,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Album: Bedtime Stories",
+      "Producer: Dallas Austin",
+      "Related act: TLC",
+      "Recording credits",
       "Source: https://www.madonna.com/products/bedtime-stories",
-      "Source: https://www.thehistorymakers.org/biography/dallas-austin"
+      "Source: https://www.thehistorymakers.org/biography/dallas-austin",
+      "1994",
+      "1990s",
+      "Co-subject artist: Dallas Austin",
+      "Related artist: TLC",
+      "Production credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Album: Bedtime Stories",
+        "Producer: Dallas Austin",
+        "Related act: TLC",
+        "Recording credits",
+        "Source: https://www.madonna.com/products/bedtime-stories",
+        "Source: https://www.thehistorymakers.org/biography/dallas-austin",
+        "1994",
+        "1990s",
+        "Co-subject artist: Dallas Austin",
+        "Related artist: TLC",
+        "Production credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22495",
@@ -5292,9 +12408,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
-      "Source: https://tidal.com/album/379049/credits"
+      "Song: Bedtime Story",
+      "Songwriter: Björk",
+      "Songwriting partnerships",
+      "1994",
+      "1990s",
+      "Source: https://tidal.com/album/379049/credits",
+      "Co-subject artist: Björk",
+      "Songwriting credits",
+      "Icelandic music",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Bedtime Story",
+        "Songwriter: Björk",
+        "Songwriting partnerships",
+        "1994",
+        "1990s",
+        "Source: https://tidal.com/album/379049/credits",
+        "Co-subject artist: Björk",
+        "Songwriting credits",
+        "Icelandic music",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22496",
@@ -5314,9 +12459,45 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
-      "Source: https://tidal.com/album/379049/credits"
+      "Song: Bedtime Story",
+      "Songwriter: Björk",
+      "Songwriter: Nellee Hooper",
+      "Songwriter: Marius de Vries",
+      "Writing credits",
+      "Source: https://tidal.com/album/379049/credits",
+      "1994",
+      "1990s",
+      "Co-subject artist: Björk",
+      "Co-subject artist: Nellee Hooper",
+      "Co-subject artist: Marius de Vries",
+      "Co-writing",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Bedtime Story",
+        "Songwriter: Björk",
+        "Songwriter: Nellee Hooper",
+        "Songwriter: Marius de Vries",
+        "Writing credits",
+        "Source: https://tidal.com/album/379049/credits",
+        "1994",
+        "1990s",
+        "Co-subject artist: Björk",
+        "Co-subject artist: Nellee Hooper",
+        "Co-subject artist: Marius de Vries",
+        "Co-writing",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Björk"
+      ]
+    }
   },
   {
     "id": "music_22497",
@@ -5336,9 +12517,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
-      "Source: https://www.madonna.com/products/bedtime-stories"
+      "Album: Bedtime Stories",
+      "Billboard 200",
+      "US albums chart",
+      "Chart positions",
+      "Source: https://www.madonna.com/products/bedtime-stories",
+      "1994",
+      "1990s",
+      "Studio albums",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "US charts",
+        "Album: Bedtime Stories",
+        "Billboard 200",
+        "US albums chart",
+        "Chart positions",
+        "Source: https://www.madonna.com/products/bedtime-stories",
+        "1994",
+        "1990s",
+        "Studio albums",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22498",
@@ -5358,9 +12566,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
-      "Source: https://www.madonna.com/products/bedtime-stories"
+      "Song: Take a Bow",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Number-one singles",
+      "Chart duration",
+      "Source: https://www.madonna.com/products/bedtime-stories",
+      "1990s",
+      "US number ones",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "US charts",
+        "Song: Take a Bow",
+        "Billboard Hot 100",
+        "US singles chart",
+        "Number-one singles",
+        "Chart duration",
+        "Source: https://www.madonna.com/products/bedtime-stories",
+        "1990s",
+        "US number ones",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22499",
@@ -5380,10 +12617,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Bedtime Story",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/bedtime-stories",
-      "Source: https://www.officialcharts.com/songs/madonna-bedtime-story/"
+      "Source: https://www.officialcharts.com/songs/madonna-bedtime-story/",
+      "1995",
+      "1990s",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Bedtime Story",
+        "UK singles chart",
+        "Chart positions",
+        "Source: https://www.madonna.com/products/bedtime-stories",
+        "Source: https://www.officialcharts.com/songs/madonna-bedtime-story/",
+        "1995",
+        "1990s",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22500",
@@ -5403,10 +12666,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Human Nature",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/bedtime-stories",
-      "Source: https://www.officialcharts.com/songs/madonna-human-nature/"
+      "Source: https://www.officialcharts.com/songs/madonna-human-nature/",
+      "1995",
+      "1990s",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Human Nature",
+        "UK singles chart",
+        "Chart positions",
+        "Source: https://www.madonna.com/products/bedtime-stories",
+        "Source: https://www.officialcharts.com/songs/madonna-human-nature/",
+        "1995",
+        "1990s",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22501",
@@ -5426,9 +12715,34 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
-      "Source: https://musicbrainz.org/release/f40797f7-7715-4fec-af04-bfca59633159"
+      "Song: Secret",
+      "Director: Melodie McDaniel",
+      "Music video directors",
+      "Source: https://musicbrainz.org/release/f40797f7-7715-4fec-af04-bfca59633159",
+      "1994",
+      "1990s",
+      "Directing credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Secret",
+        "Director: Melodie McDaniel",
+        "Music video directors",
+        "Source: https://musicbrainz.org/release/f40797f7-7715-4fec-af04-bfca59633159",
+        "1994",
+        "1990s",
+        "Directing credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22502",
@@ -5448,10 +12762,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Take a Bow",
+      "Director: Michael Haussman",
+      "Music video directors",
       "Source: https://www.michaelhaussman.com/press/rolling-stone-madonnas-20-greatest-music-videos-take-a-bow-michael-haussman",
-      "Source: https://www.madonna.com/products/single-take-a-bow"
+      "Source: https://www.madonna.com/products/single-take-a-bow",
+      "1994",
+      "1990s",
+      "Directing credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Take a Bow",
+        "Director: Michael Haussman",
+        "Music video directors",
+        "Source: https://www.michaelhaussman.com/press/rolling-stone-madonnas-20-greatest-music-videos-take-a-bow-michael-haussman",
+        "Source: https://www.madonna.com/products/single-take-a-bow",
+        "1994",
+        "1990s",
+        "Directing credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22503",
@@ -5471,10 +12811,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Take a Bow",
+      "Related person: Emilio Muñoz",
+      "Music video casts",
+      "Bullfighting",
       "Source: https://www.michaelhaussman.com/press/rolling-stone-madonnas-20-greatest-music-videos-take-a-bow-michael-haussman",
-      "Source: https://www.madonna.com/products/single-take-a-bow"
+      "Source: https://www.madonna.com/products/single-take-a-bow",
+      "1994",
+      "1990s",
+      "Cross-category: Sport",
+      "Bullfighter: Emilio Muñoz",
+      "Music video roles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Take a Bow",
+        "Related person: Emilio Muñoz",
+        "Music video casts",
+        "Bullfighting",
+        "Source: https://www.michaelhaussman.com/press/rolling-stone-madonnas-20-greatest-music-videos-take-a-bow-michael-haussman",
+        "Source: https://www.madonna.com/products/single-take-a-bow",
+        "1994",
+        "1990s",
+        "Cross-category: Sport",
+        "Bullfighter: Emilio Muñoz",
+        "Music video roles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22504",
@@ -5494,9 +12866,34 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
-      "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/"
+      "Song: Bedtime Story",
+      "Director: Mark Romanek",
+      "Music video directors",
+      "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/",
+      "1995",
+      "1990s",
+      "Directing credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Bedtime Story",
+        "Director: Mark Romanek",
+        "Music video directors",
+        "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/",
+        "1995",
+        "1990s",
+        "Directing credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22505",
@@ -5516,10 +12913,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Human Nature",
+      "Director: Jean-Baptiste Mondino",
+      "Music video directors",
       "Source: https://www.youtube.com/watch?v=XPL_qGqSJxA",
-      "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)"
+      "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)",
+      "1995",
+      "1990s",
+      "Directing credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Human Nature",
+        "Director: Jean-Baptiste Mondino",
+        "Music video directors",
+        "Source: https://www.youtube.com/watch?v=XPL_qGqSJxA",
+        "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)",
+        "1995",
+        "1990s",
+        "Directing credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22506",
@@ -5539,9 +12962,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
-      "Source: https://www.madonna.com/products/bedtime-stories"
+      "Song: Take a Bow",
+      "MTV Video Music Awards",
+      "Best Female Video",
+      "Award winners",
+      "1995",
+      "1990s",
+      "Source: https://www.madonna.com/products/bedtime-stories",
+      "Music video awards",
+      "Awards: MTV VMAs",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Awards",
+        "Song: Take a Bow",
+        "MTV Video Music Awards",
+        "Best Female Video",
+        "Award winners",
+        "1995",
+        "1990s",
+        "Source: https://www.madonna.com/products/bedtime-stories",
+        "Music video awards",
+        "Awards: MTV VMAs",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22507",
@@ -5561,11 +13013,45 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Samples",
+      "Song: Inside of Me",
+      "Related artist: Aaliyah",
+      "Related song: Back & Forth",
+      "Sampling",
       "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
       "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
-      "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)"
+      "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)",
+      "1994",
+      "1990s",
+      "Sampled artist: Aaliyah",
+      "Sampled song: Back & Forth",
+      "R&B",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Samples",
+        "Song: Inside of Me",
+        "Related artist: Aaliyah",
+        "Related song: Back & Forth",
+        "Sampling",
+        "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
+        "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
+        "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)",
+        "1994",
+        "1990s",
+        "Sampled artist: Aaliyah",
+        "Sampled song: Back & Forth",
+        "R&B",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Aaliyah"
+      ]
+    }
   },
   {
     "id": "music_22508",
@@ -5585,11 +13071,47 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Samples",
+      "Song: Inside of Me",
+      "Related act: The Gap Band",
+      "Related song: Outstanding",
+      "Sampling",
       "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
       "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
-      "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)"
+      "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)",
+      "1994",
+      "1990s",
+      "Sampled artist: The Gap Band",
+      "Sampled song: Outstanding",
+      "Funk",
+      "R&B",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Samples",
+        "Song: Inside of Me",
+        "Related act: The Gap Band",
+        "Related song: Outstanding",
+        "Sampling",
+        "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
+        "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
+        "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)",
+        "1994",
+        "1990s",
+        "Sampled artist: The Gap Band",
+        "Sampled song: Outstanding",
+        "Funk",
+        "R&B",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: The Gap Band"
+      ]
+    }
   },
   {
     "id": "music_22509",
@@ -5609,11 +13131,45 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Samples",
+      "Song: Human Nature",
+      "Related act: Main Source",
+      "Related song: What You Need",
+      "Sampling",
       "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
       "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
-      "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)"
+      "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)",
+      "1994",
+      "1990s",
+      "Sampled artist: Main Source",
+      "Sampled song: What You Need",
+      "Hip hop",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Samples",
+        "Song: Human Nature",
+        "Related act: Main Source",
+        "Related song: What You Need",
+        "Sampling",
+        "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
+        "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
+        "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)",
+        "1994",
+        "1990s",
+        "Sampled artist: Main Source",
+        "Sampled song: What You Need",
+        "Hip hop",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Main Source"
+      ]
+    }
   },
   {
     "id": "music_22510",
@@ -5633,11 +13189,46 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Samples",
+      "Song: Sanctuary",
+      "Related artist: Herbie Hancock",
+      "Related song: Watermelon Man",
+      "Sampling",
+      "Jazz",
       "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
       "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
-      "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)"
+      "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)",
+      "1994",
+      "1990s",
+      "Sampled artist: Herbie Hancock",
+      "Sampled song: Watermelon Man",
+      "Cross-category: Jazz",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Samples",
+        "Song: Sanctuary",
+        "Related artist: Herbie Hancock",
+        "Related song: Watermelon Man",
+        "Sampling",
+        "Jazz",
+        "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
+        "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
+        "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)",
+        "1994",
+        "1990s",
+        "Sampled artist: Herbie Hancock",
+        "Sampled song: Watermelon Man",
+        "Cross-category: Jazz",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22511",
@@ -5657,11 +13248,48 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Samples",
+      "Song: Forbidden Love",
+      "Related artist: Grant Green",
+      "Related song: Down Here on the Ground",
+      "Sampling",
+      "Jazz",
+      "1994",
+      "1990s",
       "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
       "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
-      "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)"
+      "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)",
+      "Sampled artist: Grant Green",
+      "Sampled song: Down Here on the Ground",
+      "Cross-category: Jazz",
+      "Guitar",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Samples",
+        "Song: Forbidden Love",
+        "Related artist: Grant Green",
+        "Related song: Down Here on the Ground",
+        "Sampling",
+        "Jazz",
+        "1994",
+        "1990s",
+        "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
+        "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
+        "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)",
+        "Sampled artist: Grant Green",
+        "Sampled song: Down Here on the Ground",
+        "Cross-category: Jazz",
+        "Guitar",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22512",
@@ -5681,11 +13309,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Song: Human Nature",
+      "Producer: Dave Hall",
+      "Alias: Jam Hall",
+      "Co-production",
       "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
       "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
-      "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)"
+      "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)",
+      "1994",
+      "1990s",
+      "Co-subject artist: Dave Hall",
+      "Production partnerships",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Song: Human Nature",
+        "Producer: Dave Hall",
+        "Alias: Jam Hall",
+        "Co-production",
+        "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
+        "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
+        "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)",
+        "1994",
+        "1990s",
+        "Co-subject artist: Dave Hall",
+        "Production partnerships",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22513",
@@ -5705,10 +13364,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Take a Bow",
+      "Co-subject: Babyface",
+      "Backing vocals",
+      "Songwriting partnerships",
       "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
-      "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5"
+      "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
+      "1994",
+      "1990s",
+      "Co-subject artist: Babyface",
+      "Songwriter: Babyface",
+      "Guest vocalist: Babyface",
+      "Co-writing",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Take a Bow",
+        "Co-subject: Babyface",
+        "Backing vocals",
+        "Songwriting partnerships",
+        "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
+        "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
+        "1994",
+        "1990s",
+        "Co-subject artist: Babyface",
+        "Songwriter: Babyface",
+        "Guest vocalist: Babyface",
+        "Co-writing",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22514",
@@ -5728,10 +13421,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Collaborations",
+      "Song: I Want You",
+      "Co-subject: Massive Attack",
+      "Cover versions",
+      "1995",
+      "1990s",
       "Source: https://www.madonna.com/products/something-to-remember",
-      "Source: https://drownedmadonna.com/albums/something-to-remember"
+      "Source: https://drownedmadonna.com/albums/something-to-remember",
+      "Co-subject artist: Massive Attack",
+      "Recording collaborations",
+      "UK music",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Collaborations",
+        "Song: I Want You",
+        "Co-subject: Massive Attack",
+        "Cover versions",
+        "1995",
+        "1990s",
+        "Source: https://www.madonna.com/products/something-to-remember",
+        "Source: https://drownedmadonna.com/albums/something-to-remember",
+        "Co-subject artist: Massive Attack",
+        "Recording collaborations",
+        "UK music",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22515",
@@ -5751,10 +13474,41 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Cover versions",
+      "Song: I Want You",
+      "Album: Something to Remember",
+      "Co-subject: Massive Attack",
+      "Related artist: Marvin Gaye",
       "Source: https://www.madonna.com/products/something-to-remember",
-      "Source: https://drownedmadonna.com/albums/something-to-remember"
+      "Source: https://drownedmadonna.com/albums/something-to-remember",
+      "1995",
+      "1990s",
+      "Original artist: Marvin Gaye",
+      "Recording collaborations",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Cover versions",
+        "Song: I Want You",
+        "Album: Something to Remember",
+        "Co-subject: Massive Attack",
+        "Related artist: Marvin Gaye",
+        "Source: https://www.madonna.com/products/something-to-remember",
+        "Source: https://drownedmadonna.com/albums/something-to-remember",
+        "1995",
+        "1990s",
+        "Original artist: Marvin Gaye",
+        "Recording collaborations",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Massive Attack"
+      ]
+    }
   },
   {
     "id": "music_22516",
@@ -5774,10 +13528,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: You'll See",
+      "Song: One More Chance",
+      "Co-subject: David Foster",
+      "Songwriting partnerships",
       "Source: https://www.madonna.com/products/something-to-remember",
-      "Source: https://drownedmadonna.com/albums/something-to-remember"
+      "Source: https://drownedmadonna.com/albums/something-to-remember",
+      "1995",
+      "1990s",
+      "Co-subject artist: David Foster",
+      "Songwriter: David Foster",
+      "Co-writing",
+      "Canadian music",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: You'll See",
+        "Song: One More Chance",
+        "Co-subject: David Foster",
+        "Songwriting partnerships",
+        "Source: https://www.madonna.com/products/something-to-remember",
+        "Source: https://drownedmadonna.com/albums/something-to-remember",
+        "1995",
+        "1990s",
+        "Co-subject artist: David Foster",
+        "Songwriter: David Foster",
+        "Co-writing",
+        "Canadian music",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22517",
@@ -5797,10 +13585,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Song: One More Chance",
+      "Musician: Dean Parks",
+      "Acoustic guitar",
+      "Recording credits",
       "Source: https://www.qobuz.com/cl-es/album/something-to-remember-madonna/0093624610069",
-      "Source: https://drownedmadonna.com/albums/something-to-remember"
+      "Source: https://drownedmadonna.com/albums/something-to-remember",
+      "1995",
+      "1990s",
+      "Guitarist: Dean Parks",
+      "Session musicians",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Musicians",
+        "Song: One More Chance",
+        "Musician: Dean Parks",
+        "Acoustic guitar",
+        "Recording credits",
+        "Source: https://www.qobuz.com/cl-es/album/something-to-remember-madonna/0093624610069",
+        "Source: https://drownedmadonna.com/albums/something-to-remember",
+        "1995",
+        "1990s",
+        "Guitarist: Dean Parks",
+        "Session musicians",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22518",
@@ -5820,10 +13638,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Song: One More Chance",
+      "Musician: Suzie Katayama",
+      "Cello",
+      "Recording credits",
       "Source: https://www.qobuz.com/cl-es/album/something-to-remember-madonna/0093624610069",
-      "Source: https://drownedmadonna.com/albums/something-to-remember"
+      "Source: https://drownedmadonna.com/albums/something-to-remember",
+      "1995",
+      "1990s",
+      "Cellist: Suzie Katayama",
+      "Session musicians",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Musicians",
+        "Song: One More Chance",
+        "Musician: Suzie Katayama",
+        "Cello",
+        "Recording credits",
+        "Source: https://www.qobuz.com/cl-es/album/something-to-remember-madonna/0093624610069",
+        "Source: https://drownedmadonna.com/albums/something-to-remember",
+        "1995",
+        "1990s",
+        "Cellist: Suzie Katayama",
+        "Session musicians",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22519",
@@ -5843,10 +13691,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Song: You'll See",
+      "Album: Something to Remember",
+      "Engineer: David Reitzas",
+      "Audio mixing",
+      "Recording credits",
       "Source: https://musicbrainz.org/release/16ab35a8-0d67-4b85-8bea-63ae6fcc51d0",
-      "Source: https://drownedmadonna.com/albums/something-to-remember"
+      "Source: https://drownedmadonna.com/albums/something-to-remember",
+      "1995",
+      "1990s",
+      "Mixing engineer: David Reitzas",
+      "Engineering credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Song: You'll See",
+        "Album: Something to Remember",
+        "Engineer: David Reitzas",
+        "Audio mixing",
+        "Recording credits",
+        "Source: https://musicbrainz.org/release/16ab35a8-0d67-4b85-8bea-63ae6fcc51d0",
+        "Source: https://drownedmadonna.com/albums/something-to-remember",
+        "1995",
+        "1990s",
+        "Mixing engineer: David Reitzas",
+        "Engineering credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22520",
@@ -5866,10 +13746,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: You'll See",
+      "UK singles chart",
+      "Chart positions",
+      "1995",
+      "1990s",
       "Source: https://www.officialcharts.com/charts/singles-chart/19951231/7501/",
-      "Source: https://www.officialcharts.com/songs/madonna-youll-see/"
+      "Source: https://www.officialcharts.com/songs/madonna-youll-see/",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: You'll See",
+        "UK singles chart",
+        "Chart positions",
+        "1995",
+        "1990s",
+        "Source: https://www.officialcharts.com/charts/singles-chart/19951231/7501/",
+        "Source: https://www.officialcharts.com/songs/madonna-youll-see/",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22521",
@@ -5889,10 +13795,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: One More Chance",
+      "UK singles chart",
+      "Chart positions",
+      "1996",
+      "1990s",
       "Source: https://en.wikipedia.org/wiki/One_More_Chance_(Madonna_song)",
-      "Source: https://www.officialcharts.com/songs/madonna-one-more-chance/"
+      "Source: https://www.officialcharts.com/songs/madonna-one-more-chance/",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: One More Chance",
+        "UK singles chart",
+        "Chart positions",
+        "1996",
+        "1990s",
+        "Source: https://en.wikipedia.org/wiki/One_More_Chance_(Madonna_song)",
+        "Source: https://www.officialcharts.com/songs/madonna-one-more-chance/",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22522",
@@ -5912,9 +13844,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
-      "Source: https://www.madonna.com/products/evita"
+      "Film: Evita",
+      "Film soundtracks",
+      "Billboard 200",
+      "US albums chart",
+      "Chart positions",
+      "Source: https://www.madonna.com/products/evita",
+      "1996",
+      "1990s",
+      "Cross-category: Film",
+      "Cross-category: Musicals",
+      "Album: Evita (film soundtrack)",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "US charts",
+        "Film: Evita",
+        "Film soundtracks",
+        "Billboard 200",
+        "US albums chart",
+        "Chart positions",
+        "Source: https://www.madonna.com/products/evita",
+        "1996",
+        "1990s",
+        "Cross-category: Film",
+        "Cross-category: Musicals",
+        "Album: Evita (film soundtrack)",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22523",
@@ -5934,10 +13899,64 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Soundtracks",
+      "Film: Evita",
+      "Song: You Must Love Me",
+      "Songwriter: Andrew Lloyd Webber",
+      "Songwriter: Tim Rice",
+      "Film songs",
+      "1996",
+      "1990s",
       "Source: https://media.rhino.com/press-release/evita-complete-motion-picture-music-soundtrack",
-      "Source: https://www.andrewlloydwebber.com/news/the-album-that-started-it-all-50-years-of-evita"
+      "Source: https://www.andrewlloydwebber.com/news/the-album-that-started-it-all-50-years-of-evita",
+      "Cross-category: Film",
+      "Cross-category: Musicals",
+      "Co-subject artist: Andrew Lloyd Webber",
+      "Co-subject artist: Tim Rice",
+      "Composer: Andrew Lloyd Webber",
+      "Lyricist: Tim Rice",
+      "Film music",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Soundtracks",
+        "Film: Evita",
+        "Song: You Must Love Me",
+        "Songwriter: Andrew Lloyd Webber",
+        "Songwriter: Tim Rice",
+        "Film songs",
+        "1996",
+        "1990s",
+        "Source: https://media.rhino.com/press-release/evita-complete-motion-picture-music-soundtrack",
+        "Source: https://www.andrewlloydwebber.com/news/the-album-that-started-it-all-50-years-of-evita",
+        "Cross-category: Film",
+        "Cross-category: Musicals",
+        "Co-subject artist: Andrew Lloyd Webber",
+        "Co-subject artist: Tim Rice",
+        "Composer: Andrew Lloyd Webber",
+        "Lyricist: Tim Rice",
+        "Film music",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Andrew Lloyd Webber",
+        "Artist: Tim Rice"
+      ],
+      "Film": [
+        "Film",
+        "Soundtracks",
+        "Film: Evita",
+        "Film songs",
+        "1996",
+        "1990s",
+        "Cross-category: Film",
+        "Film music"
+      ]
+    }
   },
   {
     "id": "music_22524",
@@ -5957,10 +13976,52 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Film: Evita",
+      "Golden Globe Awards",
+      "Award winners",
+      "Acting awards",
+      "Musical or comedy",
+      "Acting career",
       "Source: https://goldenglobes.com/film/evita/",
-      "Source: https://goldenglobes.com/person/madonna/"
+      "Source: https://goldenglobes.com/person/madonna/",
+      "1997",
+      "1990s",
+      "Cross-category: Film",
+      "Cross-category: Musicals",
+      "Actor: Madonna",
+      "Primary subject: Evita"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Awards",
+        "Film: Evita",
+        "Golden Globe Awards",
+        "Award winners",
+        "Acting awards",
+        "Musical or comedy",
+        "Acting career",
+        "Source: https://goldenglobes.com/film/evita/",
+        "Source: https://goldenglobes.com/person/madonna/",
+        "1997",
+        "1990s",
+        "Cross-category: Film",
+        "Cross-category: Musicals",
+        "Actor: Madonna",
+        "Primary subject: Evita"
+      ],
+      "Film": [
+        "Film",
+        "Film: Evita",
+        "Golden Globe Awards",
+        "1997",
+        "1990s",
+        "Cross-category: Film",
+        "Actor: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22525",
@@ -5980,9 +14041,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
-      "Source: https://www.madonna.com/products/evita"
+      "Film: Evita",
+      "Film soundtracks",
+      "UK albums chart",
+      "Number-one albums",
+      "1996",
+      "1990s",
+      "Source: https://www.madonna.com/products/evita",
+      "UK number ones",
+      "Cross-category: Film",
+      "Cross-category: Musicals",
+      "Album: Evita (film soundtrack)",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Film: Evita",
+        "Film soundtracks",
+        "UK albums chart",
+        "Number-one albums",
+        "1996",
+        "1990s",
+        "Source: https://www.madonna.com/products/evita",
+        "UK number ones",
+        "Cross-category: Film",
+        "Cross-category: Musicals",
+        "Album: Evita (film soundtrack)",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22526",
@@ -6002,10 +14096,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: You Must Love Me",
+      "Film: Evita",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/evita",
-      "Source: https://www.officialcharts.com/songs/madonna-you-must-love-me/"
+      "Source: https://www.officialcharts.com/songs/madonna-you-must-love-me/",
+      "1996",
+      "1990s",
+      "Cross-category: Film",
+      "Cross-category: Musicals",
+      "Soundtrack singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: You Must Love Me",
+        "Film: Evita",
+        "UK singles chart",
+        "Chart positions",
+        "Source: https://www.madonna.com/products/evita",
+        "Source: https://www.officialcharts.com/songs/madonna-you-must-love-me/",
+        "1996",
+        "1990s",
+        "Cross-category: Film",
+        "Cross-category: Musicals",
+        "Soundtrack singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22527",
@@ -6025,9 +14151,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
-      "Source: https://www.madonna.com/products/evita"
+      "Song: You Must Love Me",
+      "Film: Evita",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
+      "Source: https://www.madonna.com/products/evita",
+      "1996",
+      "1990s",
+      "Cross-category: Film",
+      "Cross-category: Musicals",
+      "Soundtrack singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "US charts",
+        "Song: You Must Love Me",
+        "Film: Evita",
+        "Billboard Hot 100",
+        "US singles chart",
+        "Chart positions",
+        "Source: https://www.madonna.com/products/evita",
+        "1996",
+        "1990s",
+        "Cross-category: Film",
+        "Cross-category: Musicals",
+        "Soundtrack singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22528",
@@ -6047,10 +14206,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Don't Cry for Me Argentina",
+      "Film: Evita",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/evita",
-      "Source: https://www.officialcharts.com/songs/madonna-dont-cry-for-me-argentina/"
+      "Source: https://www.officialcharts.com/songs/madonna-dont-cry-for-me-argentina/",
+      "1990s",
+      "Cross-category: Film",
+      "Cross-category: Musicals",
+      "Soundtrack singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Don't Cry for Me Argentina",
+        "Film: Evita",
+        "UK singles chart",
+        "Chart positions",
+        "Source: https://www.madonna.com/products/evita",
+        "Source: https://www.officialcharts.com/songs/madonna-dont-cry-for-me-argentina/",
+        "1990s",
+        "Cross-category: Film",
+        "Cross-category: Musicals",
+        "Soundtrack singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22529",
@@ -6070,9 +14259,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
-      "Source: https://www.madonna.com/products/evita"
+      "Song: Don't Cry for Me Argentina",
+      "Film: Evita",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
+      "Source: https://www.madonna.com/products/evita",
+      "1990s",
+      "Cross-category: Film",
+      "Cross-category: Musicals",
+      "Soundtrack singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "US charts",
+        "Song: Don't Cry for Me Argentina",
+        "Film: Evita",
+        "Billboard Hot 100",
+        "US singles chart",
+        "Chart positions",
+        "Source: https://www.madonna.com/products/evita",
+        "1990s",
+        "Cross-category: Film",
+        "Cross-category: Musicals",
+        "Soundtrack singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22530",
@@ -6092,10 +14312,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Another Suitcase in Another Hall",
+      "Film: Evita",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/evita",
-      "Source: https://www.officialcharts.com/songs/madonna-another-suitcase-in-another-hall/"
+      "Source: https://www.officialcharts.com/songs/madonna-another-suitcase-in-another-hall/",
+      "1997",
+      "1990s",
+      "Cross-category: Film",
+      "Cross-category: Musicals",
+      "Soundtrack singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Another Suitcase in Another Hall",
+        "Film: Evita",
+        "UK singles chart",
+        "Chart positions",
+        "Source: https://www.madonna.com/products/evita",
+        "Source: https://www.officialcharts.com/songs/madonna-another-suitcase-in-another-hall/",
+        "1997",
+        "1990s",
+        "Cross-category: Film",
+        "Cross-category: Musicals",
+        "Soundtrack singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22531",
@@ -6115,10 +14367,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
+      "Song: Don't Cry for Me Argentina",
+      "Remix: Miami Mix",
+      "Remixer: Pablo Flores",
+      "Remixer: Javier Garza",
       "Source: https://www.madonna.com/products/another-suitcase-in-another-hall",
-      "Source: https://www.madonna.com/products/dont-cry-for-me-argentina"
+      "Source: https://www.madonna.com/products/dont-cry-for-me-argentina",
+      "1990s",
+      "Co-subject artist: Pablo Flores",
+      "Co-subject artist: Javier Garza",
+      "Remixing credits",
+      "Cross-category: Musicals",
+      "Dance remixes",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Remixes",
+        "Song: Don't Cry for Me Argentina",
+        "Remix: Miami Mix",
+        "Remixer: Pablo Flores",
+        "Remixer: Javier Garza",
+        "Source: https://www.madonna.com/products/another-suitcase-in-another-hall",
+        "Source: https://www.madonna.com/products/dont-cry-for-me-argentina",
+        "1990s",
+        "Co-subject artist: Pablo Flores",
+        "Co-subject artist: Javier Garza",
+        "Remixing credits",
+        "Cross-category: Musicals",
+        "Dance remixes",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22532",
@@ -6138,9 +14424,49 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
-      "Source: https://alanparker.com/film/evita/making"
+      "Film: Evita",
+      "Director: Alan Parker",
+      "Film directors",
+      "Acting career",
+      "1996",
+      "1990s",
+      "Source: https://alanparker.com/film/evita/making",
+      "Cross-category: Film",
+      "Cross-category: Musicals",
+      "Actor: Madonna",
+      "Directing credits",
+      "Primary subject: Evita"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film",
+        "Film: Evita",
+        "Director: Alan Parker",
+        "Film directors",
+        "Acting career",
+        "1996",
+        "1990s",
+        "Source: https://alanparker.com/film/evita/making",
+        "Cross-category: Film",
+        "Cross-category: Musicals",
+        "Actor: Madonna",
+        "Directing credits",
+        "Primary subject: Evita"
+      ],
+      "Film": [
+        "Film",
+        "Film: Evita",
+        "Director: Alan Parker",
+        "Film directors",
+        "1996",
+        "1990s",
+        "Cross-category: Film",
+        "Actor: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22533",
@@ -6160,10 +14486,55 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Evita",
+      "Related actor: Antonio Banderas",
+      "Character: Che",
+      "Film casts",
       "Source: https://mlvc.co.uk/evita-soundtrack-record/",
-      "Source: https://alanparker.com/film/evita/making"
+      "Source: https://alanparker.com/film/evita/making",
+      "1996",
+      "1990s",
+      "Cross-category: Film",
+      "Cross-category: Musicals",
+      "Actor: Madonna",
+      "Actor: Antonio Banderas",
+      "Actor-character identification",
+      "Primary subject: Evita"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film",
+        "Film: Evita",
+        "Related actor: Antonio Banderas",
+        "Character: Che",
+        "Film casts",
+        "Source: https://mlvc.co.uk/evita-soundtrack-record/",
+        "Source: https://alanparker.com/film/evita/making",
+        "1996",
+        "1990s",
+        "Cross-category: Film",
+        "Cross-category: Musicals",
+        "Actor: Madonna",
+        "Actor: Antonio Banderas",
+        "Actor-character identification",
+        "Primary subject: Evita"
+      ],
+      "Film": [
+        "Film",
+        "Film: Evita",
+        "Character: Che",
+        "Film casts",
+        "1996",
+        "1990s",
+        "Cross-category: Film",
+        "Actor: Madonna",
+        "Actor: Antonio Banderas",
+        "Actor-character identification"
+      ]
+    }
   },
   {
     "id": "music_22534",
@@ -6183,10 +14554,55 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Evita",
+      "Related actor: Jonathan Pryce",
+      "Character: Juan Perón",
+      "Film casts",
       "Source: https://mlvc.co.uk/evita-soundtrack-record/",
-      "Source: https://alanparker.com/film/evita/making"
+      "Source: https://alanparker.com/film/evita/making",
+      "1996",
+      "1990s",
+      "Cross-category: Film",
+      "Cross-category: Musicals",
+      "Actor: Madonna",
+      "Actor: Jonathan Pryce",
+      "Actor-character identification",
+      "Primary subject: Evita"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film",
+        "Film: Evita",
+        "Related actor: Jonathan Pryce",
+        "Character: Juan Perón",
+        "Film casts",
+        "Source: https://mlvc.co.uk/evita-soundtrack-record/",
+        "Source: https://alanparker.com/film/evita/making",
+        "1996",
+        "1990s",
+        "Cross-category: Film",
+        "Cross-category: Musicals",
+        "Actor: Madonna",
+        "Actor: Jonathan Pryce",
+        "Actor-character identification",
+        "Primary subject: Evita"
+      ],
+      "Film": [
+        "Film",
+        "Film: Evita",
+        "Character: Juan Perón",
+        "Film casts",
+        "1996",
+        "1990s",
+        "Cross-category: Film",
+        "Actor: Madonna",
+        "Actor: Jonathan Pryce",
+        "Actor-character identification"
+      ]
+    }
   },
   {
     "id": "music_22535",
@@ -6206,9 +14622,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Recording studios",
-      "Source: https://alanparker.com/film/evita/making"
+      "Film: Evita",
+      "Recording studio: CTS Studios",
+      "Wembley",
+      "Film soundtracks",
+      "Recording sessions",
+      "Source: https://alanparker.com/film/evita/making",
+      "Cross-category: Film",
+      "Cross-category: Musicals",
+      "UK recording studios",
+      "Album: Evita (film soundtrack)",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Recording studios",
+        "Film: Evita",
+        "Recording studio: CTS Studios",
+        "Wembley",
+        "Film soundtracks",
+        "Recording sessions",
+        "Source: https://alanparker.com/film/evita/making",
+        "Cross-category: Film",
+        "Cross-category: Musicals",
+        "UK recording studios",
+        "Album: Evita (film soundtrack)",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22536",
@@ -6228,9 +14675,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Recording studios",
-      "Source: https://alanparker.com/film/evita/making"
+      "Film: Evita",
+      "Recording studio: Whitfield Street Studios",
+      "London",
+      "Vocal recordings",
+      "Recording sessions",
+      "Source: https://alanparker.com/film/evita/making",
+      "Cross-category: Film",
+      "Cross-category: Musicals",
+      "UK recording studios",
+      "Album: Evita (film soundtrack)",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Recording studios",
+        "Film: Evita",
+        "Recording studio: Whitfield Street Studios",
+        "London",
+        "Vocal recordings",
+        "Recording sessions",
+        "Source: https://alanparker.com/film/evita/making",
+        "Cross-category: Film",
+        "Cross-category: Musicals",
+        "UK recording studios",
+        "Album: Evita (film soundtrack)",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22537",
@@ -6250,9 +14728,49 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
-      "Source: https://catalog.freelibrary.org/Record/764493/Details"
+      "Film: Evita",
+      "Orchestrator: David Cullen",
+      "Related composer: Andrew Lloyd Webber",
+      "Orchestration",
+      "Film soundtracks",
+      "Source: https://catalog.freelibrary.org/Record/764493/Details",
+      "Cross-category: Film",
+      "Cross-category: Musicals",
+      "Composer: Andrew Lloyd Webber",
+      "Co-subject artist: Andrew Lloyd Webber",
+      "Orchestral arrangements",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Film: Evita",
+        "Orchestrator: David Cullen",
+        "Related composer: Andrew Lloyd Webber",
+        "Orchestration",
+        "Film soundtracks",
+        "Source: https://catalog.freelibrary.org/Record/764493/Details",
+        "Cross-category: Film",
+        "Cross-category: Musicals",
+        "Composer: Andrew Lloyd Webber",
+        "Co-subject artist: Andrew Lloyd Webber",
+        "Orchestral arrangements",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Andrew Lloyd Webber"
+      ],
+      "Film": [
+        "Film",
+        "Film: Evita",
+        "Film soundtracks",
+        "Cross-category: Film"
+      ]
+    }
   },
   {
     "id": "music_22538",
@@ -6272,9 +14790,50 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
-      "Source: https://catalog.freelibrary.org/Record/764493/Details"
+      "Film: Evita",
+      "Conductor: John Mauceri",
+      "Conductor: David Caddick",
+      "Conductor: Mike Dixon",
+      "Orchestral conducting",
+      "Film soundtracks",
+      "Source: https://catalog.freelibrary.org/Record/764493/Details",
+      "Cross-category: Film",
+      "Cross-category: Musicals",
+      "Conducting credits",
+      "Orchestral music",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Musicians",
+        "Film: Evita",
+        "Conductor: John Mauceri",
+        "Conductor: David Caddick",
+        "Conductor: Mike Dixon",
+        "Orchestral conducting",
+        "Film soundtracks",
+        "Source: https://catalog.freelibrary.org/Record/764493/Details",
+        "Cross-category: Film",
+        "Cross-category: Musicals",
+        "Conducting credits",
+        "Orchestral music",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: David Caddick",
+        "Artist: Mike Dixon"
+      ],
+      "Film": [
+        "Film",
+        "Film: Evita",
+        "Film soundtracks",
+        "Cross-category: Film"
+      ]
+    }
   },
   {
     "id": "music_22539",
@@ -6294,9 +14853,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Reissues",
-      "Source: https://media.rhino.com/press-release/evita-complete-motion-picture-music-soundtrack"
+      "Film: Evita",
+      "Film soundtracks",
+      "Vinyl releases",
+      "November 2026",
+      "2026",
+      "2020s",
+      "Source: https://media.rhino.com/press-release/evita-complete-motion-picture-music-soundtrack",
+      "Cross-category: Film",
+      "Cross-category: Musicals",
+      "Album: Evita (film soundtrack)",
+      "Physical albums",
+      "Vinyl box sets",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Reissues",
+        "Film: Evita",
+        "Film soundtracks",
+        "Vinyl releases",
+        "November 2026",
+        "2026",
+        "2020s",
+        "Source: https://media.rhino.com/press-release/evita-complete-motion-picture-music-soundtrack",
+        "Cross-category: Film",
+        "Cross-category: Musicals",
+        "Album: Evita (film soundtrack)",
+        "Physical albums",
+        "Vinyl box sets",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22540",
@@ -6316,10 +14910,46 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Reissues",
+      "Film: Evita",
+      "Record label: Rhino",
+      "Vinyl releases",
+      "Release dates",
+      "2026",
+      "2020s",
       "Source: https://media.rhino.com/press-release/evita-complete-motion-picture-music-soundtrack",
-      "Source: https://www.madonna.com/blogs/news/evita-soundtrack-celebrates-30th-anniversary-with-vinyl-debut"
+      "Source: https://www.madonna.com/blogs/news/evita-soundtrack-celebrates-30th-anniversary-with-vinyl-debut",
+      "Cross-category: Film",
+      "Cross-category: Musicals",
+      "Album: Evita (film soundtrack)",
+      "Label: Rhino",
+      "Release announcements",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Reissues",
+        "Film: Evita",
+        "Record label: Rhino",
+        "Vinyl releases",
+        "Release dates",
+        "2026",
+        "2020s",
+        "Source: https://media.rhino.com/press-release/evita-complete-motion-picture-music-soundtrack",
+        "Source: https://www.madonna.com/blogs/news/evita-soundtrack-celebrates-30th-anniversary-with-vinyl-debut",
+        "Cross-category: Film",
+        "Cross-category: Musicals",
+        "Album: Evita (film soundtrack)",
+        "Label: Rhino",
+        "Release announcements",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22541",
@@ -6339,10 +14969,54 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Album: Ray of Light",
+      "Film: Titanic",
+      "Film soundtracks",
+      "Billboard 200",
+      "US albums chart",
+      "Chart debuts",
       "Source: https://www.madonna.com/products/ray-of-light",
-      "Source: https://www.rhino.com/article/march-1998-madonna-releases-ray-of-light"
+      "Source: https://www.rhino.com/article/march-1998-madonna-releases-ray-of-light",
+      "1998",
+      "1990s",
+      "Chart competition",
+      "Album: Titanic (soundtrack)",
+      "Cross-category: Film",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "US charts",
+        "Album: Ray of Light",
+        "Film: Titanic",
+        "Film soundtracks",
+        "Billboard 200",
+        "US albums chart",
+        "Chart debuts",
+        "Source: https://www.madonna.com/products/ray-of-light",
+        "Source: https://www.rhino.com/article/march-1998-madonna-releases-ray-of-light",
+        "1998",
+        "1990s",
+        "Chart competition",
+        "Album: Titanic (soundtrack)",
+        "Cross-category: Film",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ],
+      "Film": [
+        "Film",
+        "Film: Titanic",
+        "Film soundtracks",
+        "1998",
+        "1990s",
+        "Cross-category: Film"
+      ]
+    }
   },
   {
     "id": "music_22542",
@@ -6362,10 +15036,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Album: Ray of Light",
+      "Producer: William Orbit",
+      "Recording credits",
+      "1998",
+      "1990s",
       "Source: https://www.madonna.com/products/ray-of-light",
-      "Source: https://www.rhino.com/article/march-1998-madonna-releases-ray-of-light"
+      "Source: https://www.rhino.com/article/march-1998-madonna-releases-ray-of-light",
+      "Co-subject artist: William Orbit",
+      "Production partnerships",
+      "Electronic music",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Album: Ray of Light",
+        "Producer: William Orbit",
+        "Recording credits",
+        "1998",
+        "1990s",
+        "Source: https://www.madonna.com/products/ray-of-light",
+        "Source: https://www.rhino.com/article/march-1998-madonna-releases-ray-of-light",
+        "Co-subject artist: William Orbit",
+        "Production partnerships",
+        "Electronic music",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22543",
@@ -6385,9 +15089,41 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
-      "Source: https://www.independent.co.uk/independentpremium/ray-light-song-madonna-b2249399.html"
+      "Song: Ray of Light",
+      "Related act: Curtiss Maldoon",
+      "Related song: Sepheryn",
+      "Song adaptations",
+      "Source: https://www.independent.co.uk/independentpremium/ray-light-song-madonna-b2249399.html",
+      "1998",
+      "1990s",
+      "Original artist: Curtiss Maldoon",
+      "Original song: Sepheryn",
+      "Songwriting adaptations",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Ray of Light",
+        "Related act: Curtiss Maldoon",
+        "Related song: Sepheryn",
+        "Song adaptations",
+        "Source: https://www.independent.co.uk/independentpremium/ray-light-song-madonna-b2249399.html",
+        "1998",
+        "1990s",
+        "Original artist: Curtiss Maldoon",
+        "Original song: Sepheryn",
+        "Songwriting adaptations",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Curtiss Maldoon"
+      ]
+    }
   },
   {
     "id": "music_22544",
@@ -6407,10 +15143,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Frozen",
+      "Co-subject: Patrick Leonard",
+      "Songwriting partnerships",
       "Source: https://www.rhino.com/article/march-1998-madonna-releases-ray-of-light",
-      "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763"
+      "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763",
+      "1998",
+      "1990s",
+      "Co-subject artist: Patrick Leonard",
+      "Songwriter: Patrick Leonard",
+      "Co-writing",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Frozen",
+        "Co-subject: Patrick Leonard",
+        "Songwriting partnerships",
+        "Source: https://www.rhino.com/article/march-1998-madonna-releases-ray-of-light",
+        "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763",
+        "1998",
+        "1990s",
+        "Co-subject artist: Patrick Leonard",
+        "Songwriter: Patrick Leonard",
+        "Co-writing",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22545",
@@ -6430,9 +15196,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
-      "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763"
+      "Song: Frozen",
+      "Arranger: Craig Armstrong",
+      "String arrangements",
+      "Recording credits",
+      "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763",
+      "1998",
+      "1990s",
+      "Composer: Craig Armstrong",
+      "Orchestral arrangements",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Musicians",
+        "Song: Frozen",
+        "Arranger: Craig Armstrong",
+        "String arrangements",
+        "Recording credits",
+        "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763",
+        "1998",
+        "1990s",
+        "Composer: Craig Armstrong",
+        "Orchestral arrangements",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22546",
@@ -6452,10 +15247,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Frozen",
+      "Director: Chris Cunningham",
+      "Music video directors",
       "Source: https://www.youtube.com/watch?v=XS088Opj9o0",
-      "Source: https://www.madonna.com/products/frozen"
+      "Source: https://www.madonna.com/products/frozen",
+      "1998",
+      "1990s",
+      "Directing credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Frozen",
+        "Director: Chris Cunningham",
+        "Music video directors",
+        "Source: https://www.youtube.com/watch?v=XS088Opj9o0",
+        "Source: https://www.madonna.com/products/frozen",
+        "1998",
+        "1990s",
+        "Directing credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22547",
@@ -6475,12 +15296,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Frozen",
+      "Mojave Desert",
+      "United States",
+      "Filming locations",
       "Source: https://mlvc.co.uk/tracks/frozen/",
       "Source: https://www.madonna.com/products/frozen",
       "Source: https://www.clipland.com/Summary/926778579/",
-      "Source: https://drownedmadonna.com/videos/frozen"
+      "Source: https://drownedmadonna.com/videos/frozen",
+      "1998",
+      "1990s",
+      "California and US filming locations",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Frozen",
+        "Mojave Desert",
+        "United States",
+        "Filming locations",
+        "Source: https://mlvc.co.uk/tracks/frozen/",
+        "Source: https://www.madonna.com/products/frozen",
+        "Source: https://www.clipland.com/Summary/926778579/",
+        "Source: https://drownedmadonna.com/videos/frozen",
+        "1998",
+        "1990s",
+        "California and US filming locations",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22548",
@@ -6500,10 +15351,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Ray of Light",
+      "Director: Jonas Åkerlund",
+      "Music video directors",
       "Source: https://www.youtube.com/watch?v=x3ov9USxVxY",
-      "Source: https://www.madonna.com/products/single-ray-of-light-single"
+      "Source: https://www.madonna.com/products/single-ray-of-light-single",
+      "1998",
+      "1990s",
+      "Directing credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Ray of Light",
+        "Director: Jonas Åkerlund",
+        "Music video directors",
+        "Source: https://www.youtube.com/watch?v=x3ov9USxVxY",
+        "Source: https://www.madonna.com/products/single-ray-of-light-single",
+        "1998",
+        "1990s",
+        "Directing credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22549",
@@ -6523,11 +15400,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Ray of Light",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/ray-of-light",
       "Source: https://www.madonna.com/products/single-ray-of-light-single",
-      "Source: https://www.officialcharts.com/songs/madonna-ray-of-light/"
+      "Source: https://www.officialcharts.com/songs/madonna-ray-of-light/",
+      "1998",
+      "1990s",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Ray of Light",
+        "UK singles chart",
+        "Chart positions",
+        "Source: https://www.madonna.com/products/ray-of-light",
+        "Source: https://www.madonna.com/products/single-ray-of-light-single",
+        "Source: https://www.officialcharts.com/songs/madonna-ray-of-light/",
+        "1998",
+        "1990s",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22550",
@@ -6547,9 +15451,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
-      "Source: https://www.madonna.com/products/single-ray-of-light-single"
+      "Song: Ray of Light",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
+      "Source: https://www.madonna.com/products/single-ray-of-light-single",
+      "1998",
+      "1990s",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "US charts",
+        "Song: Ray of Light",
+        "Billboard Hot 100",
+        "US singles chart",
+        "Chart positions",
+        "Source: https://www.madonna.com/products/single-ray-of-light-single",
+        "1998",
+        "1990s",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22551",
@@ -6569,9 +15500,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
-      "Source: https://www.madonna.com/products/single-ray-of-light-single"
+      "Song: Ray of Light",
+      "MTV Video Music Awards",
+      "Award winners",
+      "1998",
+      "1990s",
+      "Source: https://www.madonna.com/products/single-ray-of-light-single",
+      "Music video awards",
+      "Awards: MTV VMAs",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Awards",
+        "Song: Ray of Light",
+        "MTV Video Music Awards",
+        "Award winners",
+        "1998",
+        "1990s",
+        "Source: https://www.madonna.com/products/single-ray-of-light-single",
+        "Music video awards",
+        "Awards: MTV VMAs",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22552",
@@ -6591,10 +15549,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Album: Ray of Light",
+      "Grammy Awards",
+      "Best Pop Album",
+      "Award winners",
+      "1999",
+      "1990s",
       "Source: https://www.grammy.com/albums/ray-of-light/",
-      "Source: https://www.grammy.com/awards/41st-annual-grammy-awards/"
+      "Source: https://www.grammy.com/awards/41st-annual-grammy-awards/",
+      "Album awards",
+      "Pop music",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Awards",
+        "Album: Ray of Light",
+        "Grammy Awards",
+        "Best Pop Album",
+        "Award winners",
+        "1999",
+        "1990s",
+        "Source: https://www.grammy.com/albums/ray-of-light/",
+        "Source: https://www.grammy.com/awards/41st-annual-grammy-awards/",
+        "Album awards",
+        "Pop music",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22553",
@@ -6614,10 +15602,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Song: Ray of Light",
+      "Grammy Awards",
+      "Best Dance Recording",
+      "Award winners",
+      "1999",
+      "1990s",
       "Source: https://www.madonna.com/products/ray-of-light",
-      "Source: https://www.grammy.com/awards/41st-annual-grammy-awards/"
+      "Source: https://www.grammy.com/awards/41st-annual-grammy-awards/",
+      "Dance music",
+      "Recording awards",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Awards",
+        "Song: Ray of Light",
+        "Grammy Awards",
+        "Best Dance Recording",
+        "Award winners",
+        "1999",
+        "1990s",
+        "Source: https://www.madonna.com/products/ray-of-light",
+        "Source: https://www.grammy.com/awards/41st-annual-grammy-awards/",
+        "Dance music",
+        "Recording awards",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22554",
@@ -6637,10 +15655,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Artwork",
+      "Album: Ray of Light",
+      "Designer: Kevin Reagan",
+      "Grammy Awards",
+      "Album packaging",
+      "Art direction",
       "Source: https://www.madonna.com/products/ray-of-light",
-      "Source: https://www.grammy.com/awards/41st-annual-grammy-awards/"
+      "Source: https://www.grammy.com/awards/41st-annual-grammy-awards/",
+      "1999",
+      "1990s",
+      "Art director: Kevin Reagan",
+      "Packaging awards",
+      "Design credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Artwork",
+        "Album: Ray of Light",
+        "Designer: Kevin Reagan",
+        "Grammy Awards",
+        "Album packaging",
+        "Art direction",
+        "Source: https://www.madonna.com/products/ray-of-light",
+        "Source: https://www.grammy.com/awards/41st-annual-grammy-awards/",
+        "1999",
+        "1990s",
+        "Art director: Kevin Reagan",
+        "Packaging awards",
+        "Design credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22555",
@@ -6660,9 +15712,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Album tracks",
-      "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763"
+      "Album: Ray of Light",
+      "Song: Mer Girl",
+      "Closing tracks",
+      "Track sequencing",
+      "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763",
+      "1998",
+      "1990s",
+      "Original editions",
+      "Album closing tracks",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Album tracks",
+        "Album: Ray of Light",
+        "Song: Mer Girl",
+        "Closing tracks",
+        "Track sequencing",
+        "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763",
+        "1998",
+        "1990s",
+        "Original editions",
+        "Album closing tracks",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22556",
@@ -6682,9 +15763,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
-      "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763"
+      "Album: Ray of Light",
+      "Song: Swim",
+      "Musician: Pablo Cook",
+      "Flute",
+      "Recording credits",
+      "1998",
+      "1990s",
+      "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763",
+      "Flautist: Pablo Cook",
+      "Session musicians",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Musicians",
+        "Album: Ray of Light",
+        "Song: Swim",
+        "Musician: Pablo Cook",
+        "Flute",
+        "Recording credits",
+        "1998",
+        "1990s",
+        "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763",
+        "Flautist: Pablo Cook",
+        "Session musicians",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22557",
@@ -6704,9 +15816,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
-      "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763"
+      "Album: Ray of Light",
+      "Song: Skin",
+      "Musician: Marc Moreau",
+      "Guitar",
+      "Recording credits",
+      "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763",
+      "1998",
+      "1990s",
+      "Guitarist: Marc Moreau",
+      "Session musicians",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Musicians",
+        "Album: Ray of Light",
+        "Song: Skin",
+        "Musician: Marc Moreau",
+        "Guitar",
+        "Recording credits",
+        "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763",
+        "1998",
+        "1990s",
+        "Guitarist: Marc Moreau",
+        "Session musicians",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22558",
@@ -6726,9 +15869,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
-      "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763"
+      "Song: The Power of Good-Bye",
+      "Songwriter: Rick Nowels",
+      "Songwriting partnerships",
+      "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763",
+      "1998",
+      "1990s",
+      "Co-subject artist: Rick Nowels",
+      "Co-writing",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: The Power of Good-Bye",
+        "Songwriter: Rick Nowels",
+        "Songwriting partnerships",
+        "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763",
+        "1998",
+        "1990s",
+        "Co-subject artist: Rick Nowels",
+        "Co-writing",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22559",
@@ -6748,9 +15918,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
-      "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763"
+      "Song: Mer Girl",
+      "Musician: Fergus Gerrand",
+      "Percussion",
+      "Recording credits",
+      "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763",
+      "1998",
+      "1990s",
+      "Percussionist: Fergus Gerrand",
+      "Session musicians",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Musicians",
+        "Song: Mer Girl",
+        "Musician: Fergus Gerrand",
+        "Percussion",
+        "Recording credits",
+        "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763",
+        "1998",
+        "1990s",
+        "Percussionist: Fergus Gerrand",
+        "Session musicians",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22560",
@@ -6770,9 +15969,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
-      "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763"
+      "Album: Ray of Light",
+      "Engineer: Ted Jensen",
+      "Audio mastering",
+      "Recording credits",
+      "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763",
+      "1998",
+      "1990s",
+      "Mastering engineer: Ted Jensen",
+      "Original editions",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Album: Ray of Light",
+        "Engineer: Ted Jensen",
+        "Audio mastering",
+        "Recording credits",
+        "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763",
+        "1998",
+        "1990s",
+        "Mastering engineer: Ted Jensen",
+        "Original editions",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22561",
@@ -6792,10 +16020,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Drowned World/Substitute for Love",
+      "Director: Walter Stern",
+      "Music video directors",
       "Source: https://www.youtube.com/watch?v=6rsdGjNWiIw",
-      "Source: https://mlvc.co.uk/tracks/drowned-world-substitute-for-love/"
+      "Source: https://mlvc.co.uk/tracks/drowned-world-substitute-for-love/",
+      "1998",
+      "1990s",
+      "Directing credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Drowned World/Substitute for Love",
+        "Director: Walter Stern",
+        "Music video directors",
+        "Source: https://www.youtube.com/watch?v=6rsdGjNWiIw",
+        "Source: https://mlvc.co.uk/tracks/drowned-world-substitute-for-love/",
+        "1998",
+        "1990s",
+        "Directing credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22562",
@@ -6815,10 +16069,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Samples",
+      "Song: Drowned World/Substitute for Love",
+      "Related act: The San Sebastian Strings",
+      "Related song: Why I Follow the Tigers",
+      "Sampling",
       "Source: https://mlvc.co.uk/tracks/drowned-world-substitute-for-love/",
-      "Source: https://musicbrainz.org/release/08dcbc7b-2cd6-3155-bd02-631124dfa493"
+      "Source: https://musicbrainz.org/release/08dcbc7b-2cd6-3155-bd02-631124dfa493",
+      "1998",
+      "1990s",
+      "Sampled artist: The San Sebastian Strings",
+      "Sampled song: Why I Follow the Tigers",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Samples",
+        "Song: Drowned World/Substitute for Love",
+        "Related act: The San Sebastian Strings",
+        "Related song: Why I Follow the Tigers",
+        "Sampling",
+        "Source: https://mlvc.co.uk/tracks/drowned-world-substitute-for-love/",
+        "Source: https://musicbrainz.org/release/08dcbc7b-2cd6-3155-bd02-631124dfa493",
+        "1998",
+        "1990s",
+        "Sampled artist: The San Sebastian Strings",
+        "Sampled song: Why I Follow the Tigers",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22563",
@@ -6829,7 +16113,7 @@ const questions = [
       "Billy Steinberg and Tom Kelly",
       "Peter Brown and Robert Rans",
       "Rod McKuen and Anita Kerr",
-      "Curtiss Maldoon"
+      "Dave Curtiss and Clive Maldoon"
     ],
     "correctAnswer": "Rod McKuen and Anita Kerr",
     "difficulty": "Hard",
@@ -6838,10 +16122,47 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Drowned World/Substitute for Love",
+      "Songwriter: Rod McKuen",
+      "Songwriter: Anita Kerr",
+      "Related act: The San Sebastian Strings",
+      "Sampling",
       "Source: https://mlvc.co.uk/tracks/drowned-world-substitute-for-love/",
-      "Source: https://musicbrainz.org/release/08dcbc7b-2cd6-3155-bd02-631124dfa493"
+      "Source: https://musicbrainz.org/release/08dcbc7b-2cd6-3155-bd02-631124dfa493",
+      "1998",
+      "1990s",
+      "Co-subject artist: Rod McKuen",
+      "Co-subject artist: Anita Kerr",
+      "Sampled artist: The San Sebastian Strings",
+      "Sample-derived writing credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Drowned World/Substitute for Love",
+        "Songwriter: Rod McKuen",
+        "Songwriter: Anita Kerr",
+        "Related act: The San Sebastian Strings",
+        "Sampling",
+        "Source: https://mlvc.co.uk/tracks/drowned-world-substitute-for-love/",
+        "Source: https://musicbrainz.org/release/08dcbc7b-2cd6-3155-bd02-631124dfa493",
+        "1998",
+        "1990s",
+        "Co-subject artist: Rod McKuen",
+        "Co-subject artist: Anita Kerr",
+        "Sampled artist: The San Sebastian Strings",
+        "Sample-derived writing credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: The San Sebastian Strings"
+      ]
+    }
   },
   {
     "id": "music_22564",
@@ -6861,10 +16182,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Regional releases",
+      "Album: Ray of Light",
+      "Song: Has to Be",
+      "Japan",
+      "Bonus tracks",
+      "International editions",
       "Source: https://en.wikipedia.org/wiki/Ray_of_Light",
-      "Source: https://store.warnermusic.com.au/ms/products/ray-of-light-cd-2026-japanese-edition"
+      "Source: https://store.warnermusic.com.au/ms/products/ray-of-light-cd-2026-japanese-edition",
+      "1998",
+      "1990s",
+      "Japanese releases",
+      "Original editions",
+      "Regional bonus tracks",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Regional releases",
+        "Album: Ray of Light",
+        "Song: Has to Be",
+        "Japan",
+        "Bonus tracks",
+        "International editions",
+        "Source: https://en.wikipedia.org/wiki/Ray_of_Light",
+        "Source: https://store.warnermusic.com.au/ms/products/ray-of-light-cd-2026-japanese-edition",
+        "1998",
+        "1990s",
+        "Japanese releases",
+        "Original editions",
+        "Regional bonus tracks",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22565",
@@ -6884,9 +16239,34 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
-      "Source: https://www.madonna.com/products/the-power-of-goodbye"
+      "Song: The Power of Good-Bye",
+      "Director: Matthew Rolston",
+      "Music video directors",
+      "Source: https://www.madonna.com/products/the-power-of-goodbye",
+      "1998",
+      "1990s",
+      "Directing credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: The Power of Good-Bye",
+        "Director: Matthew Rolston",
+        "Music video directors",
+        "Source: https://www.madonna.com/products/the-power-of-goodbye",
+        "1998",
+        "1990s",
+        "Directing credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22566",
@@ -6906,9 +16286,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
-      "Source: https://www.madonna.com/products/the-power-of-goodbye"
+      "Song: The Power of Good-Bye",
+      "Related actor: Goran Višnjić",
+      "Music video casts",
+      "Source: https://www.madonna.com/products/the-power-of-goodbye",
+      "1998",
+      "1990s",
+      "Actor: Goran Višnjić",
+      "Cross-category: Film",
+      "Music video roles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: The Power of Good-Bye",
+        "Related actor: Goran Višnjić",
+        "Music video casts",
+        "Source: https://www.madonna.com/products/the-power-of-goodbye",
+        "1998",
+        "1990s",
+        "Actor: Goran Višnjić",
+        "Cross-category: Film",
+        "Music video roles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22567",
@@ -6928,9 +16337,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
-      "Source: https://www.madonna.com/products/the-power-of-goodbye"
+      "Song: The Power of Good-Bye",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
+      "Source: https://www.madonna.com/products/the-power-of-goodbye",
+      "1998",
+      "1990s",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "US charts",
+        "Song: The Power of Good-Bye",
+        "Billboard Hot 100",
+        "US singles chart",
+        "Chart positions",
+        "Source: https://www.madonna.com/products/the-power-of-goodbye",
+        "1998",
+        "1990s",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22568",
@@ -6950,9 +16386,34 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
-      "Source: https://www.madonna.com/products/nothing-really-matters"
+      "Song: Nothing Really Matters",
+      "Director: Johan Renck",
+      "Music video directors",
+      "Source: https://www.madonna.com/products/nothing-really-matters",
+      "1999",
+      "1990s",
+      "Directing credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Nothing Really Matters",
+        "Director: Johan Renck",
+        "Music video directors",
+        "Source: https://www.madonna.com/products/nothing-really-matters",
+        "1999",
+        "1990s",
+        "Directing credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22569",
@@ -6972,9 +16433,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
-      "Source: https://www.madonna.com/products/nothing-really-matters"
+      "Song: Nothing Really Matters",
+      "MTV Video Music Awards",
+      "Award nominations",
+      "Special effects",
+      "1999",
+      "1990s",
+      "Source: https://www.madonna.com/products/nothing-really-matters",
+      "Music video awards",
+      "Awards: MTV VMAs",
+      "Technical awards",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Awards",
+        "Song: Nothing Really Matters",
+        "MTV Video Music Awards",
+        "Award nominations",
+        "Special effects",
+        "1999",
+        "1990s",
+        "Source: https://www.madonna.com/products/nothing-really-matters",
+        "Music video awards",
+        "Awards: MTV VMAs",
+        "Technical awards",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22570",
@@ -6994,9 +16486,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
-      "Source: https://www.madonna.com/products/nothing-really-matters"
+      "Song: Nothing Really Matters",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
+      "Source: https://www.madonna.com/products/nothing-really-matters",
+      "1999",
+      "1990s",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "US charts",
+        "Song: Nothing Really Matters",
+        "Billboard Hot 100",
+        "US singles chart",
+        "Chart positions",
+        "Source: https://www.madonna.com/products/nothing-really-matters",
+        "1999",
+        "1990s",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22571",
@@ -7016,9 +16535,52 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Soundtracks",
-      "Source: https://www.madonna.com/products/beautiful-stranger"
+      "Song: Beautiful Stranger",
+      "Film: Austin Powers: The Spy Who Shagged Me",
+      "Film soundtracks",
+      "1999",
+      "1990s",
+      "Source: https://www.madonna.com/products/beautiful-stranger",
+      "Cross-category: Film",
+      "Film music",
+      "Soundtrack singles",
+      "Film franchise: Austin Powers",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Soundtracks",
+        "Song: Beautiful Stranger",
+        "Film: Austin Powers: The Spy Who Shagged Me",
+        "Film soundtracks",
+        "1999",
+        "1990s",
+        "Source: https://www.madonna.com/products/beautiful-stranger",
+        "Cross-category: Film",
+        "Film music",
+        "Soundtrack singles",
+        "Film franchise: Austin Powers",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ],
+      "Film": [
+        "Film",
+        "Soundtracks",
+        "Film: Austin Powers: The Spy Who Shagged Me",
+        "Film soundtracks",
+        "1999",
+        "1990s",
+        "Cross-category: Film",
+        "Film music",
+        "Soundtrack singles",
+        "Film franchise: Austin Powers"
+      ]
+    }
   },
   {
     "id": "music_22572",
@@ -7038,9 +16600,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
-      "Source: https://www.madonna.com/products/beautiful-stranger"
+      "Song: Beautiful Stranger",
+      "Co-subject: William Orbit",
+      "Songwriting partnerships",
+      "Source: https://www.madonna.com/products/beautiful-stranger",
+      "1999",
+      "1990s",
+      "Co-subject artist: William Orbit",
+      "Songwriter: William Orbit",
+      "Co-writing",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Beautiful Stranger",
+        "Co-subject: William Orbit",
+        "Songwriting partnerships",
+        "Source: https://www.madonna.com/products/beautiful-stranger",
+        "1999",
+        "1990s",
+        "Co-subject artist: William Orbit",
+        "Songwriter: William Orbit",
+        "Co-writing",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22573",
@@ -7060,9 +16651,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
-      "Source: https://www.madonna.com/products/beautiful-stranger"
+      "Song: Beautiful Stranger",
+      "Director: Brett Ratner",
+      "Music video directors",
+      "Source: https://www.madonna.com/products/beautiful-stranger",
+      "1999",
+      "1990s",
+      "Directing credits",
+      "Cross-category: Film",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Beautiful Stranger",
+        "Director: Brett Ratner",
+        "Music video directors",
+        "Source: https://www.madonna.com/products/beautiful-stranger",
+        "1999",
+        "1990s",
+        "Directing credits",
+        "Cross-category: Film",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22574",
@@ -7082,9 +16700,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
-      "Source: https://www.madonna.com/products/beautiful-stranger"
+      "Song: Beautiful Stranger",
+      "MTV Video Music Awards",
+      "Best Video from a Film",
+      "Award winners",
+      "1999",
+      "1990s",
+      "Source: https://www.madonna.com/products/beautiful-stranger",
+      "Cross-category: Film",
+      "Music video awards",
+      "Awards: MTV VMAs",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Awards",
+        "Song: Beautiful Stranger",
+        "MTV Video Music Awards",
+        "Best Video from a Film",
+        "Award winners",
+        "1999",
+        "1990s",
+        "Source: https://www.madonna.com/products/beautiful-stranger",
+        "Cross-category: Film",
+        "Music video awards",
+        "Awards: MTV VMAs",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22575",
@@ -7104,10 +16753,52 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: The Next Best Thing",
+      "Related actor: Rupert Everett",
+      "Film casts",
+      "Acting career",
+      "2000",
+      "2000s",
       "Source: https://www.madonna.com/products/the-next-best-thing",
-      "Source: https://mlvc.co.uk/the-next-best-thing-soundtrack-record/"
+      "Source: https://mlvc.co.uk/the-next-best-thing-soundtrack-record/",
+      "Cross-category: Film",
+      "Actor: Madonna",
+      "Actor: Rupert Everett",
+      "Film co-stars",
+      "Primary subject: The Next Best Thing"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film",
+        "Film: The Next Best Thing",
+        "Related actor: Rupert Everett",
+        "Film casts",
+        "Acting career",
+        "2000",
+        "2000s",
+        "Source: https://www.madonna.com/products/the-next-best-thing",
+        "Source: https://mlvc.co.uk/the-next-best-thing-soundtrack-record/",
+        "Cross-category: Film",
+        "Actor: Madonna",
+        "Actor: Rupert Everett",
+        "Film co-stars",
+        "Primary subject: The Next Best Thing"
+      ],
+      "Film": [
+        "Film",
+        "Film: The Next Best Thing",
+        "Film casts",
+        "2000",
+        "2000s",
+        "Cross-category: Film",
+        "Actor: Madonna",
+        "Actor: Rupert Everett",
+        "Film co-stars"
+      ]
+    }
   },
   {
     "id": "music_22576",
@@ -7127,10 +16818,49 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: The Next Best Thing",
+      "Director: John Schlesinger",
+      "Film directors",
+      "Acting career",
       "Source: https://www.mad-eyes.net/music/the-next-best-thing/",
-      "Source: https://mlvc.co.uk/the-next-best-thing-soundtrack-record/"
+      "Source: https://mlvc.co.uk/the-next-best-thing-soundtrack-record/",
+      "2000",
+      "2000s",
+      "Cross-category: Film",
+      "Actor: Madonna",
+      "Directing credits",
+      "Primary subject: The Next Best Thing"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film",
+        "Film: The Next Best Thing",
+        "Director: John Schlesinger",
+        "Film directors",
+        "Acting career",
+        "Source: https://www.mad-eyes.net/music/the-next-best-thing/",
+        "Source: https://mlvc.co.uk/the-next-best-thing-soundtrack-record/",
+        "2000",
+        "2000s",
+        "Cross-category: Film",
+        "Actor: Madonna",
+        "Directing credits",
+        "Primary subject: The Next Best Thing"
+      ],
+      "Film": [
+        "Film",
+        "Film: The Next Best Thing",
+        "Director: John Schlesinger",
+        "Film directors",
+        "2000",
+        "2000s",
+        "Cross-category: Film",
+        "Actor: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22577",
@@ -7150,10 +16880,57 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Soundtracks",
+      "Film: The Next Best Thing",
+      "Song: Time Stood Still",
+      "Song: American Pie",
+      "Co-subject: William Orbit",
+      "Film songs",
       "Source: https://www.madonna.com/products/the-next-best-thing",
-      "Source: https://mlvc.co.uk/the-next-best-thing-soundtrack-record/"
+      "Source: https://mlvc.co.uk/the-next-best-thing-soundtrack-record/",
+      "2000",
+      "2000s",
+      "Cross-category: Film",
+      "Co-subject artist: William Orbit",
+      "Songwriter: William Orbit",
+      "Film music",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Soundtracks",
+        "Film: The Next Best Thing",
+        "Song: Time Stood Still",
+        "Song: American Pie",
+        "Co-subject: William Orbit",
+        "Film songs",
+        "Source: https://www.madonna.com/products/the-next-best-thing",
+        "Source: https://mlvc.co.uk/the-next-best-thing-soundtrack-record/",
+        "2000",
+        "2000s",
+        "Cross-category: Film",
+        "Co-subject artist: William Orbit",
+        "Songwriter: William Orbit",
+        "Film music",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: William Orbit"
+      ],
+      "Film": [
+        "Film",
+        "Soundtracks",
+        "Film: The Next Best Thing",
+        "Film songs",
+        "2000",
+        "2000s",
+        "Cross-category: Film",
+        "Film music"
+      ]
+    }
   },
   {
     "id": "music_22578",
@@ -7173,11 +16950,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Film: The Next Best Thing",
+      "Film soundtracks",
+      "Billboard 200",
+      "US albums chart",
+      "Chart positions",
       "Source: https://www.mad-eyes.net/music/the-next-best-thing/",
       "Source: https://mlvc.co.uk/the-next-best-thing-soundtrack-record/",
-      "Source: https://www.madonna.com/products/the-next-best-thing"
+      "Source: https://www.madonna.com/products/the-next-best-thing",
+      "2000",
+      "2000s",
+      "Cross-category: Film",
+      "Album: The Next Best Thing (soundtrack)",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "US charts",
+        "Film: The Next Best Thing",
+        "Film soundtracks",
+        "Billboard 200",
+        "US albums chart",
+        "Chart positions",
+        "Source: https://www.mad-eyes.net/music/the-next-best-thing/",
+        "Source: https://mlvc.co.uk/the-next-best-thing-soundtrack-record/",
+        "Source: https://www.madonna.com/products/the-next-best-thing",
+        "2000",
+        "2000s",
+        "Cross-category: Film",
+        "Album: The Next Best Thing (soundtrack)",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22579",
@@ -7197,10 +17007,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: American Pie",
+      "UK singles chart",
+      "Number-one singles",
+      "Cover versions",
       "Source: https://en.wikipedia.org/wiki/Madonna_singles_discography",
-      "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/"
+      "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/",
+      "2000",
+      "2000s",
+      "UK number ones",
+      "Original artist: Don McLean",
+      "Film: The Next Best Thing",
+      "Cross-category: Film",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: American Pie",
+        "UK singles chart",
+        "Number-one singles",
+        "Cover versions",
+        "Source: https://en.wikipedia.org/wiki/Madonna_singles_discography",
+        "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/",
+        "2000",
+        "2000s",
+        "UK number ones",
+        "Original artist: Don McLean",
+        "Film: The Next Best Thing",
+        "Cross-category: Film",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22580",
@@ -7220,9 +17064,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
-      "Source: https://www.madonna.com/products/music"
+      "Album: Music",
+      "Producer: Mirwais Ahmadzaï",
+      "Recording credits",
+      "2000",
+      "2000s",
+      "Source: https://www.madonna.com/products/music",
+      "Co-subject artist: Mirwais Ahmadzaï",
+      "Production partnerships",
+      "Electronic music",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Album: Music",
+        "Producer: Mirwais Ahmadzaï",
+        "Recording credits",
+        "2000",
+        "2000s",
+        "Source: https://www.madonna.com/products/music",
+        "Co-subject artist: Mirwais Ahmadzaï",
+        "Production partnerships",
+        "Electronic music",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22581",
@@ -7242,10 +17115,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "BRIT Awards",
+      "International Female Solo Artist",
+      "Award winners",
+      "Career milestones",
+      "2001",
+      "2000s",
       "Source: https://www.madonna.com/products/music",
-      "Source: https://www.madonna.com/blogs/news/tagged/february_2001"
+      "Source: https://www.madonna.com/blogs/news/tagged/february_2001",
+      "UK music awards",
+      "International artist awards",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Awards",
+        "BRIT Awards",
+        "International Female Solo Artist",
+        "Award winners",
+        "Career milestones",
+        "2001",
+        "2000s",
+        "Source: https://www.madonna.com/products/music",
+        "Source: https://www.madonna.com/blogs/news/tagged/february_2001",
+        "UK music awards",
+        "International artist awards",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22582",
@@ -7265,9 +17168,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
-      "Source: https://www.madonna.com/products/dont-tell-me"
+      "Song: Don't Tell Me",
+      "Songwriter: Joe Henry",
+      "Family",
+      "Song adaptations",
+      "Source: https://www.madonna.com/products/dont-tell-me",
+      "2000",
+      "2000s",
+      "Co-subject artist: Joe Henry",
+      "Family relationships",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Don't Tell Me",
+        "Songwriter: Joe Henry",
+        "Family",
+        "Song adaptations",
+        "Source: https://www.madonna.com/products/dont-tell-me",
+        "2000",
+        "2000s",
+        "Co-subject artist: Joe Henry",
+        "Family relationships",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22583",
@@ -7287,10 +17219,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Don't Tell Me",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/dont-tell-me",
-      "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/"
+      "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/",
+      "2000",
+      "2000s",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Don't Tell Me",
+        "UK singles chart",
+        "Chart positions",
+        "Source: https://www.madonna.com/products/dont-tell-me",
+        "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/",
+        "2000",
+        "2000s",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22584",
@@ -7310,9 +17268,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
-      "Source: https://www.madonna.com/products/dont-tell-me"
+      "Song: Don't Tell Me",
+      "Director: Jean-Baptiste Mondino",
+      "Cowboys",
+      "Music video directors",
+      "Source: https://www.madonna.com/products/dont-tell-me",
+      "2000",
+      "2000s",
+      "Directing credits",
+      "Western imagery",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Don't Tell Me",
+        "Director: Jean-Baptiste Mondino",
+        "Cowboys",
+        "Music video directors",
+        "Source: https://www.madonna.com/products/dont-tell-me",
+        "2000",
+        "2000s",
+        "Directing credits",
+        "Western imagery",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22585",
@@ -7332,9 +17319,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
-      "Source: https://www.qobuz.com/au-en/album/music-madonna/0093624786566"
+      "Album: Music",
+      "Engineer: Tim Young",
+      "Audio mastering",
+      "2000",
+      "2000s",
+      "Source: https://www.qobuz.com/au-en/album/music-madonna/0093624786566",
+      "Mastering engineer: Tim Young",
+      "Original editions",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Album: Music",
+        "Engineer: Tim Young",
+        "Audio mastering",
+        "2000",
+        "2000s",
+        "Source: https://www.qobuz.com/au-en/album/music-madonna/0093624786566",
+        "Mastering engineer: Tim Young",
+        "Original editions",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22586",
@@ -7354,9 +17368,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
-      "Source: https://www.qobuz.com/au-en/album/music-madonna/0093624786566"
+      "Album: Music",
+      "Engineer: Mark Stent",
+      "Alias: Spike",
+      "Audio mixing",
+      "Source: https://www.qobuz.com/au-en/album/music-madonna/0093624786566",
+      "2000",
+      "2000s",
+      "Mixing engineer: Mark Stent",
+      "Mixing credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Album: Music",
+        "Engineer: Mark Stent",
+        "Alias: Spike",
+        "Audio mixing",
+        "Source: https://www.qobuz.com/au-en/album/music-madonna/0093624786566",
+        "2000",
+        "2000s",
+        "Mixing engineer: Mark Stent",
+        "Mixing credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22587",
@@ -7376,15 +17419,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
-      "Source: https://www.madonna.com/products/what-it-feels-like-for-a-girl"
+      "Song: What It Feels Like for a Girl",
+      "Director: Guy Ritchie",
+      "Music video directors",
+      "Source: https://www.madonna.com/products/what-it-feels-like-for-a-girl",
+      "2001",
+      "2000s",
+      "Directing credits",
+      "Cross-category: Film",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: What It Feels Like for a Girl",
+        "Director: Guy Ritchie",
+        "Music video directors",
+        "Source: https://www.madonna.com/products/what-it-feels-like-for-a-girl",
+        "2001",
+        "2000s",
+        "Directing credits",
+        "Cross-category: Film",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22588",
     "category": "Music",
     "topic": "Madonna",
-    "question": "Which song was Madonna's first music video released as a DVD single?",
+    "question": "Which Madonna song was her first video release issued as a DVD single?",
     "answers": [
       "Don't Tell Me",
       "Music",
@@ -7398,9 +17468,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Video releases",
-      "Source: https://www.madonna.com/products/single-music"
+      "Song: Music",
+      "DVD singles",
+      "Music videos",
+      "Career milestones",
+      "Source: https://www.madonna.com/products/single-music",
+      "2000",
+      "2000s",
+      "Home video",
+      "Physical singles",
+      "QA: lexical cue review",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Video releases",
+        "Song: Music",
+        "DVD singles",
+        "Music videos",
+        "Career milestones",
+        "Source: https://www.madonna.com/products/single-music",
+        "2000",
+        "2000s",
+        "Home video",
+        "Physical singles",
+        "QA: lexical cue review",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22589",
@@ -7420,10 +17521,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Drowned World Tour",
+      "Barcelona",
+      "Spain",
+      "Tour opening shows",
+      "2001",
+      "2000s",
       "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/",
-      "Source: https://www.setlist.fm/setlist/madonna/2001/palau-sant-jordi-barcelona-spain-6bde6e9e.html"
+      "Source: https://www.setlist.fm/setlist/madonna/2001/palau-sant-jordi-barcelona-spain-6bde6e9e.html",
+      "Tour locations",
+      "Live performances",
+      "International concerts",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Drowned World Tour",
+        "Barcelona",
+        "Spain",
+        "Tour opening shows",
+        "2001",
+        "2000s",
+        "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/",
+        "Source: https://www.setlist.fm/setlist/madonna/2001/palau-sant-jordi-barcelona-spain-6bde6e9e.html",
+        "Tour locations",
+        "Live performances",
+        "International concerts",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22590",
@@ -7443,11 +17576,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Drowned World Tour",
+      "Venue: Palau Sant Jordi",
+      "Tour opening shows",
+      "2001",
+      "2000s",
       "Source: https://drownedmadonna.com/tours/drowned-world-tour",
       "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/",
-      "Source: https://www.setlist.fm/setlist/madonna/2001/palau-sant-jordi-barcelona-spain-6bde6e9e.html"
+      "Source: https://www.setlist.fm/setlist/madonna/2001/palau-sant-jordi-barcelona-spain-6bde6e9e.html",
+      "Barcelona",
+      "Spain",
+      "Tour locations",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Drowned World Tour",
+        "Venue: Palau Sant Jordi",
+        "Tour opening shows",
+        "2001",
+        "2000s",
+        "Source: https://drownedmadonna.com/tours/drowned-world-tour",
+        "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/",
+        "Source: https://www.setlist.fm/setlist/madonna/2001/palau-sant-jordi-barcelona-spain-6bde6e9e.html",
+        "Barcelona",
+        "Spain",
+        "Tour locations",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22591",
@@ -7467,10 +17633,52 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Concert films",
+      "Tour: Drowned World Tour",
+      "Venue: The Palace of Auburn Hills",
+      "TV programme: HBO concert special",
+      "Filming locations",
       "Source: https://drownedmadonna.com/tours/drowned-world-tour",
-      "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/"
+      "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/",
+      "2001",
+      "2000s",
+      "Auburn Hills",
+      "United States",
+      "Cross-category: Television",
+      "Concert recordings",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Concert films",
+        "Tour: Drowned World Tour",
+        "Venue: The Palace of Auburn Hills",
+        "TV programme: HBO concert special",
+        "Filming locations",
+        "Source: https://drownedmadonna.com/tours/drowned-world-tour",
+        "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/",
+        "2001",
+        "2000s",
+        "Auburn Hills",
+        "United States",
+        "Cross-category: Television",
+        "Concert recordings",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ],
+      "Television": [
+        "Television",
+        "TV programme: HBO concert special",
+        "2001",
+        "2000s"
+      ]
+    }
   },
   {
     "id": "music_22592",
@@ -7490,10 +17698,46 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Concert films",
+      "Tour: Drowned World Tour",
+      "TV network: HBO",
+      "Concert broadcasts",
+      "2001",
+      "2000s",
       "Source: https://en.wikipedia.org/wiki/Drowned_World_Tour",
-      "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/"
+      "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/",
+      "Cross-category: Television",
+      "Concert recordings",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Concert films",
+        "Tour: Drowned World Tour",
+        "TV network: HBO",
+        "Concert broadcasts",
+        "2001",
+        "2000s",
+        "Source: https://en.wikipedia.org/wiki/Drowned_World_Tour",
+        "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/",
+        "Cross-category: Television",
+        "Concert recordings",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ],
+      "Television": [
+        "Television",
+        "TV network: HBO",
+        "2001",
+        "2000s"
+      ]
+    }
   },
   {
     "id": "music_22593",
@@ -7513,11 +17757,46 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Drowned World Tour",
+      "Song: Holiday",
+      "Song: La Isla Bonita",
+      "Setlists",
+      "Early singles",
       "Source: https://en.wikipedia.org/wiki/Drowned_World_Tour",
       "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/",
-      "Source: https://www.setlist.fm/setlist/madonna/2001/palau-sant-jordi-barcelona-spain-6bde6e9e.html"
+      "Source: https://www.setlist.fm/setlist/madonna/2001/palau-sant-jordi-barcelona-spain-6bde6e9e.html",
+      "2001",
+      "2000s",
+      "Live performances",
+      "Tour opening shows",
+      "1980s catalogue",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Drowned World Tour",
+        "Song: Holiday",
+        "Song: La Isla Bonita",
+        "Setlists",
+        "Early singles",
+        "Source: https://en.wikipedia.org/wiki/Drowned_World_Tour",
+        "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/",
+        "Source: https://www.setlist.fm/setlist/madonna/2001/palau-sant-jordi-barcelona-spain-6bde6e9e.html",
+        "2001",
+        "2000s",
+        "Live performances",
+        "Tour opening shows",
+        "1980s catalogue",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22594",
@@ -7537,9 +17816,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
-      "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/"
+      "Tour: Drowned World Tour",
+      "Los Angeles",
+      "United States",
+      "Tour closing shows",
+      "2001",
+      "2000s",
+      "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/",
+      "Tour locations",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Drowned World Tour",
+        "Los Angeles",
+        "United States",
+        "Tour closing shows",
+        "2001",
+        "2000s",
+        "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/",
+        "Tour locations",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22595",
@@ -7559,10 +17867,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Drowned World Tour",
+      "Album: Ray of Light",
+      "Album: Music",
+      "Setlists",
       "Source: https://en.wikipedia.org/wiki/Drowned_World_Tour",
-      "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/"
+      "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/",
+      "2001",
+      "2000s",
+      "Live performances",
+      "Album promotion",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Drowned World Tour",
+        "Album: Ray of Light",
+        "Album: Music",
+        "Setlists",
+        "Source: https://en.wikipedia.org/wiki/Drowned_World_Tour",
+        "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/",
+        "2001",
+        "2000s",
+        "Live performances",
+        "Album promotion",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22596",
@@ -7582,9 +17920,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Album tracks",
-      "Source: https://www.madonna.com/products/music"
+      "Album: Music",
+      "Song: Gone",
+      "US releases",
+      "Closing tracks",
+      "Track sequencing",
+      "Source: https://www.madonna.com/products/music",
+      "2000",
+      "2000s",
+      "Original editions",
+      "US albums",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Album tracks",
+        "Album: Music",
+        "Song: Gone",
+        "US releases",
+        "Closing tracks",
+        "Track sequencing",
+        "Source: https://www.madonna.com/products/music",
+        "2000",
+        "2000s",
+        "Original editions",
+        "US albums",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22597",
@@ -7604,10 +17973,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Song: Music",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Number-one singles",
+      "Chart duration",
+      "2000",
+      "2000s",
       "Source: https://www.madonna.com/products/music",
-      "Source: https://chartiversary.com/songs/music--madonna/"
+      "Source: https://chartiversary.com/songs/music--madonna/",
+      "US number ones",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "US charts",
+        "Song: Music",
+        "Billboard Hot 100",
+        "US singles chart",
+        "Number-one singles",
+        "Chart duration",
+        "2000",
+        "2000s",
+        "Source: https://www.madonna.com/products/music",
+        "Source: https://chartiversary.com/songs/music--madonna/",
+        "US number ones",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22598",
@@ -7627,10 +18028,48 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Samples",
+      "Song: What It Feels Like for a Girl",
+      "Related actor: Charlotte Gainsbourg",
+      "Sampling",
+      "Spoken dialogue",
       "Source: https://drownedmadonna.com/singles/what-it-feels-like-for-a-girl",
-      "Source: https://en.wikipedia.org/wiki/Music_(Madonna_album)"
+      "Source: https://en.wikipedia.org/wiki/Music_(Madonna_album)",
+      "2000",
+      "2000s",
+      "Sampled performer: Charlotte Gainsbourg",
+      "Cross-category: Film",
+      "Dialogue samples",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Samples",
+        "Song: What It Feels Like for a Girl",
+        "Related actor: Charlotte Gainsbourg",
+        "Sampling",
+        "Spoken dialogue",
+        "Source: https://drownedmadonna.com/singles/what-it-feels-like-for-a-girl",
+        "Source: https://en.wikipedia.org/wiki/Music_(Madonna_album)",
+        "2000",
+        "2000s",
+        "Sampled performer: Charlotte Gainsbourg",
+        "Cross-category: Film",
+        "Dialogue samples",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ],
+      "Film": [
+        "Film",
+        "2000",
+        "2000s",
+        "Cross-category: Film"
+      ]
+    }
   },
   {
     "id": "music_22599",
@@ -7650,10 +18089,56 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Samples",
+      "Song: What It Feels Like for a Girl",
+      "Film: The Cement Garden",
+      "Sampling",
+      "Spoken dialogue",
+      "1993",
+      "1990s",
       "Source: https://drownedmadonna.com/singles/what-it-feels-like-for-a-girl",
-      "Source: https://en.wikipedia.org/wiki/Music_(Madonna_album)"
+      "Source: https://en.wikipedia.org/wiki/Music_(Madonna_album)",
+      "2000",
+      "2000s",
+      "Cross-category: Film",
+      "Dialogue samples",
+      "Film dialogue",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Samples",
+        "Song: What It Feels Like for a Girl",
+        "Film: The Cement Garden",
+        "Sampling",
+        "Spoken dialogue",
+        "1993",
+        "1990s",
+        "Source: https://drownedmadonna.com/singles/what-it-feels-like-for-a-girl",
+        "Source: https://en.wikipedia.org/wiki/Music_(Madonna_album)",
+        "2000",
+        "2000s",
+        "Cross-category: Film",
+        "Dialogue samples",
+        "Film dialogue",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ],
+      "Film": [
+        "Film",
+        "Film: The Cement Garden",
+        "1993",
+        "1990s",
+        "2000",
+        "2000s",
+        "Cross-category: Film",
+        "Film dialogue"
+      ]
+    }
   },
   {
     "id": "music_22600",
@@ -7673,11 +18158,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: What It Feels Like for a Girl",
+      "Songwriter: David Torn",
+      "Sampling",
+      "Writing credits",
       "Source: https://drownedmadonna.com/singles/what-it-feels-like-for-a-girl",
       "Source: https://en.wikipedia.org/wiki/Music_(Madonna_album)",
-      "Source: https://musicbrainz.org/release/2bf6f4ba-92dc-3794-985e-48bedce2f30f"
+      "Source: https://musicbrainz.org/release/2bf6f4ba-92dc-3794-985e-48bedce2f30f",
+      "2000",
+      "2000s",
+      "Sample-derived writing credits",
+      "Sampled artist: David Torn",
+      "Guitar",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: What It Feels Like for a Girl",
+        "Songwriter: David Torn",
+        "Sampling",
+        "Writing credits",
+        "Source: https://drownedmadonna.com/singles/what-it-feels-like-for-a-girl",
+        "Source: https://en.wikipedia.org/wiki/Music_(Madonna_album)",
+        "Source: https://musicbrainz.org/release/2bf6f4ba-92dc-3794-985e-48bedce2f30f",
+        "2000",
+        "2000s",
+        "Sample-derived writing credits",
+        "Sampled artist: David Torn",
+        "Guitar",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22601",
@@ -7697,9 +18215,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
-      "Source: https://www.madonna.com/products/ghv2"
+      "Album: GHV2",
+      "Compilation albums",
+      "UK albums chart",
+      "Chart positions",
+      "2001",
+      "2000s",
+      "Source: https://www.madonna.com/products/ghv2",
+      "Greatest hits albums",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Album: GHV2",
+        "Compilation albums",
+        "UK albums chart",
+        "Chart positions",
+        "2001",
+        "2000s",
+        "Source: https://www.madonna.com/products/ghv2",
+        "Greatest hits albums",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22602",
@@ -7719,10 +18264,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Compilations",
+      "Album: GHV2",
+      "Song: Take a Bow",
+      "UK singles chart",
+      "Top 10 singles",
+      "Compilation albums",
       "Source: https://www.madonna.com/products/ghv2",
-      "Source: https://www.officialcharts.com/songs/madonna-take-a-bow/"
+      "Source: https://www.officialcharts.com/songs/madonna-take-a-bow/",
+      "2001",
+      "2000s",
+      "Greatest hits albums",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Compilations",
+        "Album: GHV2",
+        "Song: Take a Bow",
+        "UK singles chart",
+        "Top 10 singles",
+        "Compilation albums",
+        "Source: https://www.madonna.com/products/ghv2",
+        "Source: https://www.officialcharts.com/songs/madonna-take-a-bow/",
+        "2001",
+        "2000s",
+        "Greatest hits albums",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22603",
@@ -7742,9 +18317,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Compilations",
-      "Source: https://www.madonna.com/products/ghv2"
+      "Album: GHV2",
+      "Compilation albums",
+      "Track selection",
+      "Previously released recordings",
+      "Source: https://www.madonna.com/products/ghv2",
+      "2001",
+      "2000s",
+      "Original editions",
+      "Greatest hits albums",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Compilations",
+        "Album: GHV2",
+        "Compilation albums",
+        "Track selection",
+        "Previously released recordings",
+        "Source: https://www.madonna.com/products/ghv2",
+        "2001",
+        "2000s",
+        "Original editions",
+        "Greatest hits albums",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22604",
@@ -7764,9 +18368,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
-      "Source: https://www.madonna.com/products/die-another-day"
+      "Song: Die Another Day",
+      "Director: Traktor",
+      "Music video directors",
+      "Source: https://www.madonna.com/products/die-another-day",
+      "2002",
+      "2000s",
+      "Directing credits",
+      "Film music",
+      "Film: Die Another Day",
+      "Cross-category: Film",
+      "James Bond",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Die Another Day",
+        "Director: Traktor",
+        "Music video directors",
+        "Source: https://www.madonna.com/products/die-another-day",
+        "2002",
+        "2000s",
+        "Directing credits",
+        "Film music",
+        "Film: Die Another Day",
+        "Cross-category: Film",
+        "James Bond",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22605",
@@ -7786,10 +18423,46 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Die Another Day",
+      "Co-subject: Mirwais Ahmadzaï",
+      "Songwriting partnerships",
+      "Film songs",
       "Source: https://www.mi6-hq.com/sections/movies/dad_music",
-      "Source: https://www.madonna.com/products/die-another-day"
+      "Source: https://www.madonna.com/products/die-another-day",
+      "2002",
+      "2000s",
+      "Co-subject artist: Mirwais Ahmadzaï",
+      "Songwriter: Mirwais Ahmadzaï",
+      "Film: Die Another Day",
+      "James Bond",
+      "Cross-category: Film",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Die Another Day",
+        "Co-subject: Mirwais Ahmadzaï",
+        "Songwriting partnerships",
+        "Film songs",
+        "Source: https://www.mi6-hq.com/sections/movies/dad_music",
+        "Source: https://www.madonna.com/products/die-another-day",
+        "2002",
+        "2000s",
+        "Co-subject artist: Mirwais Ahmadzaï",
+        "Songwriter: Mirwais Ahmadzaï",
+        "Film: Die Another Day",
+        "James Bond",
+        "Cross-category: Film",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22606",
@@ -7809,10 +18482,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Song: Die Another Day",
+      "Arranger: Michel Colombier",
+      "String arrangements",
+      "Recording credits",
       "Source: https://www.mad-eyes.net/news/2002/02_10.htm",
-      "Source: https://www.madonna.com/products/die-another-day"
+      "Source: https://www.madonna.com/products/die-another-day",
+      "2002",
+      "2000s",
+      "Film: Die Another Day",
+      "James Bond",
+      "Cross-category: Film",
+      "Orchestral arrangements",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Song: Die Another Day",
+        "Arranger: Michel Colombier",
+        "String arrangements",
+        "Recording credits",
+        "Source: https://www.mad-eyes.net/news/2002/02_10.htm",
+        "Source: https://www.madonna.com/products/die-another-day",
+        "2002",
+        "2000s",
+        "Film: Die Another Day",
+        "James Bond",
+        "Cross-category: Film",
+        "Orchestral arrangements",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22607",
@@ -7832,9 +18539,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
-      "Source: https://www.officialcharts.com/songs/madonna-die-another-day/"
+      "Song: Die Another Day",
+      "UK singles chart",
+      "Chart positions",
+      "Film songs",
+      "Source: https://www.officialcharts.com/songs/madonna-die-another-day/",
+      "2002",
+      "2000s",
+      "Film: Die Another Day",
+      "James Bond",
+      "Cross-category: Film",
+      "Soundtrack singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Die Another Day",
+        "UK singles chart",
+        "Chart positions",
+        "Film songs",
+        "Source: https://www.officialcharts.com/songs/madonna-die-another-day/",
+        "2002",
+        "2000s",
+        "Film: Die Another Day",
+        "James Bond",
+        "Cross-category: Film",
+        "Soundtrack singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22608",
@@ -7854,10 +18594,49 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Swept Away",
+      "Director: Guy Ritchie",
+      "Film remakes",
+      "Acting career",
+      "2002",
+      "2000s",
       "Source: https://goldenglobes.com/person/madonna/",
-      "Source: https://catalog.afi.com/Film/62595-SWEPT-AWAY?cxt=filmography"
+      "Source: https://catalog.afi.com/Film/62595-SWEPT-AWAY?cxt=filmography",
+      "Cross-category: Film",
+      "Actor: Madonna",
+      "Directing credits",
+      "Primary subject: Swept Away (2002 film)"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film",
+        "Film: Swept Away",
+        "Director: Guy Ritchie",
+        "Film remakes",
+        "Acting career",
+        "2002",
+        "2000s",
+        "Source: https://goldenglobes.com/person/madonna/",
+        "Source: https://catalog.afi.com/Film/62595-SWEPT-AWAY?cxt=filmography",
+        "Cross-category: Film",
+        "Actor: Madonna",
+        "Directing credits",
+        "Primary subject: Swept Away (2002 film)"
+      ],
+      "Film": [
+        "Film",
+        "Film: Swept Away",
+        "Director: Guy Ritchie",
+        "Film remakes",
+        "2002",
+        "2000s",
+        "Cross-category: Film",
+        "Actor: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22609",
@@ -7877,11 +18656,53 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Swept Away",
+      "Related director: Lina Wertmüller",
+      "Film remakes",
+      "Original films",
+      "1974",
+      "1970s",
       "Source: https://goldenglobes.com/person/madonna/",
       "Source: https://catalog.afi.com/Film/62595-SWEPT-AWAY?cxt=filmography",
-      "Source: https://silver.afi.com/movies/detail/0100001489/"
+      "Source: https://silver.afi.com/movies/detail/0100001489/",
+      "Cross-category: Film",
+      "Film: Swept Away (1974)",
+      "Director: Lina Wertmüller",
+      "Italian cinema",
+      "Primary subject: Swept Away (1974 film)"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film",
+        "Film: Swept Away",
+        "Related director: Lina Wertmüller",
+        "Film remakes",
+        "Original films",
+        "1974",
+        "1970s",
+        "Source: https://goldenglobes.com/person/madonna/",
+        "Source: https://catalog.afi.com/Film/62595-SWEPT-AWAY?cxt=filmography",
+        "Source: https://silver.afi.com/movies/detail/0100001489/",
+        "Cross-category: Film",
+        "Film: Swept Away (1974)",
+        "Director: Lina Wertmüller",
+        "Italian cinema",
+        "Primary subject: Swept Away (1974 film)"
+      ],
+      "Film": [
+        "Film",
+        "Film: Swept Away",
+        "Film remakes",
+        "1974",
+        "1970s",
+        "Cross-category: Film",
+        "Film: Swept Away (1974)",
+        "Director: Lina Wertmüller"
+      ]
+    }
   },
   {
     "id": "music_22610",
@@ -7901,10 +18722,52 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Swept Away",
+      "Related actor: Adriano Giannini",
+      "Film casts",
+      "Acting career",
+      "2002",
+      "2000s",
       "Source: https://www.mad-eyes.net/news/2002/02_09.htm",
-      "Source: https://catalog.afi.com/Film/62595-SWEPT-AWAY?cxt=filmography"
+      "Source: https://catalog.afi.com/Film/62595-SWEPT-AWAY?cxt=filmography",
+      "Cross-category: Film",
+      "Actor: Madonna",
+      "Actor: Adriano Giannini",
+      "Film co-stars",
+      "Primary subject: Swept Away (2002 film)"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film",
+        "Film: Swept Away",
+        "Related actor: Adriano Giannini",
+        "Film casts",
+        "Acting career",
+        "2002",
+        "2000s",
+        "Source: https://www.mad-eyes.net/news/2002/02_09.htm",
+        "Source: https://catalog.afi.com/Film/62595-SWEPT-AWAY?cxt=filmography",
+        "Cross-category: Film",
+        "Actor: Madonna",
+        "Actor: Adriano Giannini",
+        "Film co-stars",
+        "Primary subject: Swept Away (2002 film)"
+      ],
+      "Film": [
+        "Film",
+        "Film: Swept Away",
+        "Film casts",
+        "2002",
+        "2000s",
+        "Cross-category: Film",
+        "Actor: Madonna",
+        "Actor: Adriano Giannini",
+        "Film co-stars"
+      ]
+    }
   },
   {
     "id": "music_22611",
@@ -7924,9 +18787,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
-      "Source: https://www.madonna.com/products/american-life"
+      "Album: American Life",
+      "Song: Nothing Fails",
+      "Songwriter: Guy Sigsworth",
+      "Songwriter: Jem Griffiths",
+      "Writing credits",
+      "Source: https://www.madonna.com/products/american-life",
+      "2003",
+      "2000s",
+      "Co-subject artist: Guy Sigsworth",
+      "Co-subject artist: Jem Griffiths",
+      "Co-writing",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Album: American Life",
+        "Song: Nothing Fails",
+        "Songwriter: Guy Sigsworth",
+        "Songwriter: Jem Griffiths",
+        "Writing credits",
+        "Source: https://www.madonna.com/products/american-life",
+        "2003",
+        "2000s",
+        "Co-subject artist: Guy Sigsworth",
+        "Co-subject artist: Jem Griffiths",
+        "Co-writing",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22612",
@@ -7946,9 +18842,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
-      "Source: https://www.madonna.com/products/american-life"
+      "Song: X-Static Process",
+      "Co-subject: Stuart Price",
+      "Songwriting partnerships",
+      "Source: https://www.madonna.com/products/american-life",
+      "2003",
+      "2000s",
+      "Co-subject artist: Stuart Price",
+      "Songwriter: Stuart Price",
+      "Co-writing",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: X-Static Process",
+        "Co-subject: Stuart Price",
+        "Songwriting partnerships",
+        "Source: https://www.madonna.com/products/american-life",
+        "2003",
+        "2000s",
+        "Co-subject artist: Stuart Price",
+        "Songwriter: Stuart Price",
+        "Co-writing",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22613",
@@ -7968,9 +18893,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
-      "Source: https://www.madonna.com/products/american-life"
+      "Song: Easy Ride",
+      "Co-subject: Monte Pittman",
+      "Guitar",
+      "Songwriting partnerships",
+      "Source: https://www.madonna.com/products/american-life",
+      "2003",
+      "2000s",
+      "Co-subject artist: Monte Pittman",
+      "Songwriter: Monte Pittman",
+      "Co-writing",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Easy Ride",
+        "Co-subject: Monte Pittman",
+        "Guitar",
+        "Songwriting partnerships",
+        "Source: https://www.madonna.com/products/american-life",
+        "2003",
+        "2000s",
+        "Co-subject artist: Monte Pittman",
+        "Songwriter: Monte Pittman",
+        "Co-writing",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22614",
@@ -7990,9 +18946,34 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
-      "Source: https://www.officialcharts.com/songs/madonna-american-life/"
+      "Song: American Life",
+      "UK singles chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/songs/madonna-american-life/",
+      "2003",
+      "2000s",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: American Life",
+        "UK singles chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/songs/madonna-american-life/",
+        "2003",
+        "2000s",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22615",
@@ -8012,9 +18993,34 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
-      "Source: https://www.officialcharts.com/songs/madonna-hollywood/"
+      "Song: Hollywood",
+      "UK singles chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/songs/madonna-hollywood/",
+      "2003",
+      "2000s",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Hollywood",
+        "UK singles chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/songs/madonna-hollywood/",
+        "2003",
+        "2000s",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22616",
@@ -8034,9 +19040,32 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
-      "Source: https://www.officialcharts.com/songs/madonna-love-profusion/"
+      "Song: Love Profusion",
+      "UK singles chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/songs/madonna-love-profusion/",
+      "2000s",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Love Profusion",
+        "UK singles chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/songs/madonna-love-profusion/",
+        "2000s",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22617",
@@ -8056,9 +19085,34 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
-      "Source: https://www.youtube.com/watch?v=LYduJw5LyFM"
+      "Song: American Life",
+      "Director: Jonas Åkerlund",
+      "Music video directors",
+      "Source: https://www.youtube.com/watch?v=LYduJw5LyFM",
+      "2003",
+      "2000s",
+      "Directing credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: American Life",
+        "Director: Jonas Åkerlund",
+        "Music video directors",
+        "Source: https://www.youtube.com/watch?v=LYduJw5LyFM",
+        "2003",
+        "2000s",
+        "Directing credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22618",
@@ -8078,9 +19132,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
-      "Source: https://drownedmadonna.com/videos/hollywood"
+      "Song: Hollywood",
+      "Photographer: Guy Bourdin",
+      "Music video inspiration",
+      "Photography",
+      "Source: https://drownedmadonna.com/videos/hollywood",
+      "2003",
+      "2000s",
+      "Cross-category: Art",
+      "Visual inspiration",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Hollywood",
+        "Photographer: Guy Bourdin",
+        "Music video inspiration",
+        "Photography",
+        "Source: https://drownedmadonna.com/videos/hollywood",
+        "2003",
+        "2000s",
+        "Cross-category: Art",
+        "Visual inspiration",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22619",
@@ -8100,10 +19183,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Love Profusion",
+      "Director: Luc Besson",
+      "Music video directors",
       "Source: https://www.imdb.com/title/tt6674032/",
-      "Source: https://en.wikipedia.org/wiki/Love_Profusion"
+      "Source: https://en.wikipedia.org/wiki/Love_Profusion",
+      "2000s",
+      "Directing credits",
+      "Cross-category: Film",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Music videos",
+        "Song: Love Profusion",
+        "Director: Luc Besson",
+        "Music video directors",
+        "Source: https://www.imdb.com/title/tt6674032/",
+        "Source: https://en.wikipedia.org/wiki/Love_Profusion",
+        "2000s",
+        "Directing credits",
+        "Cross-category: Film",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22620",
@@ -8123,9 +19232,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Rarities",
-      "Source: https://drownedmadonna.com/albums/remixed-and-revisited"
+      "EP: Remixed & Revisited",
+      "Album: Bedtime Stories",
+      "Song: Your Honesty",
+      "Previously unreleased songs",
+      "Recording sessions",
+      "Source: https://drownedmadonna.com/albums/remixed-and-revisited",
+      "2003",
+      "2000s",
+      "Archival recordings",
+      "EP releases",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Rarities",
+        "EP: Remixed & Revisited",
+        "Album: Bedtime Stories",
+        "Song: Your Honesty",
+        "Previously unreleased songs",
+        "Recording sessions",
+        "Source: https://drownedmadonna.com/albums/remixed-and-revisited",
+        "2003",
+        "2000s",
+        "Archival recordings",
+        "EP releases",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22621",
@@ -8145,10 +19285,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
+      "EP: Remixed & Revisited",
+      "Song: Nothing Fails",
+      "Remixer: Jason Nevins",
       "Source: https://drownedmadonna.com/albums/remixed-and-revisited",
-      "Source: https://www.madonna.com/products/remixed-and-revisited-ep"
+      "Source: https://www.madonna.com/products/remixed-and-revisited-ep",
+      "2003",
+      "2000s",
+      "Remix credits",
+      "EP releases",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Remixes",
+        "EP: Remixed & Revisited",
+        "Song: Nothing Fails",
+        "Remixer: Jason Nevins",
+        "Source: https://drownedmadonna.com/albums/remixed-and-revisited",
+        "Source: https://www.madonna.com/products/remixed-and-revisited-ep",
+        "2003",
+        "2000s",
+        "Remix credits",
+        "EP releases",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22622",
@@ -8168,10 +19336,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
+      "Song: American Life",
+      "Song: Love Profusion",
+      "Remixer: Ray Carroll",
+      "Alias: Headcleanr",
+      "Rock remixes",
       "Source: https://drownedmadonna.com/albums/remixed-and-revisited",
-      "Source: https://www.madonna.com/products/remixed-and-revisited-ep"
+      "Source: https://www.madonna.com/products/remixed-and-revisited-ep",
+      "2000s",
+      "Remix credits",
+      "Rock music",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Remixes",
+        "Song: American Life",
+        "Song: Love Profusion",
+        "Remixer: Ray Carroll",
+        "Alias: Headcleanr",
+        "Rock remixes",
+        "Source: https://drownedmadonna.com/albums/remixed-and-revisited",
+        "Source: https://www.madonna.com/products/remixed-and-revisited-ep",
+        "2000s",
+        "Remix credits",
+        "Rock music",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22623",
@@ -8191,10 +19389,54 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Advertising",
+      "Song: Into the Hollywood Groove",
+      "Co-subject: Missy Elliott",
+      "Related brand: Gap",
+      "Television adverts",
+      "Collaborations",
       "Source: https://drownedmadonna.com/albums/remixed-and-revisited",
-      "Source: https://www.madonna.com/products/remixed-and-revisited-ep"
+      "Source: https://www.madonna.com/products/remixed-and-revisited-ep",
+      "2003",
+      "2000s",
+      "Co-subject artist: Missy Elliott",
+      "Brand: Gap",
+      "Cross-category: Advertising",
+      "Cross-category: Television",
+      "Hip hop",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Advertising",
+        "Song: Into the Hollywood Groove",
+        "Co-subject: Missy Elliott",
+        "Related brand: Gap",
+        "Television adverts",
+        "Collaborations",
+        "Source: https://drownedmadonna.com/albums/remixed-and-revisited",
+        "Source: https://www.madonna.com/products/remixed-and-revisited-ep",
+        "2003",
+        "2000s",
+        "Co-subject artist: Missy Elliott",
+        "Brand: Gap",
+        "Cross-category: Advertising",
+        "Cross-category: Television",
+        "Hip hop",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ],
+      "Television": [
+        "Television",
+        "Television adverts",
+        "2003",
+        "2000s"
+      ]
+    }
   },
   {
     "id": "music_22624",
@@ -8214,10 +19456,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Re-Invention World Tour",
+      "Venue: The Forum",
+      "Inglewood",
+      "California",
+      "Tour opening shows",
+      "2004",
+      "2000s",
       "Source: https://en.wikipedia.org/wiki/Re-Invention_World_Tour",
-      "Source: https://drownedmadonna.com/tours/re-invention-tour"
+      "Source: https://drownedmadonna.com/tours/re-invention-tour",
+      "United States",
+      "Tour locations",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Re-Invention World Tour",
+        "Venue: The Forum",
+        "Inglewood",
+        "California",
+        "Tour opening shows",
+        "2004",
+        "2000s",
+        "Source: https://en.wikipedia.org/wiki/Re-Invention_World_Tour",
+        "Source: https://drownedmadonna.com/tours/re-invention-tour",
+        "United States",
+        "Tour locations",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22625",
@@ -8237,11 +19513,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Re-Invention World Tour",
+      "Lisbon",
+      "Portugal",
+      "Tour closing shows",
       "Source: https://www.mad-eyes.net/tours/re-invention-tour/",
       "Source: https://drownedmadonna.com/tours/re-invention-tour",
-      "Source: https://en.wikipedia.org/wiki/Re-Invention_World_Tour"
+      "Source: https://en.wikipedia.org/wiki/Re-Invention_World_Tour",
+      "2004",
+      "2000s",
+      "Tour locations",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Re-Invention World Tour",
+        "Lisbon",
+        "Portugal",
+        "Tour closing shows",
+        "Source: https://www.mad-eyes.net/tours/re-invention-tour/",
+        "Source: https://drownedmadonna.com/tours/re-invention-tour",
+        "Source: https://en.wikipedia.org/wiki/Re-Invention_World_Tour",
+        "2004",
+        "2000s",
+        "Tour locations",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22626",
@@ -8261,10 +19568,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Re-Invention World Tour",
+      "Director: Jamie King",
+      "Tour production",
+      "2004",
+      "2000s",
       "Source: https://www.mad-eyes.net/tours/re-invention-tour/setlist.htm",
-      "Source: https://drownedmadonna.com/tours/re-invention-tour"
+      "Source: https://drownedmadonna.com/tours/re-invention-tour",
+      "Tour direction",
+      "Tour personnel",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Re-Invention World Tour",
+        "Director: Jamie King",
+        "Tour production",
+        "2004",
+        "2000s",
+        "Source: https://www.mad-eyes.net/tours/re-invention-tour/setlist.htm",
+        "Source: https://drownedmadonna.com/tours/re-invention-tour",
+        "Tour direction",
+        "Tour personnel",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22627",
@@ -8284,10 +19621,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Re-Invention World Tour",
+      "Song: The Beast Within",
+      "Opening sequences",
+      "Setlists",
       "Source: https://www.mad-eyes.net/tours/re-invention-tour/diary-1-north-america.htm",
-      "Source: https://drownedmadonna.com/tours/re-invention-tour"
+      "Source: https://drownedmadonna.com/tours/re-invention-tour",
+      "2004",
+      "2000s",
+      "Concert visuals",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Re-Invention World Tour",
+        "Song: The Beast Within",
+        "Opening sequences",
+        "Setlists",
+        "Source: https://www.mad-eyes.net/tours/re-invention-tour/diary-1-north-america.htm",
+        "Source: https://drownedmadonna.com/tours/re-invention-tour",
+        "2004",
+        "2000s",
+        "Concert visuals",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22628",
@@ -8307,10 +19674,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Re-Invention World Tour",
+      "Song: Holiday",
+      "Closing songs",
+      "Setlists",
       "Source: https://www.mad-eyes.net/tours/re-invention-tour/setlist.htm",
-      "Source: https://drownedmadonna.com/tours/re-invention-tour"
+      "Source: https://drownedmadonna.com/tours/re-invention-tour",
+      "2004",
+      "2000s",
+      "Live performances",
+      "Tour closing songs",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Re-Invention World Tour",
+        "Song: Holiday",
+        "Closing songs",
+        "Setlists",
+        "Source: https://www.mad-eyes.net/tours/re-invention-tour/setlist.htm",
+        "Source: https://drownedmadonna.com/tours/re-invention-tour",
+        "2004",
+        "2000s",
+        "Live performances",
+        "Tour closing songs",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22629",
@@ -8330,9 +19727,51 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Documentaries",
-      "Source: https://drownedmadonna.com/home-videos/im-going-to-tell-you-a-secret"
+      "Film: I'm Going to Tell You a Secret",
+      "Tour: Re-Invention World Tour",
+      "Director: Jonas Åkerlund",
+      "Concert documentaries",
+      "2005",
+      "2000s",
+      "Source: https://drownedmadonna.com/home-videos/im-going-to-tell-you-a-secret",
+      "2004",
+      "Cross-category: Film",
+      "Music documentaries",
+      "Directing credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Documentaries",
+        "Film: I'm Going to Tell You a Secret",
+        "Tour: Re-Invention World Tour",
+        "Director: Jonas Åkerlund",
+        "Concert documentaries",
+        "2005",
+        "2000s",
+        "Source: https://drownedmadonna.com/home-videos/im-going-to-tell-you-a-secret",
+        "2004",
+        "Cross-category: Film",
+        "Music documentaries",
+        "Directing credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ],
+      "Film": [
+        "Film",
+        "Film: I'm Going to Tell You a Secret",
+        "Director: Jonas Åkerlund",
+        "2005",
+        "2000s",
+        "2004",
+        "Cross-category: Film"
+      ]
+    }
   },
   {
     "id": "music_22630",
@@ -8352,9 +19791,41 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Live recordings",
-      "Source: https://drownedmadonna.com/home-videos/im-going-to-tell-you-a-secret"
+      "Album: I'm Going to Tell You a Secret",
+      "Song: Imagine",
+      "Related artist: John Lennon",
+      "Cover versions",
+      "Live albums",
+      "Source: https://drownedmadonna.com/home-videos/im-going-to-tell-you-a-secret",
+      "2000s",
+      "Original artist: John Lennon",
+      "Live covers",
+      "Concert recordings",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Live recordings",
+        "Album: I'm Going to Tell You a Secret",
+        "Song: Imagine",
+        "Related artist: John Lennon",
+        "Cover versions",
+        "Live albums",
+        "Source: https://drownedmadonna.com/home-videos/im-going-to-tell-you-a-secret",
+        "2000s",
+        "Original artist: John Lennon",
+        "Live covers",
+        "Concert recordings",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: John Lennon"
+      ]
+    }
   },
   {
     "id": "music_22631",
@@ -8374,9 +19845,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
-      "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b"
+      "Song: Hung Up",
+      "Song: Sorry",
+      "Producer: Stuart Price",
+      "Co-production",
+      "Recording credits",
+      "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b",
+      "2005",
+      "2000s",
+      "Co-subject artist: Stuart Price",
+      "Production partnerships",
+      "Dance music",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Song: Hung Up",
+        "Song: Sorry",
+        "Producer: Stuart Price",
+        "Co-production",
+        "Recording credits",
+        "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b",
+        "2005",
+        "2000s",
+        "Co-subject artist: Stuart Price",
+        "Production partnerships",
+        "Dance music",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22632",
@@ -8396,10 +19900,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Album tracks",
+      "Album: Confessions on a Dance Floor",
+      "Song: Like It or Not",
+      "Track sequencing",
+      "Closing tracks",
       "Source: https://www.madonna.com/products/confessions-on-a-dance-floor",
-      "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b"
+      "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b",
+      "2005",
+      "2000s",
+      "Original editions",
+      "Album closing tracks",
+      "Dance music",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Album tracks",
+        "Album: Confessions on a Dance Floor",
+        "Song: Like It or Not",
+        "Track sequencing",
+        "Closing tracks",
+        "Source: https://www.madonna.com/products/confessions-on-a-dance-floor",
+        "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b",
+        "2005",
+        "2000s",
+        "Original editions",
+        "Album closing tracks",
+        "Dance music",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22633",
@@ -8419,10 +19955,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Recording",
+      "Album: Confessions on a Dance Floor",
+      "London",
+      "Recording locations",
+      "Recording sessions",
       "Source: https://www.madonna.com/products/confessions-on-a-dance-floor",
-      "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b"
+      "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b",
+      "2005",
+      "2000s",
+      "UK recording locations",
+      "Dance music",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Recording",
+        "Album: Confessions on a Dance Floor",
+        "London",
+        "Recording locations",
+        "Recording sessions",
+        "Source: https://www.madonna.com/products/confessions-on-a-dance-floor",
+        "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b",
+        "2005",
+        "2000s",
+        "UK recording locations",
+        "Dance music",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22634",
@@ -8442,9 +20008,47 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
-      "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b"
+      "Song: Get Together",
+      "Songwriter: Anders Bagge",
+      "Songwriter: Peer Åström",
+      "Co-subject: Stuart Price",
+      "Writing credits",
+      "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b",
+      "2005",
+      "2000s",
+      "Co-subject artist: Anders Bagge",
+      "Co-subject artist: Peer Åström",
+      "Co-subject artist: Stuart Price",
+      "Songwriter: Stuart Price",
+      "Co-writing",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Get Together",
+        "Songwriter: Anders Bagge",
+        "Songwriter: Peer Åström",
+        "Co-subject: Stuart Price",
+        "Writing credits",
+        "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b",
+        "2005",
+        "2000s",
+        "Co-subject artist: Anders Bagge",
+        "Co-subject artist: Peer Åström",
+        "Co-subject artist: Stuart Price",
+        "Songwriter: Stuart Price",
+        "Co-writing",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Stuart Price"
+      ]
+    }
   },
   {
     "id": "music_22635",
@@ -8464,9 +20068,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
-      "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b"
+      "Song: Future Lovers",
+      "Co-subject: Mirwais Ahmadzaï",
+      "Songwriting partnerships",
+      "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b",
+      "2005",
+      "2000s",
+      "Co-subject artist: Mirwais Ahmadzaï",
+      "Songwriter: Mirwais Ahmadzaï",
+      "Co-writing",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Future Lovers",
+        "Co-subject: Mirwais Ahmadzaï",
+        "Songwriting partnerships",
+        "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b",
+        "2005",
+        "2000s",
+        "Co-subject artist: Mirwais Ahmadzaï",
+        "Songwriter: Mirwais Ahmadzaï",
+        "Co-writing",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22636",
@@ -8486,9 +20119,43 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
-      "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b"
+      "Song: Jump",
+      "Songwriter: Joe Henry",
+      "Co-subject: Stuart Price",
+      "Writing credits",
+      "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b",
+      "2005",
+      "2000s",
+      "Co-subject artist: Joe Henry",
+      "Co-subject artist: Stuart Price",
+      "Songwriter: Stuart Price",
+      "Co-writing",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Jump",
+        "Songwriter: Joe Henry",
+        "Co-subject: Stuart Price",
+        "Writing credits",
+        "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b",
+        "2005",
+        "2000s",
+        "Co-subject artist: Joe Henry",
+        "Co-subject artist: Stuart Price",
+        "Songwriter: Stuart Price",
+        "Co-writing",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Stuart Price"
+      ]
+    }
   },
   {
     "id": "music_22637",
@@ -8508,9 +20175,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
-      "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b"
+      "Song: Isaac",
+      "Guest vocalist: Yitzhak Sinwani",
+      "Recording credits",
+      "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b",
+      "2005",
+      "2000s",
+      "Co-subject artist: Yitzhak Sinwani",
+      "Guest vocals",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Musicians",
+        "Song: Isaac",
+        "Guest vocalist: Yitzhak Sinwani",
+        "Recording credits",
+        "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b",
+        "2005",
+        "2000s",
+        "Co-subject artist: Yitzhak Sinwani",
+        "Guest vocals",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22638",
@@ -8530,9 +20224,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Recording studios",
-      "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b"
+      "Song: Hung Up",
+      "Recording studio: Shirland Road Studios",
+      "London",
+      "Recording sessions",
+      "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b",
+      "2005",
+      "2000s",
+      "UK recording studios",
+      "Dance music",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Recording studios",
+        "Song: Hung Up",
+        "Recording studio: Shirland Road Studios",
+        "London",
+        "Recording sessions",
+        "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b",
+        "2005",
+        "2000s",
+        "UK recording studios",
+        "Dance music",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22639",
@@ -8552,10 +20275,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Get Together",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
-      "Source: https://www.officialcharts.com/songs/madonna-get-together/"
+      "Source: https://www.officialcharts.com/songs/madonna-get-together/",
+      "2006",
+      "2000s",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Get Together",
+        "UK singles chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+        "Source: https://www.officialcharts.com/songs/madonna-get-together/",
+        "2006",
+        "2000s",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22640",
@@ -8575,10 +20324,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Jump",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
-      "Source: https://www.officialcharts.com/songs/madonna-jump/"
+      "Source: https://www.officialcharts.com/songs/madonna-jump/",
+      "2006",
+      "2000s",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Jump",
+        "UK singles chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+        "Source: https://www.officialcharts.com/songs/madonna-jump/",
+        "2006",
+        "2000s",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22641",
@@ -8598,10 +20373,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Album: Confessions on a Dance Floor",
+      "Grammy Awards",
+      "Best Electronic/Dance Album",
+      "Award winners",
+      "2007",
+      "2000s",
       "Source: https://www.grammy.com/albums/confessions-on-a-dance-floor/",
-      "Source: https://www.grammy.com/awards/49th-annual-grammy-awards/"
+      "Source: https://www.grammy.com/awards/49th-annual-grammy-awards/",
+      "Electronic music",
+      "Dance music",
+      "Album awards",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Awards",
+        "Album: Confessions on a Dance Floor",
+        "Grammy Awards",
+        "Best Electronic/Dance Album",
+        "Award winners",
+        "2007",
+        "2000s",
+        "Source: https://www.grammy.com/albums/confessions-on-a-dance-floor/",
+        "Source: https://www.grammy.com/awards/49th-annual-grammy-awards/",
+        "Electronic music",
+        "Dance music",
+        "Album awards",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22642",
@@ -8621,10 +20428,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Confessions Tour",
+      "Venue: The Forum",
+      "Inglewood",
+      "Tour opening shows",
+      "2006",
+      "2000s",
       "Source: https://www.nme.com/news/music/madonna-484-1357018",
-      "Source: https://www.madonna.com/blogs/news/madonna-tour-dates-announced"
+      "Source: https://www.madonna.com/blogs/news/madonna-tour-dates-announced",
+      "California",
+      "United States",
+      "Tour locations",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Confessions Tour",
+        "Venue: The Forum",
+        "Inglewood",
+        "Tour opening shows",
+        "2006",
+        "2000s",
+        "Source: https://www.nme.com/news/music/madonna-484-1357018",
+        "Source: https://www.madonna.com/blogs/news/madonna-tour-dates-announced",
+        "California",
+        "United States",
+        "Tour locations",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22643",
@@ -8644,10 +20485,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Confessions Tour",
+      "Venue: Millennium Stadium",
+      "Wales",
+      "UK concerts",
       "Source: https://www.nme.com/news/music/madonna-449-1363036",
-      "Source: https://www.madonna.com/blogs/news/madonna-tour-dates-announced"
+      "Source: https://www.madonna.com/blogs/news/madonna-tour-dates-announced",
+      "2006",
+      "2000s",
+      "Cardiff",
+      "Tour locations",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Confessions Tour",
+        "Venue: Millennium Stadium",
+        "Wales",
+        "UK concerts",
+        "Source: https://www.nme.com/news/music/madonna-449-1363036",
+        "Source: https://www.madonna.com/blogs/news/madonna-tour-dates-announced",
+        "2006",
+        "2000s",
+        "Cardiff",
+        "Tour locations",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22644",
@@ -8667,9 +20540,45 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
-      "Source: https://www.nme.com/news/music/madonna-449-1363036"
+      "Tour: Confessions Tour",
+      "Song: Future Lovers",
+      "Related song: I Feel Love",
+      "Related artist: Donna Summer",
+      "Opening songs",
+      "Medleys",
+      "Source: https://www.nme.com/news/music/madonna-449-1363036",
+      "2006",
+      "2000s",
+      "Co-subject artist: Donna Summer",
+      "Live medleys",
+      "Dance music",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Confessions Tour",
+        "Song: Future Lovers",
+        "Related song: I Feel Love",
+        "Related artist: Donna Summer",
+        "Opening songs",
+        "Medleys",
+        "Source: https://www.nme.com/news/music/madonna-449-1363036",
+        "2006",
+        "2000s",
+        "Co-subject artist: Donna Summer",
+        "Live medleys",
+        "Dance music",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Donna Summer"
+      ]
+    }
   },
   {
     "id": "music_22645",
@@ -8689,9 +20598,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
-      "Source: https://www.nme.com/news/music/madonna-449-1363036"
+      "Tour: Confessions Tour",
+      "Song: Hung Up",
+      "Closing songs",
+      "Setlists",
+      "Source: https://www.nme.com/news/music/madonna-449-1363036",
+      "2006",
+      "2000s",
+      "Live performances",
+      "Tour closing songs",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Confessions Tour",
+        "Song: Hung Up",
+        "Closing songs",
+        "Setlists",
+        "Source: https://www.nme.com/news/music/madonna-449-1363036",
+        "2006",
+        "2000s",
+        "Live performances",
+        "Tour closing songs",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22646",
@@ -8711,10 +20649,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Confessions Tour",
+      "Musician: Stuart Price",
+      "Musical directors",
+      "Tour production",
       "Source: https://pdfcoffee.com/madonna-digital-booklet-the-confessions-tour-2-pdf-free.html",
-      "Source: https://drummerszone.com/music/release/6789/the-confessions-tour?language=4"
+      "Source: https://drummerszone.com/music/release/6789/the-confessions-tour?language=4",
+      "2006",
+      "2000s",
+      "Musical director: Stuart Price",
+      "Tour personnel",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Confessions Tour",
+        "Musician: Stuart Price",
+        "Musical directors",
+        "Tour production",
+        "Source: https://pdfcoffee.com/madonna-digital-booklet-the-confessions-tour-2-pdf-free.html",
+        "Source: https://drummerszone.com/music/release/6789/the-confessions-tour?language=4",
+        "2006",
+        "2000s",
+        "Musical director: Stuart Price",
+        "Tour personnel",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22647",
@@ -8734,10 +20704,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Tour: Confessions Tour",
+      "Musician: Steve Sidelnyk",
+      "Drums",
+      "Touring musicians",
       "Source: https://pdfcoffee.com/madonna-digital-booklet-the-confessions-tour-2-pdf-free.html",
-      "Source: https://drummerszone.com/music/release/6789/the-confessions-tour?language=4"
+      "Source: https://drummerszone.com/music/release/6789/the-confessions-tour?language=4",
+      "2006",
+      "2000s",
+      "Drummer: Steve Sidelnyk",
+      "Tour personnel",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Musicians",
+        "Tour: Confessions Tour",
+        "Musician: Steve Sidelnyk",
+        "Drums",
+        "Touring musicians",
+        "Source: https://pdfcoffee.com/madonna-digital-booklet-the-confessions-tour-2-pdf-free.html",
+        "Source: https://drummerszone.com/music/release/6789/the-confessions-tour?language=4",
+        "2006",
+        "2000s",
+        "Drummer: Steve Sidelnyk",
+        "Tour personnel",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22648",
@@ -8757,10 +20757,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Tour: Confessions Tour",
+      "Musician: Monte Pittman",
+      "Guitar",
+      "Touring musicians",
       "Source: https://pdfcoffee.com/madonna-digital-booklet-the-confessions-tour-2-pdf-free.html",
-      "Source: https://drummerszone.com/music/release/6789/the-confessions-tour?language=4"
+      "Source: https://drummerszone.com/music/release/6789/the-confessions-tour?language=4",
+      "2006",
+      "2000s",
+      "Guitarist: Monte Pittman",
+      "Tour personnel",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Musicians",
+        "Tour: Confessions Tour",
+        "Musician: Monte Pittman",
+        "Guitar",
+        "Touring musicians",
+        "Source: https://pdfcoffee.com/madonna-digital-booklet-the-confessions-tour-2-pdf-free.html",
+        "Source: https://drummerszone.com/music/release/6789/the-confessions-tour?language=4",
+        "2006",
+        "2000s",
+        "Guitarist: Monte Pittman",
+        "Tour personnel",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22649",
@@ -8780,10 +20810,46 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Choreography",
+      "Tour: Confessions Tour",
+      "Related person: Sébastien Foucan",
+      "Parkour",
+      "Tour choreography",
+      "Liner notes",
       "Source: https://pdfcoffee.com/madonna-digital-booklet-the-confessions-tour-2-pdf-free.html",
-      "Source: https://ro.scribd.com/doc/126873959/Digital-Booklet-The-Confessions-Tour"
+      "Source: https://ro.scribd.com/doc/126873959/Digital-Booklet-The-Confessions-Tour",
+      "2006",
+      "2000s",
+      "Cross-category: Sport",
+      "Parkour performer: Sébastien Foucan",
+      "Stage choreography",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Choreography",
+        "Tour: Confessions Tour",
+        "Related person: Sébastien Foucan",
+        "Parkour",
+        "Tour choreography",
+        "Liner notes",
+        "Source: https://pdfcoffee.com/madonna-digital-booklet-the-confessions-tour-2-pdf-free.html",
+        "Source: https://ro.scribd.com/doc/126873959/Digital-Booklet-The-Confessions-Tour",
+        "2006",
+        "2000s",
+        "Cross-category: Sport",
+        "Parkour performer: Sébastien Foucan",
+        "Stage choreography",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22650",
@@ -8803,9 +20869,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Concert films",
-      "Source: https://www.grammy.com/awards/50th-annual-grammy-awards/"
+      "Video release: The Confessions Tour",
+      "Tour: Confessions Tour",
+      "Director: Jonas Åkerlund",
+      "Concert film directors",
+      "Source: https://www.grammy.com/awards/50th-annual-grammy-awards/",
+      "2000s",
+      "Cross-category: Film",
+      "Concert recordings",
+      "Directing credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Concert films",
+        "Video release: The Confessions Tour",
+        "Tour: Confessions Tour",
+        "Director: Jonas Åkerlund",
+        "Concert film directors",
+        "Source: https://www.grammy.com/awards/50th-annual-grammy-awards/",
+        "2000s",
+        "Cross-category: Film",
+        "Concert recordings",
+        "Directing credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ],
+      "Film": [
+        "Film",
+        "Director: Jonas Åkerlund",
+        "2000s",
+        "Cross-category: Film"
+      ]
+    }
   },
   {
     "id": "music_22651",
@@ -8825,10 +20926,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Video release: The Confessions Tour",
+      "Grammy Awards",
+      "Best Long Form Music Video",
+      "Award winners",
+      "2008",
+      "2000s",
       "Source: https://www.grammy.com/songs/the-confessions-tour/",
-      "Source: https://www.grammy.com/awards/50th-annual-grammy-awards/"
+      "Source: https://www.grammy.com/awards/50th-annual-grammy-awards/",
+      "Cross-category: Film",
+      "Concert recordings",
+      "Music video awards",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Awards",
+        "Video release: The Confessions Tour",
+        "Grammy Awards",
+        "Best Long Form Music Video",
+        "Award winners",
+        "2008",
+        "2000s",
+        "Source: https://www.grammy.com/songs/the-confessions-tour/",
+        "Source: https://www.grammy.com/awards/50th-annual-grammy-awards/",
+        "Cross-category: Film",
+        "Concert recordings",
+        "Music video awards",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22652",
@@ -8848,10 +20981,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Song: Give It 2 Me",
+      "Song: Heartbeat",
+      "Producer: The Neptunes",
+      "Recording credits",
       "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)",
-      "Source: https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12"
+      "Source: https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12",
+      "2008",
+      "2000s",
+      "Co-subject artist: The Neptunes",
+      "Production partnerships",
+      "Album: Hard Candy",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Song: Give It 2 Me",
+        "Song: Heartbeat",
+        "Producer: The Neptunes",
+        "Recording credits",
+        "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)",
+        "Source: https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12",
+        "2008",
+        "2000s",
+        "Co-subject artist: The Neptunes",
+        "Production partnerships",
+        "Album: Hard Candy",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22653",
@@ -8871,10 +21036,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Collaborations",
+      "Album: Hard Candy",
+      "Song: Beat Goes On",
+      "Co-subject: Kanye West",
+      "Guest rappers",
       "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)",
-      "Source: https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12"
+      "Source: https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12",
+      "2008",
+      "2000s",
+      "Co-subject artist: Kanye West",
+      "Hip hop",
+      "Featured artists",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Collaborations",
+        "Album: Hard Candy",
+        "Song: Beat Goes On",
+        "Co-subject: Kanye West",
+        "Guest rappers",
+        "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)",
+        "Source: https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12",
+        "2008",
+        "2000s",
+        "Co-subject artist: Kanye West",
+        "Hip hop",
+        "Featured artists",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22654",
@@ -8894,10 +21091,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Regional releases",
+      "Album: Hard Candy",
+      "Song: Ring My Bell",
+      "Japan",
+      "Bonus tracks",
+      "International editions",
       "Source: https://wmg.jp/madonna/discography/4634",
-      "Source: https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12"
+      "Source: https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12",
+      "2008",
+      "2000s",
+      "Japanese releases",
+      "Regional bonus tracks",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Regional releases",
+        "Album: Hard Candy",
+        "Song: Ring My Bell",
+        "Japan",
+        "Bonus tracks",
+        "International editions",
+        "Source: https://wmg.jp/madonna/discography/4634",
+        "Source: https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12",
+        "2008",
+        "2000s",
+        "Japanese releases",
+        "Regional bonus tracks",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22655",
@@ -8917,11 +21146,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Album tracks",
+      "Album: Hard Candy",
+      "Song: Voices",
+      "Track sequencing",
+      "Closing tracks",
       "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)",
       "Source: https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12",
-      "Source: https://wmg.jp/madonna/discography/4634"
+      "Source: https://wmg.jp/madonna/discography/4634",
+      "2008",
+      "2000s",
+      "Original editions",
+      "Album closing tracks",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Album tracks",
+        "Album: Hard Candy",
+        "Song: Voices",
+        "Track sequencing",
+        "Closing tracks",
+        "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)",
+        "Source: https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12",
+        "Source: https://wmg.jp/madonna/discography/4634",
+        "2008",
+        "2000s",
+        "Original editions",
+        "Album closing tracks",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22656",
@@ -8941,10 +21201,53 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Album: Hard Candy",
+      "Song: Dance 2Night",
+      "Songwriter: Hannon Lane",
+      "Songwriter: Timbaland",
+      "Songwriter: Justin Timberlake",
+      "Writing credits",
       "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)",
-      "Source: https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12"
+      "Source: https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12",
+      "2008",
+      "2000s",
+      "Co-subject artist: Hannon Lane",
+      "Co-subject artist: Timbaland",
+      "Co-subject artist: Justin Timberlake",
+      "Related person: Danja",
+      "Co-writing",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Album: Hard Candy",
+        "Song: Dance 2Night",
+        "Songwriter: Hannon Lane",
+        "Songwriter: Timbaland",
+        "Songwriter: Justin Timberlake",
+        "Writing credits",
+        "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)",
+        "Source: https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12",
+        "2008",
+        "2000s",
+        "Co-subject artist: Hannon Lane",
+        "Co-subject artist: Timbaland",
+        "Co-subject artist: Justin Timberlake",
+        "Related person: Danja",
+        "Co-writing",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Hannon Lane",
+        "Artist: Timbaland",
+        "Artist: Justin Timberlake"
+      ]
+    }
   },
   {
     "id": "music_22657",
@@ -8964,10 +21267,41 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Album: Hard Candy",
+      "Song: Devil Wouldn't Recognize You",
+      "Songwriter: Joe Henry",
+      "Writing credits",
       "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)",
-      "Source: https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12"
+      "Source: https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12",
+      "2008",
+      "2000s",
+      "Co-subject artist: Joe Henry",
+      "Co-writing",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Album: Hard Candy",
+        "Song: Devil Wouldn't Recognize You",
+        "Songwriter: Joe Henry",
+        "Writing credits",
+        "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)",
+        "Source: https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12",
+        "2008",
+        "2000s",
+        "Co-subject artist: Joe Henry",
+        "Co-writing",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Joe Henry"
+      ]
+    }
   },
   {
     "id": "music_22658",
@@ -8987,10 +21321,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Give It 2 Me",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
-      "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/"
+      "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/",
+      "2008",
+      "2000s",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Give It 2 Me",
+        "UK singles chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+        "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/",
+        "2008",
+        "2000s",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22659",
@@ -9010,10 +21370,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Sticky & Sweet Tour",
+      "Venue: Millennium Stadium",
+      "Cardiff",
+      "Wales",
+      "Tour opening shows",
+      "2008",
+      "2000s",
       "Source: https://www.mad-eyes.net/tours/sticky-and-sweet-tour/press-1-europe.htm",
-      "Source: https://www.mad-eyes.net/tours/sticky-and-sweet-tour/schedule.htm"
+      "Source: https://www.mad-eyes.net/tours/sticky-and-sweet-tour/schedule.htm",
+      "UK concerts",
+      "Tour locations",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Sticky & Sweet Tour",
+        "Venue: Millennium Stadium",
+        "Cardiff",
+        "Wales",
+        "Tour opening shows",
+        "2008",
+        "2000s",
+        "Source: https://www.mad-eyes.net/tours/sticky-and-sweet-tour/press-1-europe.htm",
+        "Source: https://www.mad-eyes.net/tours/sticky-and-sweet-tour/schedule.htm",
+        "UK concerts",
+        "Tour locations",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22660",
@@ -9033,9 +21427,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Concert films",
-      "Source: https://www.madonna.com/blogs/news/madonnas-sticky-sweet-concert-to-be-released-march-30th-on-dvd-bluray-and-cd"
+      "Video release: Sticky & Sweet Tour",
+      "Buenos Aires",
+      "Argentina",
+      "Filming locations",
+      "Source: https://www.madonna.com/blogs/news/madonnas-sticky-sweet-concert-to-be-released-march-30th-on-dvd-bluray-and-cd",
+      "2008",
+      "2000s",
+      "Tour: Sticky & Sweet Tour",
+      "Cross-category: Film",
+      "Concert recordings",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Concert films",
+        "Video release: Sticky & Sweet Tour",
+        "Buenos Aires",
+        "Argentina",
+        "Filming locations",
+        "Source: https://www.madonna.com/blogs/news/madonnas-sticky-sweet-concert-to-be-released-march-30th-on-dvd-bluray-and-cd",
+        "2008",
+        "2000s",
+        "Tour: Sticky & Sweet Tour",
+        "Cross-category: Film",
+        "Concert recordings",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22661",
@@ -9055,10 +21482,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Sticky & Sweet Tour",
+      "Film: Evita",
+      "Song: Don't Cry for Me Argentina",
+      "Buenos Aires",
+      "Live performances",
       "Source: https://www.madonna.com/blogs/news/madonnas-sticky-sweet-concert-to-be-released-march-30th-on-dvd-bluray-and-cd",
-      "Source: https://www.setlist.fm/setlist/madonna/2008/estadio-river-plate-buenos-aires-argentina-13d4b921.html"
+      "Source: https://www.setlist.fm/setlist/madonna/2008/estadio-river-plate-buenos-aires-argentina-13d4b921.html",
+      "2008",
+      "2000s",
+      "Cross-category: Musicals",
+      "Cross-category: Film",
+      "Concert releases",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Sticky & Sweet Tour",
+        "Film: Evita",
+        "Song: Don't Cry for Me Argentina",
+        "Buenos Aires",
+        "Live performances",
+        "Source: https://www.madonna.com/blogs/news/madonnas-sticky-sweet-concert-to-be-released-march-30th-on-dvd-bluray-and-cd",
+        "Source: https://www.setlist.fm/setlist/madonna/2008/estadio-river-plate-buenos-aires-argentina-13d4b921.html",
+        "2008",
+        "2000s",
+        "Cross-category: Musicals",
+        "Cross-category: Film",
+        "Concert releases",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22662",
@@ -9078,10 +21539,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Sticky & Sweet Tour",
+      "Musician: Kevin Antunes",
+      "Musical directors",
+      "Tour production",
       "Source: https://www.otra.live/shows/sticky-and-sweet-tour-madonna",
-      "Source: https://mlvc.co.uk/performance-live/sticky-sweet-tour/"
+      "Source: https://mlvc.co.uk/performance-live/sticky-sweet-tour/",
+      "2000s",
+      "Musical director: Kevin Antunes",
+      "Tour personnel",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Sticky & Sweet Tour",
+        "Musician: Kevin Antunes",
+        "Musical directors",
+        "Tour production",
+        "Source: https://www.otra.live/shows/sticky-and-sweet-tour-madonna",
+        "Source: https://mlvc.co.uk/performance-live/sticky-sweet-tour/",
+        "2000s",
+        "Musical director: Kevin Antunes",
+        "Tour personnel",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22663",
@@ -9101,10 +21590,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Sticky & Sweet Tour",
+      "Tel Aviv",
+      "Israel",
+      "Tour closing shows",
+      "2009",
+      "2000s",
       "Source: https://www.madonna.com/blogs/news/second-tel-aviv-show-announced",
-      "Source: https://www.madonna.com/blogs/news/madonna-takes-a-bow-as-final-show-of-recordsmashing-sticky-sweet-tour-ends-in-israel"
+      "Source: https://www.madonna.com/blogs/news/madonna-takes-a-bow-as-final-show-of-recordsmashing-sticky-sweet-tour-ends-in-israel",
+      "Tour locations",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Sticky & Sweet Tour",
+        "Tel Aviv",
+        "Israel",
+        "Tour closing shows",
+        "2009",
+        "2000s",
+        "Source: https://www.madonna.com/blogs/news/second-tel-aviv-show-announced",
+        "Source: https://www.madonna.com/blogs/news/madonna-takes-a-bow-as-final-show-of-recordsmashing-sticky-sweet-tour-ends-in-israel",
+        "Tour locations",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22664",
@@ -9124,10 +21643,46 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Collaborations",
+      "Album: Celebration",
+      "Song: Revolver",
+      "Co-subject: Lil Wayne",
+      "Guest rappers",
+      "Compilation albums",
+      "2009",
+      "2000s",
       "Source: https://www.madonna.com/blogs/news/celebration-track-listing-for-cd-dvd-announced",
-      "Source: https://musicbrainz.org/release/1aeb1f5a-73ec-4d1b-b331-02c846786f16"
+      "Source: https://musicbrainz.org/release/1aeb1f5a-73ec-4d1b-b331-02c846786f16",
+      "Co-subject artist: Lil Wayne",
+      "Featured artists",
+      "Hip hop",
+      "New recordings",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Collaborations",
+        "Album: Celebration",
+        "Song: Revolver",
+        "Co-subject: Lil Wayne",
+        "Guest rappers",
+        "Compilation albums",
+        "2009",
+        "2000s",
+        "Source: https://www.madonna.com/blogs/news/celebration-track-listing-for-cd-dvd-announced",
+        "Source: https://musicbrainz.org/release/1aeb1f5a-73ec-4d1b-b331-02c846786f16",
+        "Co-subject artist: Lil Wayne",
+        "Featured artists",
+        "Hip hop",
+        "New recordings",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22665",
@@ -9147,10 +21702,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Celebration",
+      "Songwriter: Paul Oakenfold",
+      "Writing credits",
+      "2009",
+      "2000s",
       "Source: https://mlvc.co.uk/celebration-record/",
-      "Source: https://musicbrainz.org/release/1aeb1f5a-73ec-4d1b-b331-02c846786f16"
+      "Source: https://musicbrainz.org/release/1aeb1f5a-73ec-4d1b-b331-02c846786f16",
+      "Co-subject artist: Paul Oakenfold",
+      "DJ: Paul Oakenfold",
+      "Co-writing",
+      "Dance music",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Celebration",
+        "Songwriter: Paul Oakenfold",
+        "Writing credits",
+        "2009",
+        "2000s",
+        "Source: https://mlvc.co.uk/celebration-record/",
+        "Source: https://musicbrainz.org/release/1aeb1f5a-73ec-4d1b-b331-02c846786f16",
+        "Co-subject artist: Paul Oakenfold",
+        "DJ: Paul Oakenfold",
+        "Co-writing",
+        "Dance music",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22666",
@@ -9170,11 +21757,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Compilations",
+      "Album: Celebration",
+      "Compilation albums",
+      "CD editions",
+      "Track counts",
       "Source: https://drownedmadonna.com/albums/celebration",
       "Source: https://www.madonna.com/blogs/news/celebration-track-listing-for-cd-dvd-announced",
-      "Source: https://musicbrainz.org/release/1aeb1f5a-73ec-4d1b-b331-02c846786f16"
+      "Source: https://musicbrainz.org/release/1aeb1f5a-73ec-4d1b-b331-02c846786f16",
+      "2009",
+      "2000s",
+      "Original editions",
+      "Greatest hits albums",
+      "Physical albums",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Compilations",
+        "Album: Celebration",
+        "Compilation albums",
+        "CD editions",
+        "Track counts",
+        "Source: https://drownedmadonna.com/albums/celebration",
+        "Source: https://www.madonna.com/blogs/news/celebration-track-listing-for-cd-dvd-announced",
+        "Source: https://musicbrainz.org/release/1aeb1f5a-73ec-4d1b-b331-02c846786f16",
+        "2009",
+        "2000s",
+        "Original editions",
+        "Greatest hits albums",
+        "Physical albums",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22667",
@@ -9194,11 +21814,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Record labels",
+      "Album: MDNA",
+      "Record label: Interscope",
+      "Studio albums",
+      "2012",
+      "2010s",
       "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
       "Source: https://www.madonna.com/products/mdna",
-      "Source: https://www.officialcharts.com/albums/madonna-mdna/"
+      "Source: https://www.officialcharts.com/albums/madonna-mdna/",
+      "Label: Interscope",
+      "Album releases",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Record labels",
+        "Album: MDNA",
+        "Record label: Interscope",
+        "Studio albums",
+        "2012",
+        "2010s",
+        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
+        "Source: https://www.madonna.com/products/mdna",
+        "Source: https://www.officialcharts.com/albums/madonna-mdna/",
+        "Label: Interscope",
+        "Album releases",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22668",
@@ -9218,10 +21867,46 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Song: Girl Gone Wild",
+      "Song: I'm Addicted",
+      "Producer: Benny Benassi",
+      "Co-production",
+      "Recording credits",
       "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
-      "Source: https://madonnaunderground.com/madonna-live/album-promo/mdna/"
+      "Source: https://madonnaunderground.com/madonna-live/album-promo/mdna/",
+      "2012",
+      "2010s",
+      "Co-subject artist: Benny Benassi",
+      "DJ: Benny Benassi",
+      "Album: MDNA",
+      "Production partnerships",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Song: Girl Gone Wild",
+        "Song: I'm Addicted",
+        "Producer: Benny Benassi",
+        "Co-production",
+        "Recording credits",
+        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
+        "Source: https://madonnaunderground.com/madonna-live/album-promo/mdna/",
+        "2012",
+        "2010s",
+        "Co-subject artist: Benny Benassi",
+        "DJ: Benny Benassi",
+        "Album: MDNA",
+        "Production partnerships",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22669",
@@ -9241,10 +21926,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Gang Bang",
+      "Songwriter: Mika",
+      "Writing credits",
       "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
-      "Source: https://www.allmusic.com/artist/mika-mn0000476425/biography"
+      "Source: https://www.allmusic.com/artist/mika-mn0000476425/biography",
+      "2012",
+      "2010s",
+      "Co-subject artist: Mika",
+      "Co-writing",
+      "Album: MDNA",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Gang Bang",
+        "Songwriter: Mika",
+        "Writing credits",
+        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
+        "Source: https://www.allmusic.com/artist/mika-mn0000476425/biography",
+        "2012",
+        "2010s",
+        "Co-subject artist: Mika",
+        "Co-writing",
+        "Album: MDNA",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22670",
@@ -9264,10 +21979,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Song: Turn Up the Radio",
+      "Producer: Martin Solveig",
+      "Co-production",
+      "Recording credits",
       "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
-      "Source: https://madonnaunderground.com/madonna-live/album-promo/mdna/"
+      "Source: https://madonnaunderground.com/madonna-live/album-promo/mdna/",
+      "2012",
+      "2010s",
+      "Co-subject artist: Martin Solveig",
+      "DJ: Martin Solveig",
+      "Production partnerships",
+      "Album: MDNA",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Song: Turn Up the Radio",
+        "Producer: Martin Solveig",
+        "Co-production",
+        "Recording credits",
+        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
+        "Source: https://madonnaunderground.com/madonna-live/album-promo/mdna/",
+        "2012",
+        "2010s",
+        "Co-subject artist: Martin Solveig",
+        "DJ: Martin Solveig",
+        "Production partnerships",
+        "Album: MDNA",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22671",
@@ -9287,10 +22036,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Collaborations",
+      "Song: Give Me All Your Luvin'",
+      "Co-subject: Nicki Minaj",
+      "Co-subject: M.I.A.",
+      "Guest vocalists",
       "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
-      "Source: https://www.madonna.com/products/mdna"
+      "Source: https://www.madonna.com/products/mdna",
+      "2012",
+      "2010s",
+      "Co-subject artist: Nicki Minaj",
+      "Co-subject artist: M.I.A.",
+      "Featured artists",
+      "Hip hop",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Collaborations",
+        "Song: Give Me All Your Luvin'",
+        "Co-subject: Nicki Minaj",
+        "Co-subject: M.I.A.",
+        "Guest vocalists",
+        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
+        "Source: https://www.madonna.com/products/mdna",
+        "2012",
+        "2010s",
+        "Co-subject artist: Nicki Minaj",
+        "Co-subject artist: M.I.A.",
+        "Featured artists",
+        "Hip hop",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22672",
@@ -9310,10 +22093,46 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Album: MDNA",
+      "Song: Masterpiece",
+      "Songwriter: Julie Frost",
+      "Songwriter: Jimmy Harry",
+      "Writing credits",
       "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
-      "Source: https://madonnaunderground.com/madonna-live/album-promo/mdna/"
+      "Source: https://madonnaunderground.com/madonna-live/album-promo/mdna/",
+      "2012",
+      "2010s",
+      "Co-subject artist: Julie Frost",
+      "Co-subject artist: Jimmy Harry",
+      "Co-writing",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Album: MDNA",
+        "Song: Masterpiece",
+        "Songwriter: Julie Frost",
+        "Songwriter: Jimmy Harry",
+        "Writing credits",
+        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
+        "Source: https://madonnaunderground.com/madonna-live/album-promo/mdna/",
+        "2012",
+        "2010s",
+        "Co-subject artist: Julie Frost",
+        "Co-subject artist: Jimmy Harry",
+        "Co-writing",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Julie Frost",
+        "Artist: Jimmy Harry"
+      ]
+    }
   },
   {
     "id": "music_22673",
@@ -9333,11 +22152,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Album tracks",
+      "Album: MDNA",
+      "Song: Falling Free",
+      "Closing tracks",
+      "Track sequencing",
       "Source: https://musicbrainz.org/release/5607085e-abda-4cb3-a4da-6daf990929d1",
       "Source: https://www.madonna.com/products/mdna",
-      "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/"
+      "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
+      "2012",
+      "2010s",
+      "Original editions",
+      "Album closing tracks",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Album tracks",
+        "Album: MDNA",
+        "Song: Falling Free",
+        "Closing tracks",
+        "Track sequencing",
+        "Source: https://musicbrainz.org/release/5607085e-abda-4cb3-a4da-6daf990929d1",
+        "Source: https://www.madonna.com/products/mdna",
+        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
+        "2012",
+        "2010s",
+        "Original editions",
+        "Album closing tracks",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22674",
@@ -9357,10 +22207,43 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Collaborations",
+      "Album: MDNA",
+      "Song: B-Day Song",
+      "Co-subject: M.I.A.",
+      "Bonus tracks",
       "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
-      "Source: https://www.madonna.com/products/mdna"
+      "Source: https://www.madonna.com/products/mdna",
+      "2012",
+      "2010s",
+      "Co-subject artist: M.I.A.",
+      "Featured artists",
+      "Deluxe editions",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Collaborations",
+        "Album: MDNA",
+        "Song: B-Day Song",
+        "Co-subject: M.I.A.",
+        "Bonus tracks",
+        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
+        "Source: https://www.madonna.com/products/mdna",
+        "2012",
+        "2010s",
+        "Co-subject artist: M.I.A.",
+        "Featured artists",
+        "Deluxe editions",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: M.I.A."
+      ]
+    }
   },
   {
     "id": "music_22675",
@@ -9380,10 +22263,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: MDNA Tour",
+      "Director: Michel Laprise",
+      "Tour production",
+      "Show directors",
       "Source: https://mlvc.co.uk/performance-live/the-mdna-tour/",
-      "Source: https://www.livedesignonline.com/concerts/madonna-mdna-tour"
+      "Source: https://www.livedesignonline.com/concerts/madonna-mdna-tour",
+      "2012",
+      "2010s",
+      "Tour direction",
+      "Tour personnel",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: MDNA Tour",
+        "Director: Michel Laprise",
+        "Tour production",
+        "Show directors",
+        "Source: https://mlvc.co.uk/performance-live/the-mdna-tour/",
+        "Source: https://www.livedesignonline.com/concerts/madonna-mdna-tour",
+        "2012",
+        "2010s",
+        "Tour direction",
+        "Tour personnel",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22676",
@@ -9403,11 +22316,46 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: MDNA Tour",
+      "Related company: Moment Factory",
+      "Stage visuals",
+      "Tour production",
       "Source: https://mlvc.co.uk/performance-live/the-mdna-tour/",
       "Source: https://momentfactory.com/products/madonna-mdna-tour",
-      "Source: https://www.livedesignonline.com/concerts/madonna-mdna-tour"
+      "Source: https://www.livedesignonline.com/concerts/madonna-mdna-tour",
+      "2012",
+      "2010s",
+      "Cross-category: Technology",
+      "Concert visuals",
+      "Production company: Moment Factory",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: MDNA Tour",
+        "Related company: Moment Factory",
+        "Stage visuals",
+        "Tour production",
+        "Source: https://mlvc.co.uk/performance-live/the-mdna-tour/",
+        "Source: https://momentfactory.com/products/madonna-mdna-tour",
+        "Source: https://www.livedesignonline.com/concerts/madonna-mdna-tour",
+        "2012",
+        "2010s",
+        "Cross-category: Technology",
+        "Concert visuals",
+        "Production company: Moment Factory",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22677",
@@ -9427,11 +22375,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Song: Living for Love",
+      "Producer: Diplo",
+      "Alias: Thomas Wesley Pentz",
+      "Recording credits",
       "Source: https://musicbrainz.org/release/18285441-517f-48b2-908c-915fcb334282",
       "Source: https://www.madonna.com/products/rebel-heart",
-      "Source: https://www.allmusic.com/artist/diplo-mn0000793225/biography"
+      "Source: https://www.allmusic.com/artist/diplo-mn0000793225/biography",
+      "2010s",
+      "Co-subject artist: Diplo",
+      "Production partnerships",
+      "Electronic music",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Song: Living for Love",
+        "Producer: Diplo",
+        "Alias: Thomas Wesley Pentz",
+        "Recording credits",
+        "Source: https://musicbrainz.org/release/18285441-517f-48b2-908c-915fcb334282",
+        "Source: https://www.madonna.com/products/rebel-heart",
+        "Source: https://www.allmusic.com/artist/diplo-mn0000793225/biography",
+        "2010s",
+        "Co-subject artist: Diplo",
+        "Production partnerships",
+        "Electronic music",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22678",
@@ -9451,11 +22430,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Song: Devil Pray",
+      "Producer: Avicii",
+      "Co-production",
+      "Recording credits",
       "Source: https://musicbrainz.org/release/18285441-517f-48b2-908c-915fcb334282",
       "Source: https://www.madonna.com/products/rebel-heart",
-      "Source: https://musicbrainz.org/release/7f91d839-d4aa-41f8-91ec-4c15025c48a1"
+      "Source: https://musicbrainz.org/release/7f91d839-d4aa-41f8-91ec-4c15025c48a1",
+      "2015",
+      "2010s",
+      "Co-subject artist: Avicii",
+      "DJ: Avicii",
+      "Production partnerships",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Song: Devil Pray",
+        "Producer: Avicii",
+        "Co-production",
+        "Recording credits",
+        "Source: https://musicbrainz.org/release/18285441-517f-48b2-908c-915fcb334282",
+        "Source: https://www.madonna.com/products/rebel-heart",
+        "Source: https://musicbrainz.org/release/7f91d839-d4aa-41f8-91ec-4c15025c48a1",
+        "2015",
+        "2010s",
+        "Co-subject artist: Avicii",
+        "DJ: Avicii",
+        "Production partnerships",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22679",
@@ -9475,10 +22487,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Song: Illuminati",
+      "Producer: Kanye West",
+      "Co-production",
+      "Recording credits",
       "Source: https://drownedmadonna.com/albums/rebel-heart",
-      "Source: https://www.madonna.com/products/rebel-heart"
+      "Source: https://www.madonna.com/products/rebel-heart",
+      "2015",
+      "2010s",
+      "Co-subject artist: Kanye West",
+      "Production partnerships",
+      "Hip hop",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Song: Illuminati",
+        "Producer: Kanye West",
+        "Co-production",
+        "Recording credits",
+        "Source: https://drownedmadonna.com/albums/rebel-heart",
+        "Source: https://www.madonna.com/products/rebel-heart",
+        "2015",
+        "2010s",
+        "Co-subject artist: Kanye West",
+        "Production partnerships",
+        "Hip hop",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22680",
@@ -9498,16 +22542,46 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Collaborations",
+      "Song: Veni Vidi Vici",
+      "Co-subject: Nas",
+      "Guest rappers",
       "Source: https://drownedmadonna.com/albums/rebel-heart",
-      "Source: https://www.madonna.com/products/rebel-heart"
+      "Source: https://www.madonna.com/products/rebel-heart",
+      "2015",
+      "2010s",
+      "Co-subject artist: Nas",
+      "Featured artists",
+      "Hip hop",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Collaborations",
+        "Song: Veni Vidi Vici",
+        "Co-subject: Nas",
+        "Guest rappers",
+        "Source: https://drownedmadonna.com/albums/rebel-heart",
+        "Source: https://www.madonna.com/products/rebel-heart",
+        "2015",
+        "2010s",
+        "Co-subject artist: Nas",
+        "Featured artists",
+        "Hip hop",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22681",
     "category": "Music",
     "topic": "Madonna",
-    "question": "Which song closes the nineteen-track deluxe edition of Madonna's Rebel Heart?",
+    "question": "Which song closes the nineteen-track deluxe edition of Madonna's 2015 studio album?",
     "answers": [
       "Messiah",
       "Wash All Over Me",
@@ -9521,11 +22595,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Album tracks",
+      "Album: Rebel Heart",
+      "Song: Rebel Heart",
+      "Deluxe editions",
+      "Closing tracks",
+      "Track sequencing",
       "Source: https://drownedmadonna.com/albums/rebel-heart",
       "Source: https://www.madonna.com/products/rebel-heart",
-      "Source: https://musicbrainz.org/release/7f91d839-d4aa-41f8-91ec-4c15025c48a1"
+      "Source: https://musicbrainz.org/release/7f91d839-d4aa-41f8-91ec-4c15025c48a1",
+      "2015",
+      "2010s",
+      "Album closing tracks",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Album tracks",
+        "Album: Rebel Heart",
+        "Song: Rebel Heart",
+        "Deluxe editions",
+        "Closing tracks",
+        "Track sequencing",
+        "Source: https://drownedmadonna.com/albums/rebel-heart",
+        "Source: https://www.madonna.com/products/rebel-heart",
+        "Source: https://musicbrainz.org/release/7f91d839-d4aa-41f8-91ec-4c15025c48a1",
+        "2015",
+        "2010s",
+        "Album closing tracks",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22682",
@@ -9545,10 +22650,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Rebel Heart Tour",
+      "Montréal",
+      "Canada",
+      "Tour opening shows",
+      "2015",
+      "2010s",
       "Source: https://www.madonna.com/blogs/news/madonna-releases-rebel-heart-tour-today",
-      "Source: https://www.madonna.com/blogs/news/rebel-heart-tour-dvd-is-coming-soon"
+      "Source: https://www.madonna.com/blogs/news/rebel-heart-tour-dvd-is-coming-soon",
+      "Tour locations",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Rebel Heart Tour",
+        "Montréal",
+        "Canada",
+        "Tour opening shows",
+        "2015",
+        "2010s",
+        "Source: https://www.madonna.com/blogs/news/madonna-releases-rebel-heart-tour-today",
+        "Source: https://www.madonna.com/blogs/news/rebel-heart-tour-dvd-is-coming-soon",
+        "Tour locations",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22683",
@@ -9568,10 +22703,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Rebel Heart Tour",
+      "Sydney",
+      "Australia",
+      "Tour closing shows",
       "Source: https://www.universalmusic.ca/2017/08/16/madonna-rebel-heart-tour-concert-film-pre-order-starts-today-madonnas-birthday/",
-      "Source: https://www.madonna.com/blogs/news/rebel-heart-tour-dvd-is-coming-soon"
+      "Source: https://www.madonna.com/blogs/news/rebel-heart-tour-dvd-is-coming-soon",
+      "2016",
+      "2010s",
+      "Tour locations",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Rebel Heart Tour",
+        "Sydney",
+        "Australia",
+        "Tour closing shows",
+        "Source: https://www.universalmusic.ca/2017/08/16/madonna-rebel-heart-tour-concert-film-pre-order-starts-today-madonnas-birthday/",
+        "Source: https://www.madonna.com/blogs/news/rebel-heart-tour-dvd-is-coming-soon",
+        "2016",
+        "2010s",
+        "Tour locations",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22684",
@@ -9591,10 +22756,48 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Concert films",
+      "Video release: Rebel Heart Tour",
+      "TV network: Showtime",
+      "Concert broadcasts",
+      "2016",
+      "2010s",
       "Source: https://www.madonna.com/blogs/news/rebel-heart-tour-to-premiere-on-showtime-dec-9th",
-      "Source: https://www.madonna.com/blogs/news/rebel-heart-tour-dvd-is-coming-soon"
+      "Source: https://www.madonna.com/blogs/news/rebel-heart-tour-dvd-is-coming-soon",
+      "Cross-category: Television",
+      "Concert recordings",
+      "Live performances",
+      "Tour: Rebel Heart Tour",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Concert films",
+        "Video release: Rebel Heart Tour",
+        "TV network: Showtime",
+        "Concert broadcasts",
+        "2016",
+        "2010s",
+        "Source: https://www.madonna.com/blogs/news/rebel-heart-tour-to-premiere-on-showtime-dec-9th",
+        "Source: https://www.madonna.com/blogs/news/rebel-heart-tour-dvd-is-coming-soon",
+        "Cross-category: Television",
+        "Concert recordings",
+        "Live performances",
+        "Tour: Rebel Heart Tour",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ],
+      "Television": [
+        "Television",
+        "TV network: Showtime",
+        "2016",
+        "2010s"
+      ]
+    }
   },
   {
     "id": "music_22685",
@@ -9614,11 +22817,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Concert films",
+      "Video release: Rebel Heart Tour",
+      "DVD releases",
+      "2017",
+      "2010s",
       "Source: https://drownedmadonna.com/home-videos/rebel-heart-tour",
       "Source: https://www.madonna.com/blogs/news/rebel-heart-tour-dvd-is-coming-soon",
-      "Source: https://www.madonna.com/blogs/news/madonna-releases-rebel-heart-tour-today"
+      "Source: https://www.madonna.com/blogs/news/madonna-releases-rebel-heart-tour-today",
+      "Cross-category: Film",
+      "Concert recordings",
+      "Home video",
+      "Tour: Rebel Heart Tour",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Concert films",
+        "Video release: Rebel Heart Tour",
+        "DVD releases",
+        "2017",
+        "2010s",
+        "Source: https://drownedmadonna.com/home-videos/rebel-heart-tour",
+        "Source: https://www.madonna.com/blogs/news/rebel-heart-tour-dvd-is-coming-soon",
+        "Source: https://www.madonna.com/blogs/news/madonna-releases-rebel-heart-tour-today",
+        "Cross-category: Film",
+        "Concert recordings",
+        "Home video",
+        "Tour: Rebel Heart Tour",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22686",
@@ -9638,10 +22872,56 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: W.E.",
+      "Related actor: Andrea Riseborough",
+      "Character: Wallis Simpson",
+      "Film casts",
+      "Directing career",
       "Source: https://www.madonna.com/blogs/news/the-weinstein-company-acquires-madonnas-we-for-us-release",
-      "Source: https://www.filmbankmedia.com/films/archive/details/14533-we-wallis-and-edward/"
+      "Source: https://www.filmbankmedia.com/films/archive/details/14533-we-wallis-and-edward/",
+      "2010s",
+      "Cross-category: Film",
+      "Cross-category: History",
+      "British monarchy",
+      "Director: Madonna",
+      "Actor: Andrea Riseborough",
+      "Actor-character identification",
+      "Primary subject: W.E."
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film",
+        "Film: W.E.",
+        "Related actor: Andrea Riseborough",
+        "Character: Wallis Simpson",
+        "Film casts",
+        "Directing career",
+        "Source: https://www.madonna.com/blogs/news/the-weinstein-company-acquires-madonnas-we-for-us-release",
+        "Source: https://www.filmbankmedia.com/films/archive/details/14533-we-wallis-and-edward/",
+        "2010s",
+        "Cross-category: Film",
+        "Cross-category: History",
+        "British monarchy",
+        "Director: Madonna",
+        "Actor: Andrea Riseborough",
+        "Actor-character identification",
+        "Primary subject: W.E."
+      ],
+      "Film": [
+        "Film",
+        "Film: W.E.",
+        "Character: Wallis Simpson",
+        "Film casts",
+        "2010s",
+        "Cross-category: Film",
+        "Director: Madonna",
+        "Actor: Andrea Riseborough",
+        "Actor-character identification"
+      ]
+    }
   },
   {
     "id": "music_22687",
@@ -9661,10 +22941,56 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: W.E.",
+      "Related actor: James D'Arcy",
+      "Character: Edward VIII",
+      "Film casts",
+      "Directing career",
       "Source: https://www.madonna.com/blogs/news/the-weinstein-company-acquires-madonnas-we-for-us-release",
-      "Source: https://www.filmbankmedia.com/films/archive/details/14533-we-wallis-and-edward/"
+      "Source: https://www.filmbankmedia.com/films/archive/details/14533-we-wallis-and-edward/",
+      "2010s",
+      "Cross-category: Film",
+      "Cross-category: History",
+      "British monarchy",
+      "Director: Madonna",
+      "Actor: James D'Arcy",
+      "Actor-character identification",
+      "Primary subject: W.E."
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Film",
+        "Film: W.E.",
+        "Related actor: James D'Arcy",
+        "Character: Edward VIII",
+        "Film casts",
+        "Directing career",
+        "Source: https://www.madonna.com/blogs/news/the-weinstein-company-acquires-madonnas-we-for-us-release",
+        "Source: https://www.filmbankmedia.com/films/archive/details/14533-we-wallis-and-edward/",
+        "2010s",
+        "Cross-category: Film",
+        "Cross-category: History",
+        "British monarchy",
+        "Director: Madonna",
+        "Actor: James D'Arcy",
+        "Actor-character identification",
+        "Primary subject: W.E."
+      ],
+      "Film": [
+        "Film",
+        "Film: W.E.",
+        "Character: Edward VIII",
+        "Film casts",
+        "2010s",
+        "Cross-category: Film",
+        "Director: Madonna",
+        "Actor: James D'Arcy",
+        "Actor-character identification"
+      ]
+    }
   },
   {
     "id": "music_22688",
@@ -9684,11 +23010,55 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Song: Masterpiece",
+      "Golden Globe Awards",
+      "Best Original Song",
+      "Award winners",
+      "2012",
+      "2010s",
       "Source: https://goldenglobes.com/photo-gallery/press-room-2012/",
       "Source: https://goldenglobes.com/person/madonna/",
-      "Source: https://www.goldenglobes.com/nominations/2012"
+      "Source: https://www.goldenglobes.com/nominations/2012",
+      "Film: W.E.",
+      "Cross-category: Film",
+      "Film music",
+      "Songwriting awards",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Awards",
+        "Song: Masterpiece",
+        "Golden Globe Awards",
+        "Best Original Song",
+        "Award winners",
+        "2012",
+        "2010s",
+        "Source: https://goldenglobes.com/photo-gallery/press-room-2012/",
+        "Source: https://goldenglobes.com/person/madonna/",
+        "Source: https://www.goldenglobes.com/nominations/2012",
+        "Film: W.E.",
+        "Cross-category: Film",
+        "Film music",
+        "Songwriting awards",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ],
+      "Film": [
+        "Film",
+        "Golden Globe Awards",
+        "2012",
+        "2010s",
+        "Film: W.E.",
+        "Cross-category: Film",
+        "Film music"
+      ]
+    }
   },
   {
     "id": "music_22689",
@@ -9708,10 +23078,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Live performances",
+      "Song: Like a Prayer",
+      "Co-subject: Cee Lo Green",
+      "Super Bowl halftime shows",
+      "2012",
+      "2010s",
       "Source: https://www.nfl.com/news/m-i-a-uses-obscene-gesture-during-super-bowl-halftime-show-09000d5d826a9edb",
-      "Source: https://www.nfl.com/_amp/m-i-a-uses-obscene-gesture-during-super-bowl-halftime-show-09000d5d826a9edb"
+      "Source: https://www.nfl.com/_amp/m-i-a-uses-obscene-gesture-during-super-bowl-halftime-show-09000d5d826a9edb",
+      "Cross-category: Sport",
+      "American football",
+      "Co-subject artist: Cee Lo Green",
+      "Live collaborations",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Live performances",
+        "Song: Like a Prayer",
+        "Co-subject: Cee Lo Green",
+        "Super Bowl halftime shows",
+        "2012",
+        "2010s",
+        "Source: https://www.nfl.com/news/m-i-a-uses-obscene-gesture-during-super-bowl-halftime-show-09000d5d826a9edb",
+        "Source: https://www.nfl.com/_amp/m-i-a-uses-obscene-gesture-during-super-bowl-halftime-show-09000d5d826a9edb",
+        "Cross-category: Sport",
+        "American football",
+        "Co-subject artist: Cee Lo Green",
+        "Live collaborations",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22690",
@@ -9731,10 +23133,61 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Live performances",
+      "Venue: Lucas Oil Stadium",
+      "Super Bowl halftime shows",
+      "Concert venues",
+      "2012",
+      "2010s",
       "Source: https://www.nfl.com/photos/the-best-of-super-bowl-halftime-performances-09000d5d82bb12f0",
-      "Source: https://www.nfl.com/photos/super-bowl-xlvi-halftime-09000d5d826a4aaf"
+      "Source: https://www.nfl.com/photos/super-bowl-xlvi-halftime-09000d5d826a4aaf",
+      "Cross-category: Sport",
+      "American football",
+      "Indianapolis",
+      "United States",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Live performances",
+        "Venue: Lucas Oil Stadium",
+        "Super Bowl halftime shows",
+        "Concert venues",
+        "2012",
+        "2010s",
+        "Source: https://www.nfl.com/photos/the-best-of-super-bowl-halftime-performances-09000d5d82bb12f0",
+        "Source: https://www.nfl.com/photos/super-bowl-xlvi-halftime-09000d5d826a4aaf",
+        "Cross-category: Sport",
+        "American football",
+        "Indianapolis",
+        "United States",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ],
+      "Sport": [
+        "Sport",
+        "Music",
+        "Madonna",
+        "Live performances",
+        "Venue: Lucas Oil Stadium",
+        "Super Bowl halftime shows",
+        "Concert venues",
+        "2012",
+        "2010s",
+        "Source: https://www.nfl.com/photos/the-best-of-super-bowl-halftime-performances-09000d5d82bb12f0",
+        "Source: https://www.nfl.com/photos/super-bowl-xlvi-halftime-09000d5d826a4aaf",
+        "Cross-category: Sport",
+        "American football",
+        "Indianapolis",
+        "United States",
+        "Primary subject: Madonna",
+        "US music"
+      ]
+    }
   },
   {
     "id": "music_22691",
@@ -9754,11 +23207,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Album: Madame X",
+      "Song: Dark Ballet",
+      "Producer: Mirwais Ahmadzaï",
+      "Co-production",
       "Source: https://www.madonna.com/products/madame-x",
       "Source: https://www.qobuz.com/us-en/album/madame-x-madonna/icghmu6nhwqg8",
-      "Source: https://www.madonna.com/blogs/news/madonna-to-release-new-album-madame-x-on-june-14th"
+      "Source: https://www.madonna.com/blogs/news/madonna-to-release-new-album-madame-x-on-june-14th",
+      "2019",
+      "2010s",
+      "Co-subject artist: Mirwais Ahmadzaï",
+      "Production partnerships",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Album: Madame X",
+        "Song: Dark Ballet",
+        "Producer: Mirwais Ahmadzaï",
+        "Co-production",
+        "Source: https://www.madonna.com/products/madame-x",
+        "Source: https://www.qobuz.com/us-en/album/madame-x-madonna/icghmu6nhwqg8",
+        "Source: https://www.madonna.com/blogs/news/madonna-to-release-new-album-madame-x-on-june-14th",
+        "2019",
+        "2010s",
+        "Co-subject artist: Mirwais Ahmadzaï",
+        "Production partnerships",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22692",
@@ -9778,10 +23262,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Collaborations",
+      "Album: Madame X",
+      "Song: Medellín",
+      "Song: Bitch I'm Loca",
+      "Co-subject: Maluma",
+      "Guest vocalists",
       "Source: https://www.madonna.com/products/madame-x",
-      "Source: https://www.rte.ie/entertainment/2019/0417/1043255-madonna-announces-full-details-of-new-album-madame-x/"
+      "Source: https://www.rte.ie/entertainment/2019/0417/1043255-madonna-announces-full-details-of-new-album-madame-x/",
+      "2019",
+      "2010s",
+      "Co-subject artist: Maluma",
+      "Featured artists",
+      "Latin pop",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Collaborations",
+        "Album: Madame X",
+        "Song: Medellín",
+        "Song: Bitch I'm Loca",
+        "Co-subject: Maluma",
+        "Guest vocalists",
+        "Source: https://www.madonna.com/products/madame-x",
+        "Source: https://www.rte.ie/entertainment/2019/0417/1043255-madonna-announces-full-details-of-new-album-madame-x/",
+        "2019",
+        "2010s",
+        "Co-subject artist: Maluma",
+        "Featured artists",
+        "Latin pop",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22693",
@@ -9801,10 +23319,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Collaborations",
+      "Song: Future",
+      "Co-subject: Quavo",
+      "Guest rappers",
+      "2019",
+      "2010s",
       "Source: https://www.madonna.com/products/madame-x",
-      "Source: https://www.madonna.com/blogs/news/madonna-to-release-new-album-madame-x-on-june-14th"
+      "Source: https://www.madonna.com/blogs/news/madonna-to-release-new-album-madame-x-on-june-14th",
+      "Co-subject artist: Quavo",
+      "Featured artists",
+      "Hip hop",
+      "Album: Madame X",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Collaborations",
+        "Song: Future",
+        "Co-subject: Quavo",
+        "Guest rappers",
+        "2019",
+        "2010s",
+        "Source: https://www.madonna.com/products/madame-x",
+        "Source: https://www.madonna.com/blogs/news/madonna-to-release-new-album-madame-x-on-june-14th",
+        "Co-subject artist: Quavo",
+        "Featured artists",
+        "Hip hop",
+        "Album: Madame X",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22694",
@@ -9824,10 +23374,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Collaborations",
+      "Song: Crave",
+      "Co-subject: Swae Lee",
+      "Guest vocalists",
       "Source: https://www.madonna.com/products/madame-x",
-      "Source: https://www.madonna.com/blogs/news/madonna-to-release-new-album-madame-x-on-june-14th"
+      "Source: https://www.madonna.com/blogs/news/madonna-to-release-new-album-madame-x-on-june-14th",
+      "2019",
+      "2010s",
+      "Co-subject artist: Swae Lee",
+      "Featured artists",
+      "Album: Madame X",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Collaborations",
+        "Song: Crave",
+        "Co-subject: Swae Lee",
+        "Guest vocalists",
+        "Source: https://www.madonna.com/products/madame-x",
+        "Source: https://www.madonna.com/blogs/news/madonna-to-release-new-album-madame-x-on-june-14th",
+        "2019",
+        "2010s",
+        "Co-subject artist: Swae Lee",
+        "Featured artists",
+        "Album: Madame X",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22695",
@@ -9847,10 +23427,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Collaborations",
+      "Song: Faz Gostoso",
+      "Co-subject: Anitta",
+      "Guest vocalists",
       "Source: https://www.madonna.com/products/madame-x",
-      "Source: https://www.madonna.com/blogs/news/madonna-to-release-new-album-madame-x-on-june-14th"
+      "Source: https://www.madonna.com/blogs/news/madonna-to-release-new-album-madame-x-on-june-14th",
+      "2019",
+      "2010s",
+      "Co-subject artist: Anitta",
+      "Featured artists",
+      "Brazilian music",
+      "Album: Madame X",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Collaborations",
+        "Song: Faz Gostoso",
+        "Co-subject: Anitta",
+        "Guest vocalists",
+        "Source: https://www.madonna.com/products/madame-x",
+        "Source: https://www.madonna.com/blogs/news/madonna-to-release-new-album-madame-x-on-june-14th",
+        "2019",
+        "2010s",
+        "Co-subject artist: Anitta",
+        "Featured artists",
+        "Brazilian music",
+        "Album: Madame X",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22696",
@@ -9870,10 +23482,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Regional releases",
+      "Album: Madame X",
+      "Song: Extreme Occident",
+      "Song: Looking for Mercy",
+      "Deluxe editions",
+      "Track selection",
       "Source: https://www.madonna.com/products/madame-x",
-      "Source: https://www.madonna.com/blogs/news/madonna-to-release-new-album-madame-x-on-june-14th"
+      "Source: https://www.madonna.com/blogs/news/madonna-to-release-new-album-madame-x-on-june-14th",
+      "2019",
+      "2010s",
+      "Album editions",
+      "Bonus tracks",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Regional releases",
+        "Album: Madame X",
+        "Song: Extreme Occident",
+        "Song: Looking for Mercy",
+        "Deluxe editions",
+        "Track selection",
+        "Source: https://www.madonna.com/products/madame-x",
+        "Source: https://www.madonna.com/blogs/news/madonna-to-release-new-album-madame-x-on-june-14th",
+        "2019",
+        "2010s",
+        "Album editions",
+        "Bonus tracks",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22697",
@@ -9893,10 +23537,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Album: Madame X",
+      "Executive producer: Mike Dean",
+      "Recording credits",
       "Source: https://www.madonna.com/products/madame-x",
-      "Source: https://musicbrainz.org/release/ad38308b-d582-4c95-a4a8-e9ea7f41c4d3"
+      "Source: https://musicbrainz.org/release/ad38308b-d582-4c95-a4a8-e9ea7f41c4d3",
+      "2019",
+      "2010s",
+      "Album production",
+      "Executive production",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Album: Madame X",
+        "Executive producer: Mike Dean",
+        "Recording credits",
+        "Source: https://www.madonna.com/products/madame-x",
+        "Source: https://musicbrainz.org/release/ad38308b-d582-4c95-a4a8-e9ea7f41c4d3",
+        "2019",
+        "2010s",
+        "Album production",
+        "Executive production",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22698",
@@ -9916,10 +23588,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Concert films",
+      "Video release: Madame X",
+      "Lisbon",
+      "Portugal",
+      "Filming locations",
+      "2021",
+      "2020s",
       "Source: https://www.madonna.com/blogs/news/madame-x-concept-film-and-album-out-today",
-      "Source: https://www.paramountpressexpress.com/paramount-plus/shows/madame-x/releases/?view=57922-paramount-welcomes-you-to-the-intoxicating-world-of-madonnas-madame-x"
+      "Source: https://www.paramountpressexpress.com/paramount-plus/shows/madame-x/releases/?view=57922-paramount-welcomes-you-to-the-intoxicating-world-of-madonnas-madame-x",
+      "Tour: Madame X Tour",
+      "Cross-category: Film",
+      "Concert recordings",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Concert films",
+        "Video release: Madame X",
+        "Lisbon",
+        "Portugal",
+        "Filming locations",
+        "2021",
+        "2020s",
+        "Source: https://www.madonna.com/blogs/news/madame-x-concept-film-and-album-out-today",
+        "Source: https://www.paramountpressexpress.com/paramount-plus/shows/madame-x/releases/?view=57922-paramount-welcomes-you-to-the-intoxicating-world-of-madonnas-madame-x",
+        "Tour: Madame X Tour",
+        "Cross-category: Film",
+        "Concert recordings",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22699",
@@ -9939,16 +23645,57 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Concert films",
+      "Video release: Madame X",
+      "Streaming service: Paramount+",
+      "US releases",
+      "Concert broadcasts",
+      "2021",
+      "2020s",
       "Source: https://www.madonna.com/blogs/news/madame-x-concept-film-and-album-out-today",
-      "Source: https://www.paramountpressexpress.com/paramount-plus/shows/madame-x/releases/?view=57922-paramount-welcomes-you-to-the-intoxicating-world-of-madonnas-madame-x"
+      "Source: https://www.paramountpressexpress.com/paramount-plus/shows/madame-x/releases/?view=57922-paramount-welcomes-you-to-the-intoxicating-world-of-madonnas-madame-x",
+      "Tour: Madame X Tour",
+      "Cross-category: Television",
+      "Concert recordings",
+      "Streaming premieres",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Concert films",
+        "Video release: Madame X",
+        "Streaming service: Paramount+",
+        "US releases",
+        "Concert broadcasts",
+        "2021",
+        "2020s",
+        "Source: https://www.madonna.com/blogs/news/madame-x-concept-film-and-album-out-today",
+        "Source: https://www.paramountpressexpress.com/paramount-plus/shows/madame-x/releases/?view=57922-paramount-welcomes-you-to-the-intoxicating-world-of-madonnas-madame-x",
+        "Tour: Madame X Tour",
+        "Cross-category: Television",
+        "Concert recordings",
+        "Streaming premieres",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ],
+      "Television": [
+        "Television",
+        "Streaming service: Paramount+",
+        "2021",
+        "2020s",
+        "Streaming premieres"
+      ]
+    }
   },
   {
     "id": "music_22700",
     "category": "Music",
     "topic": "Madonna",
-    "question": "Which Billboard chart achievement inspired Madonna's 2022 collection Finally Enough Love: 50 Number Ones?",
+    "question": "Which Billboard chart achievement inspired Madonna's 2022 remix compilation, released in a 50-track edition?",
     "answers": [
       "50 Dance Club Songs number ones",
       "50 Hot 100 number ones",
@@ -9962,10 +23709,48 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Compilations",
+      "Album: Finally Enough Love: 50 Number Ones",
+      "Billboard Dance Club Songs",
+      "Number-one singles",
+      "Chart records",
+      "2022",
+      "2020s",
       "Source: https://www.madonna.com/products/finally-enough-love-50-number-ones",
-      "Source: https://www.madonna.com/blogs/news/madonna-achieves-50th-no-1-on-dance-club-songs-chart"
+      "Source: https://www.madonna.com/blogs/news/madonna-achieves-50th-no-1-on-dance-club-songs-chart",
+      "US charts",
+      "Dance music",
+      "US number ones",
+      "QA: Partial answer in question",
+      "Primary subject: Madonna",
+      "US music",
+      "Source: https://www.madonna.com/blogs/news/madonna-announces-finally-enough-love-50-number-ones",
+      "Source: https://media.rhino.com/press-release/madonna-finally-enough-love-50-number-ones"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Compilations",
+        "Album: Finally Enough Love: 50 Number Ones",
+        "Billboard Dance Club Songs",
+        "Number-one singles",
+        "Chart records",
+        "2022",
+        "2020s",
+        "Source: https://www.madonna.com/products/finally-enough-love-50-number-ones",
+        "Source: https://www.madonna.com/blogs/news/madonna-achieves-50th-no-1-on-dance-club-songs-chart",
+        "US charts",
+        "Dance music",
+        "US number ones",
+        "QA: Partial answer in question",
+        "Primary subject: Madonna",
+        "US music",
+        "Source: https://www.madonna.com/blogs/news/madonna-announces-finally-enough-love-50-number-ones",
+        "Source: https://media.rhino.com/press-release/madonna-finally-enough-love-50-number-ones",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22701",
@@ -9985,10 +23770,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Reissues",
+      "Album: Finally Enough Love: 50 Number Ones",
+      "Rainbow Edition",
+      "Vinyl releases",
+      "Box sets",
+      "2023",
+      "2020s",
       "Source: https://www.madonna.com/blogs/news/finally-enough-love-the-rainbow-edition",
-      "Source: https://www.rhino.com/article/madonna-details-finally-enough-love-50-number-ones-on-rainbow-vinyl"
+      "Source: https://www.rhino.com/article/madonna-details-finally-enough-love-50-number-ones-on-rainbow-vinyl",
+      "Physical albums",
+      "Vinyl box sets",
+      "Special editions",
+      "Dance music",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Reissues",
+        "Album: Finally Enough Love: 50 Number Ones",
+        "Rainbow Edition",
+        "Vinyl releases",
+        "Box sets",
+        "2023",
+        "2020s",
+        "Source: https://www.madonna.com/blogs/news/finally-enough-love-the-rainbow-edition",
+        "Source: https://www.rhino.com/article/madonna-details-finally-enough-love-50-number-ones-on-rainbow-vinyl",
+        "Physical albums",
+        "Vinyl box sets",
+        "Special editions",
+        "Dance music",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22702",
@@ -10008,10 +23827,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Celebration Tour",
+      "Venue: The O2",
+      "London",
+      "Tour opening shows",
+      "2023",
+      "2020s",
       "Source: https://www.madonna.com/blogs/news/madonna-announces-a-historic-free-concert-in-rio-de-janeiro",
-      "Source: https://www.rollingstone.co.uk/music/madonna-shares-rescheduled-dates-for-celebration-tour-32001/"
+      "Source: https://www.rollingstone.co.uk/music/madonna-shares-rescheduled-dates-for-celebration-tour-32001/",
+      "UK concerts",
+      "Tour locations",
+      "Live performances",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Celebration Tour",
+        "Venue: The O2",
+        "London",
+        "Tour opening shows",
+        "2023",
+        "2020s",
+        "Source: https://www.madonna.com/blogs/news/madonna-announces-a-historic-free-concert-in-rio-de-janeiro",
+        "Source: https://www.rollingstone.co.uk/music/madonna-shares-rescheduled-dates-for-celebration-tour-32001/",
+        "UK concerts",
+        "Tour locations",
+        "Live performances",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22703",
@@ -10031,10 +23882,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Celebration Tour",
+      "Copacabana",
+      "Brazil",
+      "Tour closing shows",
+      "2024",
+      "2020s",
       "Source: https://www.madonna.com/blogs/news/madonna-announces-a-historic-free-concert-in-rio-de-janeiro",
-      "Source: https://www.itv.com/news/2024-05-05/madonna-puts-on-free-concert-for-16-million-fans-in-rio-de-janeiro"
+      "Source: https://www.itv.com/news/2024-05-05/madonna-puts-on-free-concert-for-16-million-fans-in-rio-de-janeiro",
+      "Rio de Janeiro",
+      "Tour locations",
+      "Live performances",
+      "Outdoor concerts",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Tours",
+        "Tour: Celebration Tour",
+        "Copacabana",
+        "Brazil",
+        "Tour closing shows",
+        "2024",
+        "2020s",
+        "Source: https://www.madonna.com/blogs/news/madonna-announces-a-historic-free-concert-in-rio-de-janeiro",
+        "Source: https://www.itv.com/news/2024-05-05/madonna-puts-on-free-concert-for-16-million-fans-in-rio-de-janeiro",
+        "Rio de Janeiro",
+        "Tour locations",
+        "Live performances",
+        "Outdoor concerts",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22704",
@@ -10054,10 +23939,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remix albums",
+      "Album: Veronica Electronica",
+      "Album: Ray of Light",
+      "Remix projects",
+      "2025",
+      "2020s",
       "Source: https://www.madonna.com/blogs/news/madonna-announces-long-rumored-release-veronica-electronica",
-      "Source: https://www.madonna.com/blogs/news/veronica-electronica-is-out-today"
+      "Source: https://www.madonna.com/blogs/news/veronica-electronica-is-out-today",
+      "Archival releases",
+      "Electronic music",
+      "Remixes",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Remix albums",
+        "Album: Veronica Electronica",
+        "Album: Ray of Light",
+        "Remix projects",
+        "2025",
+        "2020s",
+        "Source: https://www.madonna.com/blogs/news/madonna-announces-long-rumored-release-veronica-electronica",
+        "Source: https://www.madonna.com/blogs/news/veronica-electronica-is-out-today",
+        "Archival releases",
+        "Electronic music",
+        "Remixes",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22705",
@@ -10077,10 +23992,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Rarities",
+      "Album: Veronica Electronica",
+      "Song: Gone, Gone, Gone",
+      "Demos",
+      "Previously unreleased songs",
+      "Closing tracks",
       "Source: https://www.madonna.com/blogs/news/madonna-announces-long-rumored-release-veronica-electronica",
-      "Source: https://www.madonna.com/blogs/news/veronica-electronica-is-out-today"
+      "Source: https://www.madonna.com/blogs/news/veronica-electronica-is-out-today",
+      "2025",
+      "2020s",
+      "Archival recordings",
+      "Album closing tracks",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Rarities",
+        "Album: Veronica Electronica",
+        "Song: Gone, Gone, Gone",
+        "Demos",
+        "Previously unreleased songs",
+        "Closing tracks",
+        "Source: https://www.madonna.com/blogs/news/madonna-announces-long-rumored-release-veronica-electronica",
+        "Source: https://www.madonna.com/blogs/news/veronica-electronica-is-out-today",
+        "2025",
+        "2020s",
+        "Archival recordings",
+        "Album closing tracks",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22706",
@@ -10100,10 +24047,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Song: Gone, Gone, Gone",
+      "Producer: Rick Nowels",
+      "Demos",
+      "Co-production",
       "Source: https://www.madonna.com/blogs/news/madonna-announces-long-rumored-release-veronica-electronica",
-      "Source: https://www.madonna.com/blogs/news/veronica-electronica-is-out-today"
+      "Source: https://www.madonna.com/blogs/news/veronica-electronica-is-out-today",
+      "Co-subject artist: Rick Nowels",
+      "Production partnerships",
+      "Album: Veronica Electronica",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Song: Gone, Gone, Gone",
+        "Producer: Rick Nowels",
+        "Demos",
+        "Co-production",
+        "Source: https://www.madonna.com/blogs/news/madonna-announces-long-rumored-release-veronica-electronica",
+        "Source: https://www.madonna.com/blogs/news/veronica-electronica-is-out-today",
+        "Co-subject artist: Rick Nowels",
+        "Production partnerships",
+        "Album: Veronica Electronica",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22707",
@@ -10123,11 +24098,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Record labels",
+      "Album: Confessions II",
+      "Record label: Warner Records",
+      "Studio albums",
+      "2026",
+      "2020s",
       "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/",
       "Source: https://www.madonna.com/products/confessions-ii",
-      "Source: https://musicbrainz.org/release/cbbe1f3d-6dfd-4bab-849d-fc09681c4c19"
+      "Source: https://musicbrainz.org/release/cbbe1f3d-6dfd-4bab-849d-fc09681c4c19",
+      "Label: Warner Records",
+      "Album releases",
+      "July",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Record labels",
+        "Album: Confessions II",
+        "Record label: Warner Records",
+        "Studio albums",
+        "2026",
+        "2020s",
+        "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/",
+        "Source: https://www.madonna.com/products/confessions-ii",
+        "Source: https://musicbrainz.org/release/cbbe1f3d-6dfd-4bab-849d-fc09681c4c19",
+        "Label: Warner Records",
+        "Album releases",
+        "July",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22708",
@@ -10147,11 +24153,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Album: Confessions II",
+      "Producer: Stuart Price",
+      "Recording credits",
       "Source: https://www.officialcharts.com/chart-news/madonna-confessions-2-album-when-release-date-tracklist-tour/",
       "Source: https://www.madonna.com/products/confessions-ii",
-      "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/"
+      "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/",
+      "2026",
+      "2020s",
+      "Co-subject artist: Stuart Price",
+      "Production partnerships",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Album: Confessions II",
+        "Producer: Stuart Price",
+        "Recording credits",
+        "Source: https://www.officialcharts.com/chart-news/madonna-confessions-2-album-when-release-date-tracklist-tour/",
+        "Source: https://www.madonna.com/products/confessions-ii",
+        "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/",
+        "2026",
+        "2020s",
+        "Co-subject artist: Stuart Price",
+        "Production partnerships",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22709",
@@ -10171,11 +24206,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Collaborations",
+      "Album: Confessions II",
+      "Song: Bring Your Love",
+      "Co-subject: Sabrina Carpenter",
+      "Duets",
       "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/",
       "Source: https://www.madonna.com/products/confessions-ii",
-      "Source: https://musicbrainz.org/release/cbbe1f3d-6dfd-4bab-849d-fc09681c4c19"
+      "Source: https://musicbrainz.org/release/cbbe1f3d-6dfd-4bab-849d-fc09681c4c19",
+      "2026",
+      "2020s",
+      "Co-subject artist: Sabrina Carpenter",
+      "Featured artists",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Collaborations",
+        "Album: Confessions II",
+        "Song: Bring Your Love",
+        "Co-subject: Sabrina Carpenter",
+        "Duets",
+        "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/",
+        "Source: https://www.madonna.com/products/confessions-ii",
+        "Source: https://musicbrainz.org/release/cbbe1f3d-6dfd-4bab-849d-fc09681c4c19",
+        "2026",
+        "2020s",
+        "Co-subject artist: Sabrina Carpenter",
+        "Featured artists",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22710",
@@ -10195,11 +24261,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Collaborations",
+      "Album: Confessions II",
+      "Song: Read My Lips",
+      "Co-subject: Feid",
+      "Guest vocalists",
       "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/",
       "Source: https://www.madonna.com/products/confessions-ii",
-      "Source: https://musicbrainz.org/release/cbbe1f3d-6dfd-4bab-849d-fc09681c4c19"
+      "Source: https://musicbrainz.org/release/cbbe1f3d-6dfd-4bab-849d-fc09681c4c19",
+      "2026",
+      "2020s",
+      "Co-subject artist: Feid",
+      "Featured artists",
+      "Latin music",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Collaborations",
+        "Album: Confessions II",
+        "Song: Read My Lips",
+        "Co-subject: Feid",
+        "Guest vocalists",
+        "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/",
+        "Source: https://www.madonna.com/products/confessions-ii",
+        "Source: https://musicbrainz.org/release/cbbe1f3d-6dfd-4bab-849d-fc09681c4c19",
+        "2026",
+        "2020s",
+        "Co-subject artist: Feid",
+        "Featured artists",
+        "Latin music",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22711",
@@ -10219,10 +24318,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Album tracks",
+      "Album: Confessions II",
+      "Song: I Feel So Free",
+      "Track sequencing",
+      "Opening tracks",
       "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/",
-      "Source: https://www.madonna.com/products/confessions-ii"
+      "Source: https://www.madonna.com/products/confessions-ii",
+      "2026",
+      "2020s",
+      "Album editions",
+      "Album opening tracks",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Album tracks",
+        "Album: Confessions II",
+        "Song: I Feel So Free",
+        "Track sequencing",
+        "Opening tracks",
+        "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/",
+        "Source: https://www.madonna.com/products/confessions-ii",
+        "2026",
+        "2020s",
+        "Album editions",
+        "Album opening tracks",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22712",
@@ -10242,10 +24371,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Album: Confessions II",
+      "UK albums chart",
+      "Number-one albums",
+      "2026",
+      "2020s",
       "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/",
-      "Source: https://www.officialcharts.com/chart-news/madonna-confession-ii-number-1-album-sienna-spiro-biggest-british-debut-of-the-year/"
+      "Source: https://www.officialcharts.com/chart-news/madonna-confession-ii-number-1-album-sienna-spiro-biggest-british-debut-of-the-year/",
+      "UK number ones",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Album: Confessions II",
+        "UK albums chart",
+        "Number-one albums",
+        "2026",
+        "2020s",
+        "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/",
+        "Source: https://www.officialcharts.com/chart-news/madonna-confession-ii-number-1-album-sienna-spiro-biggest-british-debut-of-the-year/",
+        "UK number ones",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22713",
@@ -10265,9 +24420,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
-      "Source: https://www.madonna.com/products/confessions-ii"
+      "Album: Confessions II",
+      "Song: I Feel So Free",
+      "Producer: Arca",
+      "Recording credits",
+      "Source: https://www.madonna.com/products/confessions-ii",
+      "2026",
+      "2020s",
+      "Co-subject artist: Arca",
+      "Additional production",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Album: Confessions II",
+        "Song: I Feel So Free",
+        "Producer: Arca",
+        "Recording credits",
+        "Source: https://www.madonna.com/products/confessions-ii",
+        "2026",
+        "2020s",
+        "Co-subject artist: Arca",
+        "Additional production",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22714",
@@ -10287,9 +24471,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
-      "Source: https://www.madonna.com/products/confessions-ii"
+      "Album: Confessions II",
+      "Song: Read My Lips",
+      "Song: Everything",
+      "Engineer: Ruairí O'Flaherty",
+      "Audio mastering",
+      "Source: https://www.madonna.com/products/confessions-ii",
+      "2026",
+      "2020s",
+      "Mastering engineer: Ruairí O'Flaherty",
+      "Mastering credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Album: Confessions II",
+        "Song: Read My Lips",
+        "Song: Everything",
+        "Engineer: Ruairí O'Flaherty",
+        "Audio mastering",
+        "Source: https://www.madonna.com/products/confessions-ii",
+        "2026",
+        "2020s",
+        "Mastering engineer: Ruairí O'Flaherty",
+        "Mastering credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22715",
@@ -10309,9 +24524,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
-      "Source: https://www.madonna.com/products/confessions-ii"
+      "Album: Confessions II",
+      "Song: Everything",
+      "Engineer: Miles Showell",
+      "Recording studio: Abbey Road Studios",
+      "Vinyl mastering",
+      "Source: https://www.madonna.com/products/confessions-ii",
+      "2026",
+      "2020s",
+      "Mastering engineer: Miles Showell",
+      "Lacquer cutting",
+      "Physical singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Album: Confessions II",
+        "Song: Everything",
+        "Engineer: Miles Showell",
+        "Recording studio: Abbey Road Studios",
+        "Vinyl mastering",
+        "Source: https://www.madonna.com/products/confessions-ii",
+        "2026",
+        "2020s",
+        "Mastering engineer: Miles Showell",
+        "Lacquer cutting",
+        "Physical singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22716",
@@ -10331,9 +24579,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
-      "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      "Song: Lucky Star",
+      "Song: I Know It",
+      "UK releases",
+      "12-inch singles",
+      "Source: https://www.45cat.com/12single/artist/madonna/uk",
+      "1980s",
+      "UK singles",
+      "Physical singles",
+      "Original editions",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "B-sides",
+        "Song: Lucky Star",
+        "Song: I Know It",
+        "UK releases",
+        "12-inch singles",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk",
+        "1980s",
+        "UK singles",
+        "Physical singles",
+        "Original editions",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22717",
@@ -10353,9 +24630,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
-      "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      "Song: Borderline",
+      "Song: Physical Attraction",
+      "UK releases",
+      "12-inch singles",
+      "Dub mixes",
+      "Source: https://www.45cat.com/12single/artist/madonna/uk",
+      "1980s",
+      "UK singles",
+      "Physical singles",
+      "Catalogue number: W 9260 T",
+      "Extended mixes",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "B-sides",
+        "Song: Borderline",
+        "Song: Physical Attraction",
+        "UK releases",
+        "12-inch singles",
+        "Dub mixes",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk",
+        "1980s",
+        "UK singles",
+        "Physical singles",
+        "Catalogue number: W 9260 T",
+        "Extended mixes",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22718",
@@ -10375,9 +24685,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
-      "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      "Song: Like a Virgin",
+      "Song: Stay",
+      "UK releases",
+      "12-inch singles",
+      "Source: https://www.45cat.com/12single/artist/madonna/uk",
+      "1980s",
+      "UK singles",
+      "Physical singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "B-sides",
+        "Song: Like a Virgin",
+        "Song: Stay",
+        "UK releases",
+        "12-inch singles",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk",
+        "1980s",
+        "UK singles",
+        "Physical singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22719",
@@ -10397,9 +24734,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
-      "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      "Song: Material Girl",
+      "Song: Pretender",
+      "Remix: Jellybean Dance Mix",
+      "UK releases",
+      "12-inch singles",
+      "Source: https://www.45cat.com/12single/artist/madonna/uk",
+      "1980s",
+      "UK singles",
+      "Physical singles",
+      "Original editions",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "B-sides",
+        "Song: Material Girl",
+        "Song: Pretender",
+        "Remix: Jellybean Dance Mix",
+        "UK releases",
+        "12-inch singles",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk",
+        "1980s",
+        "UK singles",
+        "Physical singles",
+        "Original editions",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22720",
@@ -10419,9 +24787,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
-      "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      "Song: Who's That Girl",
+      "Song: White Heat",
+      "Album: True Blue",
+      "UK releases",
+      "12-inch singles",
+      "Source: https://www.45cat.com/12single/artist/madonna/uk",
+      "1987",
+      "1980s",
+      "UK singles",
+      "Physical singles",
+      "Original editions",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "B-sides",
+        "Song: Who's That Girl",
+        "Song: White Heat",
+        "Album: True Blue",
+        "UK releases",
+        "12-inch singles",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk",
+        "1987",
+        "1980s",
+        "UK singles",
+        "Physical singles",
+        "Original editions",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22721",
@@ -10441,9 +24842,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
-      "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      "Song: Causing a Commotion",
+      "Remix: Silver Screen Mix",
+      "Remix: Movie House Mix",
+      "UK releases",
+      "12-inch singles",
+      "1987",
+      "1980s",
+      "Source: https://www.45cat.com/12single/artist/madonna/uk",
+      "UK singles",
+      "Physical singles",
+      "Remix versions",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Remixes",
+        "Song: Causing a Commotion",
+        "Remix: Silver Screen Mix",
+        "Remix: Movie House Mix",
+        "UK releases",
+        "12-inch singles",
+        "1987",
+        "1980s",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk",
+        "UK singles",
+        "Physical singles",
+        "Remix versions",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22722",
@@ -10463,9 +24897,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
-      "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      "Song: The Look of Love",
+      "Song: Love Don't Live Here Anymore",
+      "Song: I Know It",
+      "UK releases",
+      "12-inch singles",
+      "Source: https://www.45cat.com/12single/artist/madonna/uk",
+      "1987",
+      "1980s",
+      "UK singles",
+      "Physical singles",
+      "Original editions",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "B-sides",
+        "Song: The Look of Love",
+        "Song: Love Don't Live Here Anymore",
+        "Song: I Know It",
+        "UK releases",
+        "12-inch singles",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk",
+        "1987",
+        "1980s",
+        "UK singles",
+        "Physical singles",
+        "Original editions",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22723",
@@ -10485,9 +24952,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
-      "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      "Song: Like a Prayer",
+      "Song: Act of Contrition",
+      "UK releases",
+      "12-inch singles",
+      "Extended mixes",
+      "1989",
+      "1980s",
+      "Source: https://www.45cat.com/12single/artist/madonna/uk",
+      "UK singles",
+      "Physical singles",
+      "Club mixes",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "B-sides",
+        "Song: Like a Prayer",
+        "Song: Act of Contrition",
+        "UK releases",
+        "12-inch singles",
+        "Extended mixes",
+        "1989",
+        "1980s",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk",
+        "UK singles",
+        "Physical singles",
+        "Club mixes",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22724",
@@ -10507,9 +25007,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
-      "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      "Song: Cherish",
+      "Song: Supernatural",
+      "UK releases",
+      "12-inch singles",
+      "Non-album tracks",
+      "Source: https://www.45cat.com/12single/artist/madonna/uk",
+      "1989",
+      "1980s",
+      "UK singles",
+      "Physical singles",
+      "Original editions",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "B-sides",
+        "Song: Cherish",
+        "Song: Supernatural",
+        "UK releases",
+        "12-inch singles",
+        "Non-album tracks",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk",
+        "1989",
+        "1980s",
+        "UK singles",
+        "Physical singles",
+        "Original editions",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22725",
@@ -10529,9 +25062,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
-      "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      "Song: Dear Jessie",
+      "Song: Till Death Do Us Part",
+      "Song: Holiday",
+      "UK releases",
+      "12-inch singles",
+      "Source: https://www.45cat.com/12single/artist/madonna/uk",
+      "1989",
+      "1980s",
+      "UK singles",
+      "Physical singles",
+      "Catalogue number: W2668T",
+      "Original editions",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "B-sides",
+        "Song: Dear Jessie",
+        "Song: Till Death Do Us Part",
+        "Song: Holiday",
+        "UK releases",
+        "12-inch singles",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk",
+        "1989",
+        "1980s",
+        "UK singles",
+        "Physical singles",
+        "Catalogue number: W2668T",
+        "Original editions",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22726",
@@ -10551,10 +25119,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
+      "Song: Hanky Panky",
+      "Remix: Bare Bottom",
+      "Remix: Bare Bones",
+      "Remix titles",
       "Source: https://www.45cat.com/12single/artist/madonna/uk",
-      "Source: https://www.madonna.com/products/single-hanky-panky"
+      "Source: https://www.madonna.com/products/single-hanky-panky",
+      "1990",
+      "1990s",
+      "Remix versions",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Remixes",
+        "Song: Hanky Panky",
+        "Remix: Bare Bottom",
+        "Remix: Bare Bones",
+        "Remix titles",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk",
+        "Source: https://www.madonna.com/products/single-hanky-panky",
+        "1990",
+        "1990s",
+        "Remix versions",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22727",
@@ -10574,9 +25172,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
-      "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      "Song: Rescue Me",
+      "Remix: Titanic",
+      "Remix: Houseboat",
+      "Remix: Lifeboat",
+      "Remix titles",
+      "Source: https://www.45cat.com/12single/artist/madonna/uk",
+      "1991",
+      "1990s",
+      "Remix versions",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Remixes",
+        "Song: Rescue Me",
+        "Remix: Titanic",
+        "Remix: Houseboat",
+        "Remix: Lifeboat",
+        "Remix titles",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk",
+        "1991",
+        "1990s",
+        "Remix versions",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22728",
@@ -10596,11 +25225,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Borderline",
+      "UK singles chart",
+      "Chart positions",
+      "Original releases",
+      "1984",
+      "1980s",
       "Source: https://www.officialcharts.com/node/397279/",
       "Source: https://www.officialcharts.com/artist/28948/madonna/",
-      "Source: https://www.officialcharts.com/songs/madonna-borderline/"
+      "Source: https://www.officialcharts.com/songs/madonna-borderline/",
+      "Singles",
+      "1986",
+      "Reissues",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Borderline",
+        "UK singles chart",
+        "Chart positions",
+        "Original releases",
+        "1984",
+        "1980s",
+        "Source: https://www.officialcharts.com/node/397279/",
+        "Source: https://www.officialcharts.com/artist/28948/madonna/",
+        "Source: https://www.officialcharts.com/songs/madonna-borderline/",
+        "Singles",
+        "1986",
+        "Reissues",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22729",
@@ -10620,10 +25282,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Holiday",
+      "Song: Into the Groove",
+      "UK singles chart",
+      "Number-one singles",
+      "Reissues",
+      "1985",
+      "1980s",
       "Source: https://www.officialcharts.com/node/397279/",
-      "Source: https://www.officialcharts.com/chart-news/madonna-s-official-number-one-singles-sales-revealed-__3750/"
+      "Source: https://www.officialcharts.com/chart-news/madonna-s-official-number-one-singles-sales-revealed-__3750/",
+      "Chart competition",
+      "UK number ones",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Holiday",
+        "Song: Into the Groove",
+        "UK singles chart",
+        "Number-one singles",
+        "Reissues",
+        "1985",
+        "1980s",
+        "Source: https://www.officialcharts.com/node/397279/",
+        "Source: https://www.officialcharts.com/chart-news/madonna-s-official-number-one-singles-sales-revealed-__3750/",
+        "Chart competition",
+        "UK number ones",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22730",
@@ -10643,9 +25337,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
-      "Source: https://www.officialcharts.com/chart-news/madonna-into-the-groove-number-1-single/"
+      "Song: Into the Groove",
+      "UK singles chart",
+      "Number-one singles",
+      "Chart duration",
+      "1985",
+      "1980s",
+      "Source: https://www.officialcharts.com/chart-news/madonna-into-the-groove-number-1-single/",
+      "UK number ones",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Into the Groove",
+        "UK singles chart",
+        "Number-one singles",
+        "Chart duration",
+        "1985",
+        "1980s",
+        "Source: https://www.officialcharts.com/chart-news/madonna-into-the-groove-number-1-single/",
+        "UK number ones",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22731",
@@ -10665,10 +25388,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Holiday",
+      "UK singles chart",
+      "Chart positions",
+      "Reissues",
+      "1991",
+      "1990s",
       "Source: https://www.officialcharts.com/node/397279/",
-      "Source: https://www.officialcharts.com/songs/madonna-holiday-1991/"
+      "Source: https://www.officialcharts.com/songs/madonna-holiday-1991/",
+      "Singles",
+      "UK releases",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Holiday",
+        "UK singles chart",
+        "Chart positions",
+        "Reissues",
+        "1991",
+        "1990s",
+        "Source: https://www.officialcharts.com/node/397279/",
+        "Source: https://www.officialcharts.com/songs/madonna-holiday-1991/",
+        "Singles",
+        "UK releases",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22732",
@@ -10688,9 +25441,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
-      "Source: https://www.officialcharts.com/node/397279/"
+      "Album: True Blue",
+      "UK albums chart",
+      "Bestselling albums",
+      "1986",
+      "1980s",
+      "Source: https://www.officialcharts.com/node/397279/",
+      "Annual sales charts",
+      "Studio albums",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Album: True Blue",
+        "UK albums chart",
+        "Bestselling albums",
+        "1986",
+        "1980s",
+        "Source: https://www.officialcharts.com/node/397279/",
+        "Annual sales charts",
+        "Studio albums",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22733",
@@ -10710,10 +25490,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Take a Bow",
+      "UK singles chart",
+      "Chart records",
+      "Top 10 singles",
+      "1994",
+      "1990s",
       "Source: https://www.officialcharts.com/node/397279/",
-      "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-30-years-since-madonna-s-first-top-10-hit__4712/"
+      "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-30-years-since-madonna-s-first-top-10-hit__4712/",
+      "Singles",
+      "Consecutive chart hits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Take a Bow",
+        "UK singles chart",
+        "Chart records",
+        "Top 10 singles",
+        "1994",
+        "1990s",
+        "Source: https://www.officialcharts.com/node/397279/",
+        "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-30-years-since-madonna-s-first-top-10-hit__4712/",
+        "Singles",
+        "Consecutive chart hits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22734",
@@ -10733,11 +25543,51 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Each Time You Break My Heart",
+      "Related artist: Nick Kamen",
+      "Co-subject: Stephen Bray",
+      "Songs written for others",
+      "Co-production",
       "Source: https://sessiondays.com/2018/03/05/1986-nick-kamen-time-break-heart-uk5/",
       "Source: https://musicbrainz.org/release/f020c2a0-09b6-49aa-b74a-4cebf6f40430",
-      "Source: https://www.vogue.com/article/nick-kamen-model-and-musician-obituary"
+      "Source: https://www.vogue.com/article/nick-kamen-model-and-musician-obituary",
+      "1986",
+      "1980s",
+      "Co-subject artist: Stephen Bray",
+      "Co-subject artist: Nick Kamen",
+      "Songwriter: Stephen Bray",
+      "Producer: Stephen Bray",
+      "Vocalist: Nick Kamen",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Songwriting",
+        "Song: Each Time You Break My Heart",
+        "Related artist: Nick Kamen",
+        "Co-subject: Stephen Bray",
+        "Songs written for others",
+        "Co-production",
+        "Source: https://sessiondays.com/2018/03/05/1986-nick-kamen-time-break-heart-uk5/",
+        "Source: https://musicbrainz.org/release/f020c2a0-09b6-49aa-b74a-4cebf6f40430",
+        "Source: https://www.vogue.com/article/nick-kamen-model-and-musician-obituary",
+        "1986",
+        "1980s",
+        "Co-subject artist: Stephen Bray",
+        "Co-subject artist: Nick Kamen",
+        "Songwriter: Stephen Bray",
+        "Producer: Stephen Bray",
+        "Vocalist: Nick Kamen",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Stephen Bray"
+      ]
+    }
   },
   {
     "id": "music_22735",
@@ -10757,11 +25607,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Rarities",
+      "Song: Just a Dream",
+      "Album: Like a Prayer",
+      "Related artist: Donna De Lory",
+      "Outtakes",
+      "Songs recorded by others",
       "Source: https://drownedmadonna.com/unreleased/just-a-dream",
       "Source: https://drownedmadonna.com/unreleased",
-      "Source: https://en.wikipedia.org/wiki/Just_a_Dream_%28Donna_de_Lory_song%29"
+      "Source: https://en.wikipedia.org/wiki/Just_a_Dream_%28Donna_de_Lory_song%29",
+      "1990s",
+      "Co-subject artist: Donna De Lory",
+      "Backing vocalists",
+      "Songs written for others",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Rarities",
+        "Song: Just a Dream",
+        "Album: Like a Prayer",
+        "Related artist: Donna De Lory",
+        "Outtakes",
+        "Songs recorded by others",
+        "Source: https://drownedmadonna.com/unreleased/just-a-dream",
+        "Source: https://drownedmadonna.com/unreleased",
+        "Source: https://en.wikipedia.org/wiki/Just_a_Dream_%28Donna_de_Lory_song%29",
+        "1990s",
+        "Co-subject artist: Donna De Lory",
+        "Backing vocalists",
+        "Songs written for others",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22736",
@@ -10781,10 +25664,52 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Rarities",
+      "Song: Warning Signs",
+      "Song: Crazy for You",
+      "Song: Gambler",
+      "Film: Vision Quest",
+      "Unreleased recordings",
+      "Film soundtracks",
       "Source: https://drownedmadonna.com/unreleased/warning-signs",
-      "Source: https://drownedmadonna.com/unreleased"
+      "Source: https://drownedmadonna.com/unreleased",
+      "1980s",
+      "Cross-category: Film",
+      "Film music",
+      "Unreleased soundtrack material",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Rarities",
+        "Song: Warning Signs",
+        "Song: Crazy for You",
+        "Song: Gambler",
+        "Film: Vision Quest",
+        "Unreleased recordings",
+        "Film soundtracks",
+        "Source: https://drownedmadonna.com/unreleased/warning-signs",
+        "Source: https://drownedmadonna.com/unreleased",
+        "1980s",
+        "Cross-category: Film",
+        "Film music",
+        "Unreleased soundtrack material",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ],
+      "Film": [
+        "Film",
+        "Film: Vision Quest",
+        "Film soundtracks",
+        "1980s",
+        "Cross-category: Film",
+        "Film music"
+      ]
+    }
   },
   {
     "id": "music_22737",
@@ -10804,9 +25729,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
-      "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
+      "Song: Rescue Me",
+      "Song: Spotlight",
+      "UK releases",
+      "CD singles",
+      "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+      "1991",
+      "1990s",
+      "UK singles",
+      "Physical singles",
+      "Catalogue number: W0024CD",
+      "Original editions",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "B-sides",
+        "Song: Rescue Me",
+        "Song: Spotlight",
+        "UK releases",
+        "CD singles",
+        "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+        "1991",
+        "1990s",
+        "UK singles",
+        "Physical singles",
+        "Catalogue number: W0024CD",
+        "Original editions",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22738",
@@ -10826,9 +25784,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
-      "Source: https://www.madonna.com/products/deeper-and-deeper"
+      "Song: Deeper and Deeper",
+      "Remixer: David Morales",
+      "Remix: David's Klub Mix",
+      "Source: https://www.madonna.com/products/deeper-and-deeper",
+      "1992",
+      "1990s",
+      "Remixing credits",
+      "Dance music",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Remixes",
+        "Song: Deeper and Deeper",
+        "Remixer: David Morales",
+        "Remix: David's Klub Mix",
+        "Source: https://www.madonna.com/products/deeper-and-deeper",
+        "1992",
+        "1990s",
+        "Remixing credits",
+        "Dance music",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22739",
@@ -10848,9 +25833,45 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
-      "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
+      "Song: Bad Girl",
+      "Song: Erotica",
+      "Remixer: William Orbit",
+      "UK releases",
+      "CD singles",
+      "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+      "1993",
+      "1990s",
+      "UK singles",
+      "Physical singles",
+      "Catalogue number: W0154CD",
+      "Remixing credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Remixes",
+        "Song: Bad Girl",
+        "Song: Erotica",
+        "Remixer: William Orbit",
+        "UK releases",
+        "CD singles",
+        "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+        "1993",
+        "1990s",
+        "UK singles",
+        "Physical singles",
+        "Catalogue number: W0154CD",
+        "Remixing credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: William Orbit"
+      ]
+    }
   },
   {
     "id": "music_22740",
@@ -10870,9 +25891,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
-      "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
+      "Song: Rain",
+      "Song: Open Your Heart",
+      "Album: True Blue",
+      "UK releases",
+      "CD singles",
+      "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+      "1993",
+      "1990s",
+      "UK singles",
+      "Physical singles",
+      "Previously released recordings",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "B-sides",
+        "Song: Rain",
+        "Song: Open Your Heart",
+        "Album: True Blue",
+        "UK releases",
+        "CD singles",
+        "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+        "1993",
+        "1990s",
+        "UK singles",
+        "Physical singles",
+        "Previously released recordings",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22741",
@@ -10892,9 +25946,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
-      "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
+      "Song: Secret",
+      "Song: Let Down Your Guard",
+      "Remix: Rough Mix Edit",
+      "Non-album tracks",
+      "UK releases",
+      "CD singles",
+      "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+      "1994",
+      "1990s",
+      "UK singles",
+      "Physical singles",
+      "Original editions",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "B-sides",
+        "Song: Secret",
+        "Song: Let Down Your Guard",
+        "Remix: Rough Mix Edit",
+        "Non-album tracks",
+        "UK releases",
+        "CD singles",
+        "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+        "1994",
+        "1990s",
+        "UK singles",
+        "Physical singles",
+        "Original editions",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22742",
@@ -10914,9 +26003,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
-      "Source: https://www.madonna.com/products/bedtime-stories"
+      "Song: Secret",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
+      "Source: https://www.madonna.com/products/bedtime-stories",
+      "1994",
+      "1990s",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "US charts",
+        "Song: Secret",
+        "Billboard Hot 100",
+        "US singles chart",
+        "Chart positions",
+        "Source: https://www.madonna.com/products/bedtime-stories",
+        "1994",
+        "1990s",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22743",
@@ -10936,9 +26052,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
-      "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
+      "Song: Bedtime Story",
+      "Remixer: Orbital",
+      "UK releases",
+      "CD singles",
+      "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+      "1995",
+      "1990s",
+      "UK singles",
+      "Physical singles",
+      "Catalogue number: W0285CD",
+      "Electronic music",
+      "Remixing credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Remixes",
+        "Song: Bedtime Story",
+        "Remixer: Orbital",
+        "UK releases",
+        "CD singles",
+        "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+        "1995",
+        "1990s",
+        "UK singles",
+        "Physical singles",
+        "Catalogue number: W0285CD",
+        "Electronic music",
+        "Remixing credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22744",
@@ -10958,9 +26109,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
-      "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
+      "Song: Human Nature",
+      "Remix: Runaway Club Mix",
+      "UK releases",
+      "CD singles",
+      "1995",
+      "1990s",
+      "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+      "UK singles",
+      "Physical singles",
+      "Remix versions",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Remixes",
+        "Song: Human Nature",
+        "Remix: Runaway Club Mix",
+        "UK releases",
+        "CD singles",
+        "1995",
+        "1990s",
+        "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+        "UK singles",
+        "Physical singles",
+        "Remix versions",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22745",
@@ -10980,9 +26162,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Live recordings",
-      "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
+      "Song: Oh Father",
+      "Song: Why's It So Hard",
+      "Tour: The Girlie Show",
+      "UK releases",
+      "CD singles",
+      "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+      "1990s",
+      "UK singles",
+      "Physical singles",
+      "Concert recordings",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Live recordings",
+        "Song: Oh Father",
+        "Song: Why's It So Hard",
+        "Tour: The Girlie Show",
+        "UK releases",
+        "CD singles",
+        "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+        "1990s",
+        "UK singles",
+        "Physical singles",
+        "Concert recordings",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22746",
@@ -11002,9 +26215,46 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Soundtracks",
-      "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
+      "Film: Evita",
+      "Song: You Must Love Me",
+      "Song: Rainbow High",
+      "UK releases",
+      "CD singles",
+      "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+      "1996",
+      "1990s",
+      "UK singles",
+      "Physical singles",
+      "Catalogue number: W0378CD",
+      "Cross-category: Film",
+      "Cross-category: Musicals",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Soundtracks",
+        "Film: Evita",
+        "Song: You Must Love Me",
+        "Song: Rainbow High",
+        "UK releases",
+        "CD singles",
+        "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+        "1996",
+        "1990s",
+        "UK singles",
+        "Physical singles",
+        "Catalogue number: W0378CD",
+        "Cross-category: Film",
+        "Cross-category: Musicals",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22747",
@@ -11024,9 +26274,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
-      "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
+      "Song: Frozen",
+      "Remixer: Stereo MC's",
+      "UK releases",
+      "CD singles",
+      "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+      "1998",
+      "1990s",
+      "UK singles",
+      "Physical singles",
+      "Catalogue number: W0433CD",
+      "Remixing credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Remixes",
+        "Song: Frozen",
+        "Remixer: Stereo MC's",
+        "UK releases",
+        "CD singles",
+        "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+        "1998",
+        "1990s",
+        "UK singles",
+        "Physical singles",
+        "Catalogue number: W0433CD",
+        "Remixing credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22748",
@@ -11046,9 +26329,50 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
-      "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
+      "Album: Ray of Light",
+      "Song: Sky Fits Heaven",
+      "Song: Drowned World/Substitute for Love",
+      "Remixer: Sasha",
+      "Remixer: Victor Calderone",
+      "UK releases",
+      "CD singles",
+      "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+      "1998",
+      "1990s",
+      "UK singles",
+      "Physical singles",
+      "Remixing credits",
+      "Dance music",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Remixes",
+        "Album: Ray of Light",
+        "Song: Sky Fits Heaven",
+        "Song: Drowned World/Substitute for Love",
+        "Remixer: Sasha",
+        "Remixer: Victor Calderone",
+        "UK releases",
+        "CD singles",
+        "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+        "1998",
+        "1990s",
+        "UK singles",
+        "Physical singles",
+        "Remixing credits",
+        "Dance music",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Sasha",
+        "Artist: Victor Calderone"
+      ]
+    }
   },
   {
     "id": "music_22749",
@@ -11068,9 +26392,34 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
-      "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
+      "Song: Nothing Really Matters",
+      "Remixer: Kruder & Dorfmeister",
+      "Electronic music",
+      "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+      "1999",
+      "1990s",
+      "Remixing credits",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Remixes",
+        "Song: Nothing Really Matters",
+        "Remixer: Kruder & Dorfmeister",
+        "Electronic music",
+        "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+        "1999",
+        "1990s",
+        "Remixing credits",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22750",
@@ -11090,9 +26439,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
-      "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
+      "Song: Don't Tell Me",
+      "Song: Cyber-Raga",
+      "UK releases",
+      "CD singles",
+      "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+      "2000",
+      "2000s",
+      "UK singles",
+      "Physical singles",
+      "Catalogue number: W547CD1",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "B-sides",
+        "Song: Don't Tell Me",
+        "Song: Cyber-Raga",
+        "UK releases",
+        "CD singles",
+        "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+        "2000",
+        "2000s",
+        "UK singles",
+        "Physical singles",
+        "Catalogue number: W547CD1",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22751",
@@ -11112,9 +26492,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
-      "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
+      "Song: Music",
+      "Remix: BA 12 Mix",
+      "Remixer: Groove Armada",
+      "Dance music",
+      "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+      "2000",
+      "2000s",
+      "Remixing credits",
+      "Electronic music",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Remixes",
+        "Song: Music",
+        "Remix: BA 12 Mix",
+        "Remixer: Groove Armada",
+        "Dance music",
+        "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+        "2000",
+        "2000s",
+        "Remixing credits",
+        "Electronic music",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22752",
@@ -11134,9 +26543,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
-      "Source: https://www.madonna.com/blogs/news/remastered-ray-of-light-audio-and-video-remix-available-today"
+      "Album: Finally Enough Love",
+      "Engineer: Mike Dean",
+      "Audio mastering",
+      "Compilation albums",
+      "2022",
+      "2020s",
+      "Source: https://www.madonna.com/blogs/news/remastered-ray-of-light-audio-and-video-remix-available-today",
+      "Mastering engineer: Mike Dean",
+      "Remastering credits",
+      "Dance music",
+      "Remix compilations",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Album: Finally Enough Love",
+        "Engineer: Mike Dean",
+        "Audio mastering",
+        "Compilation albums",
+        "2022",
+        "2020s",
+        "Source: https://www.madonna.com/blogs/news/remastered-ray-of-light-audio-and-video-remix-available-today",
+        "Mastering engineer: Mike Dean",
+        "Remastering credits",
+        "Dance music",
+        "Remix compilations",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22753",
@@ -11156,9 +26598,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
-      "Source: https://www.madonna.com/blogs/news/remastered-ray-of-light-audio-and-video-remix-available-today"
+      "Album: Finally Enough Love",
+      "Song: Medellín",
+      "Remix: Madame X in the Sphinx Mix",
+      "Source: https://www.madonna.com/blogs/news/remastered-ray-of-light-audio-and-video-remix-available-today",
+      "2022",
+      "2020s",
+      "Dance music",
+      "Remix compilations",
+      "Remix versions",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Remixes",
+        "Album: Finally Enough Love",
+        "Song: Medellín",
+        "Remix: Madame X in the Sphinx Mix",
+        "Source: https://www.madonna.com/blogs/news/remastered-ray-of-light-audio-and-video-remix-available-today",
+        "2022",
+        "2020s",
+        "Dance music",
+        "Remix compilations",
+        "Remix versions",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22754",
@@ -11178,9 +26649,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remix albums",
-      "Source: https://www.madonna.com/blogs/news/veronica-electronica-is-out-today"
+      "Album: Veronica Electronica",
+      "Track counts",
+      "Remix projects",
+      "2025",
+      "2020s",
+      "Source: https://www.madonna.com/blogs/news/veronica-electronica-is-out-today",
+      "Album track listings",
+      "Archival releases",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Remix albums",
+        "Album: Veronica Electronica",
+        "Track counts",
+        "Remix projects",
+        "2025",
+        "2020s",
+        "Source: https://www.madonna.com/blogs/news/veronica-electronica-is-out-today",
+        "Album track listings",
+        "Archival releases",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22755",
@@ -11200,9 +26698,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
-      "Source: https://rockhall.com/inductees/madonna/"
+      "Rock & Roll Hall of Fame",
+      "Inductions",
+      "Career milestones",
+      "2008",
+      "2000s",
+      "Source: https://rockhall.com/inductees/madonna/",
+      "Music honours",
+      "Induction ceremonies",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Awards",
+        "Rock & Roll Hall of Fame",
+        "Inductions",
+        "Career milestones",
+        "2008",
+        "2000s",
+        "Source: https://rockhall.com/inductees/madonna/",
+        "Music honours",
+        "Induction ceremonies",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22756",
@@ -11222,10 +26747,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Rock & Roll Hall of Fame",
+      "Related artist: Justin Timberlake",
+      "Induction ceremonies",
       "Source: https://www.madonna.com/blogs/news/madonna-and-her-rockandroll-hall-of-fame-induction",
-      "Source: https://rockhall.com/inductees/madonna/"
+      "Source: https://rockhall.com/inductees/madonna/",
+      "2008",
+      "2000s",
+      "Music honours",
+      "Ceremony presenters",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Awards",
+        "Rock & Roll Hall of Fame",
+        "Related artist: Justin Timberlake",
+        "Induction ceremonies",
+        "Source: https://www.madonna.com/blogs/news/madonna-and-her-rockandroll-hall-of-fame-induction",
+        "Source: https://rockhall.com/inductees/madonna/",
+        "2008",
+        "2000s",
+        "Music honours",
+        "Ceremony presenters",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22757",
@@ -11245,9 +26798,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Live performances",
-      "Source: https://www.cbsnews.com/news/madonna-has-her-say-at-rock-hall-ceremony/"
+      "Rock & Roll Hall of Fame",
+      "Related act: Iggy Pop and the Stooges",
+      "Song: Burning Up",
+      "Song: Ray of Light",
+      "Tribute performances",
+      "Source: https://www.cbsnews.com/news/madonna-has-her-say-at-rock-hall-ceremony/",
+      "2008",
+      "2000s",
+      "Tribute artists: Iggy Pop and the Stooges",
+      "Live covers",
+      "Music honours",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Live performances",
+        "Rock & Roll Hall of Fame",
+        "Related act: Iggy Pop and the Stooges",
+        "Song: Burning Up",
+        "Song: Ray of Light",
+        "Tribute performances",
+        "Source: https://www.cbsnews.com/news/madonna-has-her-say-at-rock-hall-ceremony/",
+        "2008",
+        "2000s",
+        "Tribute artists: Iggy Pop and the Stooges",
+        "Live covers",
+        "Music honours",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22758",
@@ -11267,9 +26853,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Live performances",
-      "Source: https://www.setlist.fm/setlist/madonna/1985/john-f-kennedy-stadium-philadelphia-pa-13d599d1.html"
+      "Live Aid",
+      "Philadelphia",
+      "United States",
+      "Benefit concerts",
+      "1985",
+      "1980s",
+      "Source: https://www.setlist.fm/setlist/madonna/1985/john-f-kennedy-stadium-philadelphia-pa-13d599d1.html",
+      "July",
+      "Live Aid 1985",
+      "Charity concerts",
+      "Concert locations",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Live performances",
+        "Live Aid",
+        "Philadelphia",
+        "United States",
+        "Benefit concerts",
+        "1985",
+        "1980s",
+        "Source: https://www.setlist.fm/setlist/madonna/1985/john-f-kennedy-stadium-philadelphia-pa-13d599d1.html",
+        "July",
+        "Live Aid 1985",
+        "Charity concerts",
+        "Concert locations",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22759",
@@ -11289,9 +26908,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Live performances",
-      "Source: https://www.setlist.fm/setlist/madonna/1985/john-f-kennedy-stadium-philadelphia-pa-13d599d1.html"
+      "Live Aid",
+      "Song: Love Makes the World Go Round",
+      "Closing songs",
+      "Benefit concerts",
+      "1985",
+      "1980s",
+      "Source: https://www.setlist.fm/setlist/madonna/1985/john-f-kennedy-stadium-philadelphia-pa-13d599d1.html",
+      "Live Aid 1985",
+      "Charity concerts",
+      "Unreleased recordings",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Live performances",
+        "Live Aid",
+        "Song: Love Makes the World Go Round",
+        "Closing songs",
+        "Benefit concerts",
+        "1985",
+        "1980s",
+        "Source: https://www.setlist.fm/setlist/madonna/1985/john-f-kennedy-stadium-philadelphia-pa-13d599d1.html",
+        "Live Aid 1985",
+        "Charity concerts",
+        "Unreleased recordings",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22760",
@@ -11311,9 +26961,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Live performances",
-      "Source: https://www.setlist.fm/setlist/madonna/1985/john-f-kennedy-stadium-philadelphia-pa-13d599d1.html"
+      "Live Aid",
+      "Related artist: Bette Midler",
+      "Philadelphia",
+      "Benefit concerts",
+      "Source: https://www.setlist.fm/setlist/madonna/1985/john-f-kennedy-stadium-philadelphia-pa-13d599d1.html",
+      "1985",
+      "1980s",
+      "Live Aid 1985",
+      "Ceremony presenters",
+      "Charity concerts",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Live performances",
+        "Live Aid",
+        "Related artist: Bette Midler",
+        "Philadelphia",
+        "Benefit concerts",
+        "Source: https://www.setlist.fm/setlist/madonna/1985/john-f-kennedy-stadium-philadelphia-pa-13d599d1.html",
+        "1985",
+        "1980s",
+        "Live Aid 1985",
+        "Ceremony presenters",
+        "Charity concerts",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22761",
@@ -11333,11 +27014,46 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Live performances",
+      "Live 8",
+      "Song: Like a Prayer",
+      "Venue: Hyde Park",
+      "London",
+      "Opening songs",
+      "2005",
+      "2000s",
       "Source: https://www.setlist.fm/setlist/madonna/2005/hyde-park-london-england-63d596c7.html",
       "Source: https://www.mad-eyes.net/tours/live-8/",
-      "Source: https://indielondon.co.uk/music/mu_live8_madonna_live.html"
+      "Source: https://indielondon.co.uk/music/mu_live8_madonna_live.html",
+      "UK concerts",
+      "Charity concerts",
+      "Live 8 2005",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Live performances",
+        "Live 8",
+        "Song: Like a Prayer",
+        "Venue: Hyde Park",
+        "London",
+        "Opening songs",
+        "2005",
+        "2000s",
+        "Source: https://www.setlist.fm/setlist/madonna/2005/hyde-park-london-england-63d596c7.html",
+        "Source: https://www.mad-eyes.net/tours/live-8/",
+        "Source: https://indielondon.co.uk/music/mu_live8_madonna_live.html",
+        "UK concerts",
+        "Charity concerts",
+        "Live 8 2005",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22762",
@@ -11357,11 +27073,48 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Live performances",
+      "Live 8",
+      "London",
+      "Guest act: London Community Gospel Choir",
+      "Benefit concerts",
+      "Gospel",
       "Source: https://www.setlist.fm/setlist/madonna/2005/hyde-park-london-england-63d596c7.html",
       "Source: https://www.mad-eyes.net/tours/live-8/",
-      "Source: https://indielondon.co.uk/music/mu_live8_madonna_live.html"
+      "Source: https://indielondon.co.uk/music/mu_live8_madonna_live.html",
+      "2005",
+      "2000s",
+      "Co-subject artist: London Community Gospel Choir",
+      "Live collaborations",
+      "Charity concerts",
+      "Live 8 2005",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Live performances",
+        "Live 8",
+        "London",
+        "Guest act: London Community Gospel Choir",
+        "Benefit concerts",
+        "Gospel",
+        "Source: https://www.setlist.fm/setlist/madonna/2005/hyde-park-london-england-63d596c7.html",
+        "Source: https://www.mad-eyes.net/tours/live-8/",
+        "Source: https://indielondon.co.uk/music/mu_live8_madonna_live.html",
+        "2005",
+        "2000s",
+        "Co-subject artist: London Community Gospel Choir",
+        "Live collaborations",
+        "Charity concerts",
+        "Live 8 2005",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22763",
@@ -11381,10 +27134,57 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Books",
+      "Book: The English Roses",
+      "Children's books",
+      "Writing career",
+      "2003",
+      "2000s",
       "Source: https://www.theguardian.com/books/2003/mar/03/news.madonna",
-      "Source: https://www.madonna.com/blogs/news/the-adventures-of-abdi-press-release"
+      "Source: https://www.madonna.com/blogs/news/the-adventures-of-abdi-press-release",
+      "Cross-category: Books",
+      "Author: Madonna",
+      "Picture books",
+      "First publications",
+      "Primary subject: Madonna (author)"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Books",
+        "Book: The English Roses",
+        "Children's books",
+        "Writing career",
+        "2003",
+        "2000s",
+        "Source: https://www.theguardian.com/books/2003/mar/03/news.madonna",
+        "Source: https://www.madonna.com/blogs/news/the-adventures-of-abdi-press-release",
+        "Cross-category: Books",
+        "Author: Madonna",
+        "Picture books",
+        "First publications",
+        "Primary subject: Madonna (author)"
+      ],
+      "Literature": [
+        "Literature",
+        "Music",
+        "Madonna",
+        "Books",
+        "Book: The English Roses",
+        "Children's books",
+        "Writing career",
+        "2003",
+        "2000s",
+        "Source: https://www.theguardian.com/books/2003/mar/03/news.madonna",
+        "Source: https://www.madonna.com/blogs/news/the-adventures-of-abdi-press-release",
+        "Cross-category: Books",
+        "Author: Madonna",
+        "Picture books",
+        "First publications",
+        "Primary subject: Madonna (author)"
+      ]
+    }
   },
   {
     "id": "music_22764",
@@ -11404,10 +27204,57 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Books",
+      "Book: Lotsa de Casha",
+      "Children's books",
+      "Writing career",
+      "2005",
+      "2000s",
       "Source: https://www.mad-eyes.net/news/2004/04_11.htm",
-      "Source: https://www.madonna.com/blogs/news/madonnas-lotsa-de-casha-goes-on-sale-june-7th"
+      "Source: https://www.madonna.com/blogs/news/madonnas-lotsa-de-casha-goes-on-sale-june-7th",
+      "Cross-category: Books",
+      "Author: Madonna",
+      "June",
+      "Publication announcements",
+      "Primary subject: Madonna (author)"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Books",
+        "Book: Lotsa de Casha",
+        "Children's books",
+        "Writing career",
+        "2005",
+        "2000s",
+        "Source: https://www.mad-eyes.net/news/2004/04_11.htm",
+        "Source: https://www.madonna.com/blogs/news/madonnas-lotsa-de-casha-goes-on-sale-june-7th",
+        "Cross-category: Books",
+        "Author: Madonna",
+        "June",
+        "Publication announcements",
+        "Primary subject: Madonna (author)"
+      ],
+      "Literature": [
+        "Literature",
+        "Music",
+        "Madonna",
+        "Books",
+        "Book: Lotsa de Casha",
+        "Children's books",
+        "Writing career",
+        "2005",
+        "2000s",
+        "Source: https://www.mad-eyes.net/news/2004/04_11.htm",
+        "Source: https://www.madonna.com/blogs/news/madonnas-lotsa-de-casha-goes-on-sale-june-7th",
+        "Cross-category: Books",
+        "Author: Madonna",
+        "June",
+        "Publication announcements",
+        "Primary subject: Madonna (author)"
+      ]
+    }
   },
   {
     "id": "music_22765",
@@ -11427,10 +27274,49 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Song: Beautiful Stranger",
+      "Co-subject: William Orbit",
+      "Grammy Awards",
+      "Award winners",
+      "Film songs",
+      "2000",
+      "2000s",
       "Source: https://www.madonna.com/products/beautiful-stranger",
-      "Source: https://www.grammy.com/awards/categories/best-song-written-for-a-motion-picture-television-or-other-visual-media/2000/"
+      "Source: https://www.grammy.com/awards/categories/best-song-written-for-a-motion-picture-television-or-other-visual-media/2000/",
+      "Co-subject artist: William Orbit",
+      "Songwriter: William Orbit",
+      "Cross-category: Film",
+      "Film: Austin Powers: The Spy Who Shagged Me",
+      "Songwriting awards",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Awards",
+        "Song: Beautiful Stranger",
+        "Co-subject: William Orbit",
+        "Grammy Awards",
+        "Award winners",
+        "Film songs",
+        "2000",
+        "2000s",
+        "Source: https://www.madonna.com/products/beautiful-stranger",
+        "Source: https://www.grammy.com/awards/categories/best-song-written-for-a-motion-picture-television-or-other-visual-media/2000/",
+        "Co-subject artist: William Orbit",
+        "Songwriter: William Orbit",
+        "Cross-category: Film",
+        "Film: Austin Powers: The Spy Who Shagged Me",
+        "Songwriting awards",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: William Orbit"
+      ]
+    }
   },
   {
     "id": "music_22766",
@@ -11450,9 +27336,41 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
-      "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/"
+      "Song: Me Against the Music",
+      "Co-subject: Britney Spears",
+      "UK singles chart",
+      "Chart positions",
+      "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/",
+      "2003",
+      "2000s",
+      "Co-subject artist: Britney Spears",
+      "Featured artist: Madonna",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Me Against the Music",
+        "Co-subject: Britney Spears",
+        "UK singles chart",
+        "Chart positions",
+        "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/",
+        "2003",
+        "2000s",
+        "Co-subject artist: Britney Spears",
+        "Featured artist: Madonna",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Britney Spears"
+      ]
+    }
   },
   {
     "id": "music_22767",
@@ -11472,9 +27390,46 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
-      "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/"
+      "Song: Popular",
+      "UK singles chart",
+      "Top 10 singles",
+      "Chart records",
+      "2023",
+      "2024",
+      "2020s",
+      "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+      "Co-subject artist: The Weeknd",
+      "Co-subject artist: Playboi Carti",
+      "Chart milestones",
+      "TV programme: The Idol",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "UK charts",
+        "Song: Popular",
+        "UK singles chart",
+        "Top 10 singles",
+        "Chart records",
+        "2023",
+        "2024",
+        "2020s",
+        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+        "Co-subject artist: The Weeknd",
+        "Co-subject artist: Playboi Carti",
+        "Chart milestones",
+        "TV programme: The Idol",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: The Weeknd",
+        "Artist: Playboi Carti"
+      ]
+    }
   },
   {
     "id": "music_22768",
@@ -11494,9 +27449,53 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Soundtracks",
-      "Source: https://www.officialcharts.com/chart-news/the-weeknd-madonna-playboi-carti-top-official-trending-chart-with-popular/"
+      "Song: Popular",
+      "TV programme: The Idol",
+      "Co-subject: The Weeknd",
+      "Co-subject: Playboi Carti",
+      "Television soundtracks",
+      "Source: https://www.officialcharts.com/chart-news/the-weeknd-madonna-playboi-carti-top-official-trending-chart-with-popular/",
+      "2023",
+      "2020s",
+      "Cross-category: Television",
+      "Co-subject artist: The Weeknd",
+      "Co-subject artist: Playboi Carti",
+      "Soundtrack singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Soundtracks",
+        "Song: Popular",
+        "TV programme: The Idol",
+        "Co-subject: The Weeknd",
+        "Co-subject: Playboi Carti",
+        "Television soundtracks",
+        "Source: https://www.officialcharts.com/chart-news/the-weeknd-madonna-playboi-carti-top-official-trending-chart-with-popular/",
+        "2023",
+        "2020s",
+        "Cross-category: Television",
+        "Co-subject artist: The Weeknd",
+        "Co-subject artist: Playboi Carti",
+        "Soundtrack singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: The Weeknd",
+        "Artist: Playboi Carti"
+      ],
+      "Television": [
+        "Television",
+        "TV programme: The Idol",
+        "Television soundtracks",
+        "2023",
+        "2020s"
+      ]
+    }
   },
   {
     "id": "music_22769",
@@ -11516,9 +27515,45 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Collaborations",
-      "Source: https://www.officialcharts.com/chart-news/dua-lipa-announces-levitating-remix-featuring-madonna-and-missy-elliott__30336/"
+      "Song: Levitating",
+      "Co-subject: Dua Lipa",
+      "Co-subject: Missy Elliott",
+      "Remixes",
+      "2020",
+      "2020s",
+      "Source: https://www.officialcharts.com/chart-news/dua-lipa-announces-levitating-remix-featuring-madonna-and-missy-elliott__30336/",
+      "Co-subject artist: Dua Lipa",
+      "Co-subject artist: Missy Elliott",
+      "Featured artists",
+      "Dance remixes",
+      "Hip hop",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Collaborations",
+        "Song: Levitating",
+        "Co-subject: Dua Lipa",
+        "Co-subject: Missy Elliott",
+        "Remixes",
+        "2020",
+        "2020s",
+        "Source: https://www.officialcharts.com/chart-news/dua-lipa-announces-levitating-remix-featuring-madonna-and-missy-elliott__30336/",
+        "Co-subject artist: Dua Lipa",
+        "Co-subject artist: Missy Elliott",
+        "Featured artists",
+        "Dance remixes",
+        "Hip hop",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Dua Lipa"
+      ]
+    }
   },
   {
     "id": "music_22770",
@@ -11538,10 +27573,48 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Collaborations",
+      "Song: Levitating",
+      "Album: Club Future Nostalgia",
+      "Co-subject: Dua Lipa",
+      "Co-subject: Missy Elliott",
+      "Remix albums",
       "Source: https://www.thelineofbestfit.com/news/latest-news/dua-lipa-missy-elliott-madonna-the-blessed-madonna-remix-levitating",
-      "Source: https://store.warnermusic.com.au/products/future-nostalgia-2cd"
+      "Source: https://store.warnermusic.com.au/products/future-nostalgia-2cd",
+      "2020",
+      "2020s",
+      "Co-subject artist: Dua Lipa",
+      "Co-subject artist: Missy Elliott",
+      "Dance music",
+      "Featured artists",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Collaborations",
+        "Song: Levitating",
+        "Album: Club Future Nostalgia",
+        "Co-subject: Dua Lipa",
+        "Co-subject: Missy Elliott",
+        "Remix albums",
+        "Source: https://www.thelineofbestfit.com/news/latest-news/dua-lipa-missy-elliott-madonna-the-blessed-madonna-remix-levitating",
+        "Source: https://store.warnermusic.com.au/products/future-nostalgia-2cd",
+        "2020",
+        "2020s",
+        "Co-subject artist: Dua Lipa",
+        "Co-subject artist: Missy Elliott",
+        "Dance music",
+        "Featured artists",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Dua Lipa",
+        "Artist: Missy Elliott"
+      ]
+    }
   },
   {
     "id": "music_22771",
@@ -11561,9 +27634,34 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Missing-word titles",
-      "Source: https://www.madonna.com/products/something-to-remember"
+      "Song: Love Don't Live Here Anymore",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.madonna.com/products/something-to-remember",
+      "1980s",
+      "Cover versions",
+      "Original artist: Rose Royce",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Missing-word titles",
+        "Song: Love Don't Live Here Anymore",
+        "Missing words",
+        "Song titles",
+        "Source: https://www.madonna.com/products/something-to-remember",
+        "1980s",
+        "Cover versions",
+        "Original artist: Rose Royce",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22772",
@@ -11583,9 +27681,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Missing-word titles",
-      "Source: https://www.madonna.com/products/american-life"
+      "Album: American Life",
+      "Song: Nobody Knows Me",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.madonna.com/products/american-life",
+      "2003",
+      "2000s",
+      "Album tracks",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Missing-word titles",
+        "Album: American Life",
+        "Song: Nobody Knows Me",
+        "Missing words",
+        "Song titles",
+        "Source: https://www.madonna.com/products/american-life",
+        "2003",
+        "2000s",
+        "Album tracks",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22773",
@@ -11605,9 +27730,36 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Missing-word titles",
-      "Source: https://www.madonna.com/products/american-life"
+      "Album: American Life",
+      "Song: Love Profusion",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.madonna.com/products/american-life",
+      "2003",
+      "2000s",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Missing-word titles",
+        "Album: American Life",
+        "Song: Love Profusion",
+        "Missing words",
+        "Song titles",
+        "Source: https://www.madonna.com/products/american-life",
+        "2003",
+        "2000s",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22774",
@@ -11627,9 +27779,38 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Missing-word titles",
-      "Source: https://www.madonna.com/products/mdna"
+      "Album: MDNA",
+      "Song: Beautiful Killer",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.madonna.com/products/mdna",
+      "2012",
+      "2010s",
+      "Deluxe editions",
+      "Bonus tracks",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Missing-word titles",
+        "Album: MDNA",
+        "Song: Beautiful Killer",
+        "Missing words",
+        "Song titles",
+        "Source: https://www.madonna.com/products/mdna",
+        "2012",
+        "2010s",
+        "Deluxe editions",
+        "Bonus tracks",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22775",
@@ -11649,15 +27830,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Missing-word titles",
-      "Source: https://www.madonna.com/products/rebel-heart"
+      "Album: Rebel Heart",
+      "Song: Borrowed Time",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.madonna.com/products/rebel-heart",
+      "2015",
+      "2010s",
+      "Deluxe editions",
+      "Bonus tracks",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Missing-word titles",
+        "Album: Rebel Heart",
+        "Song: Borrowed Time",
+        "Missing words",
+        "Song titles",
+        "Source: https://www.madonna.com/products/rebel-heart",
+        "2015",
+        "2010s",
+        "Deluxe editions",
+        "Bonus tracks",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22776",
     "category": "Music",
     "topic": "Madonna",
-    "question": "Complete the title of the Madonna song from the super deluxe edition of Rebel Heart: Graffiti ___.",
+    "question": "Complete the title of a bonus track from the super deluxe edition of Madonna's 2015 studio album: Graffiti ___.",
     "answers": [
       "Heart",
       "Soul",
@@ -11671,9 +27881,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Missing-word titles",
-      "Source: https://www.madonna.com/products/rebel-heart"
+      "Album: Rebel Heart",
+      "Song: Graffiti Heart",
+      "Deluxe editions",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.madonna.com/products/rebel-heart",
+      "2015",
+      "2010s",
+      "Super deluxe editions",
+      "Bonus tracks",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Missing-word titles",
+        "Album: Rebel Heart",
+        "Song: Graffiti Heart",
+        "Deluxe editions",
+        "Missing words",
+        "Song titles",
+        "Source: https://www.madonna.com/products/rebel-heart",
+        "2015",
+        "2010s",
+        "Super deluxe editions",
+        "Bonus tracks",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22777",
@@ -11693,10 +27934,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
+      "Album: MDNA",
+      "Song: Give Me All Your Luvin'",
+      "Remix: Party Rock Remix",
+      "Co-subject: LMFAO",
+      "Deluxe editions",
       "Source: https://www.madonna.com/products/mdna",
-      "Source: https://open.spotify.com/album/10Yq0ZAIq7QWclNqD6ZV3m"
+      "Source: https://open.spotify.com/album/10Yq0ZAIq7QWclNqD6ZV3m",
+      "2012",
+      "2010s",
+      "Co-subject artist: LMFAO",
+      "Dance music",
+      "Featured artists",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Remixes",
+        "Album: MDNA",
+        "Song: Give Me All Your Luvin'",
+        "Remix: Party Rock Remix",
+        "Co-subject: LMFAO",
+        "Deluxe editions",
+        "Source: https://www.madonna.com/products/mdna",
+        "Source: https://open.spotify.com/album/10Yq0ZAIq7QWclNqD6ZV3m",
+        "2012",
+        "2010s",
+        "Co-subject artist: LMFAO",
+        "Dance music",
+        "Featured artists",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22778",
@@ -11716,10 +27991,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
+      "Song: Frozen",
+      "Remixer: Sickick",
+      "TikTok",
+      "Viral recordings",
+      "2021",
+      "2020s",
       "Source: https://www.madonna.com/blogs/news/tagged/may_2022",
-      "Source: https://www.thefader.com/2022/03/03/fireboy-dml-sickick-remix-madonna-frozen"
+      "Source: https://www.thefader.com/2022/03/03/fireboy-dml-sickick-remix-madonna-frozen",
+      "Co-subject artist: Sickick",
+      "Remixing credits",
+      "Social media",
+      "Viral remixes",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Remixes",
+        "Song: Frozen",
+        "Remixer: Sickick",
+        "TikTok",
+        "Viral recordings",
+        "2021",
+        "2020s",
+        "Source: https://www.madonna.com/blogs/news/tagged/may_2022",
+        "Source: https://www.thefader.com/2022/03/03/fireboy-dml-sickick-remix-madonna-frozen",
+        "Co-subject artist: Sickick",
+        "Remixing credits",
+        "Social media",
+        "Viral remixes",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22779",
@@ -11739,10 +28048,45 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Collaborations",
+      "Song: Frozen",
+      "Co-subject: Sickick",
+      "Co-subject: Fireboy DML",
+      "Remixes",
+      "2022",
+      "2020s",
       "Source: https://www.madonna.com/blogs/news/tagged/may_2022",
-      "Source: https://pitchfork.com/news/madonna-teams-with-sickick-and-fireboy-dml-for-new-frozen-remix/"
+      "Source: https://pitchfork.com/news/madonna-teams-with-sickick-and-fireboy-dml-for-new-frozen-remix/",
+      "Co-subject artist: Sickick",
+      "Co-subject artist: Fireboy DML",
+      "Featured artists",
+      "March",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Collaborations",
+        "Song: Frozen",
+        "Co-subject: Sickick",
+        "Co-subject: Fireboy DML",
+        "Remixes",
+        "2022",
+        "2020s",
+        "Source: https://www.madonna.com/blogs/news/tagged/may_2022",
+        "Source: https://pitchfork.com/news/madonna-teams-with-sickick-and-fireboy-dml-for-new-frozen-remix/",
+        "Co-subject artist: Sickick",
+        "Co-subject artist: Fireboy DML",
+        "Featured artists",
+        "March",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Sickick"
+      ]
+    }
   },
   {
     "id": "music_22780",
@@ -11762,11 +28106,49 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Collaborations",
+      "Song: Frozen",
+      "Co-subject: Sickick",
+      "Co-subject: 070 Shake",
+      "Remixes",
+      "2022",
+      "2020s",
       "Source: https://www.madonna.com/blogs/news/tagged/may_2022",
       "Source: https://music.apple.com/us/song/1616198217",
-      "Source: https://musicbrainz.org/release/154ff325-e451-4f9c-b1c5-e05dc4a05184"
+      "Source: https://musicbrainz.org/release/154ff325-e451-4f9c-b1c5-e05dc4a05184",
+      "Co-subject artist: Sickick",
+      "Co-subject artist: 070 Shake",
+      "Featured artists",
+      "March",
+      "Release dates",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Collaborations",
+        "Song: Frozen",
+        "Co-subject: Sickick",
+        "Co-subject: 070 Shake",
+        "Remixes",
+        "2022",
+        "2020s",
+        "Source: https://www.madonna.com/blogs/news/tagged/may_2022",
+        "Source: https://music.apple.com/us/song/1616198217",
+        "Source: https://musicbrainz.org/release/154ff325-e451-4f9c-b1c5-e05dc4a05184",
+        "Co-subject artist: Sickick",
+        "Co-subject artist: 070 Shake",
+        "Featured artists",
+        "March",
+        "Release dates",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Sickick"
+      ]
+    }
   },
   {
     "id": "music_22781",
@@ -11786,10 +28168,42 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Collaborations",
+      "Song: Material Gworrllllllll",
+      "Co-subject: Saucy Santana",
+      "2022",
+      "2020s",
       "Source: https://www.madonna.com/blogs/news?page=5",
-      "Source: https://www.madonna.com/blogs/news/madonna-saucy-santana-release-material-gworrlllllll"
+      "Source: https://www.madonna.com/blogs/news/madonna-saucy-santana-release-material-gworrlllllll",
+      "Co-subject artist: Saucy Santana",
+      "Featured artists",
+      "Hip hop",
+      "August",
+      "Singles",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Collaborations",
+        "Song: Material Gworrllllllll",
+        "Co-subject: Saucy Santana",
+        "2022",
+        "2020s",
+        "Source: https://www.madonna.com/blogs/news?page=5",
+        "Source: https://www.madonna.com/blogs/news/madonna-saucy-santana-release-material-gworrlllllll",
+        "Co-subject artist: Saucy Santana",
+        "Featured artists",
+        "Hip hop",
+        "August",
+        "Singles",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22782",
@@ -11809,9 +28223,40 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Collaborations",
-      "Source: https://www.madonna.com/blogs/news/madonna-releases-new-hung-up-remix-featuring-tokischa"
+      "Song: Hung Up",
+      "Co-subject: Tokischa",
+      "Remixes",
+      "2022",
+      "2020s",
+      "Source: https://www.madonna.com/blogs/news/madonna-releases-new-hung-up-remix-featuring-tokischa",
+      "Co-subject artist: Tokischa",
+      "Featured artists",
+      "Latin music",
+      "Remix versions",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Collaborations",
+        "Song: Hung Up",
+        "Co-subject: Tokischa",
+        "Remixes",
+        "2022",
+        "2020s",
+        "Source: https://www.madonna.com/blogs/news/madonna-releases-new-hung-up-remix-featuring-tokischa",
+        "Co-subject artist: Tokischa",
+        "Featured artists",
+        "Latin music",
+        "Remix versions",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22783",
@@ -11831,9 +28276,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
-      "Source: https://www.grammy.com/albums/confessions-ii/"
+      "Album: Confessions II",
+      "Grammy Awards",
+      "Best Dance/Electronic Album",
+      "Award nominations",
+      "2027",
+      "2026",
+      "2020s",
+      "Source: https://www.grammy.com/albums/confessions-ii/",
+      "Dance music",
+      "Electronic music",
+      "Album awards",
+      "Award announcements",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Awards",
+        "Album: Confessions II",
+        "Grammy Awards",
+        "Best Dance/Electronic Album",
+        "Award nominations",
+        "2027",
+        "2026",
+        "2020s",
+        "Source: https://www.grammy.com/albums/confessions-ii/",
+        "Dance music",
+        "Electronic music",
+        "Album awards",
+        "Award announcements",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22784",
@@ -11853,11 +28333,49 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Song: Bring Your Love",
+      "Grammy Awards",
+      "Best Pop Duo/Group Performance",
+      "Award nominations",
+      "2027",
+      "2026",
+      "2020s",
       "Source: https://www.grammy.com/songs/bring-your-love/",
       "Source: https://www.grammy.com/albums/confessions-ii/",
-      "Source: https://www.grammy.com/artists/madonna/5068/"
+      "Source: https://www.grammy.com/artists/madonna/5068/",
+      "Co-subject artist: Sabrina Carpenter",
+      "Duets",
+      "Pop music",
+      "Award announcements",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Awards",
+        "Song: Bring Your Love",
+        "Grammy Awards",
+        "Best Pop Duo/Group Performance",
+        "Award nominations",
+        "2027",
+        "2026",
+        "2020s",
+        "Source: https://www.grammy.com/songs/bring-your-love/",
+        "Source: https://www.grammy.com/albums/confessions-ii/",
+        "Source: https://www.grammy.com/artists/madonna/5068/",
+        "Co-subject artist: Sabrina Carpenter",
+        "Duets",
+        "Pop music",
+        "Award announcements",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Sabrina Carpenter"
+      ]
+    }
   },
   {
     "id": "music_22785",
@@ -11877,11 +28395,50 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Album: Confessions II",
+      "Song: I Feel So Free",
+      "Grammy Awards",
+      "Best Dance/Electronic Recording",
+      "Award nominations",
+      "2027",
+      "2026",
+      "2020s",
       "Source: https://www.grammy.com/songs/i-feel-so-free/",
       "Source: https://www.grammy.com/albums/confessions-ii/",
-      "Source: https://www.grammy.com/artists/madonna/5068/"
+      "Source: https://www.grammy.com/artists/madonna/5068/",
+      "Dance music",
+      "Electronic music",
+      "Recording awards",
+      "Award announcements",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Awards",
+        "Album: Confessions II",
+        "Song: I Feel So Free",
+        "Grammy Awards",
+        "Best Dance/Electronic Recording",
+        "Award nominations",
+        "2027",
+        "2026",
+        "2020s",
+        "Source: https://www.grammy.com/songs/i-feel-so-free/",
+        "Source: https://www.grammy.com/albums/confessions-ii/",
+        "Source: https://www.grammy.com/artists/madonna/5068/",
+        "Dance music",
+        "Electronic music",
+        "Recording awards",
+        "Award announcements",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22786",
@@ -11901,9 +28458,44 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
-      "Source: https://www.grammy.com/songs/danceteria/"
+      "Album: Confessions II",
+      "Song: Danceteria",
+      "Grammy Awards",
+      "Best Dance Pop Recording",
+      "Award nominations",
+      "2027",
+      "2026",
+      "2020s",
+      "Source: https://www.grammy.com/songs/danceteria/",
+      "Dance pop",
+      "Recording awards",
+      "Award announcements",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Awards",
+        "Album: Confessions II",
+        "Song: Danceteria",
+        "Grammy Awards",
+        "Best Dance Pop Recording",
+        "Award nominations",
+        "2027",
+        "2026",
+        "2020s",
+        "Source: https://www.grammy.com/songs/danceteria/",
+        "Dance pop",
+        "Recording awards",
+        "Award announcements",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna"
+      ]
+    }
   },
   {
     "id": "music_22787",
@@ -11923,9 +28515,50 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
-      "Source: https://www.grammy.com/songs/danceteria/"
+      "Song: Danceteria",
+      "Producer: Jacques Lu Cont",
+      "Producer: Cirkut",
+      "Producer: Andrew Watt",
+      "Recording credits",
+      "Source: https://www.grammy.com/songs/danceteria/",
+      "2026",
+      "2020s",
+      "Co-subject artist: Stuart Price",
+      "Alias: Jacques Lu Cont",
+      "Co-subject artist: Cirkut",
+      "Co-subject artist: Andrew Watt",
+      "Production partnerships",
+      "Album: Confessions II",
+      "Primary subject: Madonna",
+      "US music"
     ],
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Madonna",
+        "Production",
+        "Song: Danceteria",
+        "Producer: Jacques Lu Cont",
+        "Producer: Cirkut",
+        "Producer: Andrew Watt",
+        "Recording credits",
+        "Source: https://www.grammy.com/songs/danceteria/",
+        "2026",
+        "2020s",
+        "Co-subject artist: Stuart Price",
+        "Alias: Jacques Lu Cont",
+        "Co-subject artist: Cirkut",
+        "Co-subject artist: Andrew Watt",
+        "Production partnerships",
+        "Album: Confessions II",
+        "Primary subject: Madonna",
+        "US music",
+        "Artist: Madonna",
+        "Artist: Jacques Lu Cont",
+        "Artist: Stuart Price"
+      ]
+    }
   },
   {
     "id": "musicpic_00370",
@@ -11941,16 +28574,46 @@ const questions = [
     "correctAnswer": "Madonna",
     "difficulty": "Easy",
     "tags": [
-      "Madonna",
       "Music",
       "Picture Identification",
       "Picture Round",
-      "Artist: Madonna"
+      "Depicted person: Madonna",
+      "Tour: Celebration Tour",
+      "Venue: The O2",
+      "London",
+      "Acoustic guitar",
+      "Concert photography",
+      "2023",
+      "2020s",
+      "Primary subject: Madonna",
+      "Live performances",
+      "UK concerts",
+      "Named subject exclusion: Madonna",
+      "US music"
     ],
     "picture": {
       "file": "pp_664d473f142b.jpg"
     },
-    "dailyEligible": true
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Picture Identification",
+        "Picture Round",
+        "Depicted person: Madonna",
+        "Tour: Celebration Tour",
+        "Venue: The O2",
+        "London",
+        "Acoustic guitar",
+        "Concert photography",
+        "2023",
+        "2020s",
+        "Primary subject: Madonna",
+        "Live performances",
+        "UK concerts",
+        "Named subject exclusion: Madonna",
+        "US music"
+      ]
+    }
   }
 ];
-module.exports = questions;
