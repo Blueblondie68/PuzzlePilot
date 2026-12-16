@@ -21,8 +21,39 @@ module.exports = [
             "Film: Horrible Bosses",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses",
+            "Film",
+            "Comedy films",
+            "Black comedy",
+            "Crime comedy",
+            "American films",
+            "2010s",
+            "Character: Julia Harris",
+            "Dentistry",
+            "Dentist",
+            "Occupations",
+            "Workplace relationships",
+            "Character: Dale Arbus"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Horrible Bosses",
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses",
+                "2011",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Black comedy",
+                "Crime comedy",
+                "American films",
+                "2010s",
+                "Character: Julia Harris",
+                "Occupations",
+                "Workplace relationships",
+                "Character: Dale Arbus"
+            ]
+        }
     },
     {
         "id": "film_15783",
@@ -43,7 +74,45 @@ module.exports = [
             "Film: Horrible Bosses",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses"
+            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses",
+            "Film",
+            "Comedy films",
+            "Black comedy",
+            "Crime comedy",
+            "American films",
+            "2010s",
+            "Character: Bobby Pellit",
+            "Character: Jack Pellit",
+            "Character: Kurt Buckman",
+            "Family businesses",
+            "Father–son relationships",
+            "Employers",
+            "Workplace succession"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Horrible Bosses",
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses",
+                "2011",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Black comedy",
+                "Crime comedy",
+                "American films",
+                "2010s",
+                "Character: Jack Pellit",
+                "Character: Kurt Buckman",
+                "Family businesses",
+                "Father–son relationships",
+                "Employers",
+                "Workplace succession"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15784",
+            "film_15786"
         ]
     },
     {
@@ -65,7 +134,43 @@ module.exports = [
             "Film: Horrible Bosses",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses"
+            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses",
+            "Film",
+            "Comedy films",
+            "Black comedy",
+            "Crime comedy",
+            "American films",
+            "2010s",
+            "Character: Dave Harken",
+            "Character: Bobby Pellit",
+            "Fictional murders",
+            "Villains",
+            "Crime plots"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Horrible Bosses",
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses",
+                "2011",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Black comedy",
+                "Crime comedy",
+                "American films",
+                "2010s",
+                "Character: Bobby Pellit",
+                "Fictional murders",
+                "Villains",
+                "Crime plots"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15783",
+            "film_15785",
+            "film_16024",
+            "film_16026"
         ]
     },
     {
@@ -87,7 +192,40 @@ module.exports = [
             "Film: Horrible Bosses",
             "2011",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses"
+            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses",
+            "Film",
+            "Comedy films",
+            "Black comedy",
+            "Crime comedy",
+            "American films",
+            "2010s",
+            "Character: Dave Harken",
+            "Character: Nick Hendricks",
+            "Actor: Kevin Spacey",
+            "Screen performances",
+            "Employers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Horrible Bosses",
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses",
+                "2011",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Black comedy",
+                "Crime comedy",
+                "American films",
+                "2010s",
+                "Character: Dave Harken",
+                "Character: Nick Hendricks",
+                "Screen performances",
+                "Employers"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15784"
         ]
     },
     {
@@ -109,7 +247,38 @@ module.exports = [
             "Film: Horrible Bosses",
             "2011",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses"
+            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses",
+            "Film",
+            "Comedy films",
+            "Black comedy",
+            "Crime comedy",
+            "American films",
+            "2010s",
+            "Character: Bobby Pellit",
+            "Actor: Colin Farrell",
+            "Screen performances",
+            "Employers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Horrible Bosses",
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses",
+                "2011",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Black comedy",
+                "Crime comedy",
+                "American films",
+                "2010s",
+                "Character: Bobby Pellit",
+                "Screen performances",
+                "Employers"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15783"
         ]
     },
     {
@@ -131,7 +300,42 @@ module.exports = [
             "Film: Horrible Bosses",
             "2011",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses"
+            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses",
+            "Film",
+            "Comedy films",
+            "Black comedy",
+            "Crime comedy",
+            "American films",
+            "2010s",
+            "Character: Julia Harris",
+            "Character: Dale Arbus",
+            "Actor: Jennifer Aniston",
+            "Screen performances",
+            "Dentistry",
+            "Employers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Horrible Bosses",
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses",
+                "2011",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Black comedy",
+                "Crime comedy",
+                "American films",
+                "2010s",
+                "Character: Julia Harris",
+                "Character: Dale Arbus",
+                "Screen performances",
+                "Dentistry",
+                "Employers"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16027"
         ]
     },
     {
@@ -153,8 +357,38 @@ module.exports = [
             "Film: Horrible Bosses",
             "2011",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses",
+            "Film",
+            "Comedy films",
+            "Black comedy",
+            "Crime comedy",
+            "American films",
+            "2010s",
+            "Character: Dean Jones",
+            "Alias: Motherfucker Jones",
+            "Actor: Jamie Foxx",
+            "Screen performances",
+            "Criminal advisers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Horrible Bosses",
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses",
+                "2011",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Black comedy",
+                "Crime comedy",
+                "American films",
+                "2010s",
+                "Character: Dean Jones",
+                "Alias: Motherfucker Jones",
+                "Screen performances",
+                "Criminal advisers"
+            ]
+        }
     },
     {
         "id": "film_15789",
@@ -175,8 +409,34 @@ module.exports = [
             "Film: Horrible Bosses",
             "2011",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses",
+            "Film",
+            "Comedy films",
+            "Black comedy",
+            "Crime comedy",
+            "American films",
+            "2010s",
+            "Director: Seth Gordon",
+            "Film direction",
+            "Filmmakers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Horrible Bosses",
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses",
+                "2011",
+                "Production",
+                "Film",
+                "Comedy films",
+                "Black comedy",
+                "Crime comedy",
+                "American films",
+                "2010s",
+                "Film direction",
+                "Filmmakers"
+            ]
+        }
     },
     {
         "id": "film_15790",
@@ -197,7 +457,43 @@ module.exports = [
             "Film: Horrible Bosses",
             "2011",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses"
+            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses",
+            "Film",
+            "Comedy films",
+            "Black comedy",
+            "Crime comedy",
+            "American films",
+            "2010s",
+            "Composer: Christopher Lennertz",
+            "Film scores",
+            "Film music",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Horrible Bosses",
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses",
+                "2011",
+                "Music",
+                "Film",
+                "Comedy films",
+                "Black comedy",
+                "Crime comedy",
+                "American films",
+                "2010s",
+                "Film scores",
+                "Film music",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16029"
         ]
     },
     {
@@ -219,8 +515,44 @@ module.exports = [
             "Film: Horrible Bosses 2",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses_2",
+            "Film",
+            "Comedy films",
+            "Black comedy",
+            "Crime comedy",
+            "American films",
+            "2010s",
+            "Film sequels",
+            "Shower Buddy",
+            "Shower heads",
+            "Inventions",
+            "Entrepreneurship",
+            "Character: Nick Hendricks",
+            "Character: Kurt Buckman",
+            "Character: Dale Arbus"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Horrible Bosses 2",
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses 2",
+                "2014",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Black comedy",
+                "Crime comedy",
+                "American films",
+                "2010s",
+                "Film sequels",
+                "Shower heads",
+                "Inventions",
+                "Entrepreneurship",
+                "Character: Nick Hendricks",
+                "Character: Kurt Buckman",
+                "Character: Dale Arbus"
+            ]
+        }
     },
     {
         "id": "film_15792",
@@ -241,7 +573,47 @@ module.exports = [
             "Film: Horrible Bosses 2",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses_2"
+            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses_2",
+            "Film",
+            "Comedy films",
+            "Black comedy",
+            "Crime comedy",
+            "American films",
+            "2010s",
+            "Film sequels",
+            "Character: Rex Hanson",
+            "Character: Nick Hendricks",
+            "Character: Kurt Buckman",
+            "Character: Dale Arbus",
+            "Kidnapping",
+            "Ransom",
+            "Crime plots"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Horrible Bosses 2",
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses 2",
+                "2014",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Black comedy",
+                "Crime comedy",
+                "American films",
+                "2010s",
+                "Film sequels",
+                "Character: Nick Hendricks",
+                "Character: Kurt Buckman",
+                "Character: Dale Arbus",
+                "Kidnapping",
+                "Ransom",
+                "Crime plots"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15793",
+            "film_15795"
         ]
     },
     {
@@ -263,7 +635,44 @@ module.exports = [
             "Film: Horrible Bosses 2",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses_2"
+            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses_2",
+            "Film",
+            "Comedy films",
+            "Black comedy",
+            "Crime comedy",
+            "American films",
+            "2010s",
+            "Film sequels",
+            "Character: Rex Hanson",
+            "Staged kidnappings",
+            "Kidnapping",
+            "Ransom",
+            "Crime plots",
+            "Deception"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Horrible Bosses 2",
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses 2",
+                "2014",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Black comedy",
+                "Crime comedy",
+                "American films",
+                "2010s",
+                "Film sequels",
+                "Character: Rex Hanson",
+                "Kidnapping",
+                "Ransom",
+                "Crime plots",
+                "Deception"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15792"
         ]
     },
     {
@@ -285,7 +694,42 @@ module.exports = [
             "Film: Horrible Bosses 2",
             "2014",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses_2"
+            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses_2",
+            "Film",
+            "Comedy films",
+            "Black comedy",
+            "Crime comedy",
+            "American films",
+            "2010s",
+            "Film sequels",
+            "Character: Bert Hanson",
+            "Actor: Christoph Waltz",
+            "Screen performances",
+            "Investors",
+            "Business"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Horrible Bosses 2",
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses 2",
+                "2014",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Black comedy",
+                "Crime comedy",
+                "American films",
+                "2010s",
+                "Film sequels",
+                "Character: Bert Hanson",
+                "Screen performances",
+                "Investors",
+                "Business"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15795"
         ]
     },
     {
@@ -307,7 +751,43 @@ module.exports = [
             "Film: Horrible Bosses 2",
             "2014",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses_2"
+            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses_2",
+            "Film",
+            "Comedy films",
+            "Black comedy",
+            "Crime comedy",
+            "American films",
+            "2010s",
+            "Film sequels",
+            "Character: Rex Hanson",
+            "Character: Bert Hanson",
+            "Actor: Chris Pine",
+            "Screen performances",
+            "Father–son relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Horrible Bosses 2",
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses 2",
+                "2014",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Black comedy",
+                "Crime comedy",
+                "American films",
+                "2010s",
+                "Film sequels",
+                "Character: Rex Hanson",
+                "Character: Bert Hanson",
+                "Screen performances",
+                "Father–son relationships"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15792",
+            "film_15794"
         ]
     },
     {
@@ -329,8 +809,40 @@ module.exports = [
             "Film: Horrible Bosses 2",
             "2014",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses_2",
+            "Film",
+            "Comedy films",
+            "Black comedy",
+            "Crime comedy",
+            "American films",
+            "2010s",
+            "Film sequels",
+            "Character: Stacy Arbus",
+            "Character: Dale Arbus",
+            "Actor: Lindsay Sloane",
+            "Screen performances",
+            "Marriage"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Horrible Bosses 2",
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses 2",
+                "2014",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Black comedy",
+                "Crime comedy",
+                "American films",
+                "2010s",
+                "Film sequels",
+                "Character: Stacy Arbus",
+                "Character: Dale Arbus",
+                "Screen performances",
+                "Marriage"
+            ]
+        }
     },
     {
         "id": "film_15797",
@@ -351,8 +863,36 @@ module.exports = [
             "Film: Horrible Bosses 2",
             "2014",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses_2",
+            "Film",
+            "Comedy films",
+            "Black comedy",
+            "Crime comedy",
+            "American films",
+            "2010s",
+            "Film sequels",
+            "Director: Sean Anders",
+            "Film direction",
+            "Filmmakers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Horrible Bosses 2",
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses 2",
+                "2014",
+                "Production",
+                "Film",
+                "Comedy films",
+                "Black comedy",
+                "Crime comedy",
+                "American films",
+                "2010s",
+                "Film sequels",
+                "Film direction",
+                "Filmmakers"
+            ]
+        }
     },
     {
         "id": "film_16024",
@@ -373,7 +913,43 @@ module.exports = [
             "Film: Horrible Bosses",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses"
+            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses",
+            "Film",
+            "Comedy films",
+            "Black comedy",
+            "Crime comedy",
+            "American films",
+            "2010s",
+            "Character: Dave Harken",
+            "Character: Dale Arbus",
+            "Food allergies",
+            "Peanuts",
+            "Peanut allergy",
+            "Allergic reactions",
+            "Medical emergencies"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Horrible Bosses",
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses",
+                "2011",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Black comedy",
+                "Crime comedy",
+                "American films",
+                "2010s",
+                "Character: Dave Harken",
+                "Character: Dale Arbus",
+                "Food allergies",
+                "Allergic reactions",
+                "Medical emergencies"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15784"
         ]
     },
     {
@@ -395,8 +971,38 @@ module.exports = [
             "Film: Horrible Bosses",
             "2011",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses",
+            "Film",
+            "Comedy films",
+            "Black comedy",
+            "Crime comedy",
+            "American films",
+            "2010s",
+            "Character: Jack Pellit",
+            "Character: Kurt Buckman",
+            "Actor: Donald Sutherland",
+            "Screen performances",
+            "Employers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Horrible Bosses",
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses",
+                "2011",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Black comedy",
+                "Crime comedy",
+                "American films",
+                "2010s",
+                "Character: Jack Pellit",
+                "Character: Kurt Buckman",
+                "Screen performances",
+                "Employers"
+            ]
+        }
     },
     {
         "id": "film_16026",
@@ -417,7 +1023,40 @@ module.exports = [
             "Film: Horrible Bosses",
             "2011",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses"
+            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses",
+            "Film",
+            "Comedy films",
+            "Black comedy",
+            "Crime comedy",
+            "American films",
+            "2010s",
+            "Character: Rhonda Harken",
+            "Character: Dave Harken",
+            "Actor: Julie Bowen",
+            "Screen performances",
+            "Marriage"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Horrible Bosses",
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses",
+                "2011",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Black comedy",
+                "Crime comedy",
+                "American films",
+                "2010s",
+                "Character: Rhonda Harken",
+                "Character: Dave Harken",
+                "Screen performances",
+                "Marriage"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15784"
         ]
     },
     {
@@ -439,7 +1078,45 @@ module.exports = [
             "Film: Horrible Bosses",
             "2011",
             "Awards",
-            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses"
+            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses",
+            "Film",
+            "Comedy films",
+            "Black comedy",
+            "Crime comedy",
+            "American films",
+            "2010s",
+            "Actor: Jennifer Aniston",
+            "Character: Julia Harris",
+            "MTV Movie Awards",
+            "Best On-Screen Dirtbag",
+            "2012",
+            "Film awards",
+            "Acting awards",
+            "Source: https://www.prnewswire.com/news-releases/2012-mtv-movie-awards-unleashes-unexpected-wins-and-outrageous-star-studded-moments-including-generation-award-winner-johnny-depps-epic-on-stage-performance-with-the-black-keys-156935045.html"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Horrible Bosses",
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses",
+                "2011",
+                "Awards",
+                "Film",
+                "Comedy films",
+                "Black comedy",
+                "Crime comedy",
+                "American films",
+                "2010s",
+                "Character: Julia Harris",
+                "MTV Movie Awards",
+                "Best On-Screen Dirtbag",
+                "2012",
+                "Film awards",
+                "Acting awards"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15787"
         ]
     },
     {
@@ -461,8 +1138,38 @@ module.exports = [
             "Film: Horrible Bosses 2",
             "2014",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses_2",
+            "Film",
+            "Comedy films",
+            "Black comedy",
+            "Crime comedy",
+            "American films",
+            "2010s",
+            "Film sequels",
+            "Character: Detective Hatcher",
+            "Actor: Jonathan Banks",
+            "Screen performances",
+            "Police detectives"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Horrible Bosses 2",
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses 2",
+                "2014",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Black comedy",
+                "Crime comedy",
+                "American films",
+                "2010s",
+                "Film sequels",
+                "Character: Detective Hatcher",
+                "Screen performances",
+                "Police detectives"
+            ]
+        }
     },
     {
         "id": "film_16029",
@@ -483,7 +1190,298 @@ module.exports = [
             "Film: Horrible Bosses 2",
             "2014",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses_2"
+            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses_2",
+            "Film",
+            "Comedy films",
+            "Black comedy",
+            "Crime comedy",
+            "American films",
+            "2010s",
+            "Film sequels",
+            "Composer: Christopher Lennertz",
+            "Film scores",
+            "Film music",
+            "Soundtracks",
+            "Returning crew"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Horrible Bosses 2",
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses 2",
+                "2014",
+                "Music",
+                "Film",
+                "Comedy films",
+                "Black comedy",
+                "Crime comedy",
+                "American films",
+                "2010s",
+                "Film sequels",
+                "Film scores",
+                "Film music",
+                "Soundtracks",
+                "Returning crew"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15790"
         ]
+    },
+    {
+        "id": "film_16392",
+        "question": "Which Spoon song plays over Nick’s early-morning arrival at work at the start of Horrible Bosses?",
+        "answers": [
+            "The Way We Get By",
+            "The Underdog",
+            "You Got Yr. Cherry Bomb",
+            "I Turn My Camera On"
+        ],
+        "correctAnswer": "The Underdog",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Horrible Bosses",
+        "category": "Film",
+        "tags": [
+            "Horrible Bosses franchise",
+            "Film: Horrible Bosses",
+            "2011",
+            "Music",
+            "Source: https://www.whatsong.org/movie/horrible-bosses",
+            "Film",
+            "Comedy films",
+            "Black comedy",
+            "Crime comedy",
+            "American films",
+            "2010s",
+            "Artist: Spoon",
+            "Song: The Underdog",
+            "Film music",
+            "Soundtracks",
+            "Rock music",
+            "Opening scenes",
+            "Character: Nick Hendricks",
+            "Comnidyne",
+            "Source: https://soundtrackradar.com/soundtrack-horrible-bosses/"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Horrible Bosses",
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses",
+                "2011",
+                "Music",
+                "Film",
+                "Comedy films",
+                "Black comedy",
+                "Crime comedy",
+                "American films",
+                "2010s",
+                "Artist: Spoon",
+                "Film music",
+                "Soundtracks",
+                "Rock music",
+                "Opening scenes",
+                "Character: Nick Hendricks",
+                "Comnidyne"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "Artist: Spoon",
+                "Rock music",
+                "2010s"
+            ]
+        }
+    },
+    {
+        "id": "film_16393",
+        "question": "Which Beastie Boys track accompanies Nick’s fantasy about confronting Harken in Horrible Bosses?",
+        "answers": [
+            "So What’cha Want",
+            "Sure Shot",
+            "Sabotage",
+            "Intergalactic"
+        ],
+        "correctAnswer": "Sabotage",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Horrible Bosses",
+        "category": "Film",
+        "tags": [
+            "Horrible Bosses franchise",
+            "Film: Horrible Bosses",
+            "2011",
+            "Music",
+            "Source: https://www.whatsong.org/movie/horrible-bosses",
+            "Film",
+            "Comedy films",
+            "Black comedy",
+            "Crime comedy",
+            "American films",
+            "2010s",
+            "Artist: Beastie Boys",
+            "Song: Sabotage",
+            "Film music",
+            "Soundtracks",
+            "Hip hop",
+            "Rap rock",
+            "Fantasy sequences",
+            "Character: Nick Hendricks",
+            "Character: Dave Harken",
+            "Source: https://soundtrackradar.com/soundtrack-horrible-bosses/"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Horrible Bosses",
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses",
+                "2011",
+                "Music",
+                "Film",
+                "Comedy films",
+                "Black comedy",
+                "Crime comedy",
+                "American films",
+                "2010s",
+                "Artist: Beastie Boys",
+                "Film music",
+                "Soundtracks",
+                "Hip hop",
+                "Rap rock",
+                "Fantasy sequences",
+                "Character: Nick Hendricks",
+                "Character: Dave Harken"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "Artist: Beastie Boys",
+                "Hip hop",
+                "Rap rock",
+                "2010s"
+            ]
+        }
+    },
+    {
+        "id": "film_16394",
+        "question": "Which band performs ‘Walking Backwards’ on the Horrible Bosses 2 soundtrack?",
+        "answers": [
+            "Leagues",
+            "Hockey",
+            "Spoon",
+            "The Heavy"
+        ],
+        "correctAnswer": "Leagues",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Horrible Bosses 2",
+        "category": "Film",
+        "tags": [
+            "Horrible Bosses franchise",
+            "Film: Horrible Bosses 2",
+            "2014",
+            "Music",
+            "Source: https://www.imdb.com/title/tt2170439/soundtrack/",
+            "Film",
+            "Comedy films",
+            "Black comedy",
+            "Crime comedy",
+            "American films",
+            "2010s",
+            "Film sequels",
+            "Artist: Leagues",
+            "Song: Walking Backwards",
+            "Film music",
+            "Soundtracks",
+            "Indie rock",
+            "Source: https://www.watertower-music.com/release/horrible-bosses-2-original-motion-picture-soundtrack/"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Horrible Bosses 2",
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses 2",
+                "2014",
+                "Music",
+                "Film",
+                "Comedy films",
+                "Black comedy",
+                "Crime comedy",
+                "American films",
+                "2010s",
+                "Film sequels",
+                "Song: Walking Backwards",
+                "Film music",
+                "Soundtracks",
+                "Indie rock"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "Song: Walking Backwards",
+                "Indie rock",
+                "2010s"
+            ]
+        }
+    },
+    {
+        "id": "film_16395",
+        "question": "Which California city supplied the filming location for Boulder Stream’s headquarters in Horrible Bosses 2?",
+        "answers": [
+            "Torrance",
+            "Irvine",
+            "Burbank",
+            "Glendale"
+        ],
+        "correctAnswer": "Irvine",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Horrible Bosses 2",
+        "category": "Film",
+        "tags": [
+            "Horrible Bosses franchise",
+            "Film: Horrible Bosses 2",
+            "2014",
+            "Filming locations",
+            "Source: https://www.imdb.com/title/tt2170439/locations/",
+            "Film",
+            "Comedy films",
+            "Black comedy",
+            "Crime comedy",
+            "American films",
+            "2010s",
+            "Film sequels",
+            "Irvine",
+            "California",
+            "United States",
+            "Boulder Stream",
+            "Business premises"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Horrible Bosses 2",
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses 2",
+                "2014",
+                "Filming locations",
+                "Film",
+                "Comedy films",
+                "Black comedy",
+                "Crime comedy",
+                "American films",
+                "2010s",
+                "Film sequels",
+                "California",
+                "United States",
+                "Boulder Stream",
+                "Business premises"
+            ]
+        }
     }
 ];
