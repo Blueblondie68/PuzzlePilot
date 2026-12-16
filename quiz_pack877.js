@@ -21,8 +21,35 @@ module.exports = [
             "Film: Bruce Almighty",
             "2003",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Bruce Nolan",
+            "Buffalo",
+            "New York State",
+            "Television journalism",
+            "Reporters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Bruce Almighty",
+                "2003",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Bruce Nolan",
+                "Buffalo",
+                "New York State",
+                "Television journalism",
+                "Reporters"
+            ]
+        }
     },
     {
         "id": "film_13574",
@@ -43,8 +70,37 @@ module.exports = [
             "Film: Bruce Almighty",
             "2003",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Bruce Nolan",
+            "Character: Evan Baxter",
+            "Niagara Falls",
+            "Live television",
+            "Promotion",
+            "News reporting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Bruce Almighty",
+                "2003",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Bruce Nolan",
+                "Character: Evan Baxter",
+                "Niagara Falls",
+                "Live television",
+                "Promotion",
+                "News reporting"
+            ]
+        }
     },
     {
         "id": "film_13575",
@@ -65,8 +121,35 @@ module.exports = [
             "Film: Bruce Almighty",
             "2003",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Bruce Nolan",
+            "Character: God",
+            "Pagers",
+            "Messages",
+            "First meetings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Bruce Almighty",
+                "2003",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Bruce Nolan",
+                "Character: God",
+                "Pagers",
+                "Messages",
+                "First meetings"
+            ]
+        }
     },
     {
         "id": "film_13576",
@@ -87,8 +170,33 @@ module.exports = [
             "Film: Bruce Almighty",
             "2003",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Bruce Nolan",
+            "Divine powers",
+            "Free will",
+            "Supernatural rules"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Bruce Almighty",
+                "2003",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Bruce Nolan",
+                "Divine powers",
+                "Free will",
+                "Supernatural rules"
+            ]
+        }
     },
     {
         "id": "film_13577",
@@ -109,8 +217,37 @@ module.exports = [
             "Film: Bruce Almighty",
             "2003",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Bruce Nolan",
+            "Person: Jimmy Hoffa",
+            "Police training",
+            "Missing persons",
+            "News reporting",
+            "Fictional discovery"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Bruce Almighty",
+                "2003",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Bruce Nolan",
+                "Person: Jimmy Hoffa",
+                "Police training",
+                "Missing persons",
+                "News reporting",
+                "Fictional discovery"
+            ]
+        }
     },
     {
         "id": "film_13578",
@@ -131,8 +268,35 @@ module.exports = [
             "Film: Bruce Almighty",
             "2003",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Bruce Nolan",
+            "Team: Buffalo Sabres",
+            "Stanley Cup",
+            "Ice hockey",
+            "Fictional sporting results"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Bruce Almighty",
+                "2003",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Bruce Nolan",
+                "Team: Buffalo Sabres",
+                "Stanley Cup",
+                "Ice hockey",
+                "Fictional sporting results"
+            ]
+        }
     },
     {
         "id": "film_13579",
@@ -153,8 +317,33 @@ module.exports = [
             "Film: Bruce Almighty",
             "2003",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Bruce Nolan",
+            "Prayers",
+            "Email",
+            "Divine powers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Bruce Almighty",
+                "2003",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Bruce Nolan",
+                "Prayers",
+                "Email",
+                "Divine powers"
+            ]
+        }
     },
     {
         "id": "film_13580",
@@ -175,8 +364,35 @@ module.exports = [
             "Film: Bruce Almighty",
             "2003",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Bruce Nolan",
+            "Prayers",
+            "Lottery",
+            "Jackpots",
+            "Riots"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Bruce Almighty",
+                "2003",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Bruce Nolan",
+                "Prayers",
+                "Lottery",
+                "Jackpots",
+                "Riots"
+            ]
+        }
     },
     {
         "id": "film_13581",
@@ -197,8 +413,35 @@ module.exports = [
             "Film: Bruce Almighty",
             "2003",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Bruce Nolan",
+            "Character: Susan Ortega",
+            "Promotion",
+            "Celebrations",
+            "Kissing"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Bruce Almighty",
+                "2003",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Bruce Nolan",
+                "Character: Susan Ortega",
+                "Promotion",
+                "Celebrations",
+                "Kissing"
+            ]
+        }
     },
     {
         "id": "film_13582",
@@ -219,8 +462,35 @@ module.exports = [
             "Film: Bruce Almighty",
             "2003",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Bruce Nolan",
+            "Character: Grace Connelly",
+            "Road accidents",
+            "Prayers",
+            "Relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Bruce Almighty",
+                "2003",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Bruce Nolan",
+                "Character: Grace Connelly",
+                "Road accidents",
+                "Prayers",
+                "Relationships"
+            ]
+        }
     },
     {
         "id": "film_13583",
@@ -241,8 +511,33 @@ module.exports = [
             "Film: Bruce Almighty",
             "2003",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Bruce Nolan",
+            "Field reporting",
+            "Television journalism",
+            "Endings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Bruce Almighty",
+                "2003",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Bruce Nolan",
+                "Field reporting",
+                "Television journalism",
+                "Endings"
+            ]
+        }
     },
     {
         "id": "film_13584",
@@ -263,8 +558,29 @@ module.exports = [
             "Film: Bruce Almighty",
             "2003",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Grace Connelly",
+            "Actor: Jennifer Aniston"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Bruce Almighty",
+                "2003",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Grace Connelly",
+                "Actor: Jennifer Aniston"
+            ]
+        }
     },
     {
         "id": "film_13585",
@@ -285,8 +601,33 @@ module.exports = [
             "Film: Bruce Almighty",
             "2003",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Jack Baylor",
+            "Character: Bruce Nolan",
+            "Actor: Philip Baker Hall",
+            "Television newsroom"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Bruce Almighty",
+                "2003",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Jack Baylor",
+                "Character: Bruce Nolan",
+                "Actor: Philip Baker Hall",
+                "Television newsroom"
+            ]
+        }
     },
     {
         "id": "film_13586",
@@ -307,8 +648,33 @@ module.exports = [
             "Film: Bruce Almighty",
             "2003",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Debbie",
+            "Character: Grace Connelly",
+            "Actor: Lisa Ann Walter",
+            "Siblings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Bruce Almighty",
+                "2003",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Debbie",
+                "Character: Grace Connelly",
+                "Actor: Lisa Ann Walter",
+                "Siblings"
+            ]
+        }
     },
     {
         "id": "film_13587",
@@ -329,8 +695,34 @@ module.exports = [
             "Film: Bruce Almighty",
             "2003",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Director: Tom Shadyac",
+            "Actor: Jim Carrey",
+            "Related film: Liar Liar",
+            "Direction",
+            "Collaborations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Bruce Almighty",
+                "2003",
+                "Production",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Director: Tom Shadyac",
+                "Actor: Jim Carrey",
+                "Direction",
+                "Collaborations"
+            ]
+        }
     },
     {
         "id": "film_13588",
@@ -351,8 +743,35 @@ module.exports = [
             "Film: Bruce Almighty",
             "2003",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: God",
+            "Home video",
+            "Telephone numbers",
+            "Release versions",
+            "Editing"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Bruce Almighty",
+                "2003",
+                "Production",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: God",
+                "Home video",
+                "Telephone numbers",
+                "Release versions",
+                "Editing"
+            ]
+        }
     },
     {
         "id": "film_13589",
@@ -373,8 +792,39 @@ module.exports = [
             "Film: Bruce Almighty",
             "2003",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Artist: Joan Osborne",
+            "Song: One of Us",
+            "Soundtracks",
+            "Recordings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Bruce Almighty",
+                "2003",
+                "Music",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Artist: Joan Osborne",
+                "Song: One of Us",
+                "Soundtracks",
+                "Recordings"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s",
+                "Song: One of Us"
+            ]
+        }
     },
     {
         "id": "film_13590",
@@ -395,8 +845,41 @@ module.exports = [
             "Film: Bruce Almighty",
             "2003",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Artist: Tony Bennett",
+            "Song: If I Ruled the World",
+            "Cameos",
+            "Self appearances",
+            "Film performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Bruce Almighty",
+                "2003",
+                "Music",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Artist: Tony Bennett",
+                "Song: If I Ruled the World",
+                "Cameos",
+                "Self appearances",
+                "Film performances"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s",
+                "Song: If I Ruled the World"
+            ]
+        }
     },
     {
         "id": "film_13591",
@@ -417,8 +900,33 @@ module.exports = [
             "Film: Bruce Almighty",
             "2003",
             "Awards",
-            "Source: https://www.imdb.com/title/tt0315327/awards/"
-        ]
+            "Source: https://www.imdb.com/title/tt0315327/awards/",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Actor: Morgan Freeman",
+            "NAACP Image Awards",
+            "Supporting actors",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Bruce Almighty",
+                "2003",
+                "Awards",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Actor: Morgan Freeman",
+                "NAACP Image Awards",
+                "Supporting actors",
+                "Award winners"
+            ]
+        }
     },
     {
         "id": "film_13592",
@@ -439,8 +947,35 @@ module.exports = [
             "Film: Bruce Almighty",
             "2003",
             "Awards",
-            "Source: https://www.imdb.com/title/tt0315327/awards/"
-        ]
+            "Source: https://www.imdb.com/title/tt0315327/awards/",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Actor: Jim Carrey",
+            "Actor: Jennifer Aniston",
+            "MTV Movie Awards",
+            "Best Kiss",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Bruce Almighty",
+                "2003",
+                "Awards",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Actor: Jim Carrey",
+                "Actor: Jennifer Aniston",
+                "MTV Movie Awards",
+                "Best Kiss",
+                "Nominations"
+            ]
+        }
     },
     {
         "id": "film_13593",
@@ -461,8 +996,35 @@ module.exports = [
             "Film: Evan Almighty",
             "2007",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Evan_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evan_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Evan Baxter",
+            "Virginia",
+            "United States Congress",
+            "Elections",
+            "Politics"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Evan Almighty",
+                "2007",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Evan Baxter",
+                "Virginia",
+                "United States Congress",
+                "Elections",
+                "Politics"
+            ]
+        }
     },
     {
         "id": "film_13594",
@@ -483,8 +1045,33 @@ module.exports = [
             "Film: Evan Almighty",
             "2007",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Evan_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evan_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Evan Baxter",
+            "Location: Prestige Crest",
+            "Residential developments",
+            "Relocation"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Evan Almighty",
+                "2007",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Evan Baxter",
+                "Location: Prestige Crest",
+                "Residential developments",
+                "Relocation"
+            ]
+        }
     },
     {
         "id": "film_13595",
@@ -505,8 +1092,37 @@ module.exports = [
             "Film: Evan Almighty",
             "2007",
             "Storyline",
-            "Source: https://www.christianitytoday.com/2007/06/evanalmighty/"
-        ]
+            "Source: https://www.christianitytoday.com/2007/06/evanalmighty/",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Evan Baxter",
+            "Bible",
+            "Genesis",
+            "Genesis 6:14",
+            "Biblical references",
+            "Numbers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Evan Almighty",
+                "2007",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Evan Baxter",
+                "Bible",
+                "Genesis",
+                "Genesis 6:14",
+                "Biblical references",
+                "Numbers"
+            ]
+        }
     },
     {
         "id": "film_13596",
@@ -527,8 +1143,35 @@ module.exports = [
             "Film: Evan Almighty",
             "2007",
             "Storyline",
-            "Source: https://www.christianitytoday.com/2007/06/evanalmighty/"
-        ]
+            "Source: https://www.christianitytoday.com/2007/06/evanalmighty/",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Evan Baxter",
+            "Go-4 Wood Company",
+            "Arks",
+            "Lumber",
+            "Construction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Evan Almighty",
+                "2007",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Evan Baxter",
+                "Go-4 Wood Company",
+                "Arks",
+                "Lumber",
+                "Construction"
+            ]
+        }
     },
     {
         "id": "film_13597",
@@ -549,8 +1192,31 @@ module.exports = [
             "Film: Evan Almighty",
             "2007",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Evan_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evan_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Joan Baxter",
+            "Prayers",
+            "Family relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Evan Almighty",
+                "2007",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Joan Baxter",
+                "Prayers",
+                "Family relationships"
+            ]
+        }
     },
     {
         "id": "film_13598",
@@ -571,8 +1237,35 @@ module.exports = [
             "Film: Evan Almighty",
             "2007",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Evan_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evan_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: God",
+            "Character: Joan Baxter",
+            "Waiters",
+            "Disguises",
+            "Restaurants"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Evan Almighty",
+                "2007",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: God",
+                "Character: Joan Baxter",
+                "Waiters",
+                "Disguises",
+                "Restaurants"
+            ]
+        }
     },
     {
         "id": "film_13599",
@@ -593,8 +1286,33 @@ module.exports = [
             "Film: Evan Almighty",
             "2007",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Evan_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evan_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Floods",
+            "Dams",
+            "Disasters",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Evan Almighty",
+                "2007",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Floods",
+                "Dams",
+                "Disasters",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_13600",
@@ -615,8 +1333,35 @@ module.exports = [
             "Film: Evan Almighty",
             "2007",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Evan_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evan_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Arks",
+            "US Capitol",
+            "Washington, DC",
+            "Endings",
+            "Floods"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Evan Almighty",
+                "2007",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Arks",
+                "US Capitol",
+                "Washington, DC",
+                "Endings",
+                "Floods"
+            ]
+        }
     },
     {
         "id": "film_13601",
@@ -637,8 +1382,35 @@ module.exports = [
             "Film: Evan Almighty",
             "2007",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Evan_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evan_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: God",
+            "Character: Evan Baxter",
+            "Acronyms",
+            "Acts of kindness",
+            "Moral themes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Evan Almighty",
+                "2007",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: God",
+                "Character: Evan Baxter",
+                "Acronyms",
+                "Acts of kindness",
+                "Moral themes"
+            ]
+        }
     },
     {
         "id": "film_13602",
@@ -659,8 +1431,33 @@ module.exports = [
             "Film: Evan Almighty",
             "2007",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Evan_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evan_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Joan Baxter",
+            "Character: Evan Baxter",
+            "Actor: Lauren Graham",
+            "Marriage"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Evan Almighty",
+                "2007",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Joan Baxter",
+                "Character: Evan Baxter",
+                "Actor: Lauren Graham",
+                "Marriage"
+            ]
+        }
     },
     {
         "id": "film_13603",
@@ -681,8 +1478,31 @@ module.exports = [
             "Film: Evan Almighty",
             "2007",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Evan_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evan_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Chuck Long",
+            "Actor: John Goodman",
+            "United States Congress"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Evan Almighty",
+                "2007",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Chuck Long",
+                "Actor: John Goodman",
+                "United States Congress"
+            ]
+        }
     },
     {
         "id": "film_13604",
@@ -703,8 +1523,33 @@ module.exports = [
             "Film: Evan Almighty",
             "2007",
             "Production",
-            "Source: https://www.americanhumane.org/production/evan-almighty/"
-        ]
+            "Source: https://www.americanhumane.org/production/evan-almighty/",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Arks",
+            "Motion-control cameras",
+            "Practical effects",
+            "Filmmaking"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Evan Almighty",
+                "2007",
+                "Production",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Arks",
+                "Motion-control cameras",
+                "Practical effects",
+                "Filmmaking"
+            ]
+        }
     },
     {
         "id": "film_13605",
@@ -725,8 +1570,31 @@ module.exports = [
             "Film: Evan Almighty",
             "2007",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Evan_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evan_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Screenwriter: Steve Oedekerk",
+            "Screenplays",
+            "Writing credits"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Evan Almighty",
+                "2007",
+                "Production",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Screenwriter: Steve Oedekerk",
+                "Screenplays",
+                "Writing credits"
+            ]
+        }
     },
     {
         "id": "film_13606",
@@ -747,8 +1615,41 @@ module.exports = [
             "Film: Evan Almighty",
             "2007",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Evan_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evan_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Artist: John Mayer",
+            "Song: Waiting on the World to Change",
+            "Montages",
+            "Arks",
+            "Soundtrack cues"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Evan Almighty",
+                "2007",
+                "Music",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Artist: John Mayer",
+                "Song: Waiting on the World to Change",
+                "Montages",
+                "Arks",
+                "Soundtrack cues"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s",
+                "Artist: John Mayer"
+            ]
+        }
     },
     {
         "id": "film_13607",
@@ -769,8 +1670,39 @@ module.exports = [
             "Film: Evan Almighty",
             "2007",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Evan_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evan_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Artist: C+C Music Factory",
+            "Song: Gonna Make You Sweat (Everybody Dance Now)",
+            "End credits",
+            "Dance sequences"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Evan Almighty",
+                "2007",
+                "Music",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Artist: C+C Music Factory",
+                "Song: Gonna Make You Sweat (Everybody Dance Now)",
+                "End credits",
+                "Dance sequences"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s",
+                "Artist: C+C Music Factory"
+            ]
+        }
     },
     {
         "id": "film_13608",
@@ -791,8 +1723,40 @@ module.exports = [
             "Film: Evan Almighty",
             "2007",
             "Awards",
-            "Source: https://www.gsamusic.com/wp-content/uploads/Debney_John.pdf#page=2"
-        ]
+            "Source: https://www.gsamusic.com/wp-content/uploads/Debney_John.pdf#page=2",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Composer: John Debney",
+            "ASCAP",
+            "2008",
+            "Top Box Office Film awards",
+            "Film music awards"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Evan Almighty",
+                "2007",
+                "Awards",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Composer: John Debney",
+                "ASCAP",
+                "2008",
+                "Top Box Office Film awards",
+                "Film music awards"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_13609",
@@ -806,15 +1770,44 @@ module.exports = [
         "correctAnswer": "Ten days",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "God Tussi Great Ho",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: God Tussi Great Ho",
             "2008",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/God_Tussi_Great_Ho"
-        ]
+            "Source: https://en.wikipedia.org/wiki/God_Tussi_Great_Ho",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Hindi-language films",
+            "Bollywood",
+            "Character: God",
+            "Character: Arun",
+            "Divine powers",
+            "Time limits"
+        ],
+        "quizSelection": {
+            "Film": [
+                "God Tussi Great Ho",
+                "Film: God Tussi Great Ho",
+                "2008",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Hindi-language films",
+                "Bollywood",
+                "Character: God",
+                "Character: Arun",
+                "Divine powers",
+                "Time limits"
+            ]
+        }
     },
     {
         "id": "film_13610",
@@ -828,15 +1821,46 @@ module.exports = [
         "correctAnswer": "Rocky Sharma",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "God Tussi Great Ho",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: God Tussi Great Ho",
             "2008",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/God_Tussi_Great_Ho"
-        ]
+            "Source: https://en.wikipedia.org/wiki/God_Tussi_Great_Ho",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Hindi-language films",
+            "Bollywood",
+            "Character: Arun",
+            "Character: Rocky Sharma",
+            "Television programmes",
+            "Sabotage",
+            "Rivalries"
+        ],
+        "quizSelection": {
+            "Film": [
+                "God Tussi Great Ho",
+                "Film: God Tussi Great Ho",
+                "2008",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Hindi-language films",
+                "Bollywood",
+                "Character: Arun",
+                "Character: Rocky Sharma",
+                "Television programmes",
+                "Sabotage",
+                "Rivalries"
+            ]
+        }
     },
     {
         "id": "film_13611",
@@ -850,15 +1874,46 @@ module.exports = [
         "correctAnswer": "She is shot",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "God Tussi Great Ho",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: God Tussi Great Ho",
             "2008",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/God_Tussi_Great_Ho"
-        ]
+            "Source: https://en.wikipedia.org/wiki/God_Tussi_Great_Ho",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Hindi-language films",
+            "Bollywood",
+            "Character: Alia Kapoor",
+            "Character: Rocky Sharma",
+            "Weddings",
+            "Shootings",
+            "Criminals"
+        ],
+        "quizSelection": {
+            "Film": [
+                "God Tussi Great Ho",
+                "Film: God Tussi Great Ho",
+                "2008",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Hindi-language films",
+                "Bollywood",
+                "Character: Alia Kapoor",
+                "Character: Rocky Sharma",
+                "Weddings",
+                "Shootings",
+                "Criminals"
+            ]
+        }
     },
     {
         "id": "film_13612",
@@ -872,15 +1927,44 @@ module.exports = [
         "correctAnswer": "Amitabh Bachchan",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "God Tussi Great Ho",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: God Tussi Great Ho",
             "2008",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/God_Tussi_Great_Ho"
-        ]
+            "Source: https://en.wikipedia.org/wiki/God_Tussi_Great_Ho",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Hindi-language films",
+            "Bollywood",
+            "Character: God",
+            "Character: Arun",
+            "Actor: Salman Khan",
+            "Actor: Amitabh Bachchan"
+        ],
+        "quizSelection": {
+            "Film": [
+                "God Tussi Great Ho",
+                "Film: God Tussi Great Ho",
+                "2008",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Hindi-language films",
+                "Bollywood",
+                "Character: God",
+                "Character: Arun",
+                "Actor: Salman Khan",
+                "Actor: Amitabh Bachchan"
+            ]
+        }
     },
     {
         "id": "film_13613",
@@ -894,15 +1978,42 @@ module.exports = [
         "correctAnswer": "Priyanka Chopra",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "God Tussi Great Ho",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: God Tussi Great Ho",
             "2008",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/God_Tussi_Great_Ho"
-        ]
+            "Source: https://en.wikipedia.org/wiki/God_Tussi_Great_Ho",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Hindi-language films",
+            "Bollywood",
+            "Character: Alia Kapoor",
+            "Actor: Priyanka Chopra",
+            "Television anchors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "God Tussi Great Ho",
+                "Film: God Tussi Great Ho",
+                "2008",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Hindi-language films",
+                "Bollywood",
+                "Character: Alia Kapoor",
+                "Actor: Priyanka Chopra",
+                "Television anchors"
+            ]
+        }
     },
     {
         "id": "film_13614",
@@ -916,15 +2027,40 @@ module.exports = [
         "correctAnswer": "Rumi Jaffrey",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "God Tussi Great Ho",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: God Tussi Great Ho",
             "2008",
             "Production",
-            "Source: https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/previews/god-tussi-great-ho-now-playing/articleshow/3338505.cms"
-        ]
+            "Source: https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/previews/god-tussi-great-ho-now-playing/articleshow/3338505.cms",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Hindi-language films",
+            "Bollywood",
+            "Director: Rumi Jaffrey",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "God Tussi Great Ho",
+                "Film: God Tussi Great Ho",
+                "2008",
+                "Production",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Hindi-language films",
+                "Bollywood",
+                "Director: Rumi Jaffrey",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_13615",
@@ -938,15 +2074,49 @@ module.exports = [
         "correctAnswer": "Sajid–Wajid",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "God Tussi Great Ho",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: God Tussi Great Ho",
             "2008",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/God_Tussi_Great_Ho"
-        ]
+            "Source: https://en.wikipedia.org/wiki/God_Tussi_Great_Ho",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Hindi-language films",
+            "Bollywood",
+            "Artist: Sajid–Wajid",
+            "Composers",
+            "Songwriting",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "God Tussi Great Ho",
+                "Film: God Tussi Great Ho",
+                "2008",
+                "Music",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Hindi-language films",
+                "Bollywood",
+                "Artist: Sajid–Wajid",
+                "Composers",
+                "Songwriting",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_13616",
@@ -960,15 +2130,44 @@ module.exports = [
         "correctAnswer": "Sathya’s bodyguard",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "Krishnarjuna",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: Krishnarjuna",
             "2008",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Krishnarjuna"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Krishnarjuna",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Telugu-language films",
+            "Character: Arjun",
+            "Character: Pedababu",
+            "Character: Sathya",
+            "Bodyguards",
+            "Marriage"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Krishnarjuna",
+                "Film: Krishnarjuna",
+                "2008",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Telugu-language films",
+                "Character: Arjun",
+                "Character: Pedababu",
+                "Character: Sathya",
+                "Bodyguards",
+                "Marriage"
+            ]
+        }
     },
     {
         "id": "film_13617",
@@ -982,15 +2181,46 @@ module.exports = [
         "correctAnswer": "An astrologer says her first husband will be killed",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "Krishnarjuna",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: Krishnarjuna",
             "2008",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Krishnarjuna"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Krishnarjuna",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Telugu-language films",
+            "Character: Pedababu",
+            "Character: Sathya",
+            "Character: Arjun",
+            "Astrology",
+            "Marriage",
+            "Predictions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Krishnarjuna",
+                "Film: Krishnarjuna",
+                "2008",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Telugu-language films",
+                "Character: Pedababu",
+                "Character: Sathya",
+                "Character: Arjun",
+                "Astrology",
+                "Marriage",
+                "Predictions"
+            ]
+        }
     },
     {
         "id": "film_13618",
@@ -1004,15 +2234,40 @@ module.exports = [
         "correctAnswer": "Nagarjuna Akkineni",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "Krishnarjuna",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: Krishnarjuna",
             "2008",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Krishnarjuna"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Krishnarjuna",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Telugu-language films",
+            "Character: Lord Krishna",
+            "Actor: Nagarjuna Akkineni",
+            "Hindu mythology"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Krishnarjuna",
+                "Film: Krishnarjuna",
+                "2008",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Telugu-language films",
+                "Character: Lord Krishna",
+                "Actor: Nagarjuna Akkineni",
+                "Hindu mythology"
+            ]
+        }
     },
     {
         "id": "film_13619",
@@ -1026,15 +2281,38 @@ module.exports = [
         "correctAnswer": "Mamta Mohandas",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "Krishnarjuna",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: Krishnarjuna",
             "2008",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Krishnarjuna"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Krishnarjuna",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Telugu-language films",
+            "Character: Sathya",
+            "Actor: Mamta Mohandas"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Krishnarjuna",
+                "Film: Krishnarjuna",
+                "2008",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Telugu-language films",
+                "Character: Sathya",
+                "Actor: Mamta Mohandas"
+            ]
+        }
     },
     {
         "id": "film_13620",
@@ -1048,15 +2326,38 @@ module.exports = [
         "correctAnswer": "P. Vasu",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "Krishnarjuna",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: Krishnarjuna",
             "2008",
             "Production",
-            "Source: https://www.filmibeat.com/telugu/news/2008/vishnu-nagarjuna-krishnarjuna-230108.html"
-        ]
+            "Source: https://www.filmibeat.com/telugu/news/2008/vishnu-nagarjuna-krishnarjuna-230108.html",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Telugu-language films",
+            "Director: P. Vasu",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Krishnarjuna",
+                "Film: Krishnarjuna",
+                "2008",
+                "Production",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Telugu-language films",
+                "Director: P. Vasu",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_13621",
@@ -1070,15 +2371,45 @@ module.exports = [
         "correctAnswer": "M. M. Keeravani",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "Krishnarjuna",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: Krishnarjuna",
             "2008",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Krishnarjuna"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Krishnarjuna",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Telugu-language films",
+            "Composer: M. M. Keeravani",
+            "Film music",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Krishnarjuna",
+                "Film: Krishnarjuna",
+                "2008",
+                "Music",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Telugu-language films",
+                "Composer: M. M. Keeravani",
+                "Film music",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_13622",
@@ -1092,15 +2423,44 @@ module.exports = [
         "correctAnswer": "They owe rent",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "Arai En 305-il Kadavul",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: Arai En 305-il Kadavul",
             "2008",
             "Storyline",
-            "Source: https://www.behindwoods.com/tamil-movie-reviews/reviews-1/arai-en-305il-kadavul-review.html"
-        ]
+            "Source: https://www.behindwoods.com/tamil-movie-reviews/reviews-1/arai-en-305il-kadavul-review.html",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Tamil-language films",
+            "Character: Raasu",
+            "Character: Mokkai",
+            "Mansion managers",
+            "Rent",
+            "Eviction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Arai En 305-il Kadavul",
+                "Film: Arai En 305-il Kadavul",
+                "2008",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Tamil-language films",
+                "Character: Raasu",
+                "Character: Mokkai",
+                "Mansion managers",
+                "Rent",
+                "Eviction"
+            ]
+        }
     },
     {
         "id": "film_13623",
@@ -1114,15 +2474,42 @@ module.exports = [
         "correctAnswer": "A supercomputer",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "Arai En 305-il Kadavul",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: Arai En 305-il Kadavul",
             "2008",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Arai_En_305-il_Kadavul"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Arai_En_305-il_Kadavul",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Tamil-language films",
+            "Character: God",
+            "Supercomputers",
+            "Simulated universes",
+            "Fantasy technology"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Arai En 305-il Kadavul",
+                "Film: Arai En 305-il Kadavul",
+                "2008",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Tamil-language films",
+                "Character: God",
+                "Supercomputers",
+                "Simulated universes",
+                "Fantasy technology"
+            ]
+        }
     },
     {
         "id": "film_13624",
@@ -1136,15 +2523,42 @@ module.exports = [
         "correctAnswer": "Prakash Raj",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "Arai En 305-il Kadavul",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: Arai En 305-il Kadavul",
             "2008",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Arai_En_305-il_Kadavul"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Arai_En_305-il_Kadavul",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Tamil-language films",
+            "Character: Arnold",
+            "Character: God",
+            "Actor: Prakash Raj",
+            "Disguises"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Arai En 305-il Kadavul",
+                "Film: Arai En 305-il Kadavul",
+                "2008",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Tamil-language films",
+                "Character: Arnold",
+                "Character: God",
+                "Actor: Prakash Raj",
+                "Disguises"
+            ]
+        }
     },
     {
         "id": "film_13625",
@@ -1158,15 +2572,38 @@ module.exports = [
         "correctAnswer": "Ganja Karuppu",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "Arai En 305-il Kadavul",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: Arai En 305-il Kadavul",
             "2008",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Arai_En_305-il_Kadavul"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Arai_En_305-il_Kadavul",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Tamil-language films",
+            "Character: Mokkaiswamy",
+            "Actor: Ganja Karuppu"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Arai En 305-il Kadavul",
+                "Film: Arai En 305-il Kadavul",
+                "2008",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Tamil-language films",
+                "Character: Mokkaiswamy",
+                "Actor: Ganja Karuppu"
+            ]
+        }
     },
     {
         "id": "film_13626",
@@ -1180,15 +2617,42 @@ module.exports = [
         "correctAnswer": "Chimbu Deven",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "Arai En 305-il Kadavul",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: Arai En 305-il Kadavul",
             "2008",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Arai_En_305-il_Kadavul"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Arai_En_305-il_Kadavul",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Tamil-language films",
+            "Director: Chimbu Deven",
+            "Screenwriter: Chimbu Deven",
+            "Screenplays",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Arai En 305-il Kadavul",
+                "Film: Arai En 305-il Kadavul",
+                "2008",
+                "Production",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Tamil-language films",
+                "Director: Chimbu Deven",
+                "Screenwriter: Chimbu Deven",
+                "Screenplays",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_13627",
@@ -1202,15 +2666,45 @@ module.exports = [
         "correctAnswer": "Vidyasagar",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "Arai En 305-il Kadavul",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: Arai En 305-il Kadavul",
             "2008",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Arai_En_305-il_Kadavul"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Arai_En_305-il_Kadavul",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Tamil-language films",
+            "Composer: Vidyasagar",
+            "Film music",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Arai En 305-il Kadavul",
+                "Film: Arai En 305-il Kadavul",
+                "2008",
+                "Music",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Tamil-language films",
+                "Composer: Vidyasagar",
+                "Film music",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_14372",
@@ -1231,8 +2725,33 @@ module.exports = [
             "Film: Bruce Almighty",
             "2003",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Bruce Nolan",
+            "Nicknames",
+            "News scoops",
+            "Television journalism"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Bruce Almighty",
+                "2003",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Bruce Nolan",
+                "Nicknames",
+                "News scoops",
+                "Television journalism"
+            ]
+        }
     },
     {
         "id": "film_14373",
@@ -1253,8 +2772,33 @@ module.exports = [
             "Film: Bruce Almighty",
             "2003",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Bruce Nolan",
+            "Meteorites",
+            "Cook-offs",
+            "News reporting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Bruce Almighty",
+                "2003",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Bruce Nolan",
+                "Meteorites",
+                "Cook-offs",
+                "News reporting"
+            ]
+        }
     },
     {
         "id": "film_14374",
@@ -1275,8 +2819,35 @@ module.exports = [
             "Film: Bruce Almighty",
             "2003",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Bruce Nolan",
+            "Character: Evan Baxter",
+            "News anchors",
+            "Sabotage",
+            "Live television"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Bruce Almighty",
+                "2003",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Bruce Nolan",
+                "Character: Evan Baxter",
+                "News anchors",
+                "Sabotage",
+                "Live television"
+            ]
+        }
     },
     {
         "id": "film_14375",
@@ -1297,8 +2868,33 @@ module.exports = [
             "Film: Bruce Almighty",
             "2003",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Bruce Nolan",
+            "Character: Evan Baxter",
+            "News anchors",
+            "Restitution"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Bruce Almighty",
+                "2003",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Bruce Nolan",
+                "Character: Evan Baxter",
+                "News anchors",
+                "Restitution"
+            ]
+        }
     },
     {
         "id": "film_14376",
@@ -1319,8 +2915,33 @@ module.exports = [
             "Film: Bruce Almighty",
             "2003",
             "Cast",
-            "Source: https://pro.imdb.com/title/tt0315327/cast"
-        ]
+            "Source: https://pro.imdb.com/title/tt0315327/cast",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Susan Ortega",
+            "Character: Bruce Nolan",
+            "Actor: Catherine Bell",
+            "News anchors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Bruce Almighty",
+                "2003",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Susan Ortega",
+                "Character: Bruce Nolan",
+                "Actor: Catherine Bell",
+                "News anchors"
+            ]
+        }
     },
     {
         "id": "film_14377",
@@ -1341,8 +2962,31 @@ module.exports = [
             "Film: Bruce Almighty",
             "2003",
             "Production",
-            "Source: https://pro.imdb.com/title/tt0315327/cast"
-        ]
+            "Source: https://pro.imdb.com/title/tt0315327/cast",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Cinematographer: Dean Semler",
+            "Cinematography",
+            "Director of photography"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Bruce Almighty",
+                "2003",
+                "Production",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Cinematographer: Dean Semler",
+                "Cinematography",
+                "Director of photography"
+            ]
+        }
     },
     {
         "id": "film_14378",
@@ -1363,8 +3007,35 @@ module.exports = [
             "Film: Bruce Almighty",
             "2003",
             "Filming locations",
-            "Source: https://www.thestudiotour.com/archive/movie/bruce-almighty/"
-        ]
+            "Source: https://www.thestudiotour.com/archive/movie/bruce-almighty/",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Studio: Universal Studios Hollywood",
+            "Location: Falls Lake",
+            "Backlots",
+            "California",
+            "Walking on water"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Bruce Almighty",
+                "2003",
+                "Filming locations",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Studio: Universal Studios Hollywood",
+                "Location: Falls Lake",
+                "Backlots",
+                "California",
+                "Walking on water"
+            ]
+        }
     },
     {
         "id": "film_14379",
@@ -1385,8 +3056,36 @@ module.exports = [
             "Film: Bruce Almighty",
             "2003",
             "Music",
-            "Source: https://pro.imdb.com/title/tt0315327/cast"
-        ]
+            "Source: https://pro.imdb.com/title/tt0315327/cast",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Composer: John Debney",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Bruce Almighty",
+                "2003",
+                "Music",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Composer: John Debney",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_14380",
@@ -1407,8 +3106,35 @@ module.exports = [
             "Film: Evan Almighty",
             "2007",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Evan_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evan_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Evan Baxter",
+            "Hummer",
+            "Sheep",
+            "Animals",
+            "Vehicles"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Evan Almighty",
+                "2007",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Evan Baxter",
+                "Hummer",
+                "Sheep",
+                "Animals",
+                "Vehicles"
+            ]
+        }
     },
     {
         "id": "film_14381",
@@ -1429,8 +3155,33 @@ module.exports = [
             "Film: Evan Almighty",
             "2007",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Evan_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evan_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Evan Baxter",
+            "Beards",
+            "Shaving",
+            "Supernatural transformations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Evan Almighty",
+                "2007",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Evan Baxter",
+                "Beards",
+                "Shaving",
+                "Supernatural transformations"
+            ]
+        }
     },
     {
         "id": "film_14382",
@@ -1451,8 +3202,35 @@ module.exports = [
             "Film: Evan Almighty",
             "2007",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Evan_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evan_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: God",
+            "Character: Evan Baxter",
+            "Floods",
+            "Deadlines",
+            "22 September"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Evan Almighty",
+                "2007",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: God",
+                "Character: Evan Baxter",
+                "Floods",
+                "Deadlines",
+                "22 September"
+            ]
+        }
     },
     {
         "id": "film_14383",
@@ -1473,8 +3251,35 @@ module.exports = [
             "Film: Evan Almighty",
             "2007",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Evan_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evan_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Arks",
+            "Wrecking balls",
+            "Building regulations",
+            "Demolition",
+            "Floods"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Evan Almighty",
+                "2007",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Arks",
+                "Wrecking balls",
+                "Building regulations",
+                "Demolition",
+                "Floods"
+            ]
+        }
     },
     {
         "id": "film_14384",
@@ -1495,8 +3300,39 @@ module.exports = [
             "Film: Evan Almighty",
             "2007",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Evan_Almighty"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evan_Almighty",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Evan Baxter",
+            "Character: Chuck Long",
+            "Location: Prestige Crest",
+            "Congress",
+            "Legislation",
+            "Public lands",
+            "Political corruption"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Evan Almighty",
+                "2007",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Evan Baxter",
+                "Character: Chuck Long",
+                "Location: Prestige Crest",
+                "Congress",
+                "Legislation",
+                "Public lands",
+                "Political corruption"
+            ]
+        }
     },
     {
         "id": "film_14385",
@@ -1517,8 +3353,33 @@ module.exports = [
             "Film: Evan Almighty",
             "2007",
             "Cast",
-            "Source: https://www.imdb.com/title/tt0413099/fullcredits/"
-        ]
+            "Source: https://www.imdb.com/title/tt0413099/fullcredits/",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Rita Daniels",
+            "Character: Evan Baxter",
+            "Actor: Wanda Sykes",
+            "Congressional staff"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Evan Almighty",
+                "2007",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Rita Daniels",
+                "Character: Evan Baxter",
+                "Actor: Wanda Sykes",
+                "Congressional staff"
+            ]
+        }
     },
     {
         "id": "film_14386",
@@ -1539,8 +3400,33 @@ module.exports = [
             "Film: Evan Almighty",
             "2007",
             "Cast",
-            "Source: https://www.imdb.com/title/tt0413099/fullcredits/"
-        ]
+            "Source: https://www.imdb.com/title/tt0413099/fullcredits/",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Marty",
+            "Character: Evan Baxter",
+            "Actor: John Michael Higgins",
+            "Congressional staff"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Evan Almighty",
+                "2007",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Marty",
+                "Character: Evan Baxter",
+                "Actor: John Michael Higgins",
+                "Congressional staff"
+            ]
+        }
     },
     {
         "id": "film_14387",
@@ -1561,8 +3447,33 @@ module.exports = [
             "Film: Evan Almighty",
             "2007",
             "Cast",
-            "Source: https://www.imdb.com/title/tt0413099/fullcredits/"
-        ]
+            "Source: https://www.imdb.com/title/tt0413099/fullcredits/",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Character: Ryan Baxter",
+            "Character: Evan Baxter",
+            "Actor: Jimmy Bennett",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Evan Almighty",
+                "2007",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Character: Ryan Baxter",
+                "Character: Evan Baxter",
+                "Actor: Jimmy Bennett",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_14388",
@@ -1583,8 +3494,33 @@ module.exports = [
             "Film: Evan Almighty",
             "2007",
             "Filming locations",
-            "Source: https://www.imdb.com/title/tt0413099/locations/"
-        ]
+            "Source: https://www.imdb.com/title/tt0413099/locations/",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Crozet",
+            "Virginia",
+            "United States",
+            "Arks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Evan Almighty",
+                "2007",
+                "Filming locations",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Crozet",
+                "Virginia",
+                "United States",
+                "Arks"
+            ]
+        }
     },
     {
         "id": "film_14389",
@@ -1605,8 +3541,31 @@ module.exports = [
             "Film: Evan Almighty",
             "2007",
             "Visual effects",
-            "Source: https://www.awn.com/vfxworld/evan-almighty-choreographing-cg-water-biblical-proportions"
-        ]
+            "Source: https://www.awn.com/vfxworld/evan-almighty-choreographing-cg-water-biblical-proportions",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Studio: Industrial Light & Magic",
+            "CGI",
+            "Floods"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Evan Almighty",
+                "2007",
+                "Visual effects",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Studio: Industrial Light & Magic",
+                "CGI",
+                "Floods"
+            ]
+        }
     },
     {
         "id": "film_14390",
@@ -1627,8 +3586,31 @@ module.exports = [
             "Film: Evan Almighty",
             "2007",
             "Visual effects",
-            "Source: https://www.awn.com/vfxworld/vfx-oscar-bakeoff-2008-whats-striking-about-these-contenders"
-        ]
+            "Source: https://www.awn.com/vfxworld/vfx-oscar-bakeoff-2008-whats-striking-about-these-contenders",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Studio: Rhythm & Hues",
+            "CGI",
+            "Animals"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Evan Almighty",
+                "2007",
+                "Visual effects",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Studio: Rhythm & Hues",
+                "CGI",
+                "Animals"
+            ]
+        }
     },
     {
         "id": "film_14391",
@@ -1649,8 +3631,33 @@ module.exports = [
             "Film: Evan Almighty",
             "2007",
             "Awards",
-            "Source: https://www.imdb.com/name/nm1497548/awards"
-        ]
+            "Source: https://www.imdb.com/name/nm1497548/awards",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "American cinema",
+            "Actor: Jimmy Bennett",
+            "Young Artist Awards",
+            "Supporting young actors",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Bruce Almighty / Evan Almighty",
+                "Bruce Almighty / Evan Almighty franchise",
+                "Film: Evan Almighty",
+                "2007",
+                "Awards",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "American cinema",
+                "Actor: Jimmy Bennett",
+                "Young Artist Awards",
+                "Supporting young actors",
+                "Nominations"
+            ]
+        }
     },
     {
         "id": "film_14392",
@@ -1664,15 +3671,48 @@ module.exports = [
         "correctAnswer": "He uses a game show to reveal Rocky stole his idea",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "God Tussi Great Ho",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: God Tussi Great Ho",
             "2008",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/God_Tussi_Great_Ho"
-        ]
+            "Source: https://en.wikipedia.org/wiki/God_Tussi_Great_Ho",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Hindi-language films",
+            "Bollywood",
+            "Character: Arun",
+            "Character: Rocky Sharma",
+            "Character: God",
+            "Game shows",
+            "Stolen ideas",
+            "Revelations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "God Tussi Great Ho",
+                "Film: God Tussi Great Ho",
+                "2008",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Hindi-language films",
+                "Bollywood",
+                "Character: Arun",
+                "Character: Rocky Sharma",
+                "Character: God",
+                "Game shows",
+                "Stolen ideas",
+                "Revelations"
+            ]
+        }
     },
     {
         "id": "film_14393",
@@ -1686,15 +3726,44 @@ module.exports = [
         "correctAnswer": "Sohail Khan",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "God Tussi Great Ho",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: God Tussi Great Ho",
             "2008",
             "Cast",
-            "Source: https://www.boxofficeindia.com/cast_crew.php?movieid=310"
-        ]
+            "Source: https://www.boxofficeindia.com/cast_crew.php?movieid=310",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Hindi-language films",
+            "Bollywood",
+            "Character: Rakesh Rocky Sharma",
+            "Character: Arun",
+            "Actor: Sohail Khan",
+            "Rivalries"
+        ],
+        "quizSelection": {
+            "Film": [
+                "God Tussi Great Ho",
+                "Film: God Tussi Great Ho",
+                "2008",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Hindi-language films",
+                "Bollywood",
+                "Character: Rakesh Rocky Sharma",
+                "Character: Arun",
+                "Actor: Sohail Khan",
+                "Rivalries"
+            ]
+        }
     },
     {
         "id": "film_14394",
@@ -1708,15 +3777,44 @@ module.exports = [
         "correctAnswer": "Anupam Kher",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "God Tussi Great Ho",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: God Tussi Great Ho",
             "2008",
             "Cast",
-            "Source: https://www.boxofficeindia.com/cast_crew.php?movieid=310"
-        ]
+            "Source: https://www.boxofficeindia.com/cast_crew.php?movieid=310",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Hindi-language films",
+            "Bollywood",
+            "Character: Arun",
+            "Actor: Anupam Kher",
+            "Fathers",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "God Tussi Great Ho",
+                "Film: God Tussi Great Ho",
+                "2008",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Hindi-language films",
+                "Bollywood",
+                "Character: Arun",
+                "Actor: Anupam Kher",
+                "Fathers",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_14395",
@@ -1730,15 +3828,44 @@ module.exports = [
         "correctAnswer": "Rukhsar Rehman",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "God Tussi Great Ho",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: God Tussi Great Ho",
             "2008",
             "Cast",
-            "Source: https://www.boxofficeindia.com/cast_crew.php?movieid=310"
-        ]
+            "Source: https://www.boxofficeindia.com/cast_crew.php?movieid=310",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Hindi-language films",
+            "Bollywood",
+            "Character: Madhu",
+            "Character: Arun",
+            "Actor: Rukhsar Rehman",
+            "Siblings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "God Tussi Great Ho",
+                "Film: God Tussi Great Ho",
+                "2008",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Hindi-language films",
+                "Bollywood",
+                "Character: Madhu",
+                "Character: Arun",
+                "Actor: Rukhsar Rehman",
+                "Siblings"
+            ]
+        }
     },
     {
         "id": "film_14396",
@@ -1752,15 +3879,42 @@ module.exports = [
         "correctAnswer": "Satish Kaushik",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "God Tussi Great Ho",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: God Tussi Great Ho",
             "2008",
             "Cast",
-            "Source: https://www.boxofficeindia.com/cast_crew.php?movieid=310"
-        ]
+            "Source: https://www.boxofficeindia.com/cast_crew.php?movieid=310",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Hindi-language films",
+            "Bollywood",
+            "Character: Bholaram Sachha",
+            "Actor: Satish Kaushik",
+            "Politicians"
+        ],
+        "quizSelection": {
+            "Film": [
+                "God Tussi Great Ho",
+                "Film: God Tussi Great Ho",
+                "2008",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Hindi-language films",
+                "Bollywood",
+                "Character: Bholaram Sachha",
+                "Actor: Satish Kaushik",
+                "Politicians"
+            ]
+        }
     },
     {
         "id": "film_14397",
@@ -1774,15 +3928,55 @@ module.exports = [
         "correctAnswer": "Shankar Mahadevan",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "God Tussi Great Ho",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: God Tussi Great Ho",
             "2008",
             "Music",
-            "Source: https://www.youtube.com/watch?v=KN2v9cGCWN8"
-        ]
+            "Source: https://www.youtube.com/watch?v=KN2v9cGCWN8",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Hindi-language films",
+            "Bollywood",
+            "Artist: Sonu Nigam",
+            "Artist: Shankar Mahadevan",
+            "Song: God Tussi Great Ho",
+            "Title songs",
+            "Duets",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "God Tussi Great Ho",
+                "Film: God Tussi Great Ho",
+                "2008",
+                "Music",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Hindi-language films",
+                "Bollywood",
+                "Artist: Sonu Nigam",
+                "Artist: Shankar Mahadevan",
+                "Song: God Tussi Great Ho",
+                "Title songs",
+                "Duets",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s",
+                "Artist: Sonu Nigam",
+                "Song: God Tussi Great Ho"
+            ]
+        }
     },
     {
         "id": "film_14398",
@@ -1796,15 +3990,49 @@ module.exports = [
         "correctAnswer": "Salim–Sulaiman",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "God Tussi Great Ho",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: God Tussi Great Ho",
             "2008",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/God_Tussi_Great_Ho"
-        ]
+            "Source: https://en.wikipedia.org/wiki/God_Tussi_Great_Ho",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Hindi-language films",
+            "Bollywood",
+            "Artist: Salim–Sulaiman",
+            "Composers",
+            "Background scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "God Tussi Great Ho",
+                "Film: God Tussi Great Ho",
+                "2008",
+                "Music",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Hindi-language films",
+                "Bollywood",
+                "Artist: Salim–Sulaiman",
+                "Composers",
+                "Background scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_14399",
@@ -1818,15 +4046,42 @@ module.exports = [
         "correctAnswer": "In a temple",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "Krishnarjuna",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: Krishnarjuna",
             "2008",
             "Storyline",
-            "Source: https://www.filmibeat.com/telugu/reviews/2008/krishnarjuna-review-040208.html"
-        ]
+            "Source: https://www.filmibeat.com/telugu/reviews/2008/krishnarjuna-review-040208.html",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Telugu-language films",
+            "Character: Arjun",
+            "Temples",
+            "Births",
+            "Backstories"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Krishnarjuna",
+                "Film: Krishnarjuna",
+                "2008",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Telugu-language films",
+                "Character: Arjun",
+                "Temples",
+                "Births",
+                "Backstories"
+            ]
+        }
     },
     {
         "id": "film_14400",
@@ -1840,15 +4095,42 @@ module.exports = [
         "correctAnswer": "Manorama",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "Krishnarjuna",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: Krishnarjuna",
             "2008",
             "Cast",
-            "Source: https://www.filmibeat.com/telugu/reviews/2008/krishnarjuna-review-040208.html"
-        ]
+            "Source: https://www.filmibeat.com/telugu/reviews/2008/krishnarjuna-review-040208.html",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Telugu-language films",
+            "Character: Arjun",
+            "Actor: Manorama",
+            "Grandmothers",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Krishnarjuna",
+                "Film: Krishnarjuna",
+                "2008",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Telugu-language films",
+                "Character: Arjun",
+                "Actor: Manorama",
+                "Grandmothers",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_14401",
@@ -1862,15 +4144,38 @@ module.exports = [
         "correctAnswer": "Nassar",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "Krishnarjuna",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: Krishnarjuna",
             "2008",
             "Cast",
-            "Source: https://filmibeat.com/telugu/movies/krishnarjuna/cast-crew.html"
-        ]
+            "Source: https://filmibeat.com/telugu/movies/krishnarjuna/cast-crew.html",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Telugu-language films",
+            "Character: Pedababu",
+            "Actor: Nassar"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Krishnarjuna",
+                "Film: Krishnarjuna",
+                "2008",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Telugu-language films",
+                "Character: Pedababu",
+                "Actor: Nassar"
+            ]
+        }
     },
     {
         "id": "film_14402",
@@ -1884,15 +4189,44 @@ module.exports = [
         "correctAnswer": "Mohan Babu",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "Krishnarjuna",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: Krishnarjuna",
             "2008",
             "Production",
-            "Source: https://www.filmibeat.com/telugu/reviews/2008/krishnarjuna-review-040208.html"
-        ]
+            "Source: https://www.filmibeat.com/telugu/reviews/2008/krishnarjuna-review-040208.html",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Telugu-language films",
+            "Producer: Mohan Babu",
+            "Actor: Mohan Babu",
+            "Character: Arjun",
+            "Family relationships",
+            "Film production"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Krishnarjuna",
+                "Film: Krishnarjuna",
+                "2008",
+                "Production",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Telugu-language films",
+                "Producer: Mohan Babu",
+                "Actor: Mohan Babu",
+                "Character: Arjun",
+                "Family relationships",
+                "Film production"
+            ]
+        }
     },
     {
         "id": "film_14403",
@@ -1906,15 +4240,42 @@ module.exports = [
         "correctAnswer": "In a coffee shop",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "Arai En 305-il Kadavul",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: Arai En 305-il Kadavul",
             "2008",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Arai_En_305-il_Kadavul"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Arai_En_305-il_Kadavul",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Tamil-language films",
+            "Character: Raasu",
+            "Coffee shops",
+            "Employment",
+            "Opening scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Arai En 305-il Kadavul",
+                "Film: Arai En 305-il Kadavul",
+                "2008",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Tamil-language films",
+                "Character: Raasu",
+                "Coffee shops",
+                "Employment",
+                "Opening scenes"
+            ]
+        }
     },
     {
         "id": "film_14404",
@@ -1928,15 +4289,42 @@ module.exports = [
         "correctAnswer": "Wellesley Prabhu",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "Arai En 305-il Kadavul",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: Arai En 305-il Kadavul",
             "2008",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Arai_En_305-il_Kadavul"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Arai_En_305-il_Kadavul",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Tamil-language films",
+            "Character: Wellesley Prabhu",
+            "Character: Arnold",
+            "Galaxy box",
+            "Revelations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Arai En 305-il Kadavul",
+                "Film: Arai En 305-il Kadavul",
+                "2008",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Tamil-language films",
+                "Character: Wellesley Prabhu",
+                "Character: Arnold",
+                "Galaxy box",
+                "Revelations"
+            ]
+        }
     },
     {
         "id": "film_14405",
@@ -1950,15 +4338,42 @@ module.exports = [
         "correctAnswer": "He keeps it chained in his pocket",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "Arai En 305-il Kadavul",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: Arai En 305-il Kadavul",
             "2008",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Arai_En_305-il_Kadavul"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Arai_En_305-il_Kadavul",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Tamil-language films",
+            "Character: Arnold",
+            "Galaxy box",
+            "Chains",
+            "Epilogues"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Arai En 305-il Kadavul",
+                "Film: Arai En 305-il Kadavul",
+                "2008",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Tamil-language films",
+                "Character: Arnold",
+                "Galaxy box",
+                "Chains",
+                "Epilogues"
+            ]
+        }
     },
     {
         "id": "film_14406",
@@ -1972,15 +4387,40 @@ module.exports = [
         "correctAnswer": "Santhanam",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "Arai En 305-il Kadavul",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: Arai En 305-il Kadavul",
             "2008",
             "Cast",
-            "Source: https://www.rediff.com/movies/review/ssgod/20080418.htm"
-        ]
+            "Source: https://www.rediff.com/movies/review/ssgod/20080418.htm",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Tamil-language films",
+            "Character: Raasu",
+            "Actor: Santhanam",
+            "Hostels"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Arai En 305-il Kadavul",
+                "Film: Arai En 305-il Kadavul",
+                "2008",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Tamil-language films",
+                "Character: Raasu",
+                "Actor: Santhanam",
+                "Hostels"
+            ]
+        }
     },
     {
         "id": "film_14407",
@@ -1994,15 +4434,42 @@ module.exports = [
         "correctAnswer": "Madhumitha",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "Arai En 305-il Kadavul",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: Arai En 305-il Kadavul",
             "2008",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Arai_En_305-il_Kadavul"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Arai_En_305-il_Kadavul",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Tamil-language films",
+            "Character: Mahishasuramardhini",
+            "Character: Raasu",
+            "Actor: Madhumitha",
+            "Romantic relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Arai En 305-il Kadavul",
+                "Film: Arai En 305-il Kadavul",
+                "2008",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Tamil-language films",
+                "Character: Mahishasuramardhini",
+                "Character: Raasu",
+                "Actor: Madhumitha",
+                "Romantic relationships"
+            ]
+        }
     },
     {
         "id": "film_14408",
@@ -2016,15 +4483,38 @@ module.exports = [
         "correctAnswer": "Madhan Bob",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "Arai En 305-il Kadavul",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: Arai En 305-il Kadavul",
             "2008",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Arai_En_305-il_Kadavul"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Arai_En_305-il_Kadavul",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Tamil-language films",
+            "Character: Professor Mani",
+            "Actor: Madhan Bob"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Arai En 305-il Kadavul",
+                "Film: Arai En 305-il Kadavul",
+                "2008",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Tamil-language films",
+                "Character: Professor Mani",
+                "Actor: Madhan Bob"
+            ]
+        }
     },
     {
         "id": "film_14409",
@@ -2038,14 +4528,39 @@ module.exports = [
         "correctAnswer": "S. Shankar",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Bruce Almighty / Evan Almighty",
+        "topic": "Arai En 305-il Kadavul",
         "category": "Film",
         "tags": [
-            "Bruce Almighty / Evan Almighty franchise",
             "Film: Arai En 305-il Kadavul",
             "2008",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Arai_En_305-il_Kadavul"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Arai_En_305-il_Kadavul",
+            "Related franchise: Bruce Almighty / Evan Almighty",
+            "Related adaptations",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Indian cinema",
+            "Tamil-language films",
+            "Producer: S. Shankar",
+            "Studio: S Pictures",
+            "Film production"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Arai En 305-il Kadavul",
+                "Film: Arai En 305-il Kadavul",
+                "2008",
+                "Production",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Indian cinema",
+                "Tamil-language films",
+                "Producer: S. Shankar",
+                "Studio: S Pictures",
+                "Film production"
+            ]
+        }
     }
 ];
