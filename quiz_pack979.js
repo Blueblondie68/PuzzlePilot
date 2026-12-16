@@ -21,8 +21,40 @@ module.exports = [
             "Film: Ip Man",
             "2008",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ip_Man_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_(film)",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2000s",
+            "Donnie Yen Ip Man series",
+            "Character: Ip Man",
+            "Wing Chun",
+            "Kung fu",
+            "Chinese martial arts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man",
+                "Ip Man franchise",
+                "Film: Ip Man",
+                "2008",
+                "Storyline",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2000s",
+                "Donnie Yen Ip Man series",
+                "Character: Ip Man",
+                "Kung fu",
+                "Chinese martial arts"
+            ]
+        }
     },
     {
         "id": "film_16107",
@@ -43,8 +75,42 @@ module.exports = [
             "Film: Ip Man",
             "2008",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ip_Man_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_(film)",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2000s",
+            "Donnie Yen Ip Man series",
+            "Character: Ip Man",
+            "Foshan",
+            "Guangdong",
+            "China",
+            "Film settings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man",
+                "Ip Man franchise",
+                "Film: Ip Man",
+                "2008",
+                "Storyline",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2000s",
+                "Donnie Yen Ip Man series",
+                "Character: Ip Man",
+                "Guangdong",
+                "China",
+                "Film settings"
+            ]
+        }
     },
     {
         "id": "film_16108",
@@ -65,7 +131,44 @@ module.exports = [
             "Film: Ip Man",
             "2008",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ip_Man_(film)"
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_(film)",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2000s",
+            "Donnie Yen Ip Man series",
+            "Character: General Miura",
+            "Character: Ip Man",
+            "Japanese military",
+            "Second Sino-Japanese War",
+            "Fictional characters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man",
+                "Ip Man franchise",
+                "Film: Ip Man",
+                "2008",
+                "Storyline",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2000s",
+                "Donnie Yen Ip Man series",
+                "Character: Ip Man",
+                "Japanese military",
+                "Second Sino-Japanese War",
+                "Fictional characters"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16110"
         ]
     },
     {
@@ -87,7 +190,41 @@ module.exports = [
             "Film: Ip Man",
             "2008",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Ip_Man_(film)"
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_(film)",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2000s",
+            "Donnie Yen Ip Man series",
+            "Character: Ip Man",
+            "Actor: Donnie Yen",
+            "Director: Wilson Yip",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man",
+                "Ip Man franchise",
+                "Film: Ip Man",
+                "2008",
+                "Cast",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2000s",
+                "Character: Ip Man",
+                "Director: Wilson Yip",
+                "Screen performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16111"
         ]
     },
     {
@@ -109,7 +246,40 @@ module.exports = [
             "Film: Ip Man",
             "2008",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Ip_Man_(film)"
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_(film)",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2000s",
+            "Donnie Yen Ip Man series",
+            "Character: General Miura",
+            "Actor: Hiroyuki Ikeuchi",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man",
+                "Ip Man franchise",
+                "Film: Ip Man",
+                "2008",
+                "Cast",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2000s",
+                "Donnie Yen Ip Man series",
+                "Character: General Miura",
+                "Screen performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16108"
         ]
     },
     {
@@ -131,7 +301,43 @@ module.exports = [
             "Film: Ip Man",
             "2008",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Ip_Man_(film)"
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_(film)",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2000s",
+            "Donnie Yen Ip Man series",
+            "Director: Wilson Yip",
+            "Film direction",
+            "Franchise continuity",
+            "Film: Ip Man 2",
+            "Film: Ip Man 3",
+            "Film: Ip Man 4: The Finale"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man",
+                "Ip Man franchise",
+                "Film: Ip Man",
+                "2008",
+                "Production",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2000s",
+                "Donnie Yen Ip Man series",
+                "Film direction",
+                "Franchise continuity"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16109"
         ]
     },
     {
@@ -153,7 +359,45 @@ module.exports = [
             "Film: Ip Man 2",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ip_Man_2"
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_2",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Donnie Yen Ip Man series",
+            "Film sequels",
+            "Character: Hung Chun-nam",
+            "Alias: Master Hung",
+            "Character: Ip Man",
+            "Martial arts challenges",
+            "Hong Kong"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man 2",
+                "Ip Man franchise",
+                "Film: Ip Man 2",
+                "2010",
+                "Storyline",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Donnie Yen Ip Man series",
+                "Film sequels",
+                "Character: Ip Man",
+                "Martial arts challenges",
+                "Hong Kong"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16114"
         ]
     },
     {
@@ -175,8 +419,43 @@ module.exports = [
             "Film: Ip Man 2",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ip_Man_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_2",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Donnie Yen Ip Man series",
+            "Film sequels",
+            "Character: Taylor Milos",
+            "Alias: Twister",
+            "Boxing",
+            "British characters",
+            "Sport in film"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man 2",
+                "Ip Man franchise",
+                "Film: Ip Man 2",
+                "2010",
+                "Storyline",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Donnie Yen Ip Man series",
+                "Film sequels",
+                "Boxing",
+                "British characters",
+                "Sport in film"
+            ]
+        }
     },
     {
         "id": "film_16114",
@@ -197,7 +476,44 @@ module.exports = [
             "Film: Ip Man 2",
             "2010",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Ip_Man_2"
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_2",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Donnie Yen Ip Man series",
+            "Film sequels",
+            "Character: Hung Chun-nam",
+            "Actor: Sammo Hung",
+            "Screen performances",
+            "Martial arts masters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man 2",
+                "Ip Man franchise",
+                "Film: Ip Man 2",
+                "2010",
+                "Cast",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Donnie Yen Ip Man series",
+                "Film sequels",
+                "Character: Hung Chun-nam",
+                "Screen performances",
+                "Martial arts masters"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16112"
         ]
     },
     {
@@ -219,8 +535,43 @@ module.exports = [
             "Film: Ip Man 3",
             "2015",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ip_Man_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_3",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Donnie Yen Ip Man series",
+            "Film sequels",
+            "Character: Frank",
+            "Schools",
+            "Property disputes",
+            "Education",
+            "Fictional villains"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man 3",
+                "Ip Man franchise",
+                "Film: Ip Man 3",
+                "2015",
+                "Storyline",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Donnie Yen Ip Man series",
+                "Film sequels",
+                "Character: Frank",
+                "Property disputes",
+                "Fictional villains"
+            ]
+        }
     },
     {
         "id": "film_16116",
@@ -241,8 +592,52 @@ module.exports = [
             "Film: Ip Man 3",
             "2015",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Ip_Man_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_3",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Donnie Yen Ip Man series",
+            "Film sequels",
+            "Character: Frank",
+            "Actor: Mike Tyson",
+            "Boxing",
+            "Heavyweight boxing",
+            "Screen performances",
+            "Sport in film"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man 3",
+                "Ip Man franchise",
+                "Film: Ip Man 3",
+                "2015",
+                "Cast",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Donnie Yen Ip Man series",
+                "Film sequels",
+                "Character: Frank",
+                "Boxing",
+                "Heavyweight boxing",
+                "Screen performances",
+                "Sport in film"
+            ],
+            "Sport": [
+                "Boxing",
+                "Heavyweight boxing",
+                "Sport in film",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_16117",
@@ -263,7 +658,45 @@ module.exports = [
             "Film: Ip Man 3",
             "2015",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Ip_Man_3"
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_3",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Donnie Yen Ip Man series",
+            "Film sequels",
+            "Character: Cheung Tin-chi",
+            "Actor: Max Zhang",
+            "Actor: Zhang Jin",
+            "Wing Chun",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man 3",
+                "Ip Man franchise",
+                "Film: Ip Man 3",
+                "2015",
+                "Cast",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Donnie Yen Ip Man series",
+                "Film sequels",
+                "Character: Cheung Tin-chi",
+                "Wing Chun",
+                "Screen performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16121"
         ]
     },
     {
@@ -285,8 +718,44 @@ module.exports = [
             "Film: Ip Man 4: The Finale",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ip_Man_4:_The_Finale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_4:_The_Finale",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Donnie Yen Ip Man series",
+            "Film sequels",
+            "San Francisco",
+            "California",
+            "United States",
+            "Character: Ip Man",
+            "Film settings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man 4: The Finale",
+                "Ip Man franchise",
+                "Film: Ip Man 4: The Finale",
+                "2019",
+                "Storyline",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Donnie Yen Ip Man series",
+                "Film sequels",
+                "California",
+                "United States",
+                "Character: Ip Man",
+                "Film settings"
+            ]
+        }
     },
     {
         "id": "film_16119",
@@ -307,8 +776,44 @@ module.exports = [
             "Film: Ip Man 4: The Finale",
             "2019",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Ip_Man_4:_The_Finale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_4:_The_Finale",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Donnie Yen Ip Man series",
+            "Film sequels",
+            "Character: Barton Geddes",
+            "Actor: Scott Adkins",
+            "US Marines",
+            "Military characters",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man 4: The Finale",
+                "Ip Man franchise",
+                "Film: Ip Man 4: The Finale",
+                "2019",
+                "Cast",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Donnie Yen Ip Man series",
+                "Film sequels",
+                "Character: Barton Geddes",
+                "US Marines",
+                "Military characters",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16120",
@@ -329,8 +834,42 @@ module.exports = [
             "Film: Ip Man 4: The Finale",
             "2019",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Ip_Man_4:_The_Finale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_4:_The_Finale",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Donnie Yen Ip Man series",
+            "Film sequels",
+            "Character: Bruce Lee",
+            "Actor: Danny Chan",
+            "Martial arts masters",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man 4: The Finale",
+                "Ip Man franchise",
+                "Film: Ip Man 4: The Finale",
+                "2019",
+                "Cast",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Donnie Yen Ip Man series",
+                "Film sequels",
+                "Character: Bruce Lee",
+                "Martial arts masters",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16121",
@@ -351,7 +890,41 @@ module.exports = [
             "Film: Master Z: Ip Man Legacy",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Master_Z:_Ip_Man_Legacy"
+            "Source: https://en.wikipedia.org/wiki/Master_Z:_Ip_Man_Legacy",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Donnie Yen Ip Man series spin-offs",
+            "Film spin-offs",
+            "Character: Cheung Tin-chi",
+            "Wing Chun",
+            "Film: Ip Man 3"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Master Z: Ip Man Legacy",
+                "Ip Man franchise",
+                "Film: Master Z: Ip Man Legacy",
+                "2018",
+                "Storyline",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Donnie Yen Ip Man series spin-offs",
+                "Film spin-offs",
+                "Wing Chun"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16117"
         ]
     },
     {
@@ -373,8 +946,42 @@ module.exports = [
             "Film: Master Z: Ip Man Legacy",
             "2018",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Master_Z:_Ip_Man_Legacy"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Master_Z:_Ip_Man_Legacy",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Donnie Yen Ip Man series spin-offs",
+            "Film spin-offs",
+            "Character: Tso Ngan Kwan",
+            "Actor: Michelle Yeoh",
+            "Screen performances",
+            "Organised crime in film"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Master Z: Ip Man Legacy",
+                "Ip Man franchise",
+                "Film: Master Z: Ip Man Legacy",
+                "2018",
+                "Cast",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Donnie Yen Ip Man series spin-offs",
+                "Film spin-offs",
+                "Character: Tso Ngan Kwan",
+                "Screen performances",
+                "Organised crime in film"
+            ]
+        }
     },
     {
         "id": "film_16123",
@@ -395,8 +1002,40 @@ module.exports = [
             "Film: Master Z: Ip Man Legacy",
             "2018",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Master_Z:_Ip_Man_Legacy"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Master_Z:_Ip_Man_Legacy",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Donnie Yen Ip Man series spin-offs",
+            "Film spin-offs",
+            "Director: Yuen Woo-ping",
+            "Film direction",
+            "Filmmakers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Master Z: Ip Man Legacy",
+                "Ip Man franchise",
+                "Film: Master Z: Ip Man Legacy",
+                "2018",
+                "Production",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Donnie Yen Ip Man series spin-offs",
+                "Film spin-offs",
+                "Film direction",
+                "Filmmakers"
+            ]
+        }
     },
     {
         "id": "film_16124",
@@ -417,8 +1056,39 @@ module.exports = [
             "Film: The Legend Is Born: Ip Man",
             "2010",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Legend_Is_Born:_Ip_Man"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Legend_Is_Born:_Ip_Man",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Independent Ip Man adaptations",
+            "Character: Ip Man",
+            "Actor: Dennis To",
+            "Younger characters",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Legend Is Born: Ip Man",
+                "Film: The Legend Is Born: Ip Man",
+                "2010",
+                "Cast",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Independent Ip Man adaptations",
+                "Character: Ip Man",
+                "Younger characters",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16125",
@@ -439,8 +1109,43 @@ module.exports = [
             "Film: The Legend Is Born: Ip Man",
             "2010",
             "Cameos",
-            "Source: https://en.wikipedia.org/wiki/The_Legend_Is_Born:_Ip_Man"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Legend_Is_Born:_Ip_Man",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Independent Ip Man adaptations",
+            "Actor: Ip Chun",
+            "Character: Leung Bik",
+            "Wing Chun",
+            "Father–son relationships",
+            "Cameo appearances",
+            "Martial arts masters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Legend Is Born: Ip Man",
+                "Film: The Legend Is Born: Ip Man",
+                "2010",
+                "Cameos",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Independent Ip Man adaptations",
+                "Character: Leung Bik",
+                "Wing Chun",
+                "Father–son relationships",
+                "Cameo appearances",
+                "Martial arts masters"
+            ]
+        }
     },
     {
         "id": "film_16126",
@@ -461,8 +1166,39 @@ module.exports = [
             "Film: Ip Man: The Final Fight",
             "2013",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Ip_Man:_The_Final_Fight"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ip_Man:_The_Final_Fight",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Independent Ip Man adaptations",
+            "Character: Ip Man",
+            "Actor: Anthony Wong",
+            "Older characters",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man: The Final Fight",
+                "Film: Ip Man: The Final Fight",
+                "2013",
+                "Cast",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Independent Ip Man adaptations",
+                "Character: Ip Man",
+                "Older characters",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16127",
@@ -483,8 +1219,37 @@ module.exports = [
             "Film: Ip Man: The Final Fight",
             "2013",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Ip_Man:_The_Final_Fight"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ip_Man:_The_Final_Fight",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Independent Ip Man adaptations",
+            "Director: Herman Yau",
+            "Film direction",
+            "Filmmakers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man: The Final Fight",
+                "Film: Ip Man: The Final Fight",
+                "2013",
+                "Production",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Independent Ip Man adaptations",
+                "Film direction",
+                "Filmmakers"
+            ]
+        }
     },
     {
         "id": "film_16128",
@@ -505,8 +1270,39 @@ module.exports = [
             "Film: The Grandmaster",
             "2013",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Grandmaster_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Grandmaster_(film)",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Independent Ip Man adaptations",
+            "Character: Gong Er",
+            "Actor: Zhang Ziyi",
+            "Screen performances",
+            "Martial artists"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Grandmaster",
+                "Film: The Grandmaster",
+                "2013",
+                "Cast",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Independent Ip Man adaptations",
+                "Character: Gong Er",
+                "Screen performances",
+                "Martial artists"
+            ]
+        }
     },
     {
         "id": "film_16129",
@@ -527,7 +1323,39 @@ module.exports = [
             "Film: The Grandmaster",
             "2013",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/The_Grandmaster_(film)"
+            "Source: https://en.wikipedia.org/wiki/The_Grandmaster_(film)",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Independent Ip Man adaptations",
+            "Director: Wong Kar-wai",
+            "Film direction",
+            "Filmmakers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Grandmaster",
+                "Film: The Grandmaster",
+                "2013",
+                "Production",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Independent Ip Man adaptations",
+                "Film direction",
+                "Filmmakers"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16419"
         ]
     },
     {
@@ -549,7 +1377,47 @@ module.exports = [
             "Film: The Grandmaster",
             "2013",
             "Awards",
-            "Source: https://www.oscars.org/oscars/ceremonies/2014"
+            "Source: https://www.oscars.org/oscars/ceremonies/2014",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Independent Ip Man adaptations",
+            "Costume designer: William Chang Suk-ping",
+            "Academy Awards",
+            "86th Academy Awards",
+            "2014",
+            "Costume Design",
+            "Film awards",
+            "Award nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Grandmaster",
+                "Film: The Grandmaster",
+                "2013",
+                "Awards",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Independent Ip Man adaptations",
+                "Academy Awards",
+                "86th Academy Awards",
+                "2014",
+                "Costume Design",
+                "Film awards",
+                "Award nominations"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16420"
         ]
     },
     {
@@ -571,8 +1439,39 @@ module.exports = [
             "Film: Ip Man: Kung Fu Master",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ip_Man:_Kung_Fu_Master"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ip_Man:_Kung_Fu_Master",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Independent Ip Man adaptations",
+            "Character: Ip Man",
+            "Police captains",
+            "Police officers",
+            "Occupations",
+            "Law enforcement"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man: Kung Fu Master",
+                "Film: Ip Man: Kung Fu Master",
+                "2019",
+                "Storyline",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Independent Ip Man adaptations",
+                "Character: Ip Man",
+                "Occupations"
+            ]
+        }
     },
     {
         "id": "film_16262",
@@ -593,8 +1492,42 @@ module.exports = [
             "Film: Ip Man",
             "2008",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Ip_Man_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_(film)",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2000s",
+            "Donnie Yen Ip Man series",
+            "Character: Cheung Wing-sing",
+            "Character: Ip Man",
+            "Actor: Lynn Hung",
+            "Marriage",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man",
+                "Ip Man franchise",
+                "Film: Ip Man",
+                "2008",
+                "Cast",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2000s",
+                "Donnie Yen Ip Man series",
+                "Character: Cheung Wing-sing",
+                "Character: Ip Man",
+                "Marriage",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16263",
@@ -615,8 +1548,40 @@ module.exports = [
             "Film: Ip Man",
             "2008",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Ip_Man_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_(film)",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2000s",
+            "Donnie Yen Ip Man series",
+            "Character: Jin Shanzhao",
+            "Actor: Louis Fan",
+            "Martial artists",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man",
+                "Ip Man franchise",
+                "Film: Ip Man",
+                "2008",
+                "Cast",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2000s",
+                "Donnie Yen Ip Man series",
+                "Character: Jin Shanzhao",
+                "Martial artists",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16264",
@@ -637,8 +1602,46 @@ module.exports = [
             "Film: Ip Man",
             "2008",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Ip_Man_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_(film)",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2000s",
+            "Donnie Yen Ip Man series",
+            "Composer: Kenji Kawai",
+            "Film scores",
+            "Film music",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man",
+                "Ip Man franchise",
+                "Film: Ip Man",
+                "2008",
+                "Music",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2000s",
+                "Donnie Yen Ip Man series",
+                "Film scores",
+                "Film music",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_16265",
@@ -659,8 +1662,44 @@ module.exports = [
             "Film: Ip Man",
             "2008",
             "Awards",
-            "Source: https://en.wikipedia.org/wiki/Ip_Man_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_(film)",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2000s",
+            "Donnie Yen Ip Man series",
+            "Hong Kong Film Awards",
+            "28th Hong Kong Film Awards",
+            "2009",
+            "Best Film",
+            "Film awards",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man",
+                "Ip Man franchise",
+                "Film: Ip Man",
+                "2008",
+                "Awards",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2000s",
+                "Donnie Yen Ip Man series",
+                "Hong Kong Film Awards",
+                "28th Hong Kong Film Awards",
+                "2009",
+                "Film awards",
+                "Award winners"
+            ]
+        }
     },
     {
         "id": "film_16266",
@@ -681,8 +1720,46 @@ module.exports = [
             "Film: Ip Man 2",
             "2010",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Ip_Man_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_2",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Donnie Yen Ip Man series",
+            "Film sequels",
+            "Character: Wong Leung",
+            "Actor: Huang Xiaoming",
+            "Wing Chun",
+            "Students",
+            "Hong Kong",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man 2",
+                "Ip Man franchise",
+                "Film: Ip Man 2",
+                "2010",
+                "Cast",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Donnie Yen Ip Man series",
+                "Film sequels",
+                "Character: Wong Leung",
+                "Wing Chun",
+                "Students",
+                "Hong Kong",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16267",
@@ -703,8 +1780,44 @@ module.exports = [
             "Film: Ip Man 3",
             "2015",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ip_Man_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_3",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Donnie Yen Ip Man series",
+            "Film sequels",
+            "Character: Cheung Wing-sing",
+            "Cancer",
+            "Illness",
+            "Marriage",
+            "Family relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man 3",
+                "Ip Man franchise",
+                "Film: Ip Man 3",
+                "2015",
+                "Storyline",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Donnie Yen Ip Man series",
+                "Film sequels",
+                "Character: Cheung Wing-sing",
+                "Illness",
+                "Marriage",
+                "Family relationships"
+            ]
+        }
     },
     {
         "id": "film_16268",
@@ -725,8 +1838,47 @@ module.exports = [
             "Film: Ip Man 4: The Finale",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ip_Man_4:_The_Finale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_4:_The_Finale",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Donnie Yen Ip Man series",
+            "Film sequels",
+            "Character: Ip Man",
+            "Character: Ip Ching",
+            "Education",
+            "School admissions",
+            "Letters of recommendation",
+            "Chinese associations",
+            "Father–son relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man 4: The Finale",
+                "Ip Man franchise",
+                "Film: Ip Man 4: The Finale",
+                "2019",
+                "Storyline",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Donnie Yen Ip Man series",
+                "Film sequels",
+                "Character: Ip Man",
+                "Character: Ip Ching",
+                "Education",
+                "Chinese associations",
+                "Father–son relationships"
+            ]
+        }
     },
     {
         "id": "film_16269",
@@ -747,8 +1899,42 @@ module.exports = [
             "Film: Ip Man 4: The Finale",
             "2019",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Ip_Man_4:_The_Finale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_4:_The_Finale",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Donnie Yen Ip Man series",
+            "Film sequels",
+            "Character: Wan Zong-hua",
+            "Actor: Wu Yue",
+            "Chinese associations",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man 4: The Finale",
+                "Ip Man franchise",
+                "Film: Ip Man 4: The Finale",
+                "2019",
+                "Cast",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Donnie Yen Ip Man series",
+                "Film sequels",
+                "Character: Wan Zong-hua",
+                "Chinese associations",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16270",
@@ -769,8 +1955,44 @@ module.exports = [
             "Film: Master Z: Ip Man Legacy",
             "2018",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Master_Z:_Ip_Man_Legacy"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Master_Z:_Ip_Man_Legacy",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Donnie Yen Ip Man series spin-offs",
+            "Film spin-offs",
+            "Character: Owen Davidson",
+            "Actor: Dave Bautista",
+            "Restaurant owners",
+            "Occupations",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Master Z: Ip Man Legacy",
+                "Ip Man franchise",
+                "Film: Master Z: Ip Man Legacy",
+                "2018",
+                "Cast",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Donnie Yen Ip Man series spin-offs",
+                "Film spin-offs",
+                "Character: Owen Davidson",
+                "Restaurant owners",
+                "Occupations",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16271",
@@ -791,8 +2013,41 @@ module.exports = [
             "Film: Ip Man: The Final Fight",
             "2013",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Ip_Man:_The_Final_Fight"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ip_Man:_The_Final_Fight",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Independent Ip Man adaptations",
+            "Character: Ng Chung",
+            "Actor: Eric Tsang",
+            "White Crane kung fu",
+            "Chinese martial arts",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man: The Final Fight",
+                "Film: Ip Man: The Final Fight",
+                "2013",
+                "Cast",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Independent Ip Man adaptations",
+                "Character: Ng Chung",
+                "White Crane kung fu",
+                "Chinese martial arts",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16272",
@@ -813,8 +2068,45 @@ module.exports = [
             "Film: The Grandmaster",
             "2013",
             "Awards",
-            "Source: https://www.oscars.org/oscars/ceremonies/2014"
-        ]
+            "Source: https://www.oscars.org/oscars/ceremonies/2014",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Independent Ip Man adaptations",
+            "Cinematographer: Philippe Le Sourd",
+            "Academy Awards",
+            "86th Academy Awards",
+            "2014",
+            "Cinematography",
+            "Film awards",
+            "Award nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Grandmaster",
+                "Film: The Grandmaster",
+                "2013",
+                "Awards",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Independent Ip Man adaptations",
+                "Academy Awards",
+                "86th Academy Awards",
+                "2014",
+                "Cinematography",
+                "Film awards",
+                "Award nominations"
+            ]
+        }
     },
     {
         "id": "film_16273",
@@ -835,8 +2127,41 @@ module.exports = [
             "Film: Ip Man: The Awakening",
             "2021",
             "Storyline",
-            "Source: https://www.rottentomatoes.com/m/ip_man_the_awakening"
-        ]
+            "Source: https://www.rottentomatoes.com/m/ip_man_the_awakening",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2020s",
+            "Independent Ip Man adaptations",
+            "Hong Kong",
+            "Character: Ip Man",
+            "Film settings",
+            "Kidnapping",
+            "Young characters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man: The Awakening",
+                "Film: Ip Man: The Awakening",
+                "2021",
+                "Storyline",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2020s",
+                "Independent Ip Man adaptations",
+                "Character: Ip Man",
+                "Film settings",
+                "Kidnapping",
+                "Young characters"
+            ]
+        }
     },
     {
         "id": "film_16274",
@@ -857,8 +2182,38 @@ module.exports = [
             "Film: Ip Man: The Awakening",
             "2021",
             "Cast",
-            "Source: https://www.rottentomatoes.com/m/ip_man_the_awakening"
-        ]
+            "Source: https://www.rottentomatoes.com/m/ip_man_the_awakening",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2020s",
+            "Independent Ip Man adaptations",
+            "Character: Ip Man",
+            "Actor: Miu Tse",
+            "Actor: Xie Miao",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man: The Awakening",
+                "Film: Ip Man: The Awakening",
+                "2021",
+                "Cast",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2020s",
+                "Independent Ip Man adaptations",
+                "Character: Ip Man",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16275",
@@ -879,8 +2234,37 @@ module.exports = [
             "Film: Ip Man and Four Kings",
             "2019",
             "Production",
-            "Source: https://www.bbfc.co.uk/release/ip-man-and-four-kings-q29sbgvjdglvbjpwwc0xmdmyotgx"
-        ]
+            "Source: https://www.bbfc.co.uk/release/ip-man-and-four-kings-q29sbgvjdglvbjpwwc0xmdmyotgx",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Independent Ip Man adaptations",
+            "Director: Liwei Fu",
+            "Film direction",
+            "Filmmakers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man and Four Kings",
+                "Film: Ip Man and Four Kings",
+                "2019",
+                "Production",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Independent Ip Man adaptations",
+                "Film direction",
+                "Filmmakers"
+            ]
+        }
     },
     {
         "id": "film_16276",
@@ -901,8 +2285,39 @@ module.exports = [
             "Film: Ip Man: Crisis Time",
             "2020",
             "Cast",
-            "Source: https://www.iq.com/wiki/en_us/album/ip-man-crisis-time-2020-1nxybtuan2w"
-        ]
+            "Source: https://www.iq.com/wiki/en_us/album/ip-man-crisis-time-2020-1nxybtuan2w",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2020s",
+            "Independent Ip Man adaptations",
+            "Character: Ip Man",
+            "Actor: Zhao Wen Hao",
+            "Screen performances",
+            "Streaming films"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man: Crisis Time",
+                "Film: Ip Man: Crisis Time",
+                "2020",
+                "Cast",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2020s",
+                "Independent Ip Man adaptations",
+                "Character: Ip Man",
+                "Screen performances",
+                "Streaming films"
+            ]
+        }
     },
     {
         "id": "film_16277",
@@ -923,7 +2338,164 @@ module.exports = [
             "Film: Ip Man: Crisis Time",
             "2020",
             "Production",
-            "Source: https://www.iq.com/wiki/en_us/album/ip-man-crisis-time-2020-1nxybtuan2w"
+            "Source: https://www.iq.com/wiki/en_us/album/ip-man-crisis-time-2020-1nxybtuan2w",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2020s",
+            "Independent Ip Man adaptations",
+            "Director: Li Liming",
+            "Film direction",
+            "Streaming films"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ip Man: Crisis Time",
+                "Film: Ip Man: Crisis Time",
+                "2020",
+                "Production",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2020s",
+                "Independent Ip Man adaptations",
+                "Film direction",
+                "Streaming films"
+            ]
+        }
+    },
+    {
+        "id": "film_16419",
+        "question": "How did director Wong Kar-wai describe the narrative structure of the US edit of The Grandmaster compared with the Berlin version?",
+        "answers": [
+            "Told through alternating narrators",
+            "Entirely in reverse chronology",
+            "Structured as a single flashback",
+            "More linear"
+        ],
+        "correctAnswer": "More linear",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Grandmaster",
+        "category": "Film",
+        "tags": [
+            "Ip Man franchise",
+            "Film: The Grandmaster",
+            "2013",
+            "Release editions",
+            "Source: https://screenanarchy.com/amp/2013/08/interview-wong-kar-wai-tony-leung-and-zhang-ziyi-talk-about-the-grandmaster-the-effect-of-multiple-i.html",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Independent Ip Man adaptations",
+            "Director: Wong Kar-wai",
+            "US cut",
+            "Berlin International Film Festival",
+            "Berlin cut",
+            "Film editing",
+            "Narrative structure",
+            "Linear narrative",
+            "Source: https://www.latimes.com/entertainment/movies/la-xpm-2013-aug-23-la-edt-mn-ca-wong-kar-wai-grandmaster-20130825-story.html"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Grandmaster",
+                "Film: The Grandmaster",
+                "2013",
+                "Release editions",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Independent Ip Man adaptations",
+                "Director: Wong Kar-wai",
+                "US cut",
+                "Berlin International Film Festival",
+                "Berlin cut",
+                "Film editing",
+                "Narrative structure"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16129"
+        ]
+    },
+    {
+        "id": "film_16420",
+        "question": "Who shared The Grandmaster’s Best Production Design credit with William Chang Suk-ping at the 8th Asian Film Awards?",
+        "answers": [
+            "Philippe Le Sourd",
+            "Poon Hung-yiu",
+            "Alfred Yau",
+            "Benjamin Courtines"
+        ],
+        "correctAnswer": "Alfred Yau",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Grandmaster",
+        "category": "Film",
+        "tags": [
+            "Ip Man franchise",
+            "Film: The Grandmaster",
+            "2013",
+            "Awards",
+            "Source: https://www.afa-academy.com/awards/8th/",
+            "Film",
+            "Martial arts films",
+            "Action films",
+            "Chinese-language films",
+            "Films about Ip Man",
+            "Historical fiction",
+            "2010s",
+            "Independent Ip Man adaptations",
+            "Production designer: Alfred Yau",
+            "Production designer: William Chang Suk-ping",
+            "Asian Film Awards",
+            "8th Asian Film Awards",
+            "2014",
+            "Production design",
+            "Film awards",
+            "Award winners",
+            "Source: https://www.afa-academy.com/awardsrecord_en/"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Grandmaster",
+                "Film: The Grandmaster",
+                "2013",
+                "Awards",
+                "Film",
+                "Martial arts films",
+                "Action films",
+                "Chinese-language films",
+                "Films about Ip Man",
+                "Historical fiction",
+                "2010s",
+                "Independent Ip Man adaptations",
+                "Production designer: William Chang Suk-ping",
+                "Asian Film Awards",
+                "8th Asian Film Awards",
+                "2014",
+                "Production design",
+                "Film awards",
+                "Award winners"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16130"
         ]
     }
 ];
