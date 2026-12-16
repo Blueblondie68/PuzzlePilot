@@ -21,8 +21,34 @@ module.exports = [
             "Film: Doctor Dolittle and His Animals",
             "1928",
             "Production",
-            "Source: https://www.lottereiniger.de/filme/doktor_dolittle.php"
-        ]
+            "Source: https://www.lottereiniger.de/filme/doktor_dolittle.php",
+            "Film",
+            "1920s",
+            "Literary adaptations",
+            "Silent films",
+            "Animated films",
+            "Short films",
+            "Director: Lotte Reiniger",
+            "Animation",
+            "Short film cycles"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Doctor Dolittle and His Animals",
+                "1928",
+                "Production",
+                "Film",
+                "1920s",
+                "Literary adaptations",
+                "Silent films",
+                "Animated films",
+                "Short films",
+                "Animation",
+                "Short film cycles"
+            ]
+        }
     },
     {
         "id": "film_14145",
@@ -43,8 +69,34 @@ module.exports = [
             "Film: Doctor Dolittle and His Animals",
             "1928",
             "Storyline",
-            "Source: https://www.lottereiniger.de/filme/doktor_dolittle.php"
-        ]
+            "Source: https://www.lottereiniger.de/filme/doktor_dolittle.php",
+            "Film",
+            "1920s",
+            "Literary adaptations",
+            "Silent films",
+            "Animated films",
+            "Short films",
+            "Silhouette animation",
+            "Animation techniques",
+            "Animals"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Doctor Dolittle and His Animals",
+                "1928",
+                "Storyline",
+                "Film",
+                "1920s",
+                "Literary adaptations",
+                "Silent films",
+                "Animated films",
+                "Short films",
+                "Animation techniques",
+                "Animals"
+            ]
+        }
     },
     {
         "id": "film_14146",
@@ -64,9 +116,42 @@ module.exports = [
             "Doctor Dolittle franchise",
             "Film: The Journey to Africa",
             "1928",
-            "Storyline",
-            "Source: https://www.diaf.de/forschung/chronologie-zum-animationsfilm-in-deutschland/chronologie-zum-deutschen-animationsfilm-1920-29/"
-        ]
+            "Source: https://www.diaf.de/forschung/chronologie-zum-animationsfilm-in-deutschland/chronologie-zum-deutschen-animationsfilm-1920-29/",
+            "Music",
+            "Film",
+            "1920s",
+            "Literary adaptations",
+            "Silent films",
+            "Animated films",
+            "Short films",
+            "Composer: Kurt Weill",
+            "Work: Quodlibet",
+            "Classical music",
+            "Film accompaniment"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: The Journey to Africa",
+                "1928",
+                "Music",
+                "Film",
+                "1920s",
+                "Literary adaptations",
+                "Silent films",
+                "Animated films",
+                "Short films",
+                "Work: Quodlibet",
+                "Classical music",
+                "Film accompaniment"
+            ],
+            "Music": [
+                "Film music",
+                "1920s",
+                "Work: Quodlibet"
+            ]
+        }
     },
     {
         "id": "film_14147",
@@ -87,8 +172,38 @@ module.exports = [
             "Film: The Monkey Bridge",
             "1928",
             "Music",
-            "Source: https://www.diaf.de/forschung/chronologie-zum-animationsfilm-in-deutschland/chronologie-zum-deutschen-animationsfilm-1920-29/"
-        ]
+            "Source: https://www.diaf.de/forschung/chronologie-zum-animationsfilm-in-deutschland/chronologie-zum-deutschen-animationsfilm-1920-29/",
+            "Film",
+            "1920s",
+            "Literary adaptations",
+            "Silent films",
+            "Animated films",
+            "Short films",
+            "Composer: Paul Dessau",
+            "Film accompaniment",
+            "Classical music"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: The Monkey Bridge",
+                "1928",
+                "Music",
+                "Film",
+                "1920s",
+                "Literary adaptations",
+                "Silent films",
+                "Animated films",
+                "Short films",
+                "Film accompaniment",
+                "Classical music"
+            ],
+            "Music": [
+                "Film music",
+                "1920s"
+            ]
+        }
     },
     {
         "id": "film_14148",
@@ -108,9 +223,41 @@ module.exports = [
             "Doctor Dolittle franchise",
             "Film: The Monkey Illness",
             "1928",
-            "Storyline",
-            "Source: https://www.diaf.de/forschung/chronologie-zum-animationsfilm-in-deutschland/chronologie-zum-deutschen-animationsfilm-1920-29/"
-        ]
+            "Source: https://www.diaf.de/forschung/chronologie-zum-animationsfilm-in-deutschland/chronologie-zum-deutschen-animationsfilm-1920-29/",
+            "Music",
+            "Film",
+            "1920s",
+            "Literary adaptations",
+            "Silent films",
+            "Animated films",
+            "Short films",
+            "Composer: Paul Hindemith",
+            "String quartets",
+            "Classical music",
+            "Film accompaniment"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: The Monkey Illness",
+                "1928",
+                "Music",
+                "Film",
+                "1920s",
+                "Literary adaptations",
+                "Silent films",
+                "Animated films",
+                "Short films",
+                "String quartets",
+                "Classical music",
+                "Film accompaniment"
+            ],
+            "Music": [
+                "Film music",
+                "1920s"
+            ]
+        }
     },
     {
         "id": "film_14149",
@@ -131,8 +278,32 @@ module.exports = [
             "Film: Doctor Dolittle",
             "1967",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE"
-        ]
+            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE",
+            "Film",
+            "1960s",
+            "Literary adaptations",
+            "Musical films",
+            "Character: Doctor Dolittle",
+            "Location: Puddleby-on-the-Marsh",
+            "England",
+            "Fictional villages"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Doctor Dolittle",
+                "1967",
+                "Storyline",
+                "Film",
+                "1960s",
+                "Literary adaptations",
+                "Musical films",
+                "Character: Doctor Dolittle",
+                "England",
+                "Fictional villages"
+            ]
+        }
     },
     {
         "id": "film_14150",
@@ -153,8 +324,32 @@ module.exports = [
             "Film: Doctor Dolittle",
             "1967",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE"
-        ]
+            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE",
+            "Film",
+            "1960s",
+            "Literary adaptations",
+            "Musical films",
+            "Character: Doctor Dolittle",
+            "Animal character: Polynesia",
+            "Parrots",
+            "Animal communication"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Doctor Dolittle",
+                "1967",
+                "Storyline",
+                "Film",
+                "1960s",
+                "Literary adaptations",
+                "Musical films",
+                "Character: Doctor Dolittle",
+                "Parrots",
+                "Animal communication"
+            ]
+        }
     },
     {
         "id": "film_14151",
@@ -175,8 +370,33 @@ module.exports = [
             "Film: Doctor Dolittle",
             "1967",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE"
-        ]
+            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE",
+            "Film",
+            "1960s",
+            "Literary adaptations",
+            "Musical films",
+            "Character: Doctor Dolittle",
+            "Great Pink Sea Snail",
+            "Fictional creatures",
+            "Expeditions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Doctor Dolittle",
+                "1967",
+                "Storyline",
+                "Film",
+                "1960s",
+                "Literary adaptations",
+                "Musical films",
+                "Character: Doctor Dolittle",
+                "Great Pink Sea Snail",
+                "Fictional creatures",
+                "Expeditions"
+            ]
+        }
     },
     {
         "id": "film_14152",
@@ -197,8 +417,33 @@ module.exports = [
             "Film: Doctor Dolittle",
             "1967",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE"
-        ]
+            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE",
+            "Film",
+            "1960s",
+            "Literary adaptations",
+            "Musical films",
+            "Pushmi-pullyu",
+            "Llamas",
+            "Fictional creatures",
+            "Circuses"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Doctor Dolittle",
+                "1967",
+                "Storyline",
+                "Film",
+                "1960s",
+                "Literary adaptations",
+                "Musical films",
+                "Pushmi-pullyu",
+                "Llamas",
+                "Fictional creatures",
+                "Circuses"
+            ]
+        }
     },
     {
         "id": "film_14153",
@@ -219,7 +464,35 @@ module.exports = [
             "Film: Doctor Dolittle",
             "1967",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE"
+            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE",
+            "Film",
+            "1960s",
+            "Literary adaptations",
+            "Musical films",
+            "Character: Doctor Dolittle",
+            "Seals",
+            "Disguises",
+            "Circuses"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Doctor Dolittle",
+                "1967",
+                "Storyline",
+                "Film",
+                "1960s",
+                "Literary adaptations",
+                "Musical films",
+                "Character: Doctor Dolittle",
+                "Seals",
+                "Disguises",
+                "Circuses"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14745"
         ]
     },
     {
@@ -241,8 +514,30 @@ module.exports = [
             "Film: Doctor Dolittle",
             "1967",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE"
-        ]
+            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE",
+            "Film",
+            "1960s",
+            "Literary adaptations",
+            "Musical films",
+            "Character: Matthew Mugg",
+            "Cat food",
+            "Occupations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Doctor Dolittle",
+                "1967",
+                "Storyline",
+                "Film",
+                "1960s",
+                "Literary adaptations",
+                "Musical films",
+                "Character: Matthew Mugg",
+                "Occupations"
+            ]
+        }
     },
     {
         "id": "film_14155",
@@ -262,9 +557,29 @@ module.exports = [
             "Doctor Dolittle franchise",
             "Film: Doctor Dolittle",
             "1967",
-            "Storyline",
-            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE"
-        ]
+            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE",
+            "Cast",
+            "Film",
+            "1960s",
+            "Literary adaptations",
+            "Musical films",
+            "Character: Doctor Dolittle",
+            "Actor: Rex Harrison"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Doctor Dolittle",
+                "1967",
+                "Cast",
+                "Film",
+                "1960s",
+                "Literary adaptations",
+                "Musical films",
+                "Character: Doctor Dolittle"
+            ]
+        }
     },
     {
         "id": "film_14156",
@@ -284,9 +599,31 @@ module.exports = [
             "Doctor Dolittle franchise",
             "Film: Doctor Dolittle",
             "1967",
-            "Storyline",
-            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE"
-        ]
+            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE",
+            "Cast",
+            "Film",
+            "1960s",
+            "Literary adaptations",
+            "Musical films",
+            "Character: Mr Blossom",
+            "Actor: Richard Attenborough",
+            "Circus owners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Doctor Dolittle",
+                "1967",
+                "Cast",
+                "Film",
+                "1960s",
+                "Literary adaptations",
+                "Musical films",
+                "Character: Mr Blossom",
+                "Circus owners"
+            ]
+        }
     },
     {
         "id": "film_14157",
@@ -307,8 +644,28 @@ module.exports = [
             "Film: Doctor Dolittle",
             "1967",
             "Production",
-            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE"
-        ]
+            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE",
+            "Film",
+            "1960s",
+            "Literary adaptations",
+            "Musical films",
+            "Director: Richard Fleischer",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Doctor Dolittle",
+                "1967",
+                "Production",
+                "Film",
+                "1960s",
+                "Literary adaptations",
+                "Musical films",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_14158",
@@ -329,8 +686,39 @@ module.exports = [
             "Film: Doctor Dolittle",
             "1967",
             "Music",
-            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE"
-        ]
+            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE",
+            "Film",
+            "1960s",
+            "Literary adaptations",
+            "Musical films",
+            "Composer: Leslie Bricusse",
+            "Song: Talk to the Animals",
+            "Academy Awards",
+            "Best Original Song",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Doctor Dolittle",
+                "1967",
+                "Music",
+                "Film",
+                "1960s",
+                "Literary adaptations",
+                "Musical films",
+                "Composer: Leslie Bricusse",
+                "Academy Awards",
+                "Best Original Song",
+                "Award winners"
+            ],
+            "Music": [
+                "Film music",
+                "1960s",
+                "Composer: Leslie Bricusse"
+            ]
+        }
     },
     {
         "id": "film_14159",
@@ -351,8 +739,34 @@ module.exports = [
             "Film: Dr. Dolittle (1998 film)",
             "1998",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_(1998_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_(1998_film)",
+            "Film",
+            "1990s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: John Dolittle",
+            "San Francisco",
+            "California",
+            "Doctors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle (1998 film)",
+                "1998",
+                "Storyline",
+                "Film",
+                "1990s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: John Dolittle",
+                "California",
+                "Doctors"
+            ]
+        }
     },
     {
         "id": "film_14160",
@@ -373,7 +787,37 @@ module.exports = [
             "Film: Dr. Dolittle (1998 film)",
             "1998",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_(1998_film)"
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_(1998_film)",
+            "Film",
+            "1990s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: Maya Dolittle",
+            "Animal character: Rodney",
+            "Guinea pigs",
+            "Pets"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle (1998 film)",
+                "1998",
+                "Storyline",
+                "Film",
+                "1990s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: Maya Dolittle",
+                "Animal character: Rodney",
+                "Guinea pigs",
+                "Pets"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14756"
         ]
     },
     {
@@ -395,7 +839,39 @@ module.exports = [
             "Film: Dr. Dolittle (1998 film)",
             "1998",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_(1998_film)"
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_(1998_film)",
+            "Film",
+            "1990s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: John Dolittle",
+            "Animal character: Jake",
+            "Tigers",
+            "Circuses",
+            "Veterinary surgery"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle (1998 film)",
+                "1998",
+                "Storyline",
+                "Film",
+                "1990s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: John Dolittle",
+                "Animal character: Jake",
+                "Tigers",
+                "Circuses",
+                "Veterinary surgery"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14757"
         ]
     },
     {
@@ -417,8 +893,37 @@ module.exports = [
             "Film: Dr. Dolittle (1998 film)",
             "1998",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_(1998_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_(1998_film)",
+            "Film",
+            "1990s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Animal character: Jake",
+            "Blood clots",
+            "Headaches",
+            "Vision",
+            "Veterinary medicine"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle (1998 film)",
+                "1998",
+                "Storyline",
+                "Film",
+                "1990s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Animal character: Jake",
+                "Blood clots",
+                "Headaches",
+                "Vision",
+                "Veterinary medicine"
+            ]
+        }
     },
     {
         "id": "film_14163",
@@ -439,8 +944,37 @@ module.exports = [
             "Film: Dr. Dolittle (1998 film)",
             "1998",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_(1998_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_(1998_film)",
+            "Film",
+            "1990s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: Maya Dolittle",
+            "Eggs",
+            "Swans",
+            "Alligators",
+            "Hatching"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle (1998 film)",
+                "1998",
+                "Storyline",
+                "Film",
+                "1990s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: Maya Dolittle",
+                "Eggs",
+                "Swans",
+                "Alligators",
+                "Hatching"
+            ]
+        }
     },
     {
         "id": "film_14164",
@@ -460,9 +994,31 @@ module.exports = [
             "Doctor Dolittle franchise",
             "Film: Dr. Dolittle (1998 film)",
             "1998",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_(1998_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_(1998_film)",
+            "Voice cast",
+            "Film",
+            "1990s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Animal character: Lucky",
+            "Actor: Norm Macdonald"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle (1998 film)",
+                "1998",
+                "Voice cast",
+                "Film",
+                "1990s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Animal character: Lucky"
+            ]
+        }
     },
     {
         "id": "film_14165",
@@ -483,8 +1039,30 @@ module.exports = [
             "Film: Dr. Dolittle (1998 film)",
             "1998",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_(1998_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_(1998_film)",
+            "Film",
+            "1990s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Director: Betty Thomas",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle (1998 film)",
+                "1998",
+                "Production",
+                "Film",
+                "1990s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_14166",
@@ -505,8 +1083,33 @@ module.exports = [
             "Film: Dr. Dolittle 2",
             "2001",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_2",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Animal character: Archie",
+            "Bears",
+            "Circus performers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle 2",
+                "2001",
+                "Storyline",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Animal character: Archie",
+                "Bears",
+                "Circus performers"
+            ]
+        }
     },
     {
         "id": "film_14167",
@@ -527,8 +1130,35 @@ module.exports = [
             "Film: Dr. Dolittle 2",
             "2001",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_2",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Animal character: Archie",
+            "Animal character: Ava",
+            "Beehives",
+            "Courtship"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle 2",
+                "2001",
+                "Storyline",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Animal character: Archie",
+                "Animal character: Ava",
+                "Beehives",
+                "Courtship"
+            ]
+        }
     },
     {
         "id": "film_14168",
@@ -549,8 +1179,35 @@ module.exports = [
             "Film: Dr. Dolittle 2",
             "2001",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_2",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: Charisse Dolittle",
+            "Character: John Dolittle",
+            "Animal communication",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle 2",
+                "2001",
+                "Storyline",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: Charisse Dolittle",
+                "Character: John Dolittle",
+                "Animal communication",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_14169",
@@ -571,8 +1228,33 @@ module.exports = [
             "Film: Dr. Dolittle 2",
             "2001",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_2",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Logging",
+            "Forest conservation",
+            "Animal strikes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle 2",
+                "2001",
+                "Storyline",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Logging",
+                "Forest conservation",
+                "Animal strikes"
+            ]
+        }
     },
     {
         "id": "film_14170",
@@ -592,9 +1274,31 @@ module.exports = [
             "Doctor Dolittle franchise",
             "Film: Dr. Dolittle 2",
             "2001",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_2",
+            "Voice cast",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Animal character: Archie",
+            "Actor: Steve Zahn"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle 2",
+                "2001",
+                "Voice cast",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Animal character: Archie"
+            ]
+        }
     },
     {
         "id": "film_14171",
@@ -614,9 +1318,31 @@ module.exports = [
             "Doctor Dolittle franchise",
             "Film: Dr. Dolittle 2",
             "2001",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_2",
+            "Voice cast",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Animal character: Ava",
+            "Actor: Lisa Kudrow"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle 2",
+                "2001",
+                "Voice cast",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Animal character: Ava"
+            ]
+        }
     },
     {
         "id": "film_14172",
@@ -637,8 +1363,30 @@ module.exports = [
             "Film: Dr. Dolittle 2",
             "2001",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_2",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Director: Steve Carr",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle 2",
+                "2001",
+                "Production",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_14173",
@@ -659,8 +1407,35 @@ module.exports = [
             "Film: Dr. Dolittle 3",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_3",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: Maya Dolittle",
+            "Location: Durango Ranch",
+            "Summer holidays",
+            "Dude ranches"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle 3",
+                "2006",
+                "Storyline",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: Maya Dolittle",
+                "Location: Durango Ranch",
+                "Summer holidays",
+                "Dude ranches"
+            ]
+        }
     },
     {
         "id": "film_14174",
@@ -681,8 +1456,34 @@ module.exports = [
             "Film: Dr. Dolittle 3",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_3",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: Maya Dolittle",
+            "Character: Jud Jones",
+            "Location: Durango Ranch",
+            "Ranch owners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle 3",
+                "2006",
+                "Storyline",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: Maya Dolittle",
+                "Location: Durango Ranch",
+                "Ranch owners"
+            ]
+        }
     },
     {
         "id": "film_14175",
@@ -702,9 +1503,33 @@ module.exports = [
             "Doctor Dolittle franchise",
             "Film: Dr. Dolittle 3",
             "2006",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_3",
+            "Cast",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: Maya Dolittle",
+            "Actor: Kyla Pratt",
+            "Lead roles"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle 3",
+                "2006",
+                "Cast",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: Maya Dolittle",
+                "Lead roles"
+            ]
+        }
     },
     {
         "id": "film_14176",
@@ -725,8 +1550,30 @@ module.exports = [
             "Film: Dr. Dolittle 3",
             "2006",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_3",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Director: Rich Thorne",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle 3",
+                "2006",
+                "Production",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_14177",
@@ -747,7 +1594,36 @@ module.exports = [
             "Film: Dr. Dolittle: Tail to the Chief",
             "2008",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle:_Tail_to_the_Chief"
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle:_Tail_to_the_Chief",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: President Sterling",
+            "Animal character: Daisy",
+            "Dogs",
+            "Presidential pets"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle: Tail to the Chief",
+                "2008",
+                "Storyline",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: President Sterling",
+                "Dogs",
+                "Presidential pets"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14769"
         ]
     },
     {
@@ -769,8 +1645,35 @@ module.exports = [
             "Film: Dr. Dolittle: Tail to the Chief",
             "2008",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle:_Tail_to_the_Chief"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle:_Tail_to_the_Chief",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: Maya Dolittle",
+            "Animal character: Daisy",
+            "Character: President Sterling",
+            "Pets"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle: Tail to the Chief",
+                "2008",
+                "Storyline",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: Maya Dolittle",
+                "Animal character: Daisy",
+                "Character: President Sterling",
+                "Pets"
+            ]
+        }
     },
     {
         "id": "film_14179",
@@ -791,8 +1694,34 @@ module.exports = [
             "Film: Dr. Dolittle: Tail to the Chief",
             "2008",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle:_Tail_to_the_Chief"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle:_Tail_to_the_Chief",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: Dorian",
+            "Rainforest conservation",
+            "Sabotage",
+            "Agreements"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle: Tail to the Chief",
+                "2008",
+                "Storyline",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Rainforest conservation",
+                "Sabotage",
+                "Agreements"
+            ]
+        }
     },
     {
         "id": "film_14180",
@@ -813,8 +1742,35 @@ module.exports = [
             "Film: Dr. Dolittle: Tail to the Chief",
             "2008",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle:_Tail_to_the_Chief"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle:_Tail_to_the_Chief",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: Maya Dolittle",
+            "Character: President Sterling",
+            "Veterinary education",
+            "Recommendations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle: Tail to the Chief",
+                "2008",
+                "Storyline",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: Maya Dolittle",
+                "Character: President Sterling",
+                "Veterinary education",
+                "Recommendations"
+            ]
+        }
     },
     {
         "id": "film_14181",
@@ -835,8 +1791,36 @@ module.exports = [
             "Film: Dr. Dolittle: Million Dollar Mutts",
             "2009",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle:_Million_Dollar_Mutts"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle:_Million_Dollar_Mutts",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: Tiffany Monaco",
+            "Character: Maya Dolittle",
+            "Los Angeles",
+            "Puppies",
+            "Celebrities"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle: Million Dollar Mutts",
+                "2009",
+                "Storyline",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: Maya Dolittle",
+                "Los Angeles",
+                "Puppies",
+                "Celebrities"
+            ]
+        }
     },
     {
         "id": "film_14182",
@@ -857,8 +1841,34 @@ module.exports = [
             "Film: Dr. Dolittle: Million Dollar Mutts",
             "2009",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle:_Million_Dollar_Mutts"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle:_Million_Dollar_Mutts",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: Maya Dolittle",
+            "Character: Tiffany Monaco",
+            "Fictional TV programme: The Animal Talkers",
+            "Animal communication"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle: Million Dollar Mutts",
+                "2009",
+                "Storyline",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: Maya Dolittle",
+                "Character: Tiffany Monaco",
+                "Animal communication"
+            ]
+        }
     },
     {
         "id": "film_14183",
@@ -879,8 +1889,34 @@ module.exports = [
             "Film: Dr. Dolittle: Million Dollar Mutts",
             "2009",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle:_Million_Dollar_Mutts"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle:_Million_Dollar_Mutts",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: Maya Dolittle",
+            "Fictional TV programme: The Animal Talkers",
+            "Animal welfare",
+            "Career decisions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle: Million Dollar Mutts",
+                "2009",
+                "Storyline",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: Maya Dolittle",
+                "Animal welfare",
+                "Career decisions"
+            ]
+        }
     },
     {
         "id": "film_14184",
@@ -900,9 +1936,31 @@ module.exports = [
             "Doctor Dolittle franchise",
             "Film: Dr. Dolittle: Million Dollar Mutts",
             "2009",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle:_Million_Dollar_Mutts"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle:_Million_Dollar_Mutts",
+            "Cast",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: Brandon Booker",
+            "Actor: Brandon Jay McLaren"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle: Million Dollar Mutts",
+                "2009",
+                "Cast",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: Brandon Booker"
+            ]
+        }
     },
     {
         "id": "film_14185",
@@ -923,8 +1981,36 @@ module.exports = [
             "Film: Dr. Dolittle: Million Dollar Mutts",
             "2009",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle:_Million_Dollar_Mutts"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle:_Million_Dollar_Mutts",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Composer: Chris Hajian",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle: Million Dollar Mutts",
+                "2009",
+                "Music",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_14186",
@@ -945,8 +2031,35 @@ module.exports = [
             "Film: Dolittle",
             "2020",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolittle_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolittle_(film)",
+            "Film",
+            "2020s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: Doctor Dolittle",
+            "Character: Lily Dolittle",
+            "Family",
+            "Backstories"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dolittle",
+                "2020",
+                "Storyline",
+                "Film",
+                "2020s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: Doctor Dolittle",
+                "Character: Lily Dolittle",
+                "Family",
+                "Backstories"
+            ]
+        }
     },
     {
         "id": "film_14187",
@@ -967,8 +2080,33 @@ module.exports = [
             "Film: Dolittle",
             "2020",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolittle_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolittle_(film)",
+            "Film",
+            "2020s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: Tommy Stubbins",
+            "Red squirrels",
+            "Animal rescue"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dolittle",
+                "2020",
+                "Storyline",
+                "Film",
+                "2020s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: Tommy Stubbins",
+                "Red squirrels",
+                "Animal rescue"
+            ]
+        }
     },
     {
         "id": "film_14188",
@@ -989,8 +2127,35 @@ module.exports = [
             "Film: Dolittle",
             "2020",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolittle_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolittle_(film)",
+            "Film",
+            "2020s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: Queen Victoria",
+            "Eden Tree",
+            "Expeditions",
+            "Fictional cures"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dolittle",
+                "2020",
+                "Storyline",
+                "Film",
+                "2020s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: Queen Victoria",
+                "Eden Tree",
+                "Expeditions",
+                "Fictional cures"
+            ]
+        }
     },
     {
         "id": "film_14189",
@@ -1011,8 +2176,33 @@ module.exports = [
             "Film: Dolittle",
             "2020",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolittle_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolittle_(film)",
+            "Film",
+            "2020s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: King Rassouli",
+            "Character: Lily Dolittle",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dolittle",
+                "2020",
+                "Storyline",
+                "Film",
+                "2020s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: King Rassouli",
+                "Character: Lily Dolittle",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_14190",
@@ -1033,8 +2223,33 @@ module.exports = [
             "Film: Dolittle",
             "2020",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolittle_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolittle_(film)",
+            "Film",
+            "2020s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Animal character: Barry",
+            "Bengal tigers",
+            "Fictional animals"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dolittle",
+                "2020",
+                "Storyline",
+                "Film",
+                "2020s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Animal character: Barry",
+                "Bengal tigers",
+                "Fictional animals"
+            ]
+        }
     },
     {
         "id": "film_14191",
@@ -1055,8 +2270,34 @@ module.exports = [
             "Film: Dolittle",
             "2020",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolittle_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolittle_(film)",
+            "Film",
+            "2020s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: Lord Thomas Badgley",
+            "Character: Queen Victoria",
+            "Poisoning",
+            "Villains"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dolittle",
+                "2020",
+                "Storyline",
+                "Film",
+                "2020s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: Queen Victoria",
+                "Poisoning",
+                "Villains"
+            ]
+        }
     },
     {
         "id": "film_14192",
@@ -1076,9 +2317,33 @@ module.exports = [
             "Doctor Dolittle franchise",
             "Film: Dolittle",
             "2020",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolittle_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolittle_(film)",
+            "Cast",
+            "Film",
+            "2020s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: Dr Blair Müdfly",
+            "Actor: Michael Sheen",
+            "Rivals"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dolittle",
+                "2020",
+                "Cast",
+                "Film",
+                "2020s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: Dr Blair Müdfly",
+                "Rivals"
+            ]
+        }
     },
     {
         "id": "film_14193",
@@ -1098,9 +2363,33 @@ module.exports = [
             "Doctor Dolittle franchise",
             "Film: Dolittle",
             "2020",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolittle_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolittle_(film)",
+            "Voice cast",
+            "Film",
+            "2020s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Animal character: Poly",
+            "Actor: Emma Thompson",
+            "Macaws"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dolittle",
+                "2020",
+                "Voice cast",
+                "Film",
+                "2020s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Animal character: Poly",
+                "Macaws"
+            ]
+        }
     },
     {
         "id": "film_14194",
@@ -1121,8 +2410,30 @@ module.exports = [
             "Film: Dolittle",
             "2020",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Dolittle_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolittle_(film)",
+            "Film",
+            "2020s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Director: Stephen Gaghan",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dolittle",
+                "2020",
+                "Production",
+                "Film",
+                "2020s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_14195",
@@ -1143,8 +2454,36 @@ module.exports = [
             "Film: Dolittle",
             "2020",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Dolittle_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolittle_(film)",
+            "Film",
+            "2020s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Composer: Danny Elfman",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dolittle",
+                "2020",
+                "Music",
+                "Film",
+                "2020s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "2020s"
+            ]
+        }
     },
     {
         "id": "film_14742",
@@ -1165,8 +2504,39 @@ module.exports = [
             "Film: The Journey to Africa",
             "1928",
             "Storyline",
-            "Source: https://sgiff.com/wp-content/uploads/2025/08/SIFF-2002-1.pdf#page=76"
-        ]
+            "Source: https://sgiff.com/wp-content/uploads/2025/08/SIFF-2002-1.pdf#page=76",
+            "Film",
+            "1920s",
+            "Literary adaptations",
+            "Silent films",
+            "Animated films",
+            "Short films",
+            "Character: Doctor Dolittle",
+            "Swallows",
+            "Apes",
+            "Illness",
+            "Messages"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: The Journey to Africa",
+                "1928",
+                "Storyline",
+                "Film",
+                "1920s",
+                "Literary adaptations",
+                "Silent films",
+                "Animated films",
+                "Short films",
+                "Character: Doctor Dolittle",
+                "Swallows",
+                "Apes",
+                "Illness",
+                "Messages"
+            ]
+        }
     },
     {
         "id": "film_14743",
@@ -1187,8 +2557,39 @@ module.exports = [
             "Film: The Journey to Africa",
             "1928",
             "Storyline",
-            "Source: https://www.criterionchannel.com/films/rCKYKuhO/dr-dolittle-a-trip-to-africa"
-        ]
+            "Source: https://www.criterionchannel.com/films/rCKYKuhO/dr-dolittle-a-trip-to-africa",
+            "Film",
+            "1920s",
+            "Literary adaptations",
+            "Silent films",
+            "Animated films",
+            "Short films",
+            "Character: Doctor Dolittle",
+            "Monkeys",
+            "Ships",
+            "Voyages",
+            "Animal rescue"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: The Journey to Africa",
+                "1928",
+                "Storyline",
+                "Film",
+                "1920s",
+                "Literary adaptations",
+                "Silent films",
+                "Animated films",
+                "Short films",
+                "Character: Doctor Dolittle",
+                "Monkeys",
+                "Ships",
+                "Voyages",
+                "Animal rescue"
+            ]
+        }
     },
     {
         "id": "film_14744",
@@ -1209,8 +2610,43 @@ module.exports = [
             "Film: Doctor Dolittle and His Animals",
             "1928",
             "Production",
-            "Source: https://www.goethe.de/en/kul/flm/arc/fdb.cfm?filmdbId=2105141244410100000"
-        ]
+            "Source: https://www.goethe.de/en/kul/flm/arc/fdb.cfm?filmdbId=2105141244410100000",
+            "Film",
+            "1920s",
+            "Literary adaptations",
+            "Silent films",
+            "Animated films",
+            "Short films",
+            "Author: Hugh Lofting",
+            "Doctor Dolittle books",
+            "Illustrated stories",
+            "Director: Lotte Reiniger"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Doctor Dolittle and His Animals",
+                "1928",
+                "Production",
+                "Film",
+                "1920s",
+                "Literary adaptations",
+                "Silent films",
+                "Animated films",
+                "Short films",
+                "Author: Hugh Lofting",
+                "Doctor Dolittle books",
+                "Illustrated stories",
+                "Director: Lotte Reiniger"
+            ],
+            "Literature": [
+                "Children’s literature",
+                "Illustrated stories",
+                "Doctor Dolittle books",
+                "Literary adaptations"
+            ]
+        }
     },
     {
         "id": "film_14745",
@@ -1231,7 +2667,36 @@ module.exports = [
             "Film: Doctor Dolittle",
             "1967",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE"
+            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE",
+            "Film",
+            "1960s",
+            "Literary adaptations",
+            "Musical films",
+            "Animal character: Sophie",
+            "Character: Doctor Dolittle",
+            "Seals",
+            "Circuses",
+            "Rescues"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Doctor Dolittle",
+                "1967",
+                "Storyline",
+                "Film",
+                "1960s",
+                "Literary adaptations",
+                "Musical films",
+                "Character: Doctor Dolittle",
+                "Seals",
+                "Circuses",
+                "Rescues"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14153"
         ]
     },
     {
@@ -1253,8 +2718,35 @@ module.exports = [
             "Film: Doctor Dolittle",
             "1967",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE"
-        ]
+            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE",
+            "Film",
+            "1960s",
+            "Literary adaptations",
+            "Musical films",
+            "Character: Matthew Mugg",
+            "Character: Tommy",
+            "Character: Doctor Dolittle",
+            "Escapes",
+            "Voyages"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Doctor Dolittle",
+                "1967",
+                "Storyline",
+                "Film",
+                "1960s",
+                "Literary adaptations",
+                "Musical films",
+                "Character: Matthew Mugg",
+                "Character: Tommy",
+                "Character: Doctor Dolittle",
+                "Escapes",
+                "Voyages"
+            ]
+        }
     },
     {
         "id": "film_14747",
@@ -1275,8 +2767,33 @@ module.exports = [
             "Film: Doctor Dolittle",
             "1967",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE"
-        ]
+            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE",
+            "Film",
+            "1960s",
+            "Literary adaptations",
+            "Musical films",
+            "Character: Doctor Dolittle",
+            "Floating islands",
+            "Castaways",
+            "Fictional geography"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Doctor Dolittle",
+                "1967",
+                "Storyline",
+                "Film",
+                "1960s",
+                "Literary adaptations",
+                "Musical films",
+                "Character: Doctor Dolittle",
+                "Floating islands",
+                "Castaways",
+                "Fictional geography"
+            ]
+        }
     },
     {
         "id": "film_14748",
@@ -1297,8 +2814,28 @@ module.exports = [
             "Film: Doctor Dolittle",
             "1967",
             "Cast",
-            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE"
-        ]
+            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE",
+            "Film",
+            "1960s",
+            "Literary adaptations",
+            "Musical films",
+            "Character: Matthew Mugg",
+            "Actor: Anthony Newley"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Doctor Dolittle",
+                "1967",
+                "Cast",
+                "Film",
+                "1960s",
+                "Literary adaptations",
+                "Musical films",
+                "Character: Matthew Mugg"
+            ]
+        }
     },
     {
         "id": "film_14749",
@@ -1319,8 +2856,28 @@ module.exports = [
             "Film: Doctor Dolittle",
             "1967",
             "Cast",
-            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE"
-        ]
+            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE",
+            "Film",
+            "1960s",
+            "Literary adaptations",
+            "Musical films",
+            "Character: Emma Fairfax",
+            "Actor: Samantha Eggar"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Doctor Dolittle",
+                "1967",
+                "Cast",
+                "Film",
+                "1960s",
+                "Literary adaptations",
+                "Musical films",
+                "Character: Emma Fairfax"
+            ]
+        }
     },
     {
         "id": "film_14750",
@@ -1341,8 +2898,30 @@ module.exports = [
             "Film: Doctor Dolittle",
             "1967",
             "Cast",
-            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE"
-        ]
+            "Source: https://catalog.afi.com/Film/22998-DOCTOR-DOLITTLE",
+            "Film",
+            "1960s",
+            "Literary adaptations",
+            "Musical films",
+            "Character: General Bellowes",
+            "Actor: Peter Bull",
+            "Magistrates"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Doctor Dolittle",
+                "1967",
+                "Cast",
+                "Film",
+                "1960s",
+                "Literary adaptations",
+                "Musical films",
+                "Character: General Bellowes",
+                "Magistrates"
+            ]
+        }
     },
     {
         "id": "film_14751",
@@ -1363,8 +2942,34 @@ module.exports = [
             "Film: Doctor Dolittle",
             "1967",
             "Filming locations",
-            "Source: https://www.imdb.com/title/tt0061584/locations/"
-        ]
+            "Source: https://www.imdb.com/title/tt0061584/locations/",
+            "Film",
+            "1960s",
+            "Literary adaptations",
+            "Musical films",
+            "Castle Combe",
+            "Wiltshire",
+            "England",
+            "United Kingdom",
+            "Location: Puddleby-on-the-Marsh"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Doctor Dolittle",
+                "1967",
+                "Filming locations",
+                "Film",
+                "1960s",
+                "Literary adaptations",
+                "Musical films",
+                "Wiltshire",
+                "England",
+                "United Kingdom",
+                "Location: Puddleby-on-the-Marsh"
+            ]
+        }
     },
     {
         "id": "film_14752",
@@ -1385,8 +2990,30 @@ module.exports = [
             "Film: Doctor Dolittle",
             "1967",
             "Filming locations",
-            "Source: https://www.imdb.com/title/tt0061584/locations/"
-        ]
+            "Source: https://www.imdb.com/title/tt0061584/locations/",
+            "Film",
+            "1960s",
+            "Literary adaptations",
+            "Musical films",
+            "Saint Lucia",
+            "Marigot Bay",
+            "Caribbean"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Doctor Dolittle",
+                "1967",
+                "Filming locations",
+                "Film",
+                "1960s",
+                "Literary adaptations",
+                "Musical films",
+                "Marigot Bay",
+                "Caribbean"
+            ]
+        }
     },
     {
         "id": "film_14753",
@@ -1407,8 +3034,30 @@ module.exports = [
             "Film: Doctor Dolittle",
             "1967",
             "Awards",
-            "Source: https://www.oscars.org/oscars/ceremonies/1968"
-        ]
+            "Source: https://www.oscars.org/oscars/ceremonies/1968",
+            "Film",
+            "1960s",
+            "Literary adaptations",
+            "Musical films",
+            "Academy Awards",
+            "Special Visual Effects",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Doctor Dolittle",
+                "1967",
+                "Awards",
+                "Film",
+                "1960s",
+                "Literary adaptations",
+                "Musical films",
+                "Academy Awards",
+                "Award winners"
+            ]
+        }
     },
     {
         "id": "film_14754",
@@ -1429,8 +3078,35 @@ module.exports = [
             "Film: Dr. Dolittle (1998 film)",
             "1998",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_(1998_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_(1998_film)",
+            "Film",
+            "1990s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: John Dolittle",
+            "Dogs",
+            "Animal communication",
+            "Driving"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle (1998 film)",
+                "1998",
+                "Storyline",
+                "Film",
+                "1990s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: John Dolittle",
+                "Dogs",
+                "Animal communication",
+                "Driving"
+            ]
+        }
     },
     {
         "id": "film_14755",
@@ -1451,8 +3127,34 @@ module.exports = [
             "Film: Dr. Dolittle (1998 film)",
             "1998",
             "Cast",
-            "Source: https://pro.imdb.com/title/tt0118998/cast"
-        ]
+            "Source: https://pro.imdb.com/title/tt0118998/cast",
+            "Film",
+            "1990s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: Lisa Dolittle",
+            "Character: John Dolittle",
+            "Actor: Kristen Wilson",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle (1998 film)",
+                "1998",
+                "Cast",
+                "Film",
+                "1990s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: Lisa Dolittle",
+                "Character: John Dolittle",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_14756",
@@ -1473,7 +3175,34 @@ module.exports = [
             "Film: Dr. Dolittle (1998 film)",
             "1998",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_(1998_film)"
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_(1998_film)",
+            "Film",
+            "1990s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Animal character: Rodney",
+            "Actor: Chris Rock",
+            "Guinea pigs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle (1998 film)",
+                "1998",
+                "Voice cast",
+                "Film",
+                "1990s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Animal character: Rodney",
+                "Guinea pigs"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14160"
         ]
     },
     {
@@ -1495,7 +3224,34 @@ module.exports = [
             "Film: Dr. Dolittle (1998 film)",
             "1998",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_(1998_film)"
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_(1998_film)",
+            "Film",
+            "1990s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Animal character: Jake",
+            "Actor: Albert Brooks",
+            "Tigers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle (1998 film)",
+                "1998",
+                "Voice cast",
+                "Film",
+                "1990s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Animal character: Jake",
+                "Tigers"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14161"
         ]
     },
     {
@@ -1517,8 +3273,36 @@ module.exports = [
             "Film: Dr. Dolittle (1998 film)",
             "1998",
             "Music",
-            "Source: https://pro.imdb.com/title/tt0118998/cast"
-        ]
+            "Source: https://pro.imdb.com/title/tt0118998/cast",
+            "Film",
+            "1990s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Composer: Richard Gibbs",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle (1998 film)",
+                "1998",
+                "Music",
+                "Film",
+                "1990s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "1990s"
+            ]
+        }
     },
     {
         "id": "film_14759",
@@ -1539,8 +3323,33 @@ module.exports = [
             "Film: Dr. Dolittle 2",
             "2001",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_2",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: John Dolittle",
+            "Beavers",
+            "Forest conservation"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle 2",
+                "2001",
+                "Storyline",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: John Dolittle",
+                "Beavers",
+                "Forest conservation"
+            ]
+        }
     },
     {
         "id": "film_14760",
@@ -1561,8 +3370,39 @@ module.exports = [
             "Film: Dr. Dolittle 2",
             "2001",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_2",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: John Dolittle",
+            "Animal character: Ava",
+            "Animal character: Archie",
+            "Protected species",
+            "Conservation",
+            "Breeding pairs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle 2",
+                "2001",
+                "Storyline",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: John Dolittle",
+                "Animal character: Ava",
+                "Animal character: Archie",
+                "Protected species",
+                "Conservation",
+                "Breeding pairs"
+            ]
+        }
     },
     {
         "id": "film_14761",
@@ -1583,8 +3423,30 @@ module.exports = [
             "Film: Dr. Dolittle 2",
             "2001",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_2",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Animal character: Boss Beaver",
+            "Actor: Richard C. Sarafian"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle 2",
+                "2001",
+                "Voice cast",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Animal character: Boss Beaver"
+            ]
+        }
     },
     {
         "id": "film_14762",
@@ -1605,8 +3467,47 @@ module.exports = [
             "Film: Dr. Dolittle 2",
             "2001",
             "Music",
-            "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2001/BB-2001-07-07.pdf#page=5"
-        ]
+            "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2001/BB-2001-07-07.pdf#page=5",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Artist: Snoop Dogg",
+            "Artist: R.L.",
+            "Artist: Lil’ Kim",
+            "Song: Do U Wanna Roll",
+            "Hip hop",
+            "Collaborations",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle 2",
+                "2001",
+                "Music",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Artist: R.L.",
+                "Artist: Lil’ Kim",
+                "Song: Do U Wanna Roll",
+                "Hip hop",
+                "Collaborations",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "2000s",
+                "Artist: R.L.",
+                "Artist: Lil’ Kim",
+                "Song: Do U Wanna Roll"
+            ]
+        }
     },
     {
         "id": "film_14763",
@@ -1627,8 +3528,37 @@ module.exports = [
             "Film: Dr. Dolittle 3",
             "2006",
             "Storyline",
-            "Source: https://www.americanhumane.org/production/dr-dolittle-3/"
-        ]
+            "Source: https://www.americanhumane.org/production/dr-dolittle-3/",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: Maya Dolittle",
+            "Location: Durango Ranch",
+            "Silver Spurs Rodeo",
+            "Rodeo",
+            "Competitions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle 3",
+                "2006",
+                "Storyline",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: Maya Dolittle",
+                "Location: Durango Ranch",
+                "Silver Spurs Rodeo",
+                "Rodeo",
+                "Competitions"
+            ]
+        }
     },
     {
         "id": "film_14764",
@@ -1649,8 +3579,35 @@ module.exports = [
             "Film: Dr. Dolittle 3",
             "2006",
             "Storyline",
-            "Source: https://www.americanhumane.org/production/dr-dolittle-3/"
-        ]
+            "Source: https://www.americanhumane.org/production/dr-dolittle-3/",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: Maya Dolittle",
+            "Horses",
+            "Riding",
+            "Training"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle 3",
+                "2006",
+                "Storyline",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: Maya Dolittle",
+                "Horses",
+                "Riding",
+                "Training"
+            ]
+        }
     },
     {
         "id": "film_14765",
@@ -1671,8 +3628,32 @@ module.exports = [
             "Film: Dr. Dolittle 3",
             "2006",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle_3",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: Jud Jones",
+            "Actor: John Amos",
+            "Ranch owners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle 3",
+                "2006",
+                "Cast",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: Jud Jones",
+                "Ranch owners"
+            ]
+        }
     },
     {
         "id": "film_14766",
@@ -1693,8 +3674,30 @@ module.exports = [
             "Film: Dr. Dolittle 3",
             "2006",
             "Cast",
-            "Source: https://www.americanhumane.org/production/dr-dolittle-3/"
-        ]
+            "Source: https://www.americanhumane.org/production/dr-dolittle-3/",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: Clayton",
+            "Actor: Tommy Snider"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle 3",
+                "2006",
+                "Cast",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: Clayton"
+            ]
+        }
     },
     {
         "id": "film_14767",
@@ -1715,8 +3718,32 @@ module.exports = [
             "Film: Dr. Dolittle: Tail to the Chief",
             "2008",
             "Cast",
-            "Source: https://tv.apple.com/gb/movie/dr-dolittle-tail-to-the-chief/umc.cmc.2lamcq3bdqwp8jiey6tvefycx"
-        ]
+            "Source: https://tv.apple.com/gb/movie/dr-dolittle-tail-to-the-chief/umc.cmc.2lamcq3bdqwp8jiey6tvefycx",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: President Sterling",
+            "Actor: Peter Coyote",
+            "Fictional US presidents"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle: Tail to the Chief",
+                "2008",
+                "Cast",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: President Sterling",
+                "Fictional US presidents"
+            ]
+        }
     },
     {
         "id": "film_14768",
@@ -1737,8 +3764,32 @@ module.exports = [
             "Film: Dr. Dolittle: Tail to the Chief",
             "2008",
             "Cast",
-            "Source: https://tv.apple.com/gb/movie/dr-dolittle-tail-to-the-chief/umc.cmc.2lamcq3bdqwp8jiey6tvefycx"
-        ]
+            "Source: https://tv.apple.com/gb/movie/dr-dolittle-tail-to-the-chief/umc.cmc.2lamcq3bdqwp8jiey6tvefycx",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: Courtney Sterling",
+            "Actor: Elise Gatien",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle: Tail to the Chief",
+                "2008",
+                "Cast",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: Courtney Sterling",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_14769",
@@ -1759,7 +3810,34 @@ module.exports = [
             "Film: Dr. Dolittle: Tail to the Chief",
             "2008",
             "Voice cast",
-            "Source: https://tv.apple.com/gb/movie/dr-dolittle-tail-to-the-chief/umc.cmc.2lamcq3bdqwp8jiey6tvefycx"
+            "Source: https://tv.apple.com/gb/movie/dr-dolittle-tail-to-the-chief/umc.cmc.2lamcq3bdqwp8jiey6tvefycx",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Animal character: Daisy",
+            "Actor: Jennifer Coolidge",
+            "Dogs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle: Tail to the Chief",
+                "2008",
+                "Voice cast",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Animal character: Daisy",
+                "Dogs"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14177"
         ]
     },
     {
@@ -1781,8 +3859,32 @@ module.exports = [
             "Film: Dr. Dolittle: Million Dollar Mutts",
             "2009",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle:_Million_Dollar_Mutts"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle:_Million_Dollar_Mutts",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: Tiffany Monaco",
+            "Actor: Tegan Moss",
+            "Celebrities"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle: Million Dollar Mutts",
+                "2009",
+                "Cast",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: Tiffany Monaco",
+                "Celebrities"
+            ]
+        }
     },
     {
         "id": "film_14771",
@@ -1803,8 +3905,32 @@ module.exports = [
             "Film: Dr. Dolittle: Million Dollar Mutts",
             "2009",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle:_Million_Dollar_Mutts"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle:_Million_Dollar_Mutts",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Animal character: Princess",
+            "Actor: Jeff Bennett",
+            "Dogs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle: Million Dollar Mutts",
+                "2009",
+                "Voice cast",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Animal character: Princess",
+                "Dogs"
+            ]
+        }
     },
     {
         "id": "film_14772",
@@ -1825,8 +3951,35 @@ module.exports = [
             "Film: Dr. Dolittle: Million Dollar Mutts",
             "2009",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle:_Million_Dollar_Mutts"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dr._Dolittle:_Million_Dollar_Mutts",
+            "Film",
+            "2000s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Animal character: Monkey",
+            "Los Angeles",
+            "Show business",
+            "Career ambitions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dr. Dolittle: Million Dollar Mutts",
+                "2009",
+                "Storyline",
+                "Film",
+                "2000s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Animal character: Monkey",
+                "Los Angeles",
+                "Show business",
+                "Career ambitions"
+            ]
+        }
     },
     {
         "id": "film_14773",
@@ -1847,8 +4000,34 @@ module.exports = [
             "Film: Dolittle",
             "2020",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolittle_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolittle_(film)",
+            "Film",
+            "2020s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Animal character: Ginko-Who-Soars",
+            "Dragons",
+            "Eden Tree",
+            "Fictional creatures"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dolittle",
+                "2020",
+                "Storyline",
+                "Film",
+                "2020s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Dragons",
+                "Eden Tree",
+                "Fictional creatures"
+            ]
+        }
     },
     {
         "id": "film_14774",
@@ -1869,8 +4048,32 @@ module.exports = [
             "Film: Dolittle",
             "2020",
             "Cast",
-            "Source: https://www.rottentomatoes.com/m/dolittle/cast-and-crew"
-        ]
+            "Source: https://www.rottentomatoes.com/m/dolittle/cast-and-crew",
+            "Film",
+            "2020s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Character: Queen Victoria",
+            "Actor: Jessie Buckley",
+            "Fictionalised royalty"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dolittle",
+                "2020",
+                "Cast",
+                "Film",
+                "2020s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Character: Queen Victoria",
+                "Fictionalised royalty"
+            ]
+        }
     },
     {
         "id": "film_14775",
@@ -1891,8 +4094,32 @@ module.exports = [
             "Film: Dolittle",
             "2020",
             "Voice cast",
-            "Source: https://www.rottentomatoes.com/m/dolittle/cast-and-crew"
-        ]
+            "Source: https://www.rottentomatoes.com/m/dolittle/cast-and-crew",
+            "Film",
+            "2020s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Animal character: Chee-Chee",
+            "Actor: Rami Malek",
+            "Gorillas"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dolittle",
+                "2020",
+                "Voice cast",
+                "Film",
+                "2020s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Animal character: Chee-Chee",
+                "Gorillas"
+            ]
+        }
     },
     {
         "id": "film_14776",
@@ -1913,8 +4140,32 @@ module.exports = [
             "Film: Dolittle",
             "2020",
             "Voice cast",
-            "Source: https://www.rottentomatoes.com/m/dolittle/cast-and-crew"
-        ]
+            "Source: https://www.rottentomatoes.com/m/dolittle/cast-and-crew",
+            "Film",
+            "2020s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Animal character: Yoshi",
+            "Actor: John Cena",
+            "Polar bears"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dolittle",
+                "2020",
+                "Voice cast",
+                "Film",
+                "2020s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Animal character: Yoshi",
+                "Polar bears"
+            ]
+        }
     },
     {
         "id": "film_14777",
@@ -1935,8 +4186,32 @@ module.exports = [
             "Film: Dolittle",
             "2020",
             "Voice cast",
-            "Source: https://www.rottentomatoes.com/m/dolittle/cast-and-crew"
-        ]
+            "Source: https://www.rottentomatoes.com/m/dolittle/cast-and-crew",
+            "Film",
+            "2020s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Animal character: Plimpton",
+            "Actor: Kumail Nanjiani",
+            "Ostriches"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dolittle",
+                "2020",
+                "Voice cast",
+                "Film",
+                "2020s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Animal character: Plimpton",
+                "Ostriches"
+            ]
+        }
     },
     {
         "id": "film_14778",
@@ -1957,8 +4232,34 @@ module.exports = [
             "Film: Dolittle",
             "2020",
             "Filming locations",
-            "Source: https://www.imdb.com/title/tt6673612/locations/?item=lc1571834"
-        ]
+            "Source: https://www.imdb.com/title/tt6673612/locations/?item=lc1571834",
+            "Film",
+            "2020s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Blenheim Palace",
+            "Oxfordshire",
+            "England",
+            "United Kingdom"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dolittle",
+                "2020",
+                "Filming locations",
+                "Film",
+                "2020s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Oxfordshire",
+                "England",
+                "United Kingdom"
+            ]
+        }
     },
     {
         "id": "film_14779",
@@ -1979,7 +4280,38 @@ module.exports = [
             "Film: Dolittle",
             "2020",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Dolittle_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolittle_(film)",
+            "Film",
+            "2020s",
+            "Literary adaptations",
+            "Family films",
+            "Comedy films",
+            "Artist: Sia",
+            "Song: Original",
+            "Film songs",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Doctor Dolittle",
+                "Doctor Dolittle franchise",
+                "Film: Dolittle",
+                "2020",
+                "Music",
+                "Film",
+                "2020s",
+                "Literary adaptations",
+                "Family films",
+                "Comedy films",
+                "Song: Original",
+                "Film songs",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "2020s",
+                "Song: Original"
+            ]
+        }
     }
 ];
