@@ -17,12 +17,39 @@ module.exports = [
         "topic": "Within the Woods",
         "category": "Film",
         "tags": [
-            "Evil Dead franchise",
             "Film: Within the Woods",
             "1978",
             "Storyline",
-            "Source: https://www.imdb.com/title/tt0078503/plotsummary/"
-        ]
+            "Source: https://www.imdb.com/title/tt0078503/plotsummary/",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1970s",
+            "Short films",
+            "Related production: Evil Dead franchise",
+            "Character: Bruce",
+            "Burial sites",
+            "Campfires",
+            "Supernatural disturbances",
+            "Director: Sam Raimi"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Within the Woods",
+                "Film: Within the Woods",
+                "1978",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1970s",
+                "Short films",
+                "Character: Bruce",
+                "Burial sites",
+                "Supernatural disturbances",
+                "Director: Sam Raimi"
+            ]
+        }
     },
     {
         "id": "film_14873",
@@ -39,11 +66,37 @@ module.exports = [
         "topic": "Within the Woods",
         "category": "Film",
         "tags": [
-            "Evil Dead franchise",
             "Film: Within the Woods",
             "1978",
             "Cast",
-            "Source: https://www.imdb.com/title/tt0078503/plotsummary/"
+            "Source: https://www.imdb.com/title/tt0078503/plotsummary/",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1970s",
+            "Short films",
+            "Related production: Evil Dead franchise",
+            "Character: Ellen",
+            "Actor: Ellen Sandweiss",
+            "Director: Sam Raimi"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Within the Woods",
+                "Film: Within the Woods",
+                "1978",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1970s",
+                "Short films",
+                "Character: Ellen",
+                "Director: Sam Raimi"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15176"
         ]
     },
     {
@@ -65,8 +118,31 @@ module.exports = [
             "Film: The Evil Dead",
             "1981",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Evil_Dead"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Evil_Dead",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1980s",
+            "Audio tapes",
+            "Professor’s recordings",
+            "Cabins",
+            "Supernatural discoveries"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Evil Dead",
+                "Evil Dead franchise",
+                "Film: The Evil Dead",
+                "1981",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1980s",
+                "Cabins",
+                "Supernatural discoveries"
+            ]
+        }
     },
     {
         "id": "film_14875",
@@ -87,7 +163,34 @@ module.exports = [
             "Film: The Evil Dead",
             "1981",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Evil_Dead"
+            "Source: https://en.wikipedia.org/wiki/The_Evil_Dead",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1980s",
+            "Character: Ash Williams",
+            "Character: Cheryl Williams",
+            "Siblings",
+            "Cabins"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Evil Dead",
+                "Evil Dead franchise",
+                "Film: The Evil Dead",
+                "1981",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1980s",
+                "Character: Ash Williams",
+                "Siblings",
+                "Cabins"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15176"
         ]
     },
     {
@@ -109,8 +212,32 @@ module.exports = [
             "Film: The Evil Dead",
             "1981",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Evil_Dead"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Evil_Dead",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1980s",
+            "Character: Ash Williams",
+            "Character: Cheryl Williams",
+            "Bridges",
+            "Escape attempts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Evil Dead",
+                "Evil Dead franchise",
+                "Film: The Evil Dead",
+                "1981",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1980s",
+                "Character: Ash Williams",
+                "Character: Cheryl Williams",
+                "Escape attempts"
+            ]
+        }
     },
     {
         "id": "film_14877",
@@ -131,8 +258,34 @@ module.exports = [
             "Film: The Evil Dead",
             "1981",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Evil_Dead"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Evil_Dead",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1980s",
+            "Character: Ash Williams",
+            "Book of the Dead",
+            "Fireplaces",
+            "Demons",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Evil Dead",
+                "Evil Dead franchise",
+                "Film: The Evil Dead",
+                "1981",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1980s",
+                "Character: Ash Williams",
+                "Fireplaces",
+                "Demons",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_14878",
@@ -153,8 +306,30 @@ module.exports = [
             "Film: The Evil Dead",
             "1981",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Evil_Dead"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Evil_Dead",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1980s",
+            "Character: Linda",
+            "Character: Ash Williams",
+            "Actor: Betsy Baker"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Evil Dead",
+                "Evil Dead franchise",
+                "Film: The Evil Dead",
+                "1981",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1980s",
+                "Character: Linda",
+                "Character: Ash Williams"
+            ]
+        }
     },
     {
         "id": "film_14879",
@@ -175,8 +350,31 @@ module.exports = [
             "Film: The Evil Dead",
             "1981",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/The_Evil_Dead"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Evil_Dead",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1980s",
+            "Director: Sam Raimi",
+            "Screenwriter: Sam Raimi",
+            "Direction",
+            "Screenplays"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Evil Dead",
+                "Evil Dead franchise",
+                "Film: The Evil Dead",
+                "1981",
+                "Production",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1980s",
+                "Direction",
+                "Screenplays"
+            ]
+        }
     },
     {
         "id": "film_14880",
@@ -197,8 +395,32 @@ module.exports = [
             "Film: The Evil Dead",
             "1981",
             "Filming locations",
-            "Source: https://en.wikipedia.org/wiki/The_Evil_Dead"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Evil_Dead",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1980s",
+            "Morristown",
+            "Tennessee",
+            "United States",
+            "Cabins"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Evil Dead",
+                "Evil Dead franchise",
+                "Film: The Evil Dead",
+                "1981",
+                "Filming locations",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1980s",
+                "Morristown",
+                "United States",
+                "Cabins"
+            ]
+        }
     },
     {
         "id": "film_14881",
@@ -219,8 +441,35 @@ module.exports = [
             "Film: The Evil Dead",
             "1981",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/The_Evil_Dead"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Evil_Dead",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1980s",
+            "Composer: Joseph LoDuca",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Evil Dead",
+                "Evil Dead franchise",
+                "Film: The Evil Dead",
+                "1981",
+                "Music",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1980s",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1980s"
+            ]
+        }
     },
     {
         "id": "film_14882",
@@ -241,8 +490,34 @@ module.exports = [
             "Film: Evil Dead II",
             "1987",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_II",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1980s",
+            "Horror comedy",
+            "Character: Ash Williams",
+            "Chainsaws",
+            "Character injuries",
+            "Iconic props"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead II",
+                "Evil Dead franchise",
+                "Film: Evil Dead II",
+                "1987",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1980s",
+                "Horror comedy",
+                "Character: Ash Williams",
+                "Character injuries",
+                "Iconic props"
+            ]
+        }
     },
     {
         "id": "film_14883",
@@ -263,8 +538,34 @@ module.exports = [
             "Film: Evil Dead II",
             "1987",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_II",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1980s",
+            "Horror comedy",
+            "Character: Annie Knowby",
+            "Book of the Dead",
+            "Lost pages",
+            "Cabins"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead II",
+                "Evil Dead franchise",
+                "Film: Evil Dead II",
+                "1987",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1980s",
+                "Horror comedy",
+                "Character: Annie Knowby",
+                "Book of the Dead",
+                "Cabins"
+            ]
+        }
     },
     {
         "id": "film_14884",
@@ -285,8 +586,36 @@ module.exports = [
             "Film: Evil Dead II",
             "1987",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_II",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1980s",
+            "Horror comedy",
+            "Character: Ash Williams",
+            "Vortices",
+            "Time travel",
+            "Middle Ages",
+            "Endings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead II",
+                "Evil Dead franchise",
+                "Film: Evil Dead II",
+                "1987",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1980s",
+                "Horror comedy",
+                "Character: Ash Williams",
+                "Time travel",
+                "Middle Ages",
+                "Endings"
+            ]
+        }
     },
     {
         "id": "film_14885",
@@ -307,8 +636,34 @@ module.exports = [
             "Film: Evil Dead II",
             "1987",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_II",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1980s",
+            "Horror comedy",
+            "Character: Annie Knowby",
+            "Character: Professor Knowby",
+            "Actor: Sarah Berry",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead II",
+                "Evil Dead franchise",
+                "Film: Evil Dead II",
+                "1987",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1980s",
+                "Horror comedy",
+                "Character: Annie Knowby",
+                "Character: Professor Knowby",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_14886",
@@ -329,8 +684,34 @@ module.exports = [
             "Film: Evil Dead II",
             "1987",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_II",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1980s",
+            "Horror comedy",
+            "Character: Henrietta Knowby",
+            "Actor: Ted Raimi",
+            "Prosthetic make-up",
+            "Possession"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead II",
+                "Evil Dead franchise",
+                "Film: Evil Dead II",
+                "1987",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1980s",
+                "Horror comedy",
+                "Character: Henrietta Knowby",
+                "Prosthetic make-up",
+                "Possession"
+            ]
+        }
     },
     {
         "id": "film_14887",
@@ -351,8 +732,32 @@ module.exports = [
             "Film: Evil Dead II",
             "1987",
             "Filming locations",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_II",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1980s",
+            "Horror comedy",
+            "Wadesboro",
+            "North Carolina",
+            "United States"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead II",
+                "Evil Dead franchise",
+                "Film: Evil Dead II",
+                "1987",
+                "Filming locations",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1980s",
+                "Horror comedy",
+                "North Carolina",
+                "United States"
+            ]
+        }
     },
     {
         "id": "film_14888",
@@ -373,7 +778,38 @@ module.exports = [
             "Film: Army of Darkness",
             "1992",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Army_of_Darkness"
+            "Source: https://en.wikipedia.org/wiki/Army_of_Darkness",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1990s",
+            "Horror comedy",
+            "Dark fantasy",
+            "Character: Ash Williams",
+            "Character: Lord Arthur",
+            "Medieval settings",
+            "Captivity"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Army of Darkness",
+                "Evil Dead franchise",
+                "Film: Army of Darkness",
+                "1992",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1990s",
+                "Horror comedy",
+                "Dark fantasy",
+                "Character: Ash Williams",
+                "Medieval settings",
+                "Captivity"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15181"
         ]
     },
     {
@@ -395,8 +831,37 @@ module.exports = [
             "Film: Army of Darkness",
             "1992",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Army_of_Darkness"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Army_of_Darkness",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1990s",
+            "Horror comedy",
+            "Dark fantasy",
+            "Character: Ash Williams",
+            "Book of the Dead",
+            "Incantations",
+            "Undead armies"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Army of Darkness",
+                "Evil Dead franchise",
+                "Film: Army of Darkness",
+                "1992",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1990s",
+                "Horror comedy",
+                "Dark fantasy",
+                "Character: Ash Williams",
+                "Book of the Dead",
+                "Incantations",
+                "Undead armies"
+            ]
+        }
     },
     {
         "id": "film_14890",
@@ -417,8 +882,36 @@ module.exports = [
             "Film: Army of Darkness",
             "1992",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Army_of_Darkness"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Army_of_Darkness",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1990s",
+            "Horror comedy",
+            "Dark fantasy",
+            "Character: Ash Williams",
+            "Location: S-Mart",
+            "Retail employment",
+            "US theatrical ending"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Army of Darkness",
+                "Evil Dead franchise",
+                "Film: Army of Darkness",
+                "1992",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1990s",
+                "Horror comedy",
+                "Dark fantasy",
+                "Character: Ash Williams",
+                "Retail employment",
+                "US theatrical ending"
+            ]
+        }
     },
     {
         "id": "film_14891",
@@ -439,8 +932,36 @@ module.exports = [
             "Film: Army of Darkness",
             "1992",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Army_of_Darkness"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Army_of_Darkness",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1990s",
+            "Horror comedy",
+            "Dark fantasy",
+            "Character: Ash Williams",
+            "Sleeping potions",
+            "Time travel",
+            "Alternate endings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Army of Darkness",
+                "Evil Dead franchise",
+                "Film: Army of Darkness",
+                "1992",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1990s",
+                "Horror comedy",
+                "Dark fantasy",
+                "Character: Ash Williams",
+                "Time travel",
+                "Alternate endings"
+            ]
+        }
     },
     {
         "id": "film_14892",
@@ -461,8 +982,32 @@ module.exports = [
             "Film: Army of Darkness",
             "1992",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Army_of_Darkness"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Army_of_Darkness",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1990s",
+            "Horror comedy",
+            "Dark fantasy",
+            "Character: Sheila",
+            "Actor: Embeth Davidtz"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Army of Darkness",
+                "Evil Dead franchise",
+                "Film: Army of Darkness",
+                "1992",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1990s",
+                "Horror comedy",
+                "Dark fantasy",
+                "Character: Sheila"
+            ]
+        }
     },
     {
         "id": "film_14893",
@@ -483,8 +1028,42 @@ module.exports = [
             "Film: Army of Darkness",
             "1992",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Army_of_Darkness"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Army_of_Darkness",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1990s",
+            "Horror comedy",
+            "Dark fantasy",
+            "Composer: Danny Elfman",
+            "Composition: March of the Dead",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Army of Darkness",
+                "Evil Dead franchise",
+                "Film: Army of Darkness",
+                "1992",
+                "Music",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1990s",
+                "Horror comedy",
+                "Dark fantasy",
+                "Composition: March of the Dead",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1990s",
+                "Composition: March of the Dead"
+            ]
+        }
     },
     {
         "id": "film_14894",
@@ -505,8 +1084,32 @@ module.exports = [
             "Film: Evil Dead",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_(2013_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_(2013_film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2010s",
+            "Character: Mia",
+            "Cabins",
+            "Addiction recovery",
+            "Friendship"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead",
+                "Evil Dead franchise",
+                "Film: Evil Dead",
+                "2013",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2010s",
+                "Character: Mia",
+                "Cabins",
+                "Friendship"
+            ]
+        }
     },
     {
         "id": "film_14895",
@@ -527,7 +1130,34 @@ module.exports = [
             "Film: Evil Dead",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_(2013_film)"
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_(2013_film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2010s",
+            "Character: Eric",
+            "Book of the Dead",
+            "Warnings",
+            "Incantations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead",
+                "Evil Dead franchise",
+                "Film: Evil Dead",
+                "2013",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2010s",
+                "Book of the Dead",
+                "Warnings",
+                "Incantations"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15185"
         ]
     },
     {
@@ -549,8 +1179,32 @@ module.exports = [
             "Film: Evil Dead",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_(2013_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_(2013_film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2010s",
+            "Character: Mia",
+            "Blood rain",
+            "Supernatural phenomena",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead",
+                "Evil Dead franchise",
+                "Film: Evil Dead",
+                "2013",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2010s",
+                "Character: Mia",
+                "Supernatural phenomena",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_14897",
@@ -571,8 +1225,28 @@ module.exports = [
             "Film: Evil Dead",
             "2013",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_(2013_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_(2013_film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2010s",
+            "Character: Mia",
+            "Actor: Jane Levy"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead",
+                "Evil Dead franchise",
+                "Film: Evil Dead",
+                "2013",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2010s",
+                "Character: Mia"
+            ]
+        }
     },
     {
         "id": "film_14898",
@@ -593,8 +1267,28 @@ module.exports = [
             "Film: Evil Dead",
             "2013",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_(2013_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_(2013_film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2010s",
+            "Director: Fede Álvarez",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead",
+                "Evil Dead franchise",
+                "Film: Evil Dead",
+                "2013",
+                "Production",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2010s",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_14899",
@@ -615,8 +1309,35 @@ module.exports = [
             "Film: Evil Dead",
             "2013",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_(2013_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_(2013_film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2010s",
+            "Composer: Roque Baños",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead",
+                "Evil Dead franchise",
+                "Film: Evil Dead",
+                "2013",
+                "Music",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2010s",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_14900",
@@ -637,8 +1358,32 @@ module.exports = [
             "Film: Evil Dead Rise",
             "2023",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Rise"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Rise",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2020s",
+            "Earthquakes",
+            "Apartment buildings",
+            "Hidden vaults",
+            "Supernatural discoveries"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead Rise",
+                "Evil Dead franchise",
+                "Film: Evil Dead Rise",
+                "2023",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2020s",
+                "Apartment buildings",
+                "Hidden vaults",
+                "Supernatural discoveries"
+            ]
+        }
     },
     {
         "id": "film_14901",
@@ -659,8 +1404,32 @@ module.exports = [
             "Film: Evil Dead Rise",
             "2023",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Rise"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Rise",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2020s",
+            "Character: Danny",
+            "Book of the Dead",
+            "Gramophone records",
+            "Recordings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead Rise",
+                "Evil Dead franchise",
+                "Film: Evil Dead Rise",
+                "2023",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2020s",
+                "Character: Danny",
+                "Book of the Dead",
+                "Recordings"
+            ]
+        }
     },
     {
         "id": "film_14902",
@@ -681,8 +1450,34 @@ module.exports = [
             "Film: Evil Dead Rise",
             "2023",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Rise"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Rise",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2020s",
+            "Character: Kassie",
+            "Character: Beth",
+            "Apartment buildings",
+            "Escape",
+            "Survival"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead Rise",
+                "Evil Dead franchise",
+                "Film: Evil Dead Rise",
+                "2023",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2020s",
+                "Character: Beth",
+                "Apartment buildings",
+                "Escape",
+                "Survival"
+            ]
+        }
     },
     {
         "id": "film_14903",
@@ -703,8 +1498,30 @@ module.exports = [
             "Film: Evil Dead Rise",
             "2023",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Rise"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Rise",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2020s",
+            "Character: Ellie",
+            "Actor: Alyssa Sutherland",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead Rise",
+                "Evil Dead franchise",
+                "Film: Evil Dead Rise",
+                "2023",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2020s",
+                "Character: Ellie",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_14904",
@@ -725,8 +1542,28 @@ module.exports = [
             "Film: Evil Dead Rise",
             "2023",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Rise"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Rise",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2020s",
+            "Character: Beth",
+            "Actor: Lily Sullivan"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead Rise",
+                "Evil Dead franchise",
+                "Film: Evil Dead Rise",
+                "2023",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2020s",
+                "Character: Beth"
+            ]
+        }
     },
     {
         "id": "film_14905",
@@ -747,8 +1584,28 @@ module.exports = [
             "Film: Evil Dead Rise",
             "2023",
             "Filming locations",
-            "Source: https://www.nzfilm.co.nz/films/evil-dead-rise"
-        ]
+            "Source: https://www.nzfilm.co.nz/films/evil-dead-rise",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2020s",
+            "Auckland",
+            "New Zealand"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead Rise",
+                "Evil Dead franchise",
+                "Film: Evil Dead Rise",
+                "2023",
+                "Filming locations",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2020s",
+                "New Zealand"
+            ]
+        }
     },
     {
         "id": "film_14906",
@@ -769,8 +1626,35 @@ module.exports = [
             "Film: Evil Dead Rise",
             "2023",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Rise"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Rise",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2020s",
+            "Composer: Stephen McKeon",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead Rise",
+                "Evil Dead franchise",
+                "Film: Evil Dead Rise",
+                "2023",
+                "Music",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2020s",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2020s"
+            ]
+        }
     },
     {
         "id": "film_14907",
@@ -791,8 +1675,32 @@ module.exports = [
             "Film: Evil Dead Burn",
             "2026",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Burn"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Burn",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2020s",
+            "Character: Alice",
+            "Character: Will",
+            "Bereavement",
+            "Marriage"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead Burn",
+                "Evil Dead franchise",
+                "Film: Evil Dead Burn",
+                "2026",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2020s",
+                "Character: Alice",
+                "Bereavement",
+                "Marriage"
+            ]
+        }
     },
     {
         "id": "film_14908",
@@ -813,8 +1721,32 @@ module.exports = [
             "Film: Evil Dead Burn",
             "2026",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Burn"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Burn",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2020s",
+            "Kandarian Dagger",
+            "Deadites",
+            "Supernatural artefacts",
+            "Banishment"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead Burn",
+                "Evil Dead franchise",
+                "Film: Evil Dead Burn",
+                "2026",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2020s",
+                "Deadites",
+                "Supernatural artefacts",
+                "Banishment"
+            ]
+        }
     },
     {
         "id": "film_14909",
@@ -835,8 +1767,32 @@ module.exports = [
             "Film: Evil Dead Burn",
             "2026",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Burn"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Burn",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2020s",
+            "Character: Joseph Price",
+            "Character: Benjamin",
+            "Family research",
+            "Holiday houses"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead Burn",
+                "Evil Dead franchise",
+                "Film: Evil Dead Burn",
+                "2026",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2020s",
+                "Character: Joseph Price",
+                "Family research",
+                "Holiday houses"
+            ]
+        }
     },
     {
         "id": "film_14910",
@@ -857,8 +1813,28 @@ module.exports = [
             "Film: Evil Dead Burn",
             "2026",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Burn"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Burn",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2020s",
+            "Character: Alice",
+            "Actor: Souheila Yacoub"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead Burn",
+                "Evil Dead franchise",
+                "Film: Evil Dead Burn",
+                "2026",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2020s",
+                "Character: Alice"
+            ]
+        }
     },
     {
         "id": "film_14911",
@@ -879,8 +1855,28 @@ module.exports = [
             "Film: Evil Dead Burn",
             "2026",
             "Production",
-            "Source: https://www.evildeadburn.co.uk/synopsis/"
-        ]
+            "Source: https://www.evildeadburn.co.uk/synopsis/",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2020s",
+            "Director: Sébastien Vaniček",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead Burn",
+                "Evil Dead franchise",
+                "Film: Evil Dead Burn",
+                "2026",
+                "Production",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2020s",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_15175",
@@ -897,12 +1893,39 @@ module.exports = [
         "topic": "Within the Woods",
         "category": "Film",
         "tags": [
-            "Evil Dead franchise",
             "Film: Within the Woods",
             "1978",
             "Storyline",
-            "Source: https://www.imdb.com/title/tt0078503/plotsummary/"
-        ]
+            "Source: https://www.imdb.com/title/tt0078503/plotsummary/",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1970s",
+            "Short films",
+            "Related production: Evil Dead franchise",
+            "Character: Bruce",
+            "Character: Ellen",
+            "Character: Scotty",
+            "Character: Shelly",
+            "Relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Within the Woods",
+                "Film: Within the Woods",
+                "1978",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1970s",
+                "Short films",
+                "Character: Bruce",
+                "Character: Ellen",
+                "Character: Scotty",
+                "Relationships"
+            ]
+        }
     },
     {
         "id": "film_15176",
@@ -923,7 +1946,35 @@ module.exports = [
             "Film: The Evil Dead",
             "1981",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Evil_Dead"
+            "Source: https://en.wikipedia.org/wiki/The_Evil_Dead",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1980s",
+            "Character: Cheryl Williams",
+            "Character: Ash Williams",
+            "Actor: Ellen Sandweiss",
+            "Siblings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Evil Dead",
+                "Evil Dead franchise",
+                "Film: The Evil Dead",
+                "1981",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1980s",
+                "Character: Cheryl Williams",
+                "Character: Ash Williams",
+                "Siblings"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14873",
+            "film_14875"
         ]
     },
     {
@@ -945,8 +1996,32 @@ module.exports = [
             "Film: The Evil Dead",
             "1981",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/The_Evil_Dead"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Evil_Dead",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1980s",
+            "Prop designer: Tom Sullivan",
+            "Book of the Dead",
+            "Special make-up",
+            "Film props"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Evil Dead",
+                "Evil Dead franchise",
+                "Film: The Evil Dead",
+                "1981",
+                "Production",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1980s",
+                "Book of the Dead",
+                "Special make-up",
+                "Film props"
+            ]
+        }
     },
     {
         "id": "film_15178",
@@ -967,8 +2042,32 @@ module.exports = [
             "Film: Evil Dead II",
             "1987",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_II",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1980s",
+            "Horror comedy",
+            "Character: Bobby Joe",
+            "Character: Annie Knowby",
+            "Actor: Kassie Wesley DePaiva"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead II",
+                "Evil Dead franchise",
+                "Film: Evil Dead II",
+                "1987",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1980s",
+                "Horror comedy",
+                "Character: Bobby Joe",
+                "Character: Annie Knowby"
+            ]
+        }
     },
     {
         "id": "film_15179",
@@ -989,8 +2088,32 @@ module.exports = [
             "Film: Evil Dead II",
             "1987",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_II",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1980s",
+            "Horror comedy",
+            "Character: Linda",
+            "Character: Ash Williams",
+            "Actor: Denise Bixler"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead II",
+                "Evil Dead franchise",
+                "Film: Evil Dead II",
+                "1987",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1980s",
+                "Horror comedy",
+                "Character: Linda",
+                "Character: Ash Williams"
+            ]
+        }
     },
     {
         "id": "film_15180",
@@ -1011,8 +2134,34 @@ module.exports = [
             "Film: Evil Dead II",
             "1987",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_II",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1980s",
+            "Horror comedy",
+            "Character: Henrietta Knowby",
+            "Fruit cellars",
+            "Burial",
+            "Possession"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead II",
+                "Evil Dead franchise",
+                "Film: Evil Dead II",
+                "1987",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1980s",
+                "Horror comedy",
+                "Character: Henrietta Knowby",
+                "Burial",
+                "Possession"
+            ]
+        }
     },
     {
         "id": "film_15181",
@@ -1033,7 +2182,34 @@ module.exports = [
             "Film: Army of Darkness",
             "1992",
             "Cast",
-            "Source: https://catalog.afi.com/Catalog/moviedetails/67710"
+            "Source: https://catalog.afi.com/Catalog/moviedetails/67710",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1990s",
+            "Horror comedy",
+            "Dark fantasy",
+            "Character: Lord Arthur",
+            "Actor: Marcus Gilbert"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Army of Darkness",
+                "Evil Dead franchise",
+                "Film: Army of Darkness",
+                "1992",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1990s",
+                "Horror comedy",
+                "Dark fantasy",
+                "Character: Lord Arthur"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14888"
         ]
     },
     {
@@ -1055,8 +2231,32 @@ module.exports = [
             "Film: Army of Darkness",
             "1992",
             "Cast",
-            "Source: https://catalog.afi.com/Catalog/moviedetails/67710"
-        ]
+            "Source: https://catalog.afi.com/Catalog/moviedetails/67710",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1990s",
+            "Horror comedy",
+            "Dark fantasy",
+            "Character: Wise Man",
+            "Actor: Ian Abercrombie"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Army of Darkness",
+                "Evil Dead franchise",
+                "Film: Army of Darkness",
+                "1992",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1990s",
+                "Horror comedy",
+                "Dark fantasy",
+                "Character: Wise Man"
+            ]
+        }
     },
     {
         "id": "film_15183",
@@ -1077,8 +2277,37 @@ module.exports = [
             "Film: Army of Darkness",
             "1992",
             "Storyline",
-            "Source: https://catalog.afi.com/Catalog/moviedetails/67710"
-        ]
+            "Source: https://catalog.afi.com/Catalog/moviedetails/67710",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1990s",
+            "Horror comedy",
+            "Dark fantasy",
+            "Character: Ash Williams",
+            "Modified vehicles",
+            "Medieval settings",
+            "Castle battles"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Army of Darkness",
+                "Evil Dead franchise",
+                "Film: Army of Darkness",
+                "1992",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1990s",
+                "Horror comedy",
+                "Dark fantasy",
+                "Character: Ash Williams",
+                "Modified vehicles",
+                "Medieval settings",
+                "Castle battles"
+            ]
+        }
     },
     {
         "id": "film_15184",
@@ -1099,8 +2328,32 @@ module.exports = [
             "Film: Evil Dead",
             "2013",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_(2013_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_(2013_film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2010s",
+            "Character: David",
+            "Character: Mia",
+            "Actor: Shiloh Fernandez",
+            "Siblings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead",
+                "Evil Dead franchise",
+                "Film: Evil Dead",
+                "2013",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2010s",
+                "Character: David",
+                "Character: Mia",
+                "Siblings"
+            ]
+        }
     },
     {
         "id": "film_15185",
@@ -1121,7 +2374,32 @@ module.exports = [
             "Film: Evil Dead",
             "2013",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_(2013_film)"
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_(2013_film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2010s",
+            "Character: Eric",
+            "Actor: Lou Taylor Pucci",
+            "Book of the Dead"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead",
+                "Evil Dead franchise",
+                "Film: Evil Dead",
+                "2013",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2010s",
+                "Character: Eric",
+                "Book of the Dead"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14895"
         ]
     },
     {
@@ -1143,8 +2421,32 @@ module.exports = [
             "Film: Evil Dead",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_(2013_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_(2013_film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2010s",
+            "Character: David",
+            "Animal character: Grandpa",
+            "Dogs",
+            "Pets"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead",
+                "Evil Dead franchise",
+                "Film: Evil Dead",
+                "2013",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2010s",
+                "Character: David",
+                "Dogs",
+                "Pets"
+            ]
+        }
     },
     {
         "id": "film_15187",
@@ -1165,8 +2467,28 @@ module.exports = [
             "Film: Evil Dead Rise",
             "2023",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Rise"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Rise",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2020s",
+            "Character: Danny",
+            "Actor: Morgan Davies"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead Rise",
+                "Evil Dead franchise",
+                "Film: Evil Dead Rise",
+                "2023",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2020s",
+                "Character: Danny"
+            ]
+        }
     },
     {
         "id": "film_15188",
@@ -1187,8 +2509,32 @@ module.exports = [
             "Film: Evil Dead Rise",
             "2023",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Rise"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Rise",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2020s",
+            "Character: Kassie",
+            "Toy: Staffanie",
+            "Dolls",
+            "Film props"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead Rise",
+                "Evil Dead franchise",
+                "Film: Evil Dead Rise",
+                "2023",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2020s",
+                "Character: Kassie",
+                "Dolls",
+                "Film props"
+            ]
+        }
     },
     {
         "id": "film_15189",
@@ -1209,8 +2555,32 @@ module.exports = [
             "Film: Evil Dead Rise",
             "2023",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Rise"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Rise",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2020s",
+            "Character: Beth",
+            "Wood chippers",
+            "Car parks",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead Rise",
+                "Evil Dead franchise",
+                "Film: Evil Dead Rise",
+                "2023",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2020s",
+                "Character: Beth",
+                "Car parks",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_15190",
@@ -1231,8 +2601,34 @@ module.exports = [
             "Film: Evil Dead Rise",
             "2023",
             "Awards",
-            "Source: https://www.fangoria.com/2024-fangoria-chainsaw-awards-winners/"
-        ]
+            "Source: https://www.fangoria.com/2024-fangoria-chainsaw-awards-winners/",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2020s",
+            "Actor: Alyssa Sutherland",
+            "Fangoria Chainsaw Awards",
+            "2024",
+            "Best Supporting Performance",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead Rise",
+                "Evil Dead franchise",
+                "Film: Evil Dead Rise",
+                "2023",
+                "Awards",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2020s",
+                "Actor: Alyssa Sutherland",
+                "Fangoria Chainsaw Awards",
+                "2024",
+                "Award winners"
+            ]
+        }
     },
     {
         "id": "film_15191",
@@ -1253,8 +2649,28 @@ module.exports = [
             "Film: Evil Dead Burn",
             "2026",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Burn"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Burn",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2020s",
+            "Character: Joseph Price",
+            "Actor: Hunter Doohan"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead Burn",
+                "Evil Dead franchise",
+                "Film: Evil Dead Burn",
+                "2026",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2020s",
+                "Character: Joseph Price"
+            ]
+        }
     },
     {
         "id": "film_15192",
@@ -1275,8 +2691,28 @@ module.exports = [
             "Film: Evil Dead Burn",
             "2026",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Burn"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Burn",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2020s",
+            "Character: Thya",
+            "Actor: Luciane Buchanan"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead Burn",
+                "Evil Dead franchise",
+                "Film: Evil Dead Burn",
+                "2026",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2020s",
+                "Character: Thya"
+            ]
+        }
     },
     {
         "id": "film_15193",
@@ -1297,7 +2733,36 @@ module.exports = [
             "Film: Evil Dead Burn",
             "2026",
             "Music",
-            "Source: https://filmmusicreporter.com/2026/07/02/evil-dead-burn-soundtrack-album-details/"
-        ]
+            "Source: https://filmmusicreporter.com/2026/07/02/evil-dead-burn-soundtrack-album-details/",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2020s",
+            "Composer: Double Danger",
+            "Composing duos",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Evil Dead Burn",
+                "Evil Dead franchise",
+                "Film: Evil Dead Burn",
+                "2026",
+                "Music",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2020s",
+                "Composing duos",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2020s"
+            ]
+        }
     }
 ];
