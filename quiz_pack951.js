@@ -21,8 +21,42 @@ module.exports = [
             "Film: Home Alone",
             "1990",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Alone",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Character: Kevin McCallister",
+            "Family: McCallister",
+            "Paris",
+            "France",
+            "Christmas holidays",
+            "Flights"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone",
+                "Home Alone franchise",
+                "Film: Home Alone",
+                "1990",
+                "Storyline",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Character: Kevin McCallister",
+                "Family: McCallister",
+                "France",
+                "Christmas holidays",
+                "Flights"
+            ]
+        }
     },
     {
         "id": "film_15564",
@@ -43,8 +77,41 @@ module.exports = [
             "Film: Home Alone",
             "1990",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Alone",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Character: Marv Murchins",
+            "Character: Harry Lyme",
+            "Wet Bandits",
+            "Burglaries",
+            "Nicknames"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone",
+                "Home Alone franchise",
+                "Film: Home Alone",
+                "1990",
+                "Storyline",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Character: Marv Murchins",
+                "Character: Harry Lyme",
+                "Wet Bandits",
+                "Burglaries",
+                "Nicknames"
+            ]
+        }
     },
     {
         "id": "film_15565",
@@ -65,7 +132,40 @@ module.exports = [
             "Film: Home Alone",
             "1990",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone"
+            "Source: https://en.wikipedia.org/wiki/Home_Alone",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Character: Kevin McCallister",
+            "Character: Old Man Marley",
+            "Churches",
+            "Neighbours"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone",
+                "Home Alone franchise",
+                "Film: Home Alone",
+                "1990",
+                "Storyline",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Character: Kevin McCallister",
+                "Churches",
+                "Neighbours"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15630"
         ]
     },
     {
@@ -87,8 +187,38 @@ module.exports = [
             "Film: Home Alone",
             "1990",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Alone",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Character: Kevin McCallister",
+            "Fictional film: Angels with Filthy Souls",
+            "Films within films",
+            "Pizza deliveries"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone",
+                "Home Alone franchise",
+                "Film: Home Alone",
+                "1990",
+                "Storyline",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Character: Kevin McCallister",
+                "Films within films",
+                "Pizza deliveries"
+            ]
+        }
     },
     {
         "id": "film_15567",
@@ -109,8 +239,36 @@ module.exports = [
             "Film: Home Alone",
             "1990",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Alone",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Character: Kate McCallister",
+            "Actor: Catherine O’Hara",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone",
+                "Home Alone franchise",
+                "Film: Home Alone",
+                "1990",
+                "Cast",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Character: Kate McCallister",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_15568",
@@ -131,8 +289,38 @@ module.exports = [
             "Film: Home Alone",
             "1990",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Alone",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Character: Gus Polinski",
+            "Character: Kate McCallister",
+            "Actor: John Candy",
+            "Road journeys"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone",
+                "Home Alone franchise",
+                "Film: Home Alone",
+                "1990",
+                "Cast",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Character: Gus Polinski",
+                "Character: Kate McCallister",
+                "Road journeys"
+            ]
+        }
     },
     {
         "id": "film_15569",
@@ -153,8 +341,38 @@ module.exports = [
             "Film: Home Alone",
             "1990",
             "Filming locations",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Alone",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Winnetka",
+            "Illinois",
+            "United States",
+            "House exteriors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone",
+                "Home Alone franchise",
+                "Film: Home Alone",
+                "1990",
+                "Filming locations",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Illinois",
+                "United States",
+                "House exteriors"
+            ]
+        }
     },
     {
         "id": "film_15570",
@@ -175,8 +393,46 @@ module.exports = [
             "Film: Home Alone",
             "1990",
             "Awards",
-            "Source: https://www.oscars.org/oscars/ceremonies/1991"
-        ]
+            "Source: https://www.oscars.org/oscars/ceremonies/1991",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Song: Somewhere in My Memory",
+            "Academy Awards",
+            "Original Song",
+            "Nominations",
+            "Christmas music"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone",
+                "Home Alone franchise",
+                "Film: Home Alone",
+                "1990",
+                "Awards",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Academy Awards",
+                "Original Song",
+                "Nominations",
+                "Christmas music"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1990s",
+                "Christmas music"
+            ]
+        }
     },
     {
         "id": "film_15571",
@@ -197,8 +453,39 @@ module.exports = [
             "Film: Home Alone 2: Lost in New York",
             "1992",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Character: Kevin McCallister",
+            "Plaza Hotel",
+            "New York",
+            "Hotels"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone 2: Lost in New York",
+                "Home Alone franchise",
+                "Film: Home Alone 2: Lost in New York",
+                "1992",
+                "Storyline",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Character: Kevin McCallister",
+                "Plaza Hotel",
+                "New York",
+                "Hotels"
+            ]
+        }
     },
     {
         "id": "film_15572",
@@ -219,7 +506,38 @@ module.exports = [
             "Film: Home Alone 2: Lost in New York",
             "1992",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York"
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Location: Duncan’s Toy Chest",
+            "Toy shops",
+            "New York"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone 2: Lost in New York",
+                "Home Alone franchise",
+                "Film: Home Alone 2: Lost in New York",
+                "1992",
+                "Storyline",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Toy shops",
+                "New York"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15636"
         ]
     },
     {
@@ -241,7 +559,43 @@ module.exports = [
             "Film: Home Alone 2: Lost in New York",
             "1992",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York"
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Character: Kevin McCallister",
+            "Character: Pigeon Lady",
+            "Turtledove ornaments",
+            "Friendship",
+            "Christmas gifts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone 2: Lost in New York",
+                "Home Alone franchise",
+                "Film: Home Alone 2: Lost in New York",
+                "1992",
+                "Storyline",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Character: Kevin McCallister",
+                "Character: Pigeon Lady",
+                "Turtledove ornaments",
+                "Friendship",
+                "Christmas gifts"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15575"
         ]
     },
     {
@@ -263,8 +617,38 @@ module.exports = [
             "Film: Home Alone 2: Lost in New York",
             "1992",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Actor: Tim Curry",
+            "Plaza Hotel",
+            "Concierges",
+            "Hotel staff"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone 2: Lost in New York",
+                "Home Alone franchise",
+                "Film: Home Alone 2: Lost in New York",
+                "1992",
+                "Cast",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Plaza Hotel",
+                "Concierges",
+                "Hotel staff"
+            ]
+        }
     },
     {
         "id": "film_15575",
@@ -285,7 +669,36 @@ module.exports = [
             "Film: Home Alone 2: Lost in New York",
             "1992",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York"
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Character: Pigeon Lady",
+            "Actor: Brenda Fricker"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone 2: Lost in New York",
+                "Home Alone franchise",
+                "Film: Home Alone 2: Lost in New York",
+                "1992",
+                "Cast",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Character: Pigeon Lady"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15573"
         ]
     },
     {
@@ -307,8 +720,45 @@ module.exports = [
             "Film: Home Alone 2: Lost in New York",
             "1992",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Artist: Darlene Love",
+            "Song: All Alone on Christmas",
+            "Christmas music",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone 2: Lost in New York",
+                "Home Alone franchise",
+                "Film: Home Alone 2: Lost in New York",
+                "1992",
+                "Music",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Song: All Alone on Christmas",
+                "Christmas music",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1990s",
+                "Song: All Alone on Christmas",
+                "Christmas music"
+            ]
+        }
     },
     {
         "id": "film_15577",
@@ -329,8 +779,37 @@ module.exports = [
             "Film: Home Alone 3",
             "1997",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_3",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Microchips",
+            "Remote-controlled toy cars",
+            "Fictional espionage"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone 3",
+                "Home Alone franchise",
+                "Film: Home Alone 3",
+                "1997",
+                "Storyline",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Microchips",
+                "Remote-controlled toy cars",
+                "Fictional espionage"
+            ]
+        }
     },
     {
         "id": "film_15578",
@@ -351,8 +830,36 @@ module.exports = [
             "Film: Home Alone 3",
             "1997",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_3",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Character: Alex Pruitt",
+            "Chickenpox",
+            "Childhood illnesses"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone 3",
+                "Home Alone franchise",
+                "Film: Home Alone 3",
+                "1997",
+                "Storyline",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Character: Alex Pruitt",
+                "Childhood illnesses"
+            ]
+        }
     },
     {
         "id": "film_15579",
@@ -373,8 +880,34 @@ module.exports = [
             "Film: Home Alone 3",
             "1997",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_3",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Character: Alex Pruitt",
+            "Actor: Alex D. Linz"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone 3",
+                "Home Alone franchise",
+                "Film: Home Alone 3",
+                "1997",
+                "Cast",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Character: Alex Pruitt"
+            ]
+        }
     },
     {
         "id": "film_15580",
@@ -395,8 +928,38 @@ module.exports = [
             "Film: Home Alone 3",
             "1997",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_3",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Character: Molly Pruitt",
+            "Character: Alex Pruitt",
+            "Actor: Scarlett Johansson",
+            "Siblings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone 3",
+                "Home Alone franchise",
+                "Film: Home Alone 3",
+                "1997",
+                "Cast",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Character: Molly Pruitt",
+                "Character: Alex Pruitt",
+                "Siblings"
+            ]
+        }
     },
     {
         "id": "film_15581",
@@ -417,8 +980,34 @@ module.exports = [
             "Film: Home Alone 3",
             "1997",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_3",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Director: Raja Gosnell",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone 3",
+                "Home Alone franchise",
+                "Film: Home Alone 3",
+                "1997",
+                "Production",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_15582",
@@ -439,8 +1028,46 @@ module.exports = [
             "Film: Home Alone 4: Taking Back the House",
             "2002",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone_4:_Taking_Back_the_House"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_4:_Taking_Back_the_House",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "2000s",
+            "Television films",
+            "Character: Natalie",
+            "Royal visits",
+            "Burglaries",
+            "House guests"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone 4: Taking Back the House",
+                "Home Alone franchise",
+                "Film: Home Alone 4: Taking Back the House",
+                "2002",
+                "Storyline",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "2000s",
+                "Television films",
+                "Character: Natalie",
+                "Royal visits",
+                "Burglaries",
+                "House guests"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Home Alone 4: Taking Back the House",
+                "Christmas",
+                "Christmas films",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_15583",
@@ -461,7 +1088,48 @@ module.exports = [
             "Film: Home Alone 4: Taking Back the House",
             "2002",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone_4:_Taking_Back_the_House"
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_4:_Taking_Back_the_House",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "2000s",
+            "Television films",
+            "Character: Molly",
+            "Character: Marv Murchins",
+            "Housekeepers",
+            "Family revelations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone 4: Taking Back the House",
+                "Home Alone franchise",
+                "Film: Home Alone 4: Taking Back the House",
+                "2002",
+                "Storyline",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "2000s",
+                "Television films",
+                "Character: Molly",
+                "Character: Marv Murchins",
+                "Housekeepers",
+                "Family revelations"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Home Alone 4: Taking Back the House",
+                "Christmas",
+                "Christmas films",
+                "2000s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15585"
         ]
     },
     {
@@ -483,8 +1151,43 @@ module.exports = [
             "Film: Home Alone 4: Taking Back the House",
             "2002",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone_4:_Taking_Back_the_House"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_4:_Taking_Back_the_House",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "2000s",
+            "Television films",
+            "Character: Kevin McCallister",
+            "Actor: Mike Weinberg",
+            "Recasting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone 4: Taking Back the House",
+                "Home Alone franchise",
+                "Film: Home Alone 4: Taking Back the House",
+                "2002",
+                "Cast",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "2000s",
+                "Television films",
+                "Character: Kevin McCallister",
+                "Recasting"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Home Alone 4: Taking Back the House",
+                "Christmas",
+                "Christmas films",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_15585",
@@ -505,7 +1208,45 @@ module.exports = [
             "Film: Home Alone 4: Taking Back the House",
             "2002",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone_4:_Taking_Back_the_House"
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_4:_Taking_Back_the_House",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "2000s",
+            "Television films",
+            "Character: Marv Murchins",
+            "Actor: French Stewart",
+            "Recasting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone 4: Taking Back the House",
+                "Home Alone franchise",
+                "Film: Home Alone 4: Taking Back the House",
+                "2002",
+                "Cast",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "2000s",
+                "Television films",
+                "Character: Marv Murchins",
+                "Recasting"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Home Alone 4: Taking Back the House",
+                "Christmas",
+                "Christmas films",
+                "2000s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15583"
         ]
     },
     {
@@ -527,8 +1268,44 @@ module.exports = [
             "Film: Home Alone: The Holiday Heist",
             "2012",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone:_The_Holiday_Heist"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Alone:_The_Holiday_Heist",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "2010s",
+            "Television films",
+            "Paintings",
+            "Art theft",
+            "Hidden valuables"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone: The Holiday Heist",
+                "Home Alone franchise",
+                "Film: Home Alone: The Holiday Heist",
+                "2012",
+                "Storyline",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "2010s",
+                "Television films",
+                "Paintings",
+                "Art theft",
+                "Hidden valuables"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Home Alone: The Holiday Heist",
+                "Christmas",
+                "Christmas films",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_15587",
@@ -549,8 +1326,41 @@ module.exports = [
             "Film: Home Alone: The Holiday Heist",
             "2012",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone:_The_Holiday_Heist"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Alone:_The_Holiday_Heist",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "2010s",
+            "Television films",
+            "Character: Sinclair",
+            "Actor: Malcolm McDowell"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone: The Holiday Heist",
+                "Home Alone franchise",
+                "Film: Home Alone: The Holiday Heist",
+                "2012",
+                "Cast",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "2010s",
+                "Television films",
+                "Character: Sinclair"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Home Alone: The Holiday Heist",
+                "Christmas",
+                "Christmas films",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_15588",
@@ -571,8 +1381,41 @@ module.exports = [
             "Film: Home Alone: The Holiday Heist",
             "2012",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone:_The_Holiday_Heist"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Alone:_The_Holiday_Heist",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "2010s",
+            "Television films",
+            "Character: Finn Baxter",
+            "Actor: Christian Martyn"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone: The Holiday Heist",
+                "Home Alone franchise",
+                "Film: Home Alone: The Holiday Heist",
+                "2012",
+                "Cast",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "2010s",
+                "Television films",
+                "Character: Finn Baxter"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Home Alone: The Holiday Heist",
+                "Christmas",
+                "Christmas films",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_15589",
@@ -593,7 +1436,43 @@ module.exports = [
             "Film: Home Sweet Home Alone",
             "2021",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone"
+            "Source: https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "2020s",
+            "Feature films",
+            "Character: Jeff McKenzie",
+            "Character: Pam McKenzie",
+            "Character: Max Mercer",
+            "Porcelain dolls",
+            "Collectibles"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Sweet Home Alone",
+                "Home Alone franchise",
+                "Film: Home Sweet Home Alone",
+                "2021",
+                "Storyline",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "2020s",
+                "Feature films",
+                "Character: Jeff McKenzie",
+                "Character: Pam McKenzie",
+                "Character: Max Mercer",
+                "Porcelain dolls",
+                "Collectibles"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15590"
         ]
     },
     {
@@ -615,7 +1494,41 @@ module.exports = [
             "Film: Home Sweet Home Alone",
             "2021",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone"
+            "Source: https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "2020s",
+            "Feature films",
+            "Character: Jeff McKenzie",
+            "Character: Pam McKenzie",
+            "Financial difficulties",
+            "House sales"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Sweet Home Alone",
+                "Home Alone franchise",
+                "Film: Home Sweet Home Alone",
+                "2021",
+                "Storyline",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "2020s",
+                "Feature films",
+                "Character: Jeff McKenzie",
+                "Character: Pam McKenzie",
+                "Financial difficulties",
+                "House sales"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15589"
         ]
     },
     {
@@ -637,8 +1550,34 @@ module.exports = [
             "Film: Home Sweet Home Alone",
             "2021",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "2020s",
+            "Feature films",
+            "Character: Max Mercer",
+            "Actor: Archie Yates"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Sweet Home Alone",
+                "Home Alone franchise",
+                "Film: Home Sweet Home Alone",
+                "2021",
+                "Cast",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "2020s",
+                "Feature films",
+                "Character: Max Mercer"
+            ]
+        }
     },
     {
         "id": "film_15592",
@@ -659,8 +1598,34 @@ module.exports = [
             "Film: Home Sweet Home Alone",
             "2021",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "2020s",
+            "Feature films",
+            "Character: Pam McKenzie",
+            "Actor: Ellie Kemper"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Sweet Home Alone",
+                "Home Alone franchise",
+                "Film: Home Sweet Home Alone",
+                "2021",
+                "Cast",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "2020s",
+                "Feature films",
+                "Character: Pam McKenzie"
+            ]
+        }
     },
     {
         "id": "film_15593",
@@ -680,9 +1645,39 @@ module.exports = [
             "Home Alone franchise",
             "Film: Home Sweet Home Alone",
             "2021",
-            "Cast",
-            "Source: https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone",
+            "Storyline",
+            "Character returns",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "2020s",
+            "Feature films",
+            "Character: Buzz McCallister",
+            "Police officers",
+            "Returning characters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Sweet Home Alone",
+                "Home Alone franchise",
+                "Film: Home Sweet Home Alone",
+                "2021",
+                "Storyline",
+                "Character returns",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "2020s",
+                "Feature films",
+                "Police officers",
+                "Returning characters"
+            ]
+        }
     },
     {
         "id": "film_15594",
@@ -703,8 +1698,34 @@ module.exports = [
             "Film: Home Sweet Home Alone",
             "2021",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "2020s",
+            "Feature films",
+            "Director: Dan Mazer",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Sweet Home Alone",
+                "Home Alone franchise",
+                "Film: Home Sweet Home Alone",
+                "2021",
+                "Production",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "2020s",
+                "Feature films",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_15629",
@@ -725,8 +1746,39 @@ module.exports = [
             "Film: Home Alone",
             "1990",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Alone",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Character: Mitch Murphy",
+            "Character: Kevin McCallister",
+            "Mistaken identities",
+            "Airport transport"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone",
+                "Home Alone franchise",
+                "Film: Home Alone",
+                "1990",
+                "Storyline",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Character: Mitch Murphy",
+                "Character: Kevin McCallister",
+                "Mistaken identities",
+                "Airport transport"
+            ]
+        }
     },
     {
         "id": "film_15630",
@@ -747,7 +1799,38 @@ module.exports = [
             "Film: Home Alone",
             "1990",
             "Cast",
-            "Source: https://catalog.afi.com/Film/58544-HOME-ALONE"
+            "Source: https://catalog.afi.com/Film/58544-HOME-ALONE",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Character: Old Man Marley",
+            "Actor: Roberts Blossom",
+            "Neighbours"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone",
+                "Home Alone franchise",
+                "Film: Home Alone",
+                "1990",
+                "Cast",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Character: Old Man Marley",
+                "Neighbours"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15565"
         ]
     },
     {
@@ -769,8 +1852,36 @@ module.exports = [
             "Film: Home Alone",
             "1990",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Alone",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Character: Fuller McCallister",
+            "Actor: Kieran Culkin",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone",
+                "Home Alone franchise",
+                "Film: Home Alone",
+                "1990",
+                "Cast",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Character: Fuller McCallister",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_15632",
@@ -791,8 +1902,37 @@ module.exports = [
             "Film: Home Alone",
             "1990",
             "Production",
-            "Source: https://catalog.afi.com/Film/58544-HOME-ALONE"
-        ]
+            "Source: https://catalog.afi.com/Film/58544-HOME-ALONE",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Screenwriter: John Hughes",
+            "Producer: John Hughes",
+            "Screenplays",
+            "Production credits"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone",
+                "Home Alone franchise",
+                "Film: Home Alone",
+                "1990",
+                "Production",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Screenplays",
+                "Production credits"
+            ]
+        }
     },
     {
         "id": "film_15633",
@@ -813,8 +1953,45 @@ module.exports = [
             "Film: Home Alone",
             "1990",
             "Awards",
-            "Source: https://www.oscars.org/oscars/ceremonies/1991"
-        ]
+            "Source: https://www.oscars.org/oscars/ceremonies/1991",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Composer: John Williams",
+            "Academy Awards",
+            "Original Score",
+            "Nominations",
+            "Film scores"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone",
+                "Home Alone franchise",
+                "Film: Home Alone",
+                "1990",
+                "Awards",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Academy Awards",
+                "Original Score",
+                "Nominations",
+                "Film scores"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1990s"
+            ]
+        }
     },
     {
         "id": "film_15634",
@@ -835,8 +2012,39 @@ module.exports = [
             "Film: Home Alone 2: Lost in New York",
             "1992",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Character: Kevin McCallister",
+            "Character: Peter McCallister",
+            "Mistaken identities",
+            "Flights"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone 2: Lost in New York",
+                "Home Alone franchise",
+                "Film: Home Alone 2: Lost in New York",
+                "1992",
+                "Storyline",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Character: Kevin McCallister",
+                "Character: Peter McCallister",
+                "Mistaken identities",
+                "Flights"
+            ]
+        }
     },
     {
         "id": "film_15635",
@@ -857,8 +2065,40 @@ module.exports = [
             "Film: Home Alone 2: Lost in New York",
             "1992",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Character: Pigeon Lady",
+            "Character: Kevin McCallister",
+            "Carnegie Hall",
+            "New York",
+            "Orchestral performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone 2: Lost in New York",
+                "Home Alone franchise",
+                "Film: Home Alone 2: Lost in New York",
+                "1992",
+                "Storyline",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Character: Pigeon Lady",
+                "Character: Kevin McCallister",
+                "New York",
+                "Orchestral performances"
+            ]
+        }
     },
     {
         "id": "film_15636",
@@ -879,7 +2119,38 @@ module.exports = [
             "Film: Home Alone 2: Lost in New York",
             "1992",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York"
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Actor: Eddie Bracken",
+            "Location: Duncan’s Toy Chest",
+            "Toy shop proprietors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone 2: Lost in New York",
+                "Home Alone franchise",
+                "Film: Home Alone 2: Lost in New York",
+                "1992",
+                "Cast",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Location: Duncan’s Toy Chest",
+                "Toy shop proprietors"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15572"
         ]
     },
     {
@@ -901,8 +2172,36 @@ module.exports = [
             "Film: Home Alone 2: Lost in New York",
             "1992",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Character: Cedric",
+            "Actor: Rob Schneider",
+            "Hotel staff"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone 2: Lost in New York",
+                "Home Alone franchise",
+                "Film: Home Alone 2: Lost in New York",
+                "1992",
+                "Cast",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Character: Cedric",
+                "Hotel staff"
+            ]
+        }
     },
     {
         "id": "film_15638",
@@ -923,8 +2222,34 @@ module.exports = [
             "Film: Home Alone 3",
             "1997",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_3",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Character: Peter Beaupre",
+            "Actor: Olek Krupa"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone 3",
+                "Home Alone franchise",
+                "Film: Home Alone 3",
+                "1997",
+                "Cast",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Character: Peter Beaupre"
+            ]
+        }
     },
     {
         "id": "film_15639",
@@ -945,8 +2270,40 @@ module.exports = [
             "Film: Home Alone 3",
             "1997",
             "Filming locations",
-            "Source: https://www.imdb.com/title/tt0119303/locations/?item=lc1285837"
-        ]
+            "Source: https://www.imdb.com/title/tt0119303/locations/?item=lc1285837",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "1990s",
+            "Feature films",
+            "Evanston",
+            "Illinois",
+            "United States",
+            "Character: Mrs Hess",
+            "House exteriors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone 3",
+                "Home Alone franchise",
+                "Film: Home Alone 3",
+                "1997",
+                "Filming locations",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "1990s",
+                "Feature films",
+                "Illinois",
+                "United States",
+                "Character: Mrs Hess",
+                "House exteriors"
+            ]
+        }
     },
     {
         "id": "film_15640",
@@ -967,8 +2324,43 @@ module.exports = [
             "Film: Home Alone 4: Taking Back the House",
             "2002",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone_4:_Taking_Back_the_House"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_4:_Taking_Back_the_House",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "2000s",
+            "Television films",
+            "Character: Natalie",
+            "Character: Peter McCallister",
+            "Actor: Joanna Going"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone 4: Taking Back the House",
+                "Home Alone franchise",
+                "Film: Home Alone 4: Taking Back the House",
+                "2002",
+                "Cast",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "2000s",
+                "Television films",
+                "Character: Natalie",
+                "Character: Peter McCallister"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Home Alone 4: Taking Back the House",
+                "Christmas",
+                "Christmas films",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_15641",
@@ -989,8 +2381,45 @@ module.exports = [
             "Film: Home Alone 4: Taking Back the House",
             "2002",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone_4:_Taking_Back_the_House"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_4:_Taking_Back_the_House",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "2000s",
+            "Television films",
+            "Character: Prescott",
+            "Character: Natalie",
+            "Actor: Erick Avari",
+            "Butlers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone 4: Taking Back the House",
+                "Home Alone franchise",
+                "Film: Home Alone 4: Taking Back the House",
+                "2002",
+                "Cast",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "2000s",
+                "Television films",
+                "Character: Prescott",
+                "Character: Natalie",
+                "Butlers"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Home Alone 4: Taking Back the House",
+                "Christmas",
+                "Christmas films",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_15642",
@@ -1011,8 +2440,45 @@ module.exports = [
             "Film: Home Alone: The Holiday Heist",
             "2012",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone:_The_Holiday_Heist"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Alone:_The_Holiday_Heist",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "2010s",
+            "Television films",
+            "Maine",
+            "United States",
+            "Geographical settings",
+            "Family: Baxter"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone: The Holiday Heist",
+                "Home Alone franchise",
+                "Film: Home Alone: The Holiday Heist",
+                "2012",
+                "Storyline",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "2010s",
+                "Television films",
+                "United States",
+                "Geographical settings",
+                "Family: Baxter"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Home Alone: The Holiday Heist",
+                "Christmas",
+                "Christmas films",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_15643",
@@ -1033,8 +2499,45 @@ module.exports = [
             "Film: Home Alone: The Holiday Heist",
             "2012",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Home_Alone:_The_Holiday_Heist"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Alone:_The_Holiday_Heist",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "2010s",
+            "Television films",
+            "Character: Alexis Baxter",
+            "Character: Finn Baxter",
+            "Actor: Jodelle Ferland",
+            "Siblings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone: The Holiday Heist",
+                "Home Alone franchise",
+                "Film: Home Alone: The Holiday Heist",
+                "2012",
+                "Cast",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "2010s",
+                "Television films",
+                "Character: Alexis Baxter",
+                "Character: Finn Baxter",
+                "Siblings"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Home Alone: The Holiday Heist",
+                "Christmas",
+                "Christmas films",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_15644",
@@ -1055,8 +2558,34 @@ module.exports = [
             "Film: Home Sweet Home Alone",
             "2021",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "2020s",
+            "Feature films",
+            "Character: Jeff McKenzie",
+            "Actor: Rob Delaney"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Sweet Home Alone",
+                "Home Alone franchise",
+                "Film: Home Sweet Home Alone",
+                "2021",
+                "Cast",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "2020s",
+                "Feature films",
+                "Character: Jeff McKenzie"
+            ]
+        }
     },
     {
         "id": "film_15645",
@@ -1077,7 +2606,271 @@ module.exports = [
             "Film: Home Sweet Home Alone",
             "2021",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "2020s",
+            "Feature films",
+            "Character: Carol Mercer",
+            "Character: Max Mercer",
+            "Actor: Aisling Bea",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Sweet Home Alone",
+                "Home Alone franchise",
+                "Film: Home Sweet Home Alone",
+                "2021",
+                "Cast",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "2020s",
+                "Feature films",
+                "Character: Carol Mercer",
+                "Character: Max Mercer",
+                "Family"
+            ]
+        }
+    },
+    {
+        "id": "film_16380",
+        "question": "Who composed the score for the television film Home Alone 4: Taking Back the House?",
+        "answers": [
+            "Bruce Broughton",
+            "John Debney",
+            "Teddy Castellucci",
+            "David Kitay"
+        ],
+        "correctAnswer": "Teddy Castellucci",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Home Alone 4: Taking Back the House",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone 4: Taking Back the House",
+            "2002",
+            "Music",
+            "Source: https://filmmusic.com/tv/home-alone-4/",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "2000s",
+            "Television films",
+            "Composer: Teddy Castellucci",
+            "Television scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone 4: Taking Back the House",
+                "Home Alone franchise",
+                "Film: Home Alone 4: Taking Back the House",
+                "2002",
+                "Music",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "2000s",
+                "Television films",
+                "Television scores",
+                "Soundtracks"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Home Alone 4: Taking Back the House",
+                "Christmas",
+                "Christmas films",
+                "2000s"
+            ],
+            "Music": [
+                "Television music",
+                "Soundtracks",
+                "2000s"
+            ]
+        }
+    },
+    {
+        "id": "film_16381",
+        "question": "Who composed the score for Home Alone: The Holiday Heist?",
+        "answers": [
+            "Teddy Castellucci",
+            "David Kitay",
+            "Bruce Broughton",
+            "John Debney"
+        ],
+        "correctAnswer": "David Kitay",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Home Alone: The Holiday Heist",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone: The Holiday Heist",
+            "2012",
+            "Music",
+            "Source: https://www.tvguide.com/movies/home-alone-the-holiday-heist/cast/2000069765/",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "2010s",
+            "Television films",
+            "Composer: David Kitay",
+            "Television scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone: The Holiday Heist",
+                "Home Alone franchise",
+                "Film: Home Alone: The Holiday Heist",
+                "2012",
+                "Music",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "2010s",
+                "Television films",
+                "Television scores",
+                "Soundtracks"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Home Alone: The Holiday Heist",
+                "Christmas",
+                "Christmas films",
+                "2010s"
+            ],
+            "Music": [
+                "Television music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
+    },
+    {
+        "id": "film_16382",
+        "question": "Which South African city was the filming location for Home Alone 4: Taking Back the House?",
+        "answers": [
+            "Johannesburg",
+            "Pretoria",
+            "Durban",
+            "Cape Town"
+        ],
+        "correctAnswer": "Cape Town",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Home Alone 4: Taking Back the House",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone 4: Taking Back the House",
+            "2002",
+            "Filming locations",
+            "Source: https://d23.com/a-to-z/home-alone-4-television/",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "2000s",
+            "Television films",
+            "Cape Town",
+            "South Africa"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Alone 4: Taking Back the House",
+                "Home Alone franchise",
+                "Film: Home Alone 4: Taking Back the House",
+                "2002",
+                "Filming locations",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "2000s",
+                "Television films",
+                "South Africa"
+            ],
+            "Television": [
+                "Television films",
+                "TV programme: Home Alone 4: Taking Back the House",
+                "Christmas",
+                "Christmas films",
+                "2000s"
+            ]
+        }
+    },
+    {
+        "id": "film_16383",
+        "question": "Which composer is credited as the principal artist on the Home Sweet Home Alone original soundtrack album?",
+        "answers": [
+            "John Debney",
+            "Teddy Castellucci",
+            "David Kitay",
+            "Rupert Gregson-Williams"
+        ],
+        "correctAnswer": "John Debney",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Home Sweet Home Alone",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Sweet Home Alone",
+            "2021",
+            "Music",
+            "Source: https://music.apple.com/us/album/home-sweet-home-alone-original-soundtrack/1593119032",
+            "Film",
+            "Christmas films",
+            "Family films",
+            "Comedy films",
+            "Christmas",
+            "2020s",
+            "Feature films",
+            "Composer: John Debney",
+            "Soundtrack albums",
+            "Film scores"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Home Sweet Home Alone",
+                "Home Alone franchise",
+                "Film: Home Sweet Home Alone",
+                "2021",
+                "Music",
+                "Film",
+                "Christmas films",
+                "Family films",
+                "Comedy films",
+                "Christmas",
+                "2020s",
+                "Feature films",
+                "Soundtrack albums",
+                "Film scores"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2020s"
+            ]
+        }
     }
 ];
