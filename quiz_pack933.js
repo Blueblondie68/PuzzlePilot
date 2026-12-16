@@ -21,8 +21,38 @@ module.exports = [
             "Film: Garfield: The Movie",
             "2004",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Garfield:_The_Movie"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield:_The_Movie",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2000s",
+            "Comic strip adaptations",
+            "Live action and animation",
+            "Feature films",
+            "Character: Happy Chapman",
+            "Character: Odie",
+            "Dancing",
+            "Television presenters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield: The Movie",
+                "Garfield franchise",
+                "Film: Garfield: The Movie",
+                "2004",
+                "Storyline",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2000s",
+                "Comic strip adaptations",
+                "Live action and animation",
+                "Feature films",
+                "Character: Happy Chapman",
+                "Character: Odie",
+                "Television presenters"
+            ]
+        }
     },
     {
         "id": "film_15319",
@@ -42,9 +72,37 @@ module.exports = [
             "Garfield franchise",
             "Film: Garfield: The Movie",
             "2004",
-            "Cast",
-            "Source: https://en.wikipedia.org/wiki/Garfield:_The_Movie"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield:_The_Movie",
+            "Voice cast",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2000s",
+            "Comic strip adaptations",
+            "Live action and animation",
+            "Feature films",
+            "Character: Garfield",
+            "Actor: Bill Murray",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield: The Movie",
+                "Garfield franchise",
+                "Film: Garfield: The Movie",
+                "2004",
+                "Voice cast",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2000s",
+                "Comic strip adaptations",
+                "Live action and animation",
+                "Feature films",
+                "Character: Garfield",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15320",
@@ -65,8 +123,36 @@ module.exports = [
             "Film: Garfield: The Movie",
             "2004",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Garfield:_The_Movie"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield:_The_Movie",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2000s",
+            "Comic strip adaptations",
+            "Live action and animation",
+            "Feature films",
+            "Character: Happy Chapman",
+            "Actor: Stephen Tobolowsky",
+            "Television presenters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield: The Movie",
+                "Garfield franchise",
+                "Film: Garfield: The Movie",
+                "2004",
+                "Cast",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2000s",
+                "Comic strip adaptations",
+                "Live action and animation",
+                "Feature films",
+                "Character: Happy Chapman",
+                "Television presenters"
+            ]
+        }
     },
     {
         "id": "film_15321",
@@ -87,8 +173,36 @@ module.exports = [
             "Film: Garfield: The Movie",
             "2004",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Garfield:_The_Movie"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield:_The_Movie",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2000s",
+            "Comic strip adaptations",
+            "Live action and animation",
+            "Feature films",
+            "Character: Liz Wilson",
+            "Actor: Jennifer Love Hewitt",
+            "Veterinarians"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield: The Movie",
+                "Garfield franchise",
+                "Film: Garfield: The Movie",
+                "2004",
+                "Cast",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2000s",
+                "Comic strip adaptations",
+                "Live action and animation",
+                "Feature films",
+                "Character: Liz Wilson",
+                "Veterinarians"
+            ]
+        }
     },
     {
         "id": "film_15322",
@@ -109,8 +223,41 @@ module.exports = [
             "Film: Garfield: The Movie",
             "2004",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Garfield:_The_Movie"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield:_The_Movie",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2000s",
+            "Comic strip adaptations",
+            "Live action and animation",
+            "Feature films",
+            "Composer: Christophe Beck",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield: The Movie",
+                "Garfield franchise",
+                "Film: Garfield: The Movie",
+                "2004",
+                "Music",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2000s",
+                "Comic strip adaptations",
+                "Live action and animation",
+                "Feature films",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_15323",
@@ -131,7 +278,40 @@ module.exports = [
             "Film: Garfield: A Tail of Two Kitties",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Garfield:_A_Tail_of_Two_Kitties"
+            "Source: https://en.wikipedia.org/wiki/Garfield:_A_Tail_of_Two_Kitties",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2000s",
+            "Comic strip adaptations",
+            "Live action and animation",
+            "Feature films",
+            "Character: Prince XII",
+            "Character: Garfield",
+            "Cats",
+            "Mistaken identities"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield: A Tail of Two Kitties",
+                "Garfield franchise",
+                "Film: Garfield: A Tail of Two Kitties",
+                "2006",
+                "Storyline",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2000s",
+                "Comic strip adaptations",
+                "Live action and animation",
+                "Feature films",
+                "Character: Garfield",
+                "Cats",
+                "Mistaken identities"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15326"
         ]
     },
     {
@@ -153,8 +333,38 @@ module.exports = [
             "Film: Garfield: A Tail of Two Kitties",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Garfield:_A_Tail_of_Two_Kitties"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield:_A_Tail_of_Two_Kitties",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2000s",
+            "Comic strip adaptations",
+            "Live action and animation",
+            "Feature films",
+            "Character: Lord Dargis",
+            "Estates",
+            "Property development",
+            "Spa resorts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield: A Tail of Two Kitties",
+                "Garfield franchise",
+                "Film: Garfield: A Tail of Two Kitties",
+                "2006",
+                "Storyline",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2000s",
+                "Comic strip adaptations",
+                "Live action and animation",
+                "Feature films",
+                "Character: Lord Dargis",
+                "Estates",
+                "Property development"
+            ]
+        }
     },
     {
         "id": "film_15325",
@@ -175,8 +385,34 @@ module.exports = [
             "Film: Garfield: A Tail of Two Kitties",
             "2006",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Garfield:_A_Tail_of_Two_Kitties"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield:_A_Tail_of_Two_Kitties",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2000s",
+            "Comic strip adaptations",
+            "Live action and animation",
+            "Feature films",
+            "Character: Lord Dargis",
+            "Actor: Billy Connolly"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield: A Tail of Two Kitties",
+                "Garfield franchise",
+                "Film: Garfield: A Tail of Two Kitties",
+                "2006",
+                "Cast",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2000s",
+                "Comic strip adaptations",
+                "Live action and animation",
+                "Feature films",
+                "Character: Lord Dargis"
+            ]
+        }
     },
     {
         "id": "film_15326",
@@ -196,8 +432,39 @@ module.exports = [
             "Garfield franchise",
             "Film: Garfield: A Tail of Two Kitties",
             "2006",
-            "Cast",
-            "Source: https://en.wikipedia.org/wiki/Garfield:_A_Tail_of_Two_Kitties"
+            "Source: https://en.wikipedia.org/wiki/Garfield:_A_Tail_of_Two_Kitties",
+            "Voice cast",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2000s",
+            "Comic strip adaptations",
+            "Live action and animation",
+            "Feature films",
+            "Character: Prince XII",
+            "Actor: Tim Curry",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield: A Tail of Two Kitties",
+                "Garfield franchise",
+                "Film: Garfield: A Tail of Two Kitties",
+                "2006",
+                "Voice cast",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2000s",
+                "Comic strip adaptations",
+                "Live action and animation",
+                "Feature films",
+                "Character: Prince XII",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15323"
         ]
     },
     {
@@ -219,7 +486,42 @@ module.exports = [
             "Film: Garfield Gets Real",
             "2007",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Garfield_Gets_Real"
+            "Source: https://en.wikipedia.org/wiki/Garfield_Gets_Real",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2000s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Feature films",
+            "Character: Garfield",
+            "Comic strips",
+            "Fictional worlds",
+            "Reality"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield Gets Real",
+                "Garfield franchise",
+                "Film: Garfield Gets Real",
+                "2007",
+                "Storyline",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2000s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Feature films",
+                "Character: Garfield",
+                "Comic strips",
+                "Fictional worlds"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15618"
         ]
     },
     {
@@ -240,9 +542,39 @@ module.exports = [
             "Garfield franchise",
             "Film: Garfield Gets Real",
             "2007",
-            "Cast",
-            "Source: https://en.wikipedia.org/wiki/Garfield_Gets_Real"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield_Gets_Real",
+            "Voice cast",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2000s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Feature films",
+            "Character: Garfield",
+            "Actor: Frank Welker",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield Gets Real",
+                "Garfield franchise",
+                "Film: Garfield Gets Real",
+                "2007",
+                "Voice cast",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2000s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Feature films",
+                "Character: Garfield",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15329",
@@ -263,8 +595,40 @@ module.exports = [
             "Film: Garfield’s Fun Fest",
             "2008",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Garfield%27s_Fun_Fest"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield%27s_Fun_Fest",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2000s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Feature films",
+            "Character: Garfield",
+            "Frogs",
+            "Humour",
+            "Talent contests"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield’s Fun Fest",
+                "Garfield franchise",
+                "Film: Garfield’s Fun Fest",
+                "2008",
+                "Storyline",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2000s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Feature films",
+                "Character: Garfield",
+                "Humour",
+                "Talent contests"
+            ]
+        }
     },
     {
         "id": "film_15330",
@@ -285,8 +649,42 @@ module.exports = [
             "Film: Garfield’s Fun Fest",
             "2008",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Garfield%27s_Fun_Fest"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield%27s_Fun_Fest",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2000s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Feature films",
+            "Character: Garfield",
+            "Character: Ramone",
+            "Character: Arlene",
+            "Talent contests",
+            "Romantic rivals"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield’s Fun Fest",
+                "Garfield franchise",
+                "Film: Garfield’s Fun Fest",
+                "2008",
+                "Storyline",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2000s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Feature films",
+                "Character: Garfield",
+                "Character: Arlene",
+                "Talent contests",
+                "Romantic rivals"
+            ]
+        }
     },
     {
         "id": "film_15331",
@@ -307,8 +705,40 @@ module.exports = [
             "Film: Garfield’s Pet Force",
             "2009",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Garfield%27s_Pet_Force"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield%27s_Pet_Force",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2000s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Feature films",
+            "Character: Garfield",
+            "Character: Garzooka",
+            "Superheroes",
+            "Alternate identities"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield’s Pet Force",
+                "Garfield franchise",
+                "Film: Garfield’s Pet Force",
+                "2009",
+                "Storyline",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2000s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Feature films",
+                "Character: Garfield",
+                "Superheroes",
+                "Alternate identities"
+            ]
+        }
     },
     {
         "id": "film_15332",
@@ -329,8 +759,40 @@ module.exports = [
             "Film: Garfield’s Pet Force",
             "2009",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Garfield%27s_Pet_Force"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield%27s_Pet_Force",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2000s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Feature films",
+            "Character: Vetvix",
+            "Moscram Ray",
+            "Fictional technology",
+            "Villains"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield’s Pet Force",
+                "Garfield franchise",
+                "Film: Garfield’s Pet Force",
+                "2009",
+                "Storyline",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2000s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Feature films",
+                "Moscram Ray",
+                "Fictional technology",
+                "Villains"
+            ]
+        }
     },
     {
         "id": "film_15333",
@@ -351,7 +813,42 @@ module.exports = [
             "Film: The Garfield Movie",
             "2024",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Garfield_Movie"
+            "Source: https://en.wikipedia.org/wiki/The_Garfield_Movie",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2020s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Feature films",
+            "Character: Garfield",
+            "Character: Vic",
+            "Family",
+            "Estrangement"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Garfield Movie",
+                "Garfield franchise",
+                "Film: The Garfield Movie",
+                "2024",
+                "Storyline",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2020s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Feature films",
+                "Character: Garfield",
+                "Family",
+                "Estrangement"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15336"
         ]
     },
     {
@@ -373,8 +870,38 @@ module.exports = [
             "Film: The Garfield Movie",
             "2024",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Garfield_Movie"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Garfield_Movie",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2020s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Feature films",
+            "Location: Lactose Farms",
+            "Dairy farms",
+            "Heists"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Garfield Movie",
+                "Garfield franchise",
+                "Film: The Garfield Movie",
+                "2024",
+                "Storyline",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2020s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Feature films",
+                "Dairy farms",
+                "Heists"
+            ]
+        }
     },
     {
         "id": "film_15335",
@@ -395,7 +922,46 @@ module.exports = [
             "Film: The Garfield Movie",
             "2024",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Garfield_Movie"
+            "Source: https://en.wikipedia.org/wiki/The_Garfield_Movie",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2020s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Feature films",
+            "Character: Otto",
+            "Character: Garfield",
+            "Character: Vic",
+            "Character: Ethel",
+            "Farm mascots",
+            "Reunions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Garfield Movie",
+                "Garfield franchise",
+                "Film: The Garfield Movie",
+                "2024",
+                "Storyline",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2020s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Feature films",
+                "Character: Garfield",
+                "Character: Vic",
+                "Character: Ethel",
+                "Farm mascots",
+                "Reunions"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15620"
         ]
     },
     {
@@ -416,8 +982,41 @@ module.exports = [
             "Garfield franchise",
             "Film: The Garfield Movie",
             "2024",
-            "Cast",
-            "Source: https://www.sonypictures.com/movies/thegarfieldmovie"
+            "Source: https://www.sonypictures.com/movies/thegarfieldmovie",
+            "Voice cast",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2020s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Feature films",
+            "Character: Vic",
+            "Actor: Samuel L. Jackson",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Garfield Movie",
+                "Garfield franchise",
+                "Film: The Garfield Movie",
+                "2024",
+                "Voice cast",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2020s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Feature films",
+                "Character: Vic",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15333"
         ]
     },
     {
@@ -438,9 +1037,39 @@ module.exports = [
             "Garfield franchise",
             "Film: The Garfield Movie",
             "2024",
-            "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Garfield_Movie"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Garfield_Movie",
+            "Voice cast",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2020s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Feature films",
+            "Character: Jinx",
+            "Actor: Hannah Waddingham",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Garfield Movie",
+                "Garfield franchise",
+                "Film: The Garfield Movie",
+                "2024",
+                "Voice cast",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2020s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Feature films",
+                "Character: Jinx",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15338",
@@ -461,8 +1090,43 @@ module.exports = [
             "Film: The Garfield Movie",
             "2024",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/The_Garfield_Movie"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Garfield_Movie",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2020s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Feature films",
+            "Composer: John Debney",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Garfield Movie",
+                "Garfield franchise",
+                "Film: The Garfield Movie",
+                "2024",
+                "Music",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2020s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Feature films",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2020s"
+            ]
+        }
     },
     {
         "id": "film_15339",
@@ -483,8 +1147,48 @@ module.exports = [
             "Film: Here Comes Garfield",
             "1982",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Here_Comes_Garfield"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Here_Comes_Garfield",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "1980s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Television specials",
+            "Character: Odie",
+            "Animal pounds",
+            "Dogs",
+            "Animal control"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Here Comes Garfield",
+                "Garfield franchise",
+                "Film: Here Comes Garfield",
+                "1982",
+                "Storyline",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "1980s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Television specials",
+                "Character: Odie",
+                "Dogs",
+                "Animal control"
+            ],
+            "Television": [
+                "TV programme: Here Comes Garfield",
+                "Television specials",
+                "Animation",
+                "Garfield franchise",
+                "1980s",
+                "Character: Odie"
+            ]
+        }
     },
     {
         "id": "film_15340",
@@ -505,8 +1209,49 @@ module.exports = [
             "Film: Garfield on the Town",
             "1983",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Garfield_on_the_Town"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield_on_the_Town",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "1980s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Television specials",
+            "Character: Garfield",
+            "Family",
+            "Birthplaces",
+            "Reunions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield on the Town",
+                "Garfield franchise",
+                "Film: Garfield on the Town",
+                "1983",
+                "Storyline",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "1980s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Television specials",
+                "Character: Garfield",
+                "Family",
+                "Birthplaces",
+                "Reunions"
+            ],
+            "Television": [
+                "TV programme: Garfield on the Town",
+                "Television specials",
+                "Animation",
+                "Garfield franchise",
+                "1980s",
+                "Character: Garfield"
+            ]
+        }
     },
     {
         "id": "film_15341",
@@ -527,8 +1272,45 @@ module.exports = [
             "Film: Garfield on the Town",
             "1983",
             "Awards",
-            "Source: https://en.wikipedia.org/wiki/Garfield_on_the_Town"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield_on_the_Town",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "1980s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Television specials",
+            "Primetime Emmy Awards",
+            "Outstanding Animated Program",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield on the Town",
+                "Garfield franchise",
+                "Film: Garfield on the Town",
+                "1983",
+                "Awards",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "1980s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Television specials",
+                "Outstanding Animated Program",
+                "Award winners"
+            ],
+            "Television": [
+                "TV programme: Garfield on the Town",
+                "Television specials",
+                "Animation",
+                "Garfield franchise",
+                "1980s"
+            ]
+        }
     },
     {
         "id": "film_15342",
@@ -549,8 +1331,45 @@ module.exports = [
             "Film: Garfield in the Rough",
             "1984",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Garfield_in_the_Rough"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield_in_the_Rough",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "1980s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Television specials",
+            "Black panthers",
+            "Camping",
+            "Escaped animals"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield in the Rough",
+                "Garfield franchise",
+                "Film: Garfield in the Rough",
+                "1984",
+                "Storyline",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "1980s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Television specials",
+                "Camping",
+                "Escaped animals"
+            ],
+            "Television": [
+                "TV programme: Garfield in the Rough",
+                "Television specials",
+                "Animation",
+                "Garfield franchise",
+                "1980s"
+            ]
+        }
     },
     {
         "id": "film_15343",
@@ -571,8 +1390,55 @@ module.exports = [
             "Film: Garfield’s Halloween Adventure",
             "1985",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Garfield%27s_Halloween_Adventure"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield%27s_Halloween_Adventure",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "1980s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Television specials",
+            "Halloween",
+            "Halloween specials",
+            "Character: Garfield",
+            "Character: Odie",
+            "Pirates",
+            "Costumes",
+            "Trick-or-treating"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield’s Halloween Adventure",
+                "Garfield franchise",
+                "Film: Garfield’s Halloween Adventure",
+                "1985",
+                "Storyline",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "1980s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Television specials",
+                "Halloween",
+                "Halloween specials",
+                "Character: Garfield",
+                "Character: Odie",
+                "Costumes",
+                "Trick-or-treating"
+            ],
+            "Television": [
+                "TV programme: Garfield’s Halloween Adventure",
+                "Television specials",
+                "Animation",
+                "Garfield franchise",
+                "1980s",
+                "Character: Garfield",
+                "Character: Odie"
+            ]
+        }
     },
     {
         "id": "film_15344",
@@ -593,8 +1459,45 @@ module.exports = [
             "Film: Garfield in Paradise",
             "1986",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Garfield_in_Paradise"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield_in_Paradise",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "1980s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Television specials",
+            "Classic cars",
+            "Vehicles",
+            "Island communities"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield in Paradise",
+                "Garfield franchise",
+                "Film: Garfield in Paradise",
+                "1986",
+                "Storyline",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "1980s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Television specials",
+                "Vehicles",
+                "Island communities"
+            ],
+            "Television": [
+                "TV programme: Garfield in Paradise",
+                "Television specials",
+                "Animation",
+                "Garfield franchise",
+                "1980s"
+            ]
+        }
     },
     {
         "id": "film_15345",
@@ -615,8 +1518,46 @@ module.exports = [
             "Film: Garfield Goes Hollywood",
             "1987",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Garfield_Goes_Hollywood"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield_Goes_Hollywood",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "1980s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Television specials",
+            "Pets",
+            "Talent shows",
+            "Hollywood",
+            "Competitions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield Goes Hollywood",
+                "Garfield franchise",
+                "Film: Garfield Goes Hollywood",
+                "1987",
+                "Storyline",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "1980s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Television specials",
+                "Hollywood",
+                "Competitions"
+            ],
+            "Television": [
+                "TV programme: Garfield Goes Hollywood",
+                "Television specials",
+                "Animation",
+                "Garfield franchise",
+                "1980s"
+            ]
+        }
     },
     {
         "id": "film_15346",
@@ -637,12 +1578,60 @@ module.exports = [
             "Film: A Garfield Christmas",
             "1987",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/A_Garfield_Christmas"
-        ]
+            "Source: https://en.wikipedia.org/wiki/A_Garfield_Christmas",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "1980s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Television specials",
+            "Christmas",
+            "Christmas specials",
+            "Character: Jon Arbuckle",
+            "Character: Garfield",
+            "Character: Odie",
+            "Family farms",
+            "Christmas holidays"
+        ],
+        "quizSelection": {
+            "Film": [
+                "A Garfield Christmas",
+                "Garfield franchise",
+                "Film: A Garfield Christmas",
+                "1987",
+                "Storyline",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "1980s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Television specials",
+                "Christmas",
+                "Christmas specials",
+                "Character: Jon Arbuckle",
+                "Character: Garfield",
+                "Character: Odie",
+                "Christmas holidays"
+            ],
+            "Television": [
+                "TV programme: A Garfield Christmas",
+                "Television specials",
+                "Animation",
+                "Garfield franchise",
+                "1980s",
+                "Character: Jon Arbuckle",
+                "Character: Garfield",
+                "Character: Odie"
+            ]
+        }
     },
     {
         "id": "film_15347",
-        "question": "What is the name of the kitten in the musical segment ‘Diana’s Piano’ in Garfield: His 9 Lives?",
+        "question": "What is the name of the kitten in the piano-themed segment of Garfield: His 9 Lives?",
         "answers": [
             "Arlene",
             "Chloe",
@@ -659,8 +1648,48 @@ module.exports = [
             "Film: Garfield: His 9 Lives",
             "1988",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Garfield:_His_9_Lives"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield:_His_9_Lives",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "1980s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Television specials",
+            "Character: Diana",
+            "Segment: Diana’s Piano",
+            "Kittens",
+            "Pianos",
+            "Anthologies"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield: His 9 Lives",
+                "Garfield franchise",
+                "Film: Garfield: His 9 Lives",
+                "1988",
+                "Storyline",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "1980s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Television specials",
+                "Kittens",
+                "Pianos",
+                "Anthologies"
+            ],
+            "Television": [
+                "TV programme: Garfield: His 9 Lives",
+                "Television specials",
+                "Animation",
+                "Garfield franchise",
+                "1980s"
+            ]
+        }
     },
     {
         "id": "film_15348",
@@ -681,8 +1710,48 @@ module.exports = [
             "Film: Garfield’s Babes and Bullets",
             "1989",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Garfield%27s_Babes_and_Bullets"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield%27s_Babes_and_Bullets",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "1980s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Television specials",
+            "Character: Garfield",
+            "Alias: Sam Spayed",
+            "Private detectives",
+            "Film noir parodies"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield’s Babes and Bullets",
+                "Garfield franchise",
+                "Film: Garfield’s Babes and Bullets",
+                "1989",
+                "Storyline",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "1980s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Television specials",
+                "Character: Garfield",
+                "Private detectives",
+                "Film noir parodies"
+            ],
+            "Television": [
+                "TV programme: Garfield’s Babes and Bullets",
+                "Television specials",
+                "Animation",
+                "Garfield franchise",
+                "1980s",
+                "Character: Garfield"
+            ]
+        }
     },
     {
         "id": "film_15349",
@@ -703,8 +1772,56 @@ module.exports = [
             "Film: Garfield’s Thanksgiving",
             "1989",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Garfield%27s_Thanksgiving"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield%27s_Thanksgiving",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "1980s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Television specials",
+            "Thanksgiving",
+            "Thanksgiving specials",
+            "Character: Liz Wilson",
+            "Character: Jon Arbuckle",
+            "Character: Garfield",
+            "Diets",
+            "Veterinary advice"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield’s Thanksgiving",
+                "Garfield franchise",
+                "Film: Garfield’s Thanksgiving",
+                "1989",
+                "Storyline",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "1980s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Television specials",
+                "Thanksgiving",
+                "Thanksgiving specials",
+                "Character: Liz Wilson",
+                "Character: Jon Arbuckle",
+                "Character: Garfield",
+                "Veterinary advice"
+            ],
+            "Television": [
+                "TV programme: Garfield’s Thanksgiving",
+                "Television specials",
+                "Animation",
+                "Garfield franchise",
+                "1980s",
+                "Character: Liz Wilson",
+                "Character: Jon Arbuckle",
+                "Character: Garfield"
+            ]
+        }
     },
     {
         "id": "film_15350",
@@ -725,8 +1842,48 @@ module.exports = [
             "Film: Garfield’s Feline Fantasies",
             "1990",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Garfield%27s_Feline_Fantasies"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield%27s_Feline_Fantasies",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "1990s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Television specials",
+            "Character: Garfield",
+            "Alias: Lance Sterling",
+            "Espionage",
+            "Fantasy sequences"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield’s Feline Fantasies",
+                "Garfield franchise",
+                "Film: Garfield’s Feline Fantasies",
+                "1990",
+                "Storyline",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "1990s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Television specials",
+                "Character: Garfield",
+                "Espionage",
+                "Fantasy sequences"
+            ],
+            "Television": [
+                "TV programme: Garfield’s Feline Fantasies",
+                "Television specials",
+                "Animation",
+                "Garfield franchise",
+                "1990s",
+                "Character: Garfield"
+            ]
+        }
     },
     {
         "id": "film_15351",
@@ -747,8 +1904,48 @@ module.exports = [
             "Film: Garfield Gets a Life",
             "1991",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Garfield_Gets_a_Life"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield_Gets_a_Life",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "1990s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Television specials",
+            "Character: Jon Arbuckle",
+            "Character: Mona",
+            "Relationships",
+            "Final specials"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield Gets a Life",
+                "Garfield franchise",
+                "Film: Garfield Gets a Life",
+                "1991",
+                "Storyline",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "1990s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Television specials",
+                "Character: Jon Arbuckle",
+                "Relationships",
+                "Final specials"
+            ],
+            "Television": [
+                "TV programme: Garfield Gets a Life",
+                "Television specials",
+                "Animation",
+                "Garfield franchise",
+                "1990s",
+                "Character: Jon Arbuckle"
+            ]
+        }
     },
     {
         "id": "film_15613",
@@ -769,8 +1966,38 @@ module.exports = [
             "Film: Garfield: The Movie",
             "2004",
             "Storyline",
-            "Source: https://www.americanhumane.org/production/garfield-the-movie/"
-        ]
+            "Source: https://www.americanhumane.org/production/garfield-the-movie/",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2000s",
+            "Comic strip adaptations",
+            "Live action and animation",
+            "Feature films",
+            "Character: Garfield",
+            "Character: Odie",
+            "Trains",
+            "Rescues"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield: The Movie",
+                "Garfield franchise",
+                "Film: Garfield: The Movie",
+                "2004",
+                "Storyline",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2000s",
+                "Comic strip adaptations",
+                "Live action and animation",
+                "Feature films",
+                "Character: Garfield",
+                "Character: Odie",
+                "Rescues"
+            ]
+        }
     },
     {
         "id": "film_15614",
@@ -791,8 +2018,34 @@ module.exports = [
             "Film: Garfield: The Movie",
             "2004",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Garfield:_The_Movie"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield:_The_Movie",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2000s",
+            "Comic strip adaptations",
+            "Live action and animation",
+            "Feature films",
+            "Character: Jon Arbuckle",
+            "Actor: Breckin Meyer"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield: The Movie",
+                "Garfield franchise",
+                "Film: Garfield: The Movie",
+                "2004",
+                "Cast",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2000s",
+                "Comic strip adaptations",
+                "Live action and animation",
+                "Feature films",
+                "Character: Jon Arbuckle"
+            ]
+        }
     },
     {
         "id": "film_15615",
@@ -813,8 +2066,38 @@ module.exports = [
             "Film: Garfield: The Movie",
             "2004",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Garfield:_The_Movie"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield:_The_Movie",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2000s",
+            "Comic strip adaptations",
+            "Live action and animation",
+            "Feature films",
+            "Character: Luca",
+            "Actor: Brad Garrett",
+            "Dobermanns",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield: The Movie",
+                "Garfield franchise",
+                "Film: Garfield: The Movie",
+                "2004",
+                "Voice cast",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2000s",
+                "Comic strip adaptations",
+                "Live action and animation",
+                "Feature films",
+                "Character: Luca",
+                "Dobermanns",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15616",
@@ -835,8 +2118,40 @@ module.exports = [
             "Film: Garfield: A Tail of Two Kitties",
             "2006",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Garfield:_A_Tail_of_Two_Kitties"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield:_A_Tail_of_Two_Kitties",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2000s",
+            "Comic strip adaptations",
+            "Live action and animation",
+            "Feature films",
+            "Character: Winston",
+            "Character: Prince XII",
+            "Actor: Bob Hoskins",
+            "Bulldogs",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield: A Tail of Two Kitties",
+                "Garfield franchise",
+                "Film: Garfield: A Tail of Two Kitties",
+                "2006",
+                "Voice cast",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2000s",
+                "Comic strip adaptations",
+                "Live action and animation",
+                "Feature films",
+                "Character: Winston",
+                "Character: Prince XII",
+                "Bulldogs",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15617",
@@ -857,8 +2172,34 @@ module.exports = [
             "Film: Garfield: A Tail of Two Kitties",
             "2006",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Garfield:_A_Tail_of_Two_Kitties"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield:_A_Tail_of_Two_Kitties",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2000s",
+            "Comic strip adaptations",
+            "Live action and animation",
+            "Feature films",
+            "Director: Tim Hill",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield: A Tail of Two Kitties",
+                "Garfield franchise",
+                "Film: Garfield: A Tail of Two Kitties",
+                "2006",
+                "Production",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2000s",
+                "Comic strip adaptations",
+                "Live action and animation",
+                "Feature films",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_15618",
@@ -879,7 +2220,42 @@ module.exports = [
             "Film: Garfield Gets Real",
             "2007",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Garfield_Gets_Real"
+            "Source: https://en.wikipedia.org/wiki/Garfield_Gets_Real",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2000s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Feature films",
+            "Character: Odie",
+            "Character: Garfield",
+            "Comic strips",
+            "Fictional worlds"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield Gets Real",
+                "Garfield franchise",
+                "Film: Garfield Gets Real",
+                "2007",
+                "Storyline",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2000s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Feature films",
+                "Character: Garfield",
+                "Comic strips",
+                "Fictional worlds"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15327"
         ]
     },
     {
@@ -901,8 +2277,42 @@ module.exports = [
             "Film: Garfield’s Pet Force",
             "2009",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Garfield%27s_Pet_Force"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield%27s_Pet_Force",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2000s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Feature films",
+            "Superheroes",
+            "Serums",
+            "Green",
+            "Transformations",
+            "Fictional science"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield’s Pet Force",
+                "Garfield franchise",
+                "Film: Garfield’s Pet Force",
+                "2009",
+                "Storyline",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2000s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Feature films",
+                "Superheroes",
+                "Serums",
+                "Transformations",
+                "Fictional science"
+            ]
+        }
     },
     {
         "id": "film_15620",
@@ -922,8 +2332,43 @@ module.exports = [
             "Garfield franchise",
             "Film: The Garfield Movie",
             "2024",
-            "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Garfield_Movie"
+            "Source: https://en.wikipedia.org/wiki/The_Garfield_Movie",
+            "Voice cast",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2020s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Feature films",
+            "Character: Otto",
+            "Actor: Ving Rhames",
+            "Bulls",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Garfield Movie",
+                "Garfield franchise",
+                "Film: The Garfield Movie",
+                "2024",
+                "Voice cast",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2020s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Feature films",
+                "Character: Otto",
+                "Bulls",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15335"
         ]
     },
     {
@@ -944,9 +2389,39 @@ module.exports = [
             "Garfield franchise",
             "Film: The Garfield Movie",
             "2024",
-            "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Garfield_Movie"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Garfield_Movie",
+            "Voice cast",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2020s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Feature films",
+            "Character: Jon Arbuckle",
+            "Actor: Nicholas Hoult",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Garfield Movie",
+                "Garfield franchise",
+                "Film: The Garfield Movie",
+                "2024",
+                "Voice cast",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2020s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Feature films",
+                "Character: Jon Arbuckle",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15622",
@@ -967,8 +2442,36 @@ module.exports = [
             "Film: The Garfield Movie",
             "2024",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/The_Garfield_Movie"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Garfield_Movie",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2020s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Feature films",
+            "Director: Mark Dindal",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Garfield Movie",
+                "Garfield franchise",
+                "Film: The Garfield Movie",
+                "2024",
+                "Production",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2020s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Feature films",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_15623",
@@ -989,8 +2492,48 @@ module.exports = [
             "Film: Here Comes Garfield",
             "1982",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Here_Comes_Garfield"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Here_Comes_Garfield",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "1980s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Television specials",
+            "Character: Garfield",
+            "Actor: Lorenzo Music",
+            "Voice performances",
+            "First specials"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Here Comes Garfield",
+                "Garfield franchise",
+                "Film: Here Comes Garfield",
+                "1982",
+                "Voice cast",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "1980s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Television specials",
+                "Character: Garfield",
+                "Voice performances",
+                "First specials"
+            ],
+            "Television": [
+                "TV programme: Here Comes Garfield",
+                "Television specials",
+                "Animation",
+                "Garfield franchise",
+                "1980s",
+                "Character: Garfield"
+            ]
+        }
     },
     {
         "id": "film_15624",
@@ -1011,8 +2554,53 @@ module.exports = [
             "Film: Garfield’s Halloween Adventure",
             "1985",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Garfield%27s_Halloween_Adventure"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield%27s_Halloween_Adventure",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "1980s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Television specials",
+            "Halloween",
+            "Halloween specials",
+            "Character: Garfield",
+            "Character: Odie",
+            "Rowing boats",
+            "Rivers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield’s Halloween Adventure",
+                "Garfield franchise",
+                "Film: Garfield’s Halloween Adventure",
+                "1985",
+                "Storyline",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "1980s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Television specials",
+                "Halloween",
+                "Halloween specials",
+                "Character: Garfield",
+                "Character: Odie",
+                "Rivers"
+            ],
+            "Television": [
+                "TV programme: Garfield’s Halloween Adventure",
+                "Television specials",
+                "Animation",
+                "Garfield franchise",
+                "1980s",
+                "Character: Garfield",
+                "Character: Odie"
+            ]
+        }
     },
     {
         "id": "film_15625",
@@ -1033,8 +2621,47 @@ module.exports = [
             "Film: Garfield in Paradise",
             "1986",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Garfield_in_Paradise"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Garfield_in_Paradise",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "1980s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Television specials",
+            "Actor: Wolfman Jack",
+            "Radio personalities",
+            "Tribal chiefs",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield in Paradise",
+                "Garfield franchise",
+                "Film: Garfield in Paradise",
+                "1986",
+                "Voice cast",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "1980s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Television specials",
+                "Radio personalities",
+                "Tribal chiefs",
+                "Voice performances"
+            ],
+            "Television": [
+                "TV programme: Garfield in Paradise",
+                "Television specials",
+                "Animation",
+                "Garfield franchise",
+                "1980s"
+            ]
+        }
     },
     {
         "id": "film_15626",
@@ -1055,8 +2682,52 @@ module.exports = [
             "Film: A Garfield Christmas",
             "1987",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/A_Garfield_Christmas"
-        ]
+            "Source: https://en.wikipedia.org/wiki/A_Garfield_Christmas",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "1980s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Television specials",
+            "Christmas",
+            "Christmas specials",
+            "Character: Jon Arbuckle",
+            "Actor: Pat Carroll",
+            "Grandmothers",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "A Garfield Christmas",
+                "Garfield franchise",
+                "Film: A Garfield Christmas",
+                "1987",
+                "Voice cast",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "1980s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Television specials",
+                "Christmas",
+                "Christmas specials",
+                "Character: Jon Arbuckle",
+                "Grandmothers",
+                "Voice performances"
+            ],
+            "Television": [
+                "TV programme: A Garfield Christmas",
+                "Television specials",
+                "Animation",
+                "Garfield franchise",
+                "1980s",
+                "Character: Jon Arbuckle"
+            ]
+        }
     },
     {
         "id": "film_15627",
@@ -1077,8 +2748,45 @@ module.exports = [
             "Film: Garfield’s Babes and Bullets",
             "1989",
             "Awards",
-            "Source: https://images.amuniversal.com/ups/features/garfield/garfieldhistory.pdf#page=2"
-        ]
+            "Source: https://images.amuniversal.com/ups/features/garfield/garfieldhistory.pdf#page=2",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "1980s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Television specials",
+            "Primetime Emmy Awards",
+            "Animation awards",
+            "Detective parodies",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield franchise",
+                "1989",
+                "Awards",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "1980s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Television specials",
+                "Primetime Emmy Awards",
+                "Animation awards",
+                "Detective parodies",
+                "Award winners"
+            ],
+            "Television": [
+                "Television specials",
+                "Animation",
+                "Garfield franchise",
+                "1980s"
+            ]
+        }
     },
     {
         "id": "film_15628",
@@ -1099,7 +2807,657 @@ module.exports = [
             "Film: Garfield’s Thanksgiving",
             "1989",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Garfield%27s_Thanksgiving"
+            "Source: https://en.wikipedia.org/wiki/Garfield%27s_Thanksgiving",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "1980s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Television specials",
+            "Thanksgiving",
+            "Thanksgiving specials",
+            "Character: Jon Arbuckle",
+            "Grandmothers",
+            "Cooking",
+            "Thanksgiving dinner"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield’s Thanksgiving",
+                "Garfield franchise",
+                "Film: Garfield’s Thanksgiving",
+                "1989",
+                "Storyline",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "1980s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Television specials",
+                "Thanksgiving",
+                "Thanksgiving specials",
+                "Character: Jon Arbuckle",
+                "Cooking",
+                "Thanksgiving dinner"
+            ],
+            "Television": [
+                "TV programme: Garfield’s Thanksgiving",
+                "Television specials",
+                "Animation",
+                "Garfield franchise",
+                "1980s",
+                "Character: Jon Arbuckle"
+            ]
+        }
+    },
+    {
+        "id": "film_16345",
+        "question": "Who sings ‘Move Me’ on the 1982 Here Comes Garfield soundtrack album?",
+        "answers": [
+            "Desirée Goyette",
+            "Lorenzo Music",
+            "Lou Rawls",
+            "Julie Payne"
+        ],
+        "correctAnswer": "Desirée Goyette",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Here Comes Garfield",
+        "category": "Film",
+        "tags": [
+            "Garfield franchise",
+            "Film: Here Comes Garfield",
+            "1982",
+            "Music",
+            "Source: https://music.apple.com/us/album/here-comes-garfield/1565619232",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "1980s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Television specials",
+            "Artist: Desirée Goyette",
+            "Song: Move Me",
+            "Soundtrack albums",
+            "Television music"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Here Comes Garfield",
+                "Garfield franchise",
+                "Film: Here Comes Garfield",
+                "1982",
+                "Music",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "1980s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Television specials",
+                "Song: Move Me",
+                "Soundtrack albums",
+                "Television music"
+            ],
+            "Television": [
+                "TV programme: Here Comes Garfield",
+                "Television specials",
+                "Animation",
+                "Garfield franchise",
+                "1980s"
+            ],
+            "Music": [
+                "Television music",
+                "Soundtracks",
+                "1980s",
+                "Song: Move Me"
+            ]
+        }
+    },
+    {
+        "id": "film_16346",
+        "question": "Which record label originally released the Here Comes Garfield soundtrack album?",
+        "answers": [
+            "Epic Records",
+            "Arista Records",
+            "RCA Records",
+            "Capitol Records"
+        ],
+        "correctAnswer": "Epic Records",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Here Comes Garfield",
+        "category": "Film",
+        "tags": [
+            "Garfield franchise",
+            "Film: Here Comes Garfield",
+            "1982",
+            "Music",
+            "Source: https://music.apple.com/us/album/here-comes-garfield/1565619232",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "1980s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Television specials",
+            "Record label: Epic Records",
+            "Soundtrack albums",
+            "Record releases"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Here Comes Garfield",
+                "Garfield franchise",
+                "Film: Here Comes Garfield",
+                "1982",
+                "Music",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "1980s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Television specials",
+                "Soundtrack albums",
+                "Record releases"
+            ],
+            "Television": [
+                "TV programme: Here Comes Garfield",
+                "Television specials",
+                "Animation",
+                "Garfield franchise",
+                "1980s"
+            ],
+            "Music": [
+                "Television music",
+                "Soundtracks",
+                "1980s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16478"
         ]
+    },
+    {
+        "id": "film_16347",
+        "question": "Which studio is credited with animation production on Garfield Gets Real?",
+        "answers": [
+            "Digiart Productions",
+            "Film Roman",
+            "Toon City",
+            "Mainframe Entertainment"
+        ],
+        "correctAnswer": "Digiart Productions",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Garfield Gets Real",
+        "category": "Film",
+        "tags": [
+            "Garfield franchise",
+            "Film: Garfield Gets Real",
+            "2007",
+            "Production",
+            "Source: https://www.imdb.com/title/tt1059793/companycredits/",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2000s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Feature films",
+            "Animation studio: Digiart Productions",
+            "Animation production",
+            "Production companies"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield Gets Real",
+                "Garfield franchise",
+                "Film: Garfield Gets Real",
+                "2007",
+                "Production",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2000s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Feature films",
+                "Animation production",
+                "Production companies"
+            ]
+        }
+    },
+    {
+        "id": "film_16348",
+        "question": "Who wrote Garfield’s Fun Fest and is also credited as an executive producer on it?",
+        "answers": [
+            "Mark A. Z. Dippé",
+            "Jim Davis",
+            "John Davis",
+            "Kyung Ho Lee"
+        ],
+        "correctAnswer": "Jim Davis",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Garfield’s Fun Fest",
+        "category": "Film",
+        "tags": [
+            "Garfield franchise",
+            "Film: Garfield’s Fun Fest",
+            "2008",
+            "Production",
+            "Source: https://watch.plex.tv/en-GB/movie/garfields-fun-fest/credits",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2000s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Feature films",
+            "Screenwriter: Jim Davis",
+            "Executive producer: Jim Davis",
+            "Screenplays",
+            "Executive producers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield’s Fun Fest",
+                "Garfield franchise",
+                "Film: Garfield’s Fun Fest",
+                "2008",
+                "Production",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2000s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Feature films",
+                "Screenplays",
+                "Executive producers"
+            ]
+        }
+    },
+    {
+        "id": "film_16349",
+        "question": "Who directed Garfield’s Pet Force alongside Mark A. Z. Dippé?",
+        "answers": [
+            "Tim Hill",
+            "Mark Dindal",
+            "Wonjae Lee",
+            "Kyung Ho Lee"
+        ],
+        "correctAnswer": "Wonjae Lee",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Garfield’s Pet Force",
+        "category": "Film",
+        "tags": [
+            "Garfield franchise",
+            "Film: Garfield’s Pet Force",
+            "2009",
+            "Production",
+            "Source: https://www.tvguide.com/movies/garfields-pet-force/cast/2000198967/",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2000s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Feature films",
+            "Director: Wonjae Lee",
+            "Director: Mark A. Z. Dippé",
+            "Co-directors",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield’s Pet Force",
+                "Garfield franchise",
+                "Film: Garfield’s Pet Force",
+                "2009",
+                "Production",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2000s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Feature films",
+                "Director: Mark A. Z. Dippé",
+                "Co-directors",
+                "Direction"
+            ]
+        }
+    },
+    {
+        "id": "film_16443",
+        "question": "Which singer performs both ‘This Is the Night’ and ‘Scaredy Cat’ in Garfield’s Halloween Adventure?",
+        "answers": [
+            "Lorenzo Music",
+            "Desirée Goyette",
+            "Thom Huge",
+            "Lou Rawls"
+        ],
+        "correctAnswer": "Lou Rawls",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Garfield’s Halloween Adventure",
+        "category": "Film",
+        "tags": [
+            "Garfield franchise",
+            "Film: Garfield’s Halloween Adventure",
+            "1985",
+            "Music",
+            "Source: https://www.youtube.com/watch?v=X3FJePrGZb8",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "1980s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Television specials",
+            "Halloween",
+            "Halloween specials",
+            "Artist: Lou Rawls",
+            "Song: This Is the Night",
+            "Song: Scaredy Cat",
+            "Television music",
+            "Halloween music"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield’s Halloween Adventure",
+                "Garfield franchise",
+                "Film: Garfield’s Halloween Adventure",
+                "1985",
+                "Music",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "1980s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Television specials",
+                "Halloween",
+                "Halloween specials",
+                "Song: This Is the Night",
+                "Song: Scaredy Cat",
+                "Television music",
+                "Halloween music"
+            ],
+            "Television": [
+                "TV programme: Garfield’s Halloween Adventure",
+                "Television specials",
+                "Animation",
+                "Garfield franchise",
+                "1980s"
+            ],
+            "Music": [
+                "Television music",
+                "Soundtracks",
+                "1980s",
+                "Song: This Is the Night",
+                "Song: Scaredy Cat",
+                "Halloween music"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16478"
+        ]
+    },
+    {
+        "id": "film_16445",
+        "question": "Who is credited as the editor of Garfield’s Fun Fest?",
+        "answers": [
+            "Dan Chuba",
+            "Rob Neal",
+            "Michael Kelly",
+            "Aaron Seelman"
+        ],
+        "correctAnswer": "Aaron Seelman",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Garfield’s Fun Fest",
+        "category": "Film",
+        "tags": [
+            "Garfield franchise",
+            "Film: Garfield’s Fun Fest",
+            "2008",
+            "Production",
+            "Source: https://watch.plex.tv/en-GB/movie/garfields-fun-fest/credits",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2000s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Feature films",
+            "Editor: Aaron Seelman",
+            "Film editing",
+            "Production credits"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield’s Fun Fest",
+                "Garfield franchise",
+                "Film: Garfield’s Fun Fest",
+                "2008",
+                "Production",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2000s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Feature films",
+                "Film editing",
+                "Production credits"
+            ]
+        }
+    },
+    {
+        "id": "film_16446",
+        "question": "Who composed the original score for Garfield’s Pet Force?",
+        "answers": [
+            "Kenneth Burgomaster",
+            "Ed Bogas",
+            "Christophe Beck",
+            "Mark Mothersbaugh"
+        ],
+        "correctAnswer": "Kenneth Burgomaster",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Garfield’s Pet Force",
+        "category": "Film",
+        "tags": [
+            "Garfield franchise",
+            "Film: Garfield’s Pet Force",
+            "2009",
+            "Music",
+            "Source: https://watch.plex.tv/en-GB/movie/garfields-pet-force-2009/credits",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2000s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Feature films",
+            "Composer: Kenneth Burgomaster",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield’s Pet Force",
+                "Garfield franchise",
+                "Film: Garfield’s Pet Force",
+                "2009",
+                "Music",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2000s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Feature films",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s"
+            ]
+        }
+    },
+    {
+        "id": "film_16478",
+        "question": "Who sings the track ‘Long About Midnight’ on Epic’s Here Comes Garfield soundtrack album?",
+        "answers": [
+            "Lorenzo Music",
+            "Gregg Berger",
+            "Lou Rawls",
+            "Desirée Goyette"
+        ],
+        "correctAnswer": "Lou Rawls",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Here Comes Garfield",
+        "category": "Film",
+        "tags": [
+            "Garfield franchise",
+            "Film: Here Comes Garfield",
+            "1982",
+            "Music",
+            "Source: https://www.youtube.com/watch?v=8UP3oAU61p0",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "1980s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Television specials",
+            "Artist: Lou Rawls",
+            "Song: Long About Midnight",
+            "Record label: Epic Records",
+            "Soundtrack albums"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Here Comes Garfield",
+                "Garfield franchise",
+                "Film: Here Comes Garfield",
+                "1982",
+                "Music",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "1980s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Television specials",
+                "Song: Long About Midnight",
+                "Record label: Epic Records",
+                "Soundtrack albums"
+            ],
+            "Television": [
+                "TV programme: Here Comes Garfield",
+                "Television specials",
+                "Animation",
+                "Garfield franchise",
+                "1980s"
+            ],
+            "Music": [
+                "Television music",
+                "Soundtracks",
+                "1980s",
+                "Song: Long About Midnight",
+                "Record label: Epic Records"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16443",
+            "film_16346"
+        ]
+    },
+    {
+        "id": "film_16479",
+        "question": "Which producer is listed alongside director Mark A. Z. Dippé in the Korean Film Council’s release entry for Garfield’s Pet Force?",
+        "answers": [
+            "Lee Mendelson",
+            "Phil Roman",
+            "Jim Davis",
+            "Lee Young-ki"
+        ],
+        "correctAnswer": "Lee Young-ki",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Garfield’s Pet Force",
+        "category": "Film",
+        "tags": [
+            "Garfield franchise",
+            "Film: Garfield’s Pet Force",
+            "2009",
+            "Production",
+            "Source: https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20119137",
+            "Film",
+            "Family entertainment",
+            "Comedy",
+            "2000s",
+            "Comic strip adaptations",
+            "Animation",
+            "Animated films",
+            "Feature films",
+            "Producer: Lee Young-ki",
+            "Director: Mark A. Z. Dippé",
+            "Korean Film Council",
+            "Production credits"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Garfield’s Pet Force",
+                "Garfield franchise",
+                "Film: Garfield’s Pet Force",
+                "2009",
+                "Production",
+                "Film",
+                "Family entertainment",
+                "Comedy",
+                "2000s",
+                "Comic strip adaptations",
+                "Animation",
+                "Animated films",
+                "Feature films",
+                "Director: Mark A. Z. Dippé",
+                "Korean Film Council",
+                "Production credits"
+            ]
+        }
     }
 ];
