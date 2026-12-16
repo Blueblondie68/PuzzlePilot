@@ -21,7 +21,42 @@ module.exports = [
             "Film: Jack Reacher",
             "2012",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)"
+            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "American films",
+            "2010s",
+            "Literary adaptations",
+            "Jack Reacher theatrical films",
+            "Character: James Barr",
+            "Military veterans",
+            "Criminal investigations",
+            "Suspects",
+            "Fictional crime"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Reacher",
+                "Jack Reacher franchise",
+                "Film: Jack Reacher",
+                "2012",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "American films",
+                "2010s",
+                "Literary adaptations",
+                "Jack Reacher theatrical films",
+                "Military veterans",
+                "Criminal investigations",
+                "Suspects",
+                "Fictional crime"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16323"
         ]
     },
     {
@@ -43,8 +78,40 @@ module.exports = [
             "Film: Jack Reacher",
             "2012",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "American films",
+            "2010s",
+            "Literary adaptations",
+            "Jack Reacher theatrical films",
+            "Character: Helen Rodin",
+            "Character: Alex Rodin",
+            "Lawyers",
+            "District attorneys",
+            "Father–daughter relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Reacher",
+                "Jack Reacher franchise",
+                "Film: Jack Reacher",
+                "2012",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "American films",
+                "2010s",
+                "Literary adaptations",
+                "Jack Reacher theatrical films",
+                "Character: Helen Rodin",
+                "Character: Alex Rodin",
+                "Lawyers",
+                "District attorneys"
+            ]
+        }
     },
     {
         "id": "film_16148",
@@ -65,7 +132,42 @@ module.exports = [
             "Film: Jack Reacher",
             "2012",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)"
+            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "American films",
+            "2010s",
+            "Literary adaptations",
+            "Jack Reacher theatrical films",
+            "Character: Martin Cash",
+            "Character: Jack Reacher",
+            "Military veterans",
+            "Shooting ranges",
+            "Allies"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Reacher",
+                "Jack Reacher franchise",
+                "Film: Jack Reacher",
+                "2012",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "American films",
+                "2010s",
+                "Literary adaptations",
+                "Jack Reacher theatrical films",
+                "Character: Jack Reacher",
+                "Military veterans",
+                "Shooting ranges",
+                "Allies"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16325"
         ]
     },
     {
@@ -87,8 +189,38 @@ module.exports = [
             "Film: Jack Reacher",
             "2012",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "American films",
+            "2010s",
+            "Literary adaptations",
+            "Jack Reacher theatrical films",
+            "Character: Helen Rodin",
+            "Actor: Rosamund Pike",
+            "Lawyers",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Reacher",
+                "Jack Reacher franchise",
+                "Film: Jack Reacher",
+                "2012",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "American films",
+                "2010s",
+                "Literary adaptations",
+                "Jack Reacher theatrical films",
+                "Character: Helen Rodin",
+                "Lawyers",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16150",
@@ -109,8 +241,40 @@ module.exports = [
             "Film: Jack Reacher",
             "2012",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "American films",
+            "2010s",
+            "Literary adaptations",
+            "Jack Reacher theatrical films",
+            "Character: The Zec",
+            "Actor: Werner Herzog",
+            "Filmmakers",
+            "Screen performances",
+            "Villains"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Reacher",
+                "Jack Reacher franchise",
+                "Film: Jack Reacher",
+                "2012",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "American films",
+                "2010s",
+                "Literary adaptations",
+                "Jack Reacher theatrical films",
+                "Character: The Zec",
+                "Filmmakers",
+                "Screen performances",
+                "Villains"
+            ]
+        }
     },
     {
         "id": "film_16151",
@@ -131,8 +295,38 @@ module.exports = [
             "Film: Jack Reacher",
             "2012",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "American films",
+            "2010s",
+            "Literary adaptations",
+            "Jack Reacher theatrical films",
+            "Character: Calvin Emerson",
+            "Actor: David Oyelowo",
+            "Detectives",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Reacher",
+                "Jack Reacher franchise",
+                "Film: Jack Reacher",
+                "2012",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "American films",
+                "2010s",
+                "Literary adaptations",
+                "Jack Reacher theatrical films",
+                "Character: Calvin Emerson",
+                "Detectives",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16152",
@@ -153,8 +347,41 @@ module.exports = [
             "Film: Jack Reacher",
             "2012",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "American films",
+            "2010s",
+            "Literary adaptations",
+            "Jack Reacher theatrical films",
+            "Author: Lee Child",
+            "Novel: One Shot",
+            "2005",
+            "Thriller novels",
+            "Book-to-film adaptations",
+            "Source: https://catalog.afi.com/Catalog/moviedetails/69189"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Reacher",
+                "Jack Reacher franchise",
+                "Film: Jack Reacher",
+                "2012",
+                "Production",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "American films",
+                "2010s",
+                "Literary adaptations",
+                "Jack Reacher theatrical films",
+                "Author: Lee Child",
+                "2005",
+                "Thriller novels",
+                "Book-to-film adaptations"
+            ]
+        }
     },
     {
         "id": "film_16153",
@@ -175,8 +402,40 @@ module.exports = [
             "Film: Jack Reacher",
             "2012",
             "Filming locations",
-            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "American films",
+            "2010s",
+            "Literary adaptations",
+            "Jack Reacher theatrical films",
+            "Pittsburgh",
+            "Pennsylvania",
+            "United States",
+            "American filming locations",
+            "Location shooting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Reacher",
+                "Jack Reacher franchise",
+                "Film: Jack Reacher",
+                "2012",
+                "Filming locations",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "American films",
+                "2010s",
+                "Literary adaptations",
+                "Jack Reacher theatrical films",
+                "Pennsylvania",
+                "United States",
+                "American filming locations",
+                "Location shooting"
+            ]
+        }
     },
     {
         "id": "film_16154",
@@ -197,8 +456,45 @@ module.exports = [
             "Film: Jack Reacher",
             "2012",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "American films",
+            "2010s",
+            "Literary adaptations",
+            "Jack Reacher theatrical films",
+            "Composer: Joe Kraemer",
+            "Film scores",
+            "Film music",
+            "Soundtracks",
+            "Source: https://www.paramountpictures.com/movies/jack-reacher"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Reacher",
+                "Jack Reacher franchise",
+                "Film: Jack Reacher",
+                "2012",
+                "Music",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "American films",
+                "2010s",
+                "Literary adaptations",
+                "Jack Reacher theatrical films",
+                "Film scores",
+                "Film music",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_16155",
@@ -219,7 +515,42 @@ module.exports = [
             "Film: Jack Reacher: Never Go Back",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jack_Reacher:_Never_Go_Back"
+            "Source: https://en.wikipedia.org/wiki/Jack_Reacher:_Never_Go_Back",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "American films",
+            "2010s",
+            "Literary adaptations",
+            "Jack Reacher theatrical films",
+            "Film sequels",
+            "Character: Susan Turner",
+            "Character: Jack Reacher",
+            "Army officers",
+            "Military investigations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Reacher: Never Go Back",
+                "Jack Reacher franchise",
+                "Film: Jack Reacher: Never Go Back",
+                "2016",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "American films",
+                "2010s",
+                "Literary adaptations",
+                "Jack Reacher theatrical films",
+                "Film sequels",
+                "Character: Jack Reacher",
+                "Army officers",
+                "Military investigations"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16157"
         ]
     },
     {
@@ -241,8 +572,41 @@ module.exports = [
             "Film: Jack Reacher: Never Go Back",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jack_Reacher:_Never_Go_Back"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jack_Reacher:_Never_Go_Back",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "American films",
+            "2010s",
+            "Literary adaptations",
+            "Jack Reacher theatrical films",
+            "Film sequels",
+            "Character: Samantha Dayton",
+            "Character: Jack Reacher",
+            "Possible paternity",
+            "Family relationships",
+            "Father–daughter relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Reacher: Never Go Back",
+                "Jack Reacher franchise",
+                "Film: Jack Reacher: Never Go Back",
+                "2016",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "American films",
+                "2010s",
+                "Literary adaptations",
+                "Jack Reacher theatrical films",
+                "Film sequels",
+                "Character: Samantha Dayton",
+                "Character: Jack Reacher",
+                "Family relationships"
+            ]
+        }
     },
     {
         "id": "film_16157",
@@ -263,7 +627,42 @@ module.exports = [
             "Film: Jack Reacher: Never Go Back",
             "2016",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jack_Reacher:_Never_Go_Back"
+            "Source: https://en.wikipedia.org/wiki/Jack_Reacher:_Never_Go_Back",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "American films",
+            "2010s",
+            "Literary adaptations",
+            "Jack Reacher theatrical films",
+            "Film sequels",
+            "Character: Susan Turner",
+            "Actor: Cobie Smulders",
+            "Army officers",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Reacher: Never Go Back",
+                "Jack Reacher franchise",
+                "Film: Jack Reacher: Never Go Back",
+                "2016",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "American films",
+                "2010s",
+                "Literary adaptations",
+                "Jack Reacher theatrical films",
+                "Film sequels",
+                "Character: Susan Turner",
+                "Army officers",
+                "Screen performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16155"
         ]
     },
     {
@@ -285,8 +684,38 @@ module.exports = [
             "Film: Jack Reacher: Never Go Back",
             "2016",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jack_Reacher:_Never_Go_Back"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jack_Reacher:_Never_Go_Back",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "American films",
+            "2010s",
+            "Literary adaptations",
+            "Jack Reacher theatrical films",
+            "Film sequels",
+            "Character: Samantha Dayton",
+            "Actor: Danika Yarosh",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Reacher: Never Go Back",
+                "Jack Reacher franchise",
+                "Film: Jack Reacher: Never Go Back",
+                "2016",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "American films",
+                "2010s",
+                "Literary adaptations",
+                "Jack Reacher theatrical films",
+                "Film sequels",
+                "Character: Samantha Dayton",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16159",
@@ -307,8 +736,40 @@ module.exports = [
             "Film: Jack Reacher: Never Go Back",
             "2016",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Jack_Reacher:_Never_Go_Back"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jack_Reacher:_Never_Go_Back",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "American films",
+            "2010s",
+            "Literary adaptations",
+            "Jack Reacher theatrical films",
+            "Film sequels",
+            "Director: Edward Zwick",
+            "Screenwriter: Edward Zwick",
+            "Film direction",
+            "Screenwriting",
+            "Source: https://www.paramountmovies.com/movies/jack-reacher-never-go-back"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Reacher: Never Go Back",
+                "Jack Reacher franchise",
+                "Film: Jack Reacher: Never Go Back",
+                "2016",
+                "Production",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "American films",
+                "2010s",
+                "Literary adaptations",
+                "Jack Reacher theatrical films",
+                "Film sequels",
+                "Film direction",
+                "Screenwriting"
+            ]
+        }
     },
     {
         "id": "film_16160",
@@ -329,7 +790,44 @@ module.exports = [
             "Film: Jack Reacher: Never Go Back",
             "2016",
             "Filming locations",
-            "Source: https://en.wikipedia.org/wiki/Jack_Reacher:_Never_Go_Back"
+            "Source: https://en.wikipedia.org/wiki/Jack_Reacher:_Never_Go_Back",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "American films",
+            "2010s",
+            "Literary adaptations",
+            "Jack Reacher theatrical films",
+            "Film sequels",
+            "New Orleans",
+            "Louisiana",
+            "United States",
+            "American filming locations",
+            "Location shooting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Reacher: Never Go Back",
+                "Jack Reacher franchise",
+                "Film: Jack Reacher: Never Go Back",
+                "2016",
+                "Filming locations",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "American films",
+                "2010s",
+                "Literary adaptations",
+                "Jack Reacher theatrical films",
+                "Film sequels",
+                "Louisiana",
+                "United States",
+                "American filming locations",
+                "Location shooting"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16426"
         ]
     },
     {
@@ -351,8 +849,47 @@ module.exports = [
             "Film: Jack Reacher: Never Go Back",
             "2016",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Jack_Reacher:_Never_Go_Back"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jack_Reacher:_Never_Go_Back",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "American films",
+            "2010s",
+            "Literary adaptations",
+            "Jack Reacher theatrical films",
+            "Film sequels",
+            "Composer: Henry Jackman",
+            "Film scores",
+            "Film music",
+            "Soundtracks",
+            "Source: https://www.paramountmovies.com/movies/jack-reacher-never-go-back"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Reacher: Never Go Back",
+                "Jack Reacher franchise",
+                "Film: Jack Reacher: Never Go Back",
+                "2016",
+                "Music",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "American films",
+                "2010s",
+                "Literary adaptations",
+                "Jack Reacher theatrical films",
+                "Film sequels",
+                "Film scores",
+                "Film music",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_16323",
@@ -373,7 +910,40 @@ module.exports = [
             "Film: Jack Reacher",
             "2012",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)"
+            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "American films",
+            "2010s",
+            "Literary adaptations",
+            "Jack Reacher theatrical films",
+            "Character: James Barr",
+            "Actor: Joseph Sikora",
+            "Military veterans",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Reacher",
+                "Jack Reacher franchise",
+                "Film: Jack Reacher",
+                "2012",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "American films",
+                "2010s",
+                "Literary adaptations",
+                "Jack Reacher theatrical films",
+                "Character: James Barr",
+                "Military veterans",
+                "Screen performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16146"
         ]
     },
     {
@@ -395,8 +965,40 @@ module.exports = [
             "Film: Jack Reacher",
             "2012",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "American films",
+            "2010s",
+            "Literary adaptations",
+            "Jack Reacher theatrical films",
+            "Character: Charlie",
+            "Character: The Zec",
+            "Actor: Jai Courtney",
+            "Villains",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Reacher",
+                "Jack Reacher franchise",
+                "Film: Jack Reacher",
+                "2012",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "American films",
+                "2010s",
+                "Literary adaptations",
+                "Jack Reacher theatrical films",
+                "Character: Charlie",
+                "Character: The Zec",
+                "Villains",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16325",
@@ -417,7 +1019,40 @@ module.exports = [
             "Film: Jack Reacher",
             "2012",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)"
+            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "American films",
+            "2010s",
+            "Literary adaptations",
+            "Jack Reacher theatrical films",
+            "Character: Martin Cash",
+            "Actor: Robert Duvall",
+            "Military veterans",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Reacher",
+                "Jack Reacher franchise",
+                "Film: Jack Reacher",
+                "2012",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "American films",
+                "2010s",
+                "Literary adaptations",
+                "Jack Reacher theatrical films",
+                "Character: Martin Cash",
+                "Military veterans",
+                "Screen performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16148"
         ]
     },
     {
@@ -439,8 +1074,37 @@ module.exports = [
             "Film: Jack Reacher",
             "2012",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "American films",
+            "2010s",
+            "Literary adaptations",
+            "Jack Reacher theatrical films",
+            "Director: Christopher McQuarrie",
+            "Screenwriter: Christopher McQuarrie",
+            "Film direction",
+            "Screenwriting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Reacher",
+                "Jack Reacher franchise",
+                "Film: Jack Reacher",
+                "2012",
+                "Production",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "American films",
+                "2010s",
+                "Literary adaptations",
+                "Jack Reacher theatrical films",
+                "Film direction",
+                "Screenwriting"
+            ]
+        }
     },
     {
         "id": "film_16327",
@@ -461,8 +1125,42 @@ module.exports = [
             "Film: Jack Reacher: Never Go Back",
             "2016",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jack_Reacher:_Never_Go_Back"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jack_Reacher:_Never_Go_Back",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "American films",
+            "2010s",
+            "Literary adaptations",
+            "Jack Reacher theatrical films",
+            "Film sequels",
+            "Character: The Hunter",
+            "Actor: Patrick Heusinger",
+            "Mercenaries",
+            "Villains",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Reacher: Never Go Back",
+                "Jack Reacher franchise",
+                "Film: Jack Reacher: Never Go Back",
+                "2016",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "American films",
+                "2010s",
+                "Literary adaptations",
+                "Jack Reacher theatrical films",
+                "Film sequels",
+                "Character: The Hunter",
+                "Mercenaries",
+                "Villains",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16328",
@@ -483,7 +1181,168 @@ module.exports = [
             "Film: Jack Reacher: Never Go Back",
             "2016",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jack_Reacher:_Never_Go_Back"
+            "Source: https://en.wikipedia.org/wiki/Jack_Reacher:_Never_Go_Back",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "American films",
+            "2010s",
+            "Literary adaptations",
+            "Jack Reacher theatrical films",
+            "Film sequels",
+            "Character: Anthony Espin",
+            "Actor: Aldis Hodge",
+            "Army officers",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Reacher: Never Go Back",
+                "Jack Reacher franchise",
+                "Film: Jack Reacher: Never Go Back",
+                "2016",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "American films",
+                "2010s",
+                "Literary adaptations",
+                "Jack Reacher theatrical films",
+                "Film sequels",
+                "Character: Anthony Espin",
+                "Army officers",
+                "Screen performances"
+            ]
+        }
+    },
+    {
+        "id": "film_16425",
+        "question": "Which Louisiana city supplied exterior locations that stood in for Washington, DC, in Jack Reacher: Never Go Back?",
+        "answers": [
+            "Lafayette",
+            "Shreveport",
+            "Baton Rouge",
+            "Lake Charles"
+        ],
+        "correctAnswer": "Baton Rouge",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Jack Reacher: Never Go Back",
+        "category": "Film",
+        "tags": [
+            "Jack Reacher franchise",
+            "Film: Jack Reacher: Never Go Back",
+            "2016",
+            "Filming locations",
+            "Source: https://www.imdb.com/title/tt3393786/locations/",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "American films",
+            "2010s",
+            "Literary adaptations",
+            "Jack Reacher theatrical films",
+            "Film sequels",
+            "Baton Rouge",
+            "Louisiana",
+            "United States",
+            "Washington, DC",
+            "American filming locations",
+            "Location shooting",
+            "Setting versus filming location",
+            "Source: https://www.thingson.tv/location/louisiana-us"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Reacher: Never Go Back",
+                "Jack Reacher franchise",
+                "Film: Jack Reacher: Never Go Back",
+                "2016",
+                "Filming locations",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "American films",
+                "2010s",
+                "Literary adaptations",
+                "Jack Reacher theatrical films",
+                "Film sequels",
+                "Louisiana",
+                "United States",
+                "Washington, DC",
+                "American filming locations",
+                "Location shooting",
+                "Setting versus filming location"
+            ]
+        }
+    },
+    {
+        "id": "film_16426",
+        "question": "Which New Orleans square was used for the sequence after Reacher and Turner leave the internet café in Jack Reacher: Never Go Back?",
+        "answers": [
+            "Lafayette Square",
+            "Washington Square",
+            "Congo Square",
+            "Jackson Square"
+        ],
+        "correctAnswer": "Lafayette Square",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Jack Reacher: Never Go Back",
+        "category": "Film",
+        "tags": [
+            "Jack Reacher franchise",
+            "Film: Jack Reacher: Never Go Back",
+            "2016",
+            "Filming locations",
+            "Source: https://www.imdb.com/title/tt3393786/locations/",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "American films",
+            "2010s",
+            "Literary adaptations",
+            "Jack Reacher theatrical films",
+            "Film sequels",
+            "Lafayette Square",
+            "New Orleans",
+            "Louisiana",
+            "United States",
+            "American filming locations",
+            "Public squares",
+            "Location shooting",
+            "Character: Jack Reacher",
+            "Character: Susan Turner",
+            "Source: https://www.kinoafisha.info/en/movies/8178529/locations/"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Reacher: Never Go Back",
+                "Jack Reacher franchise",
+                "Film: Jack Reacher: Never Go Back",
+                "2016",
+                "Filming locations",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "American films",
+                "2010s",
+                "Literary adaptations",
+                "Jack Reacher theatrical films",
+                "Film sequels",
+                "New Orleans",
+                "Louisiana",
+                "United States",
+                "American filming locations",
+                "Public squares",
+                "Location shooting",
+                "Character: Jack Reacher",
+                "Character: Susan Turner"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16160"
         ]
     }
 ];
