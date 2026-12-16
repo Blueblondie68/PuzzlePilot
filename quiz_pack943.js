@@ -21,8 +21,38 @@ module.exports = [
             "Film: Guardians of the Galaxy",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)",
+            "Film",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: Peter Quill",
+            "Location: Morag",
+            "Orb",
+            "Fictional planets",
+            "Opening scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy",
+                "2014",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Character: Peter Quill",
+                "Orb",
+                "Fictional planets",
+                "Opening scenes"
+            ]
+        }
     },
     {
         "id": "film_15446",
@@ -43,8 +73,36 @@ module.exports = [
             "Film: Guardians of the Galaxy",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)",
+            "Film",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Location: Kyln",
+            "Prisons",
+            "Team formation",
+            "Escapes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy",
+                "2014",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Prisons",
+                "Team formation",
+                "Escapes"
+            ]
+        }
     },
     {
         "id": "film_15447",
@@ -65,8 +123,36 @@ module.exports = [
             "Film: Guardians of the Galaxy",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)",
+            "Film",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Orb",
+            "Power Stone",
+            "Infinity Stones",
+            "Magical artefacts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy",
+                "2014",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Orb",
+                "Infinity Stones",
+                "Magical artefacts"
+            ]
+        }
     },
     {
         "id": "film_15448",
@@ -87,8 +173,36 @@ module.exports = [
             "Film: Guardians of the Galaxy",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)",
+            "Film",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: Ronan",
+            "Location: Xandar",
+            "Fictional planets",
+            "Warships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy",
+                "2014",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Character: Ronan",
+                "Fictional planets",
+                "Warships"
+            ]
+        }
     },
     {
         "id": "film_15449",
@@ -109,8 +223,32 @@ module.exports = [
             "Film: Guardians of the Galaxy",
             "2014",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)",
+            "Film",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: Ronan the Accuser",
+            "Actor: Lee Pace"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy",
+                "2014",
+                "Cast",
+                "Film",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Character: Ronan the Accuser"
+            ]
+        }
     },
     {
         "id": "film_15450",
@@ -131,8 +269,34 @@ module.exports = [
             "Film: Guardians of the Galaxy",
             "2014",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)",
+            "Film",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: Nova Prime",
+            "Actor: Glenn Close",
+            "Nova Corps"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy",
+                "2014",
+                "Cast",
+                "Film",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Character: Nova Prime",
+                "Nova Corps"
+            ]
+        }
     },
     {
         "id": "film_15451",
@@ -153,8 +317,44 @@ module.exports = [
             "Film: Guardians of the Galaxy",
             "2014",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)",
+            "Film",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Artist: Redbone",
+            "Song: Come and Get Your Love",
+            "Character: Peter Quill",
+            "Opening scenes",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy",
+                "2014",
+                "Music",
+                "Film",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Artist: Redbone",
+                "Character: Peter Quill",
+                "Opening scenes",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s",
+                "Artist: Redbone"
+            ]
+        }
     },
     {
         "id": "film_15452",
@@ -175,8 +375,36 @@ module.exports = [
             "Film: Guardians of the Galaxy",
             "2014",
             "Awards",
-            "Source: https://www.oscars.org/oscars/ceremonies/2015"
-        ]
+            "Source: https://www.oscars.org/oscars/ceremonies/2015",
+            "Film",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Make-up artist: Elizabeth Yianni-Georgiou",
+            "Make-up artist: David White",
+            "Academy Awards",
+            "Make-up and hairstyling",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy",
+                "2014",
+                "Awards",
+                "Film",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Academy Awards",
+                "Nominations"
+            ]
+        }
     },
     {
         "id": "film_15453",
@@ -197,8 +425,36 @@ module.exports = [
             "Film: Guardians of the Galaxy Vol. 2",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2",
+            "Film",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: Rocket",
+            "People: Sovereign",
+            "Anulax batteries",
+            "Fictional technology"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy Vol. 2",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 2",
+                "2017",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Character: Rocket",
+                "People: Sovereign",
+                "Fictional technology"
+            ]
+        }
     },
     {
         "id": "film_15454",
@@ -219,8 +475,36 @@ module.exports = [
             "Film: Guardians of the Galaxy Vol. 2",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2",
+            "Film",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: Mantis",
+            "Empathy",
+            "Superpowers",
+            "Touch"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy Vol. 2",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 2",
+                "2017",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Character: Mantis",
+                "Superpowers",
+                "Touch"
+            ]
+        }
     },
     {
         "id": "film_15455",
@@ -241,8 +525,36 @@ module.exports = [
             "Film: Guardians of the Galaxy Vol. 2",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2",
+            "Film",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: Ego",
+            "Character: Meredith Quill",
+            "Brain tumours",
+            "Family revelations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy Vol. 2",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 2",
+                "2017",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Character: Ego",
+                "Character: Meredith Quill",
+                "Family revelations"
+            ]
+        }
     },
     {
         "id": "film_15456",
@@ -263,7 +575,40 @@ module.exports = [
             "Film: Guardians of the Galaxy Vol. 2",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2"
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2",
+            "Film",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: Yondu",
+            "Character: Peter Quill",
+            "Spacesuits",
+            "Rescues",
+            "Sacrifice"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy Vol. 2",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 2",
+                "2017",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Character: Peter Quill",
+                "Spacesuits",
+                "Rescues",
+                "Sacrifice"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15660"
         ]
     },
     {
@@ -285,8 +630,34 @@ module.exports = [
             "Film: Guardians of the Galaxy Vol. 2",
             "2017",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2",
+            "Film",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: Ayesha",
+            "Actor: Elizabeth Debicki",
+            "People: Sovereign"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy Vol. 2",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 2",
+                "2017",
+                "Cast",
+                "Film",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Character: Ayesha",
+                "People: Sovereign"
+            ]
+        }
     },
     {
         "id": "film_15458",
@@ -307,8 +678,34 @@ module.exports = [
             "Film: Guardians of the Galaxy Vol. 2",
             "2017",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2",
+            "Film",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: Stakar Ogord",
+            "Actor: Sylvester Stallone",
+            "Ravagers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy Vol. 2",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 2",
+                "2017",
+                "Cast",
+                "Film",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Character: Stakar Ogord",
+                "Ravagers"
+            ]
+        }
     },
     {
         "id": "film_15459",
@@ -329,7 +726,46 @@ module.exports = [
             "Film: Guardians of the Galaxy Vol. 2",
             "2017",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2"
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2",
+            "Film",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Artist: Electric Light Orchestra",
+            "Song: Mr. Blue Sky",
+            "Character: Baby Groot",
+            "Dancing",
+            "Opening scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy Vol. 2",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 2",
+                "2017",
+                "Music",
+                "Film",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Artist: Electric Light Orchestra",
+                "Character: Baby Groot",
+                "Dancing",
+                "Opening scenes"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s",
+                "Artist: Electric Light Orchestra"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16460"
         ]
     },
     {
@@ -351,8 +787,34 @@ module.exports = [
             "Film: Guardians of the Galaxy Vol. 3",
             "2023",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: Adam Warlock",
+            "Character: Rocket",
+            "Character injuries"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy Vol. 3",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 3",
+                "2023",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Character: Rocket",
+                "Character injuries"
+            ]
+        }
     },
     {
         "id": "film_15461",
@@ -373,8 +835,34 @@ module.exports = [
             "Film: Guardians of the Galaxy Vol. 3",
             "2023",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: Rocket",
+            "Medical treatment",
+            "Fictional implants"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy Vol. 3",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 3",
+                "2023",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Character: Rocket",
+                "Medical treatment"
+            ]
+        }
     },
     {
         "id": "film_15462",
@@ -395,7 +883,40 @@ module.exports = [
             "Film: Guardians of the Galaxy Vol. 3",
             "2023",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3"
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: Lylla",
+            "Character: Rocket",
+            "Otters",
+            "Friendship",
+            "Animal characters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy Vol. 3",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 3",
+                "2023",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Character: Lylla",
+                "Character: Rocket",
+                "Friendship",
+                "Animal characters"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15658"
         ]
     },
     {
@@ -417,8 +938,34 @@ module.exports = [
             "Film: Guardians of the Galaxy Vol. 3",
             "2023",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: Gamora",
+            "Ravagers",
+            "Endings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy Vol. 3",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 3",
+                "2023",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Ravagers",
+                "Endings"
+            ]
+        }
     },
     {
         "id": "film_15464",
@@ -439,8 +986,32 @@ module.exports = [
             "Film: Guardians of the Galaxy Vol. 3",
             "2023",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: High Evolutionary",
+            "Actor: Chukwudi Iwuji"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy Vol. 3",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 3",
+                "2023",
+                "Cast",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Character: High Evolutionary"
+            ]
+        }
     },
     {
         "id": "film_15465",
@@ -461,8 +1032,36 @@ module.exports = [
             "Film: Guardians of the Galaxy Vol. 3",
             "2023",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: Cosmo",
+            "Actor: Maria Bakalova",
+            "Dogs",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy Vol. 3",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 3",
+                "2023",
+                "Cast",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Character: Cosmo",
+                "Dogs",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15466",
@@ -483,8 +1082,39 @@ module.exports = [
             "Film: Guardians of the Galaxy Vol. 3",
             "2023",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Composer: John Murphy",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy Vol. 3",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 3",
+                "2023",
+                "Music",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2020s"
+            ]
+        }
     },
     {
         "id": "film_15467",
@@ -505,8 +1135,44 @@ module.exports = [
             "Film: Guardians of the Galaxy Vol. 3",
             "2023",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Artist: Florence + the Machine",
+            "Song: Dog Days Are Over",
+            "Location: Knowhere",
+            "Dancing",
+            "Endings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy Vol. 3",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 3",
+                "2023",
+                "Music",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Artist: Florence + the Machine",
+                "Location: Knowhere",
+                "Dancing",
+                "Endings"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2020s",
+                "Artist: Florence + the Machine"
+            ]
+        }
     },
     {
         "id": "film_15468",
@@ -527,8 +1193,47 @@ module.exports = [
             "Film: The Guardians of the Galaxy Holiday Special",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Guardians_of_the_Galaxy_Holiday_Special"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Guardians_of_the_Galaxy_Holiday_Special",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Television specials",
+            "Christmas",
+            "Christmas specials",
+            "Actor: Kevin Bacon",
+            "Character: Drax",
+            "Character: Mantis",
+            "Location: Knowhere",
+            "Christmas presents",
+            "Self appearances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Guardians of the Galaxy Holiday Special",
+                "Guardians of the Galaxy franchise",
+                "Film: The Guardians of the Galaxy Holiday Special",
+                "2022",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Television specials",
+                "Christmas",
+                "Christmas specials",
+                "Character: Drax",
+                "Character: Mantis",
+                "Location: Knowhere",
+                "Christmas presents",
+                "Self appearances"
+            ],
+            "Television": [
+                "Television specials",
+                "TV programme: The Guardians of the Galaxy Holiday Special",
+                "2020s"
+            ]
+        }
     },
     {
         "id": "film_15469",
@@ -549,8 +1254,43 @@ module.exports = [
             "Film: The Guardians of the Galaxy Holiday Special",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Guardians_of_the_Galaxy_Holiday_Special"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Guardians_of_the_Galaxy_Holiday_Special",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Television specials",
+            "Christmas",
+            "Christmas specials",
+            "Character: Mantis",
+            "Character: Peter Quill",
+            "Half-siblings",
+            "Family revelations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Guardians of the Galaxy Holiday Special",
+                "Guardians of the Galaxy franchise",
+                "Film: The Guardians of the Galaxy Holiday Special",
+                "2022",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Television specials",
+                "Christmas",
+                "Christmas specials",
+                "Character: Mantis",
+                "Character: Peter Quill",
+                "Family revelations"
+            ],
+            "Television": [
+                "Television specials",
+                "TV programme: The Guardians of the Galaxy Holiday Special",
+                "2020s"
+            ]
+        }
     },
     {
         "id": "film_15470",
@@ -571,8 +1311,52 @@ module.exports = [
             "Film: The Guardians of the Galaxy Holiday Special",
             "2022",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/The_Guardians_of_the_Galaxy_Holiday_Special"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Guardians_of_the_Galaxy_Holiday_Special",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Television specials",
+            "Christmas",
+            "Christmas specials",
+            "Artist: Old 97’s",
+            "Song: I Don’t Know What Christmas Is (But Christmastime Is Here)",
+            "Alien musicians",
+            "Christmas music",
+            "Musical performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Guardians of the Galaxy Holiday Special",
+                "Guardians of the Galaxy franchise",
+                "Film: The Guardians of the Galaxy Holiday Special",
+                "2022",
+                "Music",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Television specials",
+                "Christmas",
+                "Christmas specials",
+                "Song: I Don’t Know What Christmas Is (But Christmastime Is Here)",
+                "Alien musicians",
+                "Christmas music",
+                "Musical performances"
+            ],
+            "Television": [
+                "Television specials",
+                "TV programme: The Guardians of the Galaxy Holiday Special",
+                "2020s"
+            ],
+            "Music": [
+                "Television music",
+                "Soundtracks",
+                "2020s",
+                "Song: I Don’t Know What Christmas Is (But Christmastime Is Here)",
+                "Christmas music"
+            ]
+        }
     },
     {
         "id": "film_15471",
@@ -593,8 +1377,40 @@ module.exports = [
             "Film: LEGO Marvel Guardians of the Galaxy: The Thanos Threat",
             "2017",
             "Storyline",
-            "Source: https://tv.apple.com/gb/movie/lego-marvel-guardians-of-the-galaxy-the-thanos-threat/umc.cmc.i6b1o31wv0tvp4z9cw044h7d"
-        ]
+            "Source: https://tv.apple.com/gb/movie/lego-marvel-guardians-of-the-galaxy-the-thanos-threat/umc.cmc.i6b1o31wv0tvp4z9cw044h7d",
+            "Film",
+            "Marvel Comics adaptations",
+            "2010s",
+            "LEGO",
+            "Animation",
+            "Animated specials",
+            "Character: Thanos",
+            "Build Stone",
+            "Fictional artefacts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "LEGO Marvel Guardians of the Galaxy: The Thanos Threat",
+                "Guardians of the Galaxy franchise",
+                "Film: LEGO Marvel Guardians of the Galaxy: The Thanos Threat",
+                "2017",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2010s",
+                "LEGO",
+                "Animation",
+                "Animated specials",
+                "Character: Thanos",
+                "Fictional artefacts"
+            ],
+            "Television": [
+                "Television specials",
+                "Animation",
+                "TV programme: LEGO Marvel Guardians of the Galaxy: The Thanos Threat",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_15472",
@@ -615,8 +1431,44 @@ module.exports = [
             "Film: Groot’s First Steps",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/I_Am_Groot"
-        ]
+            "Source: https://en.wikipedia.org/wiki/I_Am_Groot",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Animation",
+            "Animated shorts",
+            "TV programme: I Am Groot",
+            "Character: Baby Groot",
+            "Plant pots",
+            "Growing up",
+            "Opening scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Groot’s First Steps",
+                "Guardians of the Galaxy franchise",
+                "Film: Groot’s First Steps",
+                "2022",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Animation",
+                "Animated shorts",
+                "Character: Baby Groot",
+                "Growing up",
+                "Opening scenes"
+            ],
+            "Television": [
+                "Television specials",
+                "Animation",
+                "TV programme: Groot’s First Steps",
+                "TV programme: I Am Groot",
+                "2020s"
+            ]
+        }
     },
     {
         "id": "film_15473",
@@ -637,8 +1489,44 @@ module.exports = [
             "Film: The Little Guy",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/I_Am_Groot"
-        ]
+            "Source: https://en.wikipedia.org/wiki/I_Am_Groot",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Animation",
+            "Animated shorts",
+            "TV programme: I Am Groot",
+            "Character: Groot",
+            "Miniature aliens",
+            "Leaves",
+            "Food"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Little Guy",
+                "Guardians of the Galaxy franchise",
+                "Film: The Little Guy",
+                "2022",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Animation",
+                "Animated shorts",
+                "Character: Groot",
+                "Miniature aliens",
+                "Food"
+            ],
+            "Television": [
+                "Television specials",
+                "Animation",
+                "TV programme: The Little Guy",
+                "TV programme: I Am Groot",
+                "2020s"
+            ]
+        }
     },
     {
         "id": "film_15474",
@@ -659,8 +1547,42 @@ module.exports = [
             "Film: Groot’s Pursuit",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/I_Am_Groot"
-        ]
+            "Source: https://en.wikipedia.org/wiki/I_Am_Groot",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Animation",
+            "Animated shorts",
+            "TV programme: I Am Groot",
+            "Character: Groot",
+            "Shape-shifting",
+            "Imitation"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Groot’s Pursuit",
+                "Guardians of the Galaxy franchise",
+                "Film: Groot’s Pursuit",
+                "2022",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Animation",
+                "Animated shorts",
+                "Character: Groot",
+                "Shape-shifting"
+            ],
+            "Television": [
+                "Television specials",
+                "Animation",
+                "TV programme: Groot’s Pursuit",
+                "TV programme: I Am Groot",
+                "2020s"
+            ]
+        }
     },
     {
         "id": "film_15475",
@@ -681,8 +1603,44 @@ module.exports = [
             "Film: Groot Takes a Bath",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/I_Am_Groot"
-        ]
+            "Source: https://en.wikipedia.org/wiki/I_Am_Groot",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Animation",
+            "Animated shorts",
+            "TV programme: I Am Groot",
+            "Character: Groot",
+            "Mud baths",
+            "Leaves",
+            "Growth"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Groot Takes a Bath",
+                "Guardians of the Galaxy franchise",
+                "Film: Groot Takes a Bath",
+                "2022",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Animation",
+                "Animated shorts",
+                "Character: Groot",
+                "Leaves",
+                "Growth"
+            ],
+            "Television": [
+                "Television specials",
+                "Animation",
+                "TV programme: Groot Takes a Bath",
+                "TV programme: I Am Groot",
+                "2020s"
+            ]
+        }
     },
     {
         "id": "film_15476",
@@ -703,7 +1661,48 @@ module.exports = [
             "Film: Magnum Opus",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/I_Am_Groot"
+            "Source: https://en.wikipedia.org/wiki/I_Am_Groot",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Animation",
+            "Animated shorts",
+            "TV programme: I Am Groot",
+            "Character: Rocket",
+            "Character: Groot",
+            "Drawings",
+            "Art"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Magnum Opus",
+                "Guardians of the Galaxy franchise",
+                "Film: Magnum Opus",
+                "2022",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Animation",
+                "Animated shorts",
+                "Character: Groot",
+                "Drawings",
+                "Art"
+            ],
+            "Television": [
+                "Television specials",
+                "Animation",
+                "TV programme: Magnum Opus",
+                "TV programme: I Am Groot",
+                "2020s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15657",
+            "film_16369",
+            "film_16459"
         ]
     },
     {
@@ -725,8 +1724,42 @@ module.exports = [
             "Film: Are You My Groot?",
             "2023",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/I_Am_Groot"
-        ]
+            "Source: https://en.wikipedia.org/wiki/I_Am_Groot",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Animation",
+            "Animated shorts",
+            "TV programme: I Am Groot",
+            "Character: Groot",
+            "Baby birds",
+            "Animal care"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Are You My Groot?",
+                "Guardians of the Galaxy franchise",
+                "Film: Are You My Groot?",
+                "2023",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Animation",
+                "Animated shorts",
+                "Character: Groot",
+                "Animal care"
+            ],
+            "Television": [
+                "Television specials",
+                "Animation",
+                "TV programme: Are You My Groot?",
+                "TV programme: I Am Groot",
+                "2020s"
+            ]
+        }
     },
     {
         "id": "film_15478",
@@ -747,8 +1780,42 @@ module.exports = [
             "Film: Groot Noses Around",
             "2023",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/I_Am_Groot"
-        ]
+            "Source: https://en.wikipedia.org/wiki/I_Am_Groot",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Animation",
+            "Animated shorts",
+            "TV programme: I Am Groot",
+            "Character: Groot",
+            "Prosthetic noses",
+            "Sense of smell"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Groot Noses Around",
+                "Guardians of the Galaxy franchise",
+                "Film: Groot Noses Around",
+                "2023",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Animation",
+                "Animated shorts",
+                "Character: Groot",
+                "Prosthetic noses"
+            ],
+            "Television": [
+                "Television specials",
+                "Animation",
+                "TV programme: Groot Noses Around",
+                "TV programme: I Am Groot",
+                "2020s"
+            ]
+        }
     },
     {
         "id": "film_15479",
@@ -769,8 +1836,45 @@ module.exports = [
             "Film: Groot’s Snow Day",
             "2023",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/I_Am_Groot"
-        ]
+            "Source: https://en.wikipedia.org/wiki/I_Am_Groot",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Animation",
+            "Animated shorts",
+            "TV programme: I Am Groot",
+            "Character: Groot",
+            "Snowmen",
+            "Snow",
+            "Self portraits"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Groot’s Snow Day",
+                "Guardians of the Galaxy franchise",
+                "Film: Groot’s Snow Day",
+                "2023",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Animation",
+                "Animated shorts",
+                "Character: Groot",
+                "Snowmen",
+                "Snow",
+                "Self portraits"
+            ],
+            "Television": [
+                "Television specials",
+                "Animation",
+                "TV programme: Groot’s Snow Day",
+                "TV programme: I Am Groot",
+                "2020s"
+            ]
+        }
     },
     {
         "id": "film_15480",
@@ -791,8 +1895,42 @@ module.exports = [
             "Film: Groot’s Sweet Treat",
             "2023",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/I_Am_Groot"
-        ]
+            "Source: https://en.wikipedia.org/wiki/I_Am_Groot",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Animation",
+            "Animated shorts",
+            "TV programme: I Am Groot",
+            "Character: Groot",
+            "Ice cream",
+            "Food"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Groot’s Sweet Treat",
+                "Guardians of the Galaxy franchise",
+                "Film: Groot’s Sweet Treat",
+                "2023",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Animation",
+                "Animated shorts",
+                "Character: Groot",
+                "Food"
+            ],
+            "Television": [
+                "Television specials",
+                "Animation",
+                "TV programme: Groot’s Sweet Treat",
+                "TV programme: I Am Groot",
+                "2020s"
+            ]
+        }
     },
     {
         "id": "film_15481",
@@ -813,8 +1951,42 @@ module.exports = [
             "Film: Groot and the Great Prophecy",
             "2023",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/I_Am_Groot"
-        ]
+            "Source: https://en.wikipedia.org/wiki/I_Am_Groot",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Animation",
+            "Animated shorts",
+            "TV programme: I Am Groot",
+            "Character: Watcher",
+            "Actor: Jeffrey Wright",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Groot and the Great Prophecy",
+                "Guardians of the Galaxy franchise",
+                "Film: Groot and the Great Prophecy",
+                "2023",
+                "Voice cast",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Animation",
+                "Animated shorts",
+                "Character: Watcher",
+                "Voice performances"
+            ],
+            "Television": [
+                "Television specials",
+                "Animation",
+                "TV programme: Groot and the Great Prophecy",
+                "TV programme: I Am Groot",
+                "2020s"
+            ]
+        }
     },
     {
         "id": "film_15646",
@@ -835,8 +2007,37 @@ module.exports = [
             "Film: Guardians of the Galaxy",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)",
+            "Film",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: Peter Quill",
+            "Character: Yondu",
+            "Ravagers",
+            "Abductions",
+            "Childhood"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy",
+                "2014",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Character: Peter Quill",
+                "Abductions",
+                "Childhood"
+            ]
+        }
     },
     {
         "id": "film_15647",
@@ -857,7 +2058,36 @@ module.exports = [
             "Film: Guardians of the Galaxy",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)"
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)",
+            "Film",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Location: Knowhere",
+            "Celestials",
+            "Fictional locations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy",
+                "2014",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Location: Knowhere",
+                "Fictional locations"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16368"
         ]
     },
     {
@@ -879,8 +2109,34 @@ module.exports = [
             "Film: Guardians of the Galaxy",
             "2014",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)",
+            "Film",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: Taneleer Tivan",
+            "Alias: Collector",
+            "Actor: Benicio del Toro"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy",
+                "2014",
+                "Cast",
+                "Film",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Character: Taneleer Tivan",
+                "Alias: Collector"
+            ]
+        }
     },
     {
         "id": "film_15649",
@@ -901,8 +2157,34 @@ module.exports = [
             "Film: Guardians of the Galaxy",
             "2014",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)",
+            "Film",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: Rhomann Dey",
+            "Actor: John C. Reilly",
+            "Nova Corps"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy",
+                "2014",
+                "Cast",
+                "Film",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Character: Rhomann Dey",
+                "Nova Corps"
+            ]
+        }
     },
     {
         "id": "film_15650",
@@ -923,8 +2205,39 @@ module.exports = [
             "Film: Guardians of the Galaxy",
             "2014",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)",
+            "Film",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Composer: Tyler Bates",
+            "Orchestral scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy",
+                "2014",
+                "Music",
+                "Film",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Orchestral scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_15651",
@@ -945,7 +2258,38 @@ module.exports = [
             "Film: Guardians of the Galaxy Vol. 2",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2"
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2",
+            "Film",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: Taserface",
+            "Character: Yondu",
+            "Ravagers",
+            "Mutiny"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy Vol. 2",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 2",
+                "2017",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Character: Yondu",
+                "Ravagers",
+                "Mutiny"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15654"
         ]
     },
     {
@@ -967,8 +2311,36 @@ module.exports = [
             "Film: Guardians of the Galaxy Vol. 2",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2",
+            "Film",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: Gamora",
+            "Character: Nebula",
+            "Siblings",
+            "Childhood rivalry"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy Vol. 2",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 2",
+                "2017",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Character: Gamora",
+                "Character: Nebula",
+                "Childhood rivalry"
+            ]
+        }
     },
     {
         "id": "film_15653",
@@ -989,8 +2361,32 @@ module.exports = [
             "Film: Guardians of the Galaxy Vol. 2",
             "2017",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2",
+            "Film",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: Ego",
+            "Actor: Kurt Russell"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy Vol. 2",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 2",
+                "2017",
+                "Cast",
+                "Film",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Character: Ego"
+            ]
+        }
     },
     {
         "id": "film_15654",
@@ -1011,7 +2407,38 @@ module.exports = [
             "Film: Guardians of the Galaxy Vol. 2",
             "2017",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2"
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2",
+            "Film",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: Taserface",
+            "Actor: Chris Sullivan",
+            "Ravagers",
+            "Mutiny"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy Vol. 2",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 2",
+                "2017",
+                "Cast",
+                "Film",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Character: Taserface",
+                "Ravagers",
+                "Mutiny"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15651"
         ]
     },
     {
@@ -1033,8 +2460,34 @@ module.exports = [
             "Film: Guardians of the Galaxy Vol. 3",
             "2023",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: High Evolutionary",
+            "Location: Counter-Earth",
+            "Fictional planets"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy Vol. 3",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 3",
+                "2023",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Character: High Evolutionary",
+                "Fictional planets"
+            ]
+        }
     },
     {
         "id": "film_15656",
@@ -1055,8 +2508,34 @@ module.exports = [
             "Film: Guardians of the Galaxy Vol. 3",
             "2023",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: Teefs",
+            "Walruses",
+            "Animal characters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy Vol. 3",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 3",
+                "2023",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Character: Teefs",
+                "Animal characters"
+            ]
+        }
     },
     {
         "id": "film_15657",
@@ -1077,7 +2556,40 @@ module.exports = [
             "Film: Guardians of the Galaxy Vol. 3",
             "2023",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3"
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: Rocket",
+            "Team: Guardians of the Galaxy",
+            "Leadership",
+            "Endings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy Vol. 3",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 3",
+                "2023",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Team: Guardians of the Galaxy",
+                "Leadership",
+                "Endings"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15476",
+            "film_16369",
+            "film_16459"
         ]
     },
     {
@@ -1099,7 +2611,38 @@ module.exports = [
             "Film: Guardians of the Galaxy Vol. 3",
             "2023",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3"
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: Lylla",
+            "Actor: Linda Cardellini",
+            "Otters",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy Vol. 3",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 3",
+                "2023",
+                "Voice cast",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Character: Lylla",
+                "Otters",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15462"
         ]
     },
     {
@@ -1121,8 +2664,36 @@ module.exports = [
             "Film: Guardians of the Galaxy Vol. 3",
             "2023",
             "Awards",
-            "Source: https://www.oscars.org/oscars/ceremonies/2024"
-        ]
+            "Source: https://www.oscars.org/oscars/ceremonies/2024",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Academy Awards",
+            "Visual effects",
+            "Make-up and hairstyling",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy Vol. 3",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 3",
+                "2023",
+                "Awards",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Academy Awards",
+                "Make-up and hairstyling",
+                "Nominations"
+            ]
+        }
     },
     {
         "id": "film_15660",
@@ -1143,7 +2714,45 @@ module.exports = [
             "Film: The Guardians of the Galaxy Holiday Special",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Guardians_of_the_Galaxy_Holiday_Special"
+            "Source: https://en.wikipedia.org/wiki/The_Guardians_of_the_Galaxy_Holiday_Special",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Television specials",
+            "Christmas",
+            "Christmas specials",
+            "Character: Yondu",
+            "Character: Peter Quill",
+            "Ravagers",
+            "Animated flashbacks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Guardians of the Galaxy Holiday Special",
+                "Guardians of the Galaxy franchise",
+                "Film: The Guardians of the Galaxy Holiday Special",
+                "2022",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Television specials",
+                "Christmas",
+                "Christmas specials",
+                "Character: Peter Quill",
+                "Ravagers",
+                "Animated flashbacks"
+            ],
+            "Television": [
+                "Television specials",
+                "TV programme: The Guardians of the Galaxy Holiday Special",
+                "2020s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15456"
         ]
     },
     {
@@ -1165,8 +2774,42 @@ module.exports = [
             "Film: The Guardians of the Galaxy Holiday Special",
             "2022",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/The_Guardians_of_the_Galaxy_Holiday_Special"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Guardians_of_the_Galaxy_Holiday_Special",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Television specials",
+            "Christmas",
+            "Christmas specials",
+            "Director: James Gunn",
+            "Screenwriter: James Gunn",
+            "Direction",
+            "Screenplays"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Guardians of the Galaxy Holiday Special",
+                "Guardians of the Galaxy franchise",
+                "Film: The Guardians of the Galaxy Holiday Special",
+                "2022",
+                "Production",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Television specials",
+                "Christmas",
+                "Christmas specials",
+                "Direction",
+                "Screenplays"
+            ],
+            "Television": [
+                "Television specials",
+                "TV programme: The Guardians of the Galaxy Holiday Special",
+                "2020s"
+            ]
+        }
     },
     {
         "id": "film_15662",
@@ -1187,8 +2830,42 @@ module.exports = [
             "Film: Groot’s First Steps",
             "2022",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/I_Am_Groot"
-        ]
+            "Source: https://en.wikipedia.org/wiki/I_Am_Groot",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Animation",
+            "Animated shorts",
+            "TV programme: I Am Groot",
+            "Character: Baby Groot",
+            "Actor: Vin Diesel",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Groot’s First Steps",
+                "Guardians of the Galaxy franchise",
+                "Film: Groot’s First Steps",
+                "2022",
+                "Voice cast",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Animation",
+                "Animated shorts",
+                "Character: Baby Groot",
+                "Voice performances"
+            ],
+            "Television": [
+                "Television specials",
+                "Animation",
+                "TV programme: Groot’s First Steps",
+                "TV programme: I Am Groot",
+                "2020s"
+            ]
+        }
     },
     {
         "id": "film_15663",
@@ -1209,7 +2886,486 @@ module.exports = [
             "Film: Magnum Opus",
             "2022",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/I_Am_Groot"
+            "Source: https://en.wikipedia.org/wiki/I_Am_Groot",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Animation",
+            "Animated shorts",
+            "TV programme: I Am Groot",
+            "Director: Kirsten Lepore",
+            "I Am Groot",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Magnum Opus",
+                "Guardians of the Galaxy franchise",
+                "Film: Magnum Opus",
+                "2022",
+                "Production",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Animation",
+                "Animated shorts",
+                "I Am Groot",
+                "Direction"
+            ],
+            "Television": [
+                "Television specials",
+                "Animation",
+                "TV programme: Magnum Opus",
+                "TV programme: I Am Groot",
+                "2020s"
+            ]
+        }
+    },
+    {
+        "id": "film_16366",
+        "question": "Who provides Star-Lord’s voice in LEGO Marvel Guardians of the Galaxy: The Thanos Threat?",
+        "answers": [
+            "Will Friedle",
+            "Kevin Michael Richardson",
+            "Jonathan Adams",
+            "Trevor Devall"
+        ],
+        "correctAnswer": "Will Friedle",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "LEGO Marvel Guardians of the Galaxy: The Thanos Threat",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: LEGO Marvel Guardians of the Galaxy: The Thanos Threat",
+            "2017",
+            "Voice cast",
+            "Source: https://www.rottentomatoes.com/m/lego_marvel_super_heroes_guardians_of_the_galaxy_the_thanos_threat/cast-and-crew",
+            "Film",
+            "Marvel Comics adaptations",
+            "2010s",
+            "LEGO",
+            "Animation",
+            "Animated specials",
+            "Character: Star-Lord",
+            "Actor: Will Friedle",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "LEGO Marvel Guardians of the Galaxy: The Thanos Threat",
+                "Guardians of the Galaxy franchise",
+                "Film: LEGO Marvel Guardians of the Galaxy: The Thanos Threat",
+                "2017",
+                "Voice cast",
+                "Film",
+                "Marvel Comics adaptations",
+                "2010s",
+                "LEGO",
+                "Animation",
+                "Animated specials",
+                "Character: Star-Lord",
+                "Voice performances"
+            ],
+            "Television": [
+                "Television specials",
+                "Animation",
+                "TV programme: LEGO Marvel Guardians of the Galaxy: The Thanos Threat",
+                "2010s"
+            ]
+        }
+    },
+    {
+        "id": "film_16367",
+        "question": "Who voices Gamora in LEGO Marvel Guardians of the Galaxy: The Thanos Threat?",
+        "answers": [
+            "Kimberly Brooks",
+            "Jennifer Hale",
+            "Vanessa Marshall",
+            "Grey DeLisle"
+        ],
+        "correctAnswer": "Vanessa Marshall",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "LEGO Marvel Guardians of the Galaxy: The Thanos Threat",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: LEGO Marvel Guardians of the Galaxy: The Thanos Threat",
+            "2017",
+            "Voice cast",
+            "Source: https://www.rottentomatoes.com/m/lego_marvel_super_heroes_guardians_of_the_galaxy_the_thanos_threat/cast-and-crew",
+            "Film",
+            "Marvel Comics adaptations",
+            "2010s",
+            "LEGO",
+            "Animation",
+            "Animated specials",
+            "Character: Gamora",
+            "Actor: Vanessa Marshall",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "LEGO Marvel Guardians of the Galaxy: The Thanos Threat",
+                "Guardians of the Galaxy franchise",
+                "Film: LEGO Marvel Guardians of the Galaxy: The Thanos Threat",
+                "2017",
+                "Voice cast",
+                "Film",
+                "Marvel Comics adaptations",
+                "2010s",
+                "LEGO",
+                "Animation",
+                "Animated specials",
+                "Character: Gamora",
+                "Voice performances"
+            ],
+            "Television": [
+                "Television specials",
+                "Animation",
+                "TV programme: LEGO Marvel Guardians of the Galaxy: The Thanos Threat",
+                "2010s"
+            ]
+        }
+    },
+    {
+        "id": "film_16368",
+        "question": "Which setting from Guardians of the Galaxy Vol. 3 earned a Visual Effects Society nomination for a created environment?",
+        "answers": [
+            "Counter-Earth",
+            "The Orgoscope",
+            "Knowhere",
+            "The High Evolutionary’s ship"
+        ],
+        "correctAnswer": "Knowhere",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy Vol. 3",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy Vol. 3",
+            "2023",
+            "Awards",
+            "Source: https://vesglobal.org/press-releases/ves-announces-nominees-for-22nd-annual-ves-awards/",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Location: Knowhere",
+            "Visual Effects Society Awards",
+            "Created environments",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy Vol. 3",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 3",
+                "2023",
+                "Awards",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Visual Effects Society Awards",
+                "Created environments",
+                "Nominations"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15647"
         ]
+    },
+    {
+        "id": "film_16369",
+        "question": "Which character from Guardians of the Galaxy Vol. 3 received a Visual Effects Society nomination in the photoreal animated character category?",
+        "answers": [
+            "Rocket",
+            "Teefs",
+            "Floor",
+            "Lylla"
+        ],
+        "correctAnswer": "Rocket",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy Vol. 3",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy Vol. 3",
+            "2023",
+            "Awards",
+            "Source: https://vesglobal.org/press-releases/ves-announces-nominees-for-22nd-annual-ves-awards/",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: Rocket",
+            "Visual Effects Society Awards",
+            "Photoreal animated characters",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy Vol. 3",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 3",
+                "2023",
+                "Awards",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Visual Effects Society Awards",
+                "Photoreal animated characters",
+                "Nominations"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15476",
+            "film_15657",
+            "film_16459"
+        ]
+    },
+    {
+        "id": "film_16370",
+        "question": "What kind of location does Groot enter in Groot and the Great Prophecy?",
+        "answers": [
+            "An abandoned laboratory",
+            "A space station",
+            "An ancient temple",
+            "An underground bunker"
+        ],
+        "correctAnswer": "An ancient temple",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Groot and the Great Prophecy",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Groot and the Great Prophecy",
+            "2023",
+            "Storyline",
+            "Source: https://www.rottentomatoes.com/tv/i_am_groot/s02",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Animation",
+            "Animated shorts",
+            "TV programme: I Am Groot",
+            "Character: Groot",
+            "Ancient temples",
+            "Fictional locations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Groot and the Great Prophecy",
+                "Guardians of the Galaxy franchise",
+                "Film: Groot and the Great Prophecy",
+                "2023",
+                "Storyline",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Animation",
+                "Animated shorts",
+                "Character: Groot",
+                "Fictional locations"
+            ],
+            "Television": [
+                "Television specials",
+                "Animation",
+                "TV programme: Groot and the Great Prophecy",
+                "TV programme: I Am Groot",
+                "2020s"
+            ]
+        }
+    },
+    {
+        "id": "film_16459",
+        "question": "Which character from the first Guardians of the Galaxy film earned a 2015 Visual Effects Society nomination for an animated performance?",
+        "answers": [
+            "Rocket",
+            "Howard the Duck",
+            "Groot",
+            "Thanos"
+        ],
+        "correctAnswer": "Rocket",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy",
+            "2014",
+            "Visual effects awards",
+            "Source: https://www.artofvfx.com/13th-annual-ves-awards-the-nominees/",
+            "Film",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: Rocket",
+            "Visual Effects Society Awards",
+            "2015",
+            "Animated performances",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy",
+                "2014",
+                "Visual effects awards",
+                "Film",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Visual Effects Society Awards",
+                "2015",
+                "Animated performances",
+                "Nominations"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15476",
+            "film_15657",
+            "film_16369"
+        ]
+    },
+    {
+        "id": "film_16460",
+        "question": "Which sequence in Guardians of the Galaxy Vol. 2 earned a Visual Effects Society nomination for virtual cinematography?",
+        "answers": [
+            "The Ravager funeral",
+            "Yondu escaping from the Ravager ship",
+            "Quill playing catch with Ego",
+            "Groot dancing during the opening fight"
+        ],
+        "correctAnswer": "Groot dancing during the opening fight",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy Vol. 2",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy Vol. 2",
+            "2017",
+            "Visual effects awards",
+            "Source: https://www.cgw.com/Press-Center/News/2018/VES-Announces-Nominees-For-16th-Annual-Awards.aspx",
+            "Film",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Marvel Cinematic Universe",
+            "Superhero films",
+            "Science fiction adventure films",
+            "Character: Groot",
+            "Dancing",
+            "Opening scenes",
+            "Virtual cinematography",
+            "Visual Effects Society Awards",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Guardians of the Galaxy Vol. 2",
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 2",
+                "2017",
+                "Visual effects awards",
+                "Film",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Marvel Cinematic Universe",
+                "Superhero films",
+                "Science fiction adventure films",
+                "Virtual cinematography",
+                "Visual Effects Society Awards",
+                "Nominations"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15459"
+        ]
+    },
+    {
+        "id": "film_16461",
+        "question": "Who composed the music issued by Marvel Music for the first set of I Am Groot shorts?",
+        "answers": [
+            "Daniele Luppi",
+            "Christophe Beck",
+            "Tyler Bates",
+            "John Murphy"
+        ],
+        "correctAnswer": "Daniele Luppi",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "I Am Groot",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: I Am Groot",
+            "2022",
+            "Music",
+            "Source: https://music.apple.com/gb/album/i-am-groot-single/1637176038",
+            "Film",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Animation",
+            "Animated shorts",
+            "TV programme: I Am Groot",
+            "Composer: Daniele Luppi",
+            "Record label: Marvel Music",
+            "Soundtrack releases"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I Am Groot",
+                "Guardians of the Galaxy franchise",
+                "Film: I Am Groot",
+                "2022",
+                "Music",
+                "Film",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Animation",
+                "Animated shorts",
+                "Record label: Marvel Music",
+                "Soundtrack releases"
+            ],
+            "Television": [
+                "Television specials",
+                "Animation",
+                "TV programme: I Am Groot",
+                "2020s"
+            ],
+            "Music": [
+                "Television music",
+                "Soundtracks",
+                "2020s",
+                "Record label: Marvel Music"
+            ]
+        }
     }
 ];
