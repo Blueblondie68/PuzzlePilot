@@ -21,7 +21,36 @@ module.exports = [
             "Film: Grown Ups",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)"
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)",
+            "Film",
+            "Comedy films",
+            "Ensemble comedies",
+            "2010s",
+            "Character: Lenny Feder",
+            "Basketball",
+            "Childhood friends",
+            "Championships",
+            "Opening scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Grown Ups",
+                "Grown Ups franchise",
+                "Film: Grown Ups",
+                "2010",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Ensemble comedies",
+                "2010s",
+                "Character: Lenny Feder",
+                "Childhood friends",
+                "Championships",
+                "Opening scenes"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15429"
         ]
     },
     {
@@ -43,7 +72,35 @@ module.exports = [
             "Film: Grown Ups",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)"
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)",
+            "Film",
+            "Comedy films",
+            "Ensemble comedies",
+            "2010s",
+            "Childhood friends",
+            "Basketball coaches",
+            "Funerals",
+            "Reunions",
+            "Time spans"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Grown Ups",
+                "Grown Ups franchise",
+                "Film: Grown Ups",
+                "2010",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Ensemble comedies",
+                "2010s",
+                "Childhood friends",
+                "Reunions",
+                "Time spans"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15428"
         ]
     },
     {
@@ -65,8 +122,32 @@ module.exports = [
             "Film: Grown Ups",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)",
+            "Film",
+            "Comedy films",
+            "Ensemble comedies",
+            "2010s",
+            "Character: Lenny Feder",
+            "Hollywood",
+            "Talent agents",
+            "Occupations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Grown Ups",
+                "Grown Ups franchise",
+                "Film: Grown Ups",
+                "2010",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Ensemble comedies",
+                "2010s",
+                "Hollywood",
+                "Talent agents",
+                "Occupations"
+            ]
+        }
     },
     {
         "id": "film_15431",
@@ -87,8 +168,30 @@ module.exports = [
             "Film: Grown Ups",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)",
+            "Film",
+            "Comedy films",
+            "Ensemble comedies",
+            "2010s",
+            "Character: Roxanne Feder",
+            "Fashion design",
+            "Occupations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Grown Ups",
+                "Grown Ups franchise",
+                "Film: Grown Ups",
+                "2010",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Ensemble comedies",
+                "2010s",
+                "Character: Roxanne Feder",
+                "Occupations"
+            ]
+        }
     },
     {
         "id": "film_15432",
@@ -109,8 +212,28 @@ module.exports = [
             "Film: Grown Ups",
             "2010",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)",
+            "Film",
+            "Comedy films",
+            "Ensemble comedies",
+            "2010s",
+            "Character: Kurt McKenzie",
+            "Actor: Chris Rock"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Grown Ups",
+                "Grown Ups franchise",
+                "Film: Grown Ups",
+                "2010",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Ensemble comedies",
+                "2010s",
+                "Character: Kurt McKenzie"
+            ]
+        }
     },
     {
         "id": "film_15433",
@@ -131,8 +254,28 @@ module.exports = [
             "Film: Grown Ups",
             "2010",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)",
+            "Film",
+            "Comedy films",
+            "Ensemble comedies",
+            "2010s",
+            "Character: Rob Hilliard",
+            "Actor: Rob Schneider"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Grown Ups",
+                "Grown Ups franchise",
+                "Film: Grown Ups",
+                "2010",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Ensemble comedies",
+                "2010s",
+                "Character: Rob Hilliard"
+            ]
+        }
     },
     {
         "id": "film_15434",
@@ -153,8 +296,28 @@ module.exports = [
             "Film: Grown Ups",
             "2010",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)",
+            "Film",
+            "Comedy films",
+            "Ensemble comedies",
+            "2010s",
+            "Character: Roxanne Feder",
+            "Actor: Salma Hayek"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Grown Ups",
+                "Grown Ups franchise",
+                "Film: Grown Ups",
+                "2010",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Ensemble comedies",
+                "2010s",
+                "Character: Roxanne Feder"
+            ]
+        }
     },
     {
         "id": "film_15435",
@@ -175,8 +338,32 @@ module.exports = [
             "Film: Grown Ups",
             "2010",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)",
+            "Film",
+            "Comedy films",
+            "Ensemble comedies",
+            "2010s",
+            "Character: Dickie Bailey",
+            "Actor: Colin Quinn",
+            "Basketball",
+            "Rivalries"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Grown Ups",
+                "Grown Ups franchise",
+                "Film: Grown Ups",
+                "2010",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Ensemble comedies",
+                "2010s",
+                "Character: Dickie Bailey",
+                "Basketball",
+                "Rivalries"
+            ]
+        }
     },
     {
         "id": "film_15436",
@@ -197,8 +384,32 @@ module.exports = [
             "Film: Grown Ups",
             "2010",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)",
+            "Film",
+            "Comedy films",
+            "Ensemble comedies",
+            "2010s",
+            "Director: Dennis Dugan",
+            "Direction",
+            "Returning directors",
+            "Sequels"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Grown Ups",
+                "Grown Ups franchise",
+                "Film: Grown Ups",
+                "2010",
+                "Production",
+                "Film",
+                "Comedy films",
+                "Ensemble comedies",
+                "2010s",
+                "Direction",
+                "Returning directors",
+                "Sequels"
+            ]
+        }
     },
     {
         "id": "film_15437",
@@ -219,8 +430,32 @@ module.exports = [
             "Film: Grown Ups",
             "2010",
             "Filming locations",
-            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)",
+            "Film",
+            "Comedy films",
+            "Ensemble comedies",
+            "2010s",
+            "Chebacco Lake",
+            "Massachusetts",
+            "United States",
+            "Lakeside settings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Grown Ups",
+                "Grown Ups franchise",
+                "Film: Grown Ups",
+                "2010",
+                "Filming locations",
+                "Film",
+                "Comedy films",
+                "Ensemble comedies",
+                "2010s",
+                "Massachusetts",
+                "United States",
+                "Lakeside settings"
+            ]
+        }
     },
     {
         "id": "film_15438",
@@ -241,8 +476,35 @@ module.exports = [
             "Film: Grown Ups",
             "2010",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)",
+            "Film",
+            "Comedy films",
+            "Ensemble comedies",
+            "2010s",
+            "Composer: Rupert Gregson-Williams",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Grown Ups",
+                "Grown Ups franchise",
+                "Film: Grown Ups",
+                "2010",
+                "Music",
+                "Film",
+                "Comedy films",
+                "Ensemble comedies",
+                "2010s",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_15439",
@@ -263,8 +525,34 @@ module.exports = [
             "Film: Grown Ups 2",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Grown_Ups_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_2",
+            "Film",
+            "Comedy films",
+            "Ensemble comedies",
+            "2010s",
+            "Character: Lenny Feder",
+            "Character: Roxanne Feder",
+            "Deer",
+            "Bedrooms",
+            "Opening scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Grown Ups 2",
+                "Grown Ups franchise",
+                "Film: Grown Ups 2",
+                "2013",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Ensemble comedies",
+                "2010s",
+                "Character: Lenny Feder",
+                "Character: Roxanne Feder",
+                "Bedrooms",
+                "Opening scenes"
+            ]
+        }
     },
     {
         "id": "film_15440",
@@ -285,8 +573,32 @@ module.exports = [
             "Film: Grown Ups 2",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Grown_Ups_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_2",
+            "Film",
+            "Comedy films",
+            "Ensemble comedies",
+            "2010s",
+            "1980s",
+            "Themed parties",
+            "Family: Feder",
+            "Costumes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Grown Ups 2",
+                "Grown Ups franchise",
+                "Film: Grown Ups 2",
+                "2013",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Ensemble comedies",
+                "2010s",
+                "Themed parties",
+                "Family: Feder",
+                "Costumes"
+            ]
+        }
     },
     {
         "id": "film_15441",
@@ -307,8 +619,32 @@ module.exports = [
             "Film: Grown Ups 2",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Grown_Ups_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_2",
+            "Film",
+            "Comedy films",
+            "Ensemble comedies",
+            "2010s",
+            "Character: Marcus Higgins",
+            "Character: Braden",
+            "Family revelations",
+            "Parenthood"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Grown Ups 2",
+                "Grown Ups franchise",
+                "Film: Grown Ups 2",
+                "2013",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Ensemble comedies",
+                "2010s",
+                "Character: Marcus Higgins",
+                "Family revelations",
+                "Parenthood"
+            ]
+        }
     },
     {
         "id": "film_15442",
@@ -329,7 +665,36 @@ module.exports = [
             "Film: Grown Ups 2",
             "2013",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Grown_Ups_2"
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_2",
+            "Film",
+            "Comedy films",
+            "Ensemble comedies",
+            "2010s",
+            "Character: Tommy Cavanaugh",
+            "Character: Lenny Feder",
+            "Actor: Steve Austin",
+            "School bullies",
+            "Wrestlers in films"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Grown Ups 2",
+                "Grown Ups franchise",
+                "Film: Grown Ups 2",
+                "2013",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Ensemble comedies",
+                "2010s",
+                "Character: Tommy Cavanaugh",
+                "Character: Lenny Feder",
+                "School bullies",
+                "Wrestlers in films"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16458"
         ]
     },
     {
@@ -351,8 +716,30 @@ module.exports = [
             "Film: Grown Ups 2",
             "2013",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Grown_Ups_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_2",
+            "Film",
+            "Comedy films",
+            "Ensemble comedies",
+            "2010s",
+            "Character: Officer Fluzoo",
+            "Actor: Shaquille O’Neal",
+            "Basketball players in films"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Grown Ups 2",
+                "Grown Ups franchise",
+                "Film: Grown Ups 2",
+                "2013",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Ensemble comedies",
+                "2010s",
+                "Character: Officer Fluzoo",
+                "Basketball players in films"
+            ]
+        }
     },
     {
         "id": "film_15444",
@@ -373,8 +760,29 @@ module.exports = [
             "Film: Grown Ups 2",
             "2013",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Grown_Ups_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_2",
+            "Film",
+            "Comedy films",
+            "Ensemble comedies",
+            "2010s",
+            "Actor: Taylor Lautner",
+            "Fraternities",
+            "Related franchise: Twilight"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Grown Ups 2",
+                "Grown Ups franchise",
+                "Film: Grown Ups 2",
+                "2013",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Ensemble comedies",
+                "2010s",
+                "Fraternities"
+            ]
+        }
     },
     {
         "id": "film_15709",
@@ -395,8 +803,32 @@ module.exports = [
             "Film: Grown Ups",
             "2010",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)",
+            "Film",
+            "Comedy films",
+            "Ensemble comedies",
+            "2010s",
+            "Character: Gloria Hilliard",
+            "Character: Rob Hilliard",
+            "Actor: Joyce Van Patten",
+            "Marriage"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Grown Ups",
+                "Grown Ups franchise",
+                "Film: Grown Ups",
+                "2010",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Ensemble comedies",
+                "2010s",
+                "Character: Gloria Hilliard",
+                "Character: Rob Hilliard",
+                "Marriage"
+            ]
+        }
     },
     {
         "id": "film_15710",
@@ -417,8 +849,32 @@ module.exports = [
             "Film: Grown Ups",
             "2010",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)",
+            "Film",
+            "Comedy films",
+            "Ensemble comedies",
+            "2010s",
+            "Character: Sally Lamonsoff",
+            "Character: Eric Lamonsoff",
+            "Actor: Maria Bello",
+            "Marriage"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Grown Ups",
+                "Grown Ups franchise",
+                "Film: Grown Ups",
+                "2010",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Ensemble comedies",
+                "2010s",
+                "Character: Sally Lamonsoff",
+                "Character: Eric Lamonsoff",
+                "Marriage"
+            ]
+        }
     },
     {
         "id": "film_15711",
@@ -439,8 +895,32 @@ module.exports = [
             "Film: Grown Ups",
             "2010",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)",
+            "Film",
+            "Comedy films",
+            "Ensemble comedies",
+            "2010s",
+            "Character: Deanne McKenzie",
+            "Character: Kurt McKenzie",
+            "Actor: Maya Rudolph",
+            "Marriage"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Grown Ups",
+                "Grown Ups franchise",
+                "Film: Grown Ups",
+                "2010",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Ensemble comedies",
+                "2010s",
+                "Character: Deanne McKenzie",
+                "Character: Kurt McKenzie",
+                "Marriage"
+            ]
+        }
     },
     {
         "id": "film_15712",
@@ -461,8 +941,30 @@ module.exports = [
             "Film: Grown Ups 2",
             "2013",
             "Cast",
-            "Source: https://www.imdb.com/title/tt2191701/fullcredits/"
-        ]
+            "Source: https://www.imdb.com/title/tt2191701/fullcredits/",
+            "Film",
+            "Comedy films",
+            "Ensemble comedies",
+            "2010s",
+            "Character: Nick",
+            "Actor: Nick Swardson",
+            "Bus drivers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Grown Ups 2",
+                "Grown Ups franchise",
+                "Film: Grown Ups 2",
+                "2013",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Ensemble comedies",
+                "2010s",
+                "Character: Nick",
+                "Bus drivers"
+            ]
+        }
     },
     {
         "id": "film_15713",
@@ -483,7 +985,330 @@ module.exports = [
             "Film: Grown Ups 2",
             "2013",
             "Cameos",
-            "Source: https://www.imdb.com/title/tt2191701/fullcredits/"
+            "Source: https://www.imdb.com/title/tt2191701/fullcredits/",
+            "Film",
+            "Comedy films",
+            "Ensemble comedies",
+            "2010s",
+            "Actor: Jon Lovitz",
+            "Aerobics",
+            "Fitness instructors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Grown Ups 2",
+                "Grown Ups franchise",
+                "Film: Grown Ups 2",
+                "2013",
+                "Cameos",
+                "Film",
+                "Comedy films",
+                "Ensemble comedies",
+                "2010s",
+                "Aerobics",
+                "Fitness instructors"
+            ]
+        }
+    },
+    {
+        "id": "film_16363",
+        "question": "Which actor earned a Best Line From a Movie nomination at the 2011 MTV Movie Awards for an appeal to get ‘chocolate wasted’ in Grown Ups?",
+        "answers": [
+            "Jamie Chung",
+            "Ashley Loren",
+            "Alexys Nycole Sanchez",
+            "Madison Riley"
+        ],
+        "correctAnswer": "Alexys Nycole Sanchez",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Grown Ups",
+        "category": "Film",
+        "tags": [
+            "Grown Ups franchise",
+            "Film: Grown Ups",
+            "2010",
+            "Awards",
+            "Source: https://ir.paramount.com/news-releases/news-release-details/nominee-votes-2011-mtv-movie-awards-are",
+            "Film",
+            "Comedy films",
+            "Ensemble comedies",
+            "2010s",
+            "Actor: Alexys Nycole Sanchez",
+            "MTV Movie Awards",
+            "2011",
+            "Best Line From a Movie",
+            "Nominations",
+            "Film dialogue"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Grown Ups",
+                "Grown Ups franchise",
+                "Film: Grown Ups",
+                "2010",
+                "Awards",
+                "Film",
+                "Comedy films",
+                "Ensemble comedies",
+                "2010s",
+                "MTV Movie Awards",
+                "2011",
+                "Best Line From a Movie",
+                "Nominations",
+                "Film dialogue"
+            ]
+        }
+    },
+    {
+        "id": "film_16364",
+        "question": "What is the title of the Adam Sandler song used at the end of the credits of Grown Ups?",
+        "answers": [
+            "The Thanksgiving Song",
+            "Grow Old with You",
+            "Somebody Kill Me",
+            "Stan the Man"
+        ],
+        "correctAnswer": "Stan the Man",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Grown Ups",
+        "category": "Film",
+        "tags": [
+            "Grown Ups franchise",
+            "Film: Grown Ups",
+            "2010",
+            "Music",
+            "Source: https://aftercredits.com/2011/04/grown-ups-2010/",
+            "Film",
+            "Comedy films",
+            "Ensemble comedies",
+            "2010s",
+            "Artist: Adam Sandler",
+            "Song: Stan the Man",
+            "End credits",
+            "Film songs",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Grown Ups",
+                "Grown Ups franchise",
+                "Film: Grown Ups",
+                "2010",
+                "Music",
+                "Film",
+                "Comedy films",
+                "Ensemble comedies",
+                "2010s",
+                "Artist: Adam Sandler",
+                "End credits",
+                "Film songs",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s",
+                "Artist: Adam Sandler"
+            ]
+        }
+    },
+    {
+        "id": "film_16365",
+        "question": "Which J. Geils Band hit is played first by the band at the Feders’ party in Grown Ups 2?",
+        "answers": [
+            "Love Stinks",
+            "Give It to Me",
+            "Centerfold",
+            "Freeze-Frame"
+        ],
+        "correctAnswer": "Centerfold",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Grown Ups 2",
+        "category": "Film",
+        "tags": [
+            "Grown Ups franchise",
+            "Film: Grown Ups 2",
+            "2013",
+            "Music",
+            "Source: https://www.whatsong.org/movie/grown-ups-2",
+            "Film",
+            "Comedy films",
+            "Ensemble comedies",
+            "2010s",
+            "Artist: The J. Geils Band",
+            "Song: Centerfold",
+            "Party performances",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Grown Ups 2",
+                "Grown Ups franchise",
+                "Film: Grown Ups 2",
+                "2013",
+                "Music",
+                "Film",
+                "Comedy films",
+                "Ensemble comedies",
+                "2010s",
+                "Artist: The J. Geils Band",
+                "Party performances",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s",
+                "Artist: The J. Geils Band"
+            ]
+        }
+    },
+    {
+        "id": "film_16456",
+        "question": "Which category did Grown Ups 2 win at the 2014 People’s Choice Awards?",
+        "answers": [
+            "Favourite Action Movie",
+            "Favourite Dramatic Movie",
+            "Favourite Comedic Movie",
+            "Favourite Family Movie"
+        ],
+        "correctAnswer": "Favourite Comedic Movie",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Grown Ups 2",
+        "category": "Film",
+        "tags": [
+            "Grown Ups franchise",
+            "Film: Grown Ups 2",
+            "2013",
+            "Awards",
+            "Source: https://www.etonline.com/news/142334_People_Choice_Awards_2014_Winner_List",
+            "Film",
+            "Comedy films",
+            "Ensemble comedies",
+            "2010s",
+            "People’s Choice Awards",
+            "2014",
+            "Favourite Comedic Movie",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Grown Ups 2",
+                "Grown Ups franchise",
+                "Film: Grown Ups 2",
+                "2013",
+                "Awards",
+                "Film",
+                "2010s",
+                "People’s Choice Awards",
+                "2014",
+                "Award winners"
+            ]
+        }
+    },
+    {
+        "id": "film_16457",
+        "question": "What does Lenny admit to Roxanne about the deciding shot of the basketball rematch in Grown Ups?",
+        "answers": [
+            "He was trying to pass to Greg",
+            "He missed it deliberately",
+            "He thought the game was already over",
+            "He lost sight of the basket in the sun"
+        ],
+        "correctAnswer": "He missed it deliberately",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Grown Ups",
+        "category": "Film",
+        "tags": [
+            "Grown Ups franchise",
+            "Film: Grown Ups",
+            "2010",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)",
+            "Film",
+            "Comedy films",
+            "Ensemble comedies",
+            "2010s",
+            "Character: Lenny Feder",
+            "Character: Roxanne Feder",
+            "Basketball",
+            "Rematches",
+            "Confessions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Grown Ups",
+                "Grown Ups franchise",
+                "Film: Grown Ups",
+                "2010",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Ensemble comedies",
+                "2010s",
+                "Character: Lenny Feder",
+                "Character: Roxanne Feder",
+                "Basketball",
+                "Rematches",
+                "Confessions"
+            ]
+        }
+    },
+    {
+        "id": "film_16458",
+        "question": "How does Tommy help Lenny look tough in front of Keith in Grown Ups 2?",
+        "answers": [
+            "He deliberately loses their fight",
+            "He lets him win a swimming race",
+            "He gives him the winning basketball",
+            "He makes Lenny a referee"
+        ],
+        "correctAnswer": "He deliberately loses their fight",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Grown Ups 2",
+        "category": "Film",
+        "tags": [
+            "Grown Ups franchise",
+            "Film: Grown Ups 2",
+            "2013",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_2",
+            "Film",
+            "Comedy films",
+            "Ensemble comedies",
+            "2010s",
+            "Character: Tommy Cavanaugh",
+            "Character: Lenny Feder",
+            "Character: Keith Feder",
+            "Fights",
+            "Family relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Grown Ups 2",
+                "Grown Ups franchise",
+                "Film: Grown Ups 2",
+                "2013",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Ensemble comedies",
+                "2010s",
+                "Character: Tommy Cavanaugh",
+                "Character: Lenny Feder",
+                "Character: Keith Feder",
+                "Fights",
+                "Family relationships"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15442"
         ]
     }
 ];
