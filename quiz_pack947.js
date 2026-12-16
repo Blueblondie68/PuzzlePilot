@@ -14,15 +14,43 @@ module.exports = [
         "correctAnswer": "Sammael",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Hellboy",
+        "topic": "Hellboy (2004 film)",
         "category": "Film",
         "tags": [
             "Hellboy franchise",
-            "Film: Hellboy",
             "2004",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hellboy_(2004_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy_(2004_film)",
+            "Film: Hellboy (2004 film)",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Character: Sammael",
+            "Supernatural creatures",
+            "Resurrection",
+            "Creature reproduction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy (2004 film)",
+                "Hellboy franchise",
+                "2004",
+                "Storyline",
+                "Film: Hellboy (2004 film)",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Supernatural creatures",
+                "Resurrection",
+                "Creature reproduction"
+            ]
+        }
     },
     {
         "id": "film_15504",
@@ -36,15 +64,41 @@ module.exports = [
         "correctAnswer": "Ron Perlman",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Hellboy",
+        "topic": "Hellboy (2004 film)",
         "category": "Film",
         "tags": [
             "Hellboy franchise",
-            "Film: Hellboy",
             "2004",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Hellboy_(2004_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy_(2004_film)",
+            "Film: Hellboy (2004 film)",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Character: Hellboy",
+            "Actor: Ron Perlman",
+            "Director: Guillermo del Toro"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy (2004 film)",
+                "Hellboy franchise",
+                "2004",
+                "Cast",
+                "Film: Hellboy (2004 film)",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Character: Hellboy",
+                "Director: Guillermo del Toro"
+            ]
+        }
     },
     {
         "id": "film_15505",
@@ -58,15 +112,41 @@ module.exports = [
         "correctAnswer": "John Hurt",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Hellboy",
+        "topic": "Hellboy (2004 film)",
         "category": "Film",
         "tags": [
             "Hellboy franchise",
-            "Film: Hellboy",
             "2004",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Hellboy_(2004_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy_(2004_film)",
+            "Film: Hellboy (2004 film)",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Character: Trevor Bruttenholm",
+            "Actor: John Hurt",
+            "Older characters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy (2004 film)",
+                "Hellboy franchise",
+                "2004",
+                "Cast",
+                "Film: Hellboy (2004 film)",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Character: Trevor Bruttenholm",
+                "Older characters"
+            ]
+        }
     },
     {
         "id": "film_15506",
@@ -80,15 +160,41 @@ module.exports = [
         "correctAnswer": "David Hyde Pierce",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Hellboy",
+        "topic": "Hellboy (2004 film)",
         "category": "Film",
         "tags": [
             "Hellboy franchise",
-            "Film: Hellboy",
             "2004",
-            "Cast",
-            "Source: https://en.wikipedia.org/wiki/Hellboy_(2004_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy_(2004_film)",
+            "Film: Hellboy (2004 film)",
+            "Voice cast",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Character: Abe Sapien",
+            "Actor: David Hyde Pierce",
+            "Speaking voices"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy (2004 film)",
+                "Hellboy franchise",
+                "2004",
+                "Film: Hellboy (2004 film)",
+                "Voice cast",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Character: Abe Sapien",
+                "Speaking voices"
+            ]
+        }
     },
     {
         "id": "film_15507",
@@ -102,15 +208,41 @@ module.exports = [
         "correctAnswer": "Selma Blair",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Hellboy",
+        "topic": "Hellboy (2004 film)",
         "category": "Film",
         "tags": [
             "Hellboy franchise",
-            "Film: Hellboy",
             "2004",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Hellboy_(2004_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy_(2004_film)",
+            "Film: Hellboy (2004 film)",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Character: Liz Sherman",
+            "Actor: Selma Blair",
+            "Superpowers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy (2004 film)",
+                "Hellboy franchise",
+                "2004",
+                "Cast",
+                "Film: Hellboy (2004 film)",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Character: Liz Sherman",
+                "Superpowers"
+            ]
+        }
     },
     {
         "id": "film_15508",
@@ -124,15 +256,46 @@ module.exports = [
         "correctAnswer": "Marco Beltrami",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Hellboy",
+        "topic": "Hellboy (2004 film)",
         "category": "Film",
         "tags": [
             "Hellboy franchise",
-            "Film: Hellboy",
             "2004",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Hellboy_(2004_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy_(2004_film)",
+            "Film: Hellboy (2004 film)",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Composer: Marco Beltrami",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy (2004 film)",
+                "Hellboy franchise",
+                "2004",
+                "Music",
+                "Film: Hellboy (2004 film)",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_15509",
@@ -153,8 +316,42 @@ module.exports = [
             "Film: Hellboy Animated: Sword of Storms",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hellboy:_Sword_of_Storms"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy:_Sword_of_Storms",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Television films",
+            "Japan",
+            "Geographical settings",
+            "Japanese folklore"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy Animated: Sword of Storms",
+                "Hellboy franchise",
+                "Film: Hellboy Animated: Sword of Storms",
+                "2006",
+                "Storyline",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Television films",
+                "Geographical settings",
+                "Japanese folklore"
+            ],
+            "Television": [
+                "Animation",
+                "Television films",
+                "TV programme: Hellboy Animated: Sword of Storms",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_15510",
@@ -175,8 +372,45 @@ module.exports = [
             "Film: Hellboy Animated: Sword of Storms",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hellboy:_Sword_of_Storms"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy:_Sword_of_Storms",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Television films",
+            "Character: Hellboy",
+            "Swords",
+            "Japanese folklore",
+            "Supernatural worlds"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy Animated: Sword of Storms",
+                "Hellboy franchise",
+                "Film: Hellboy Animated: Sword of Storms",
+                "2006",
+                "Storyline",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Television films",
+                "Character: Hellboy",
+                "Swords",
+                "Japanese folklore",
+                "Supernatural worlds"
+            ],
+            "Television": [
+                "Animation",
+                "Television films",
+                "TV programme: Hellboy Animated: Sword of Storms",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_15511",
@@ -197,7 +431,44 @@ module.exports = [
             "Film: Hellboy Animated: Blood and Iron",
             "2007",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hellboy:_Blood_and_Iron"
+            "Source: https://en.wikipedia.org/wiki/Hellboy:_Blood_and_Iron",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Television films",
+            "Character: Erzsebet Ondrushko",
+            "Vampires",
+            "Haunted mansions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy Animated: Blood and Iron",
+                "Hellboy franchise",
+                "Film: Hellboy Animated: Blood and Iron",
+                "2007",
+                "Storyline",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Television films",
+                "Vampires",
+                "Haunted mansions"
+            ],
+            "Television": [
+                "Animation",
+                "Television films",
+                "TV programme: Hellboy Animated: Blood and Iron",
+                "2000s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15669"
         ]
     },
     {
@@ -219,8 +490,42 @@ module.exports = [
             "Film: Hellboy Animated: Blood and Iron",
             "2007",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hellboy:_Blood_and_Iron"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy:_Blood_and_Iron",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Television films",
+            "Character: Hecate",
+            "Goddesses",
+            "Mythological adaptations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy Animated: Blood and Iron",
+                "Hellboy franchise",
+                "Film: Hellboy Animated: Blood and Iron",
+                "2007",
+                "Storyline",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Television films",
+                "Goddesses",
+                "Mythological adaptations"
+            ],
+            "Television": [
+                "Animation",
+                "Television films",
+                "TV programme: Hellboy Animated: Blood and Iron",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_15513",
@@ -241,8 +546,38 @@ module.exports = [
             "Film: Iron Shoes",
             "2007",
             "Release",
-            "Source: https://en.wikipedia.org/wiki/Hellboy_Animated"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy_Animated",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Short films",
+            "Home video extras",
+            "Related film: Hellboy Animated: Blood and Iron",
+            "DVD releases",
+            "Bonus shorts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Iron Shoes",
+                "Hellboy franchise",
+                "Film: Iron Shoes",
+                "2007",
+                "Release",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Short films",
+                "Home video extras",
+                "DVD releases",
+                "Bonus shorts"
+            ]
+        }
     },
     {
         "id": "film_15514",
@@ -263,7 +598,37 @@ module.exports = [
             "Film: Hellboy II: The Golden Army",
             "2008",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hellboy_II:_The_Golden_Army"
+            "Source: https://en.wikipedia.org/wiki/Hellboy_II:_The_Golden_Army",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Character: Prince Nuada",
+            "Golden Army",
+            "Fictional royalty"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy II: The Golden Army",
+                "Hellboy franchise",
+                "Film: Hellboy II: The Golden Army",
+                "2008",
+                "Storyline",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Character: Prince Nuada",
+                "Golden Army",
+                "Fictional royalty"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15517"
         ]
     },
     {
@@ -285,8 +650,37 @@ module.exports = [
             "Film: Hellboy II: The Golden Army",
             "2008",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hellboy_II:_The_Golden_Army"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy_II:_The_Golden_Army",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Troll Market",
+            "Brooklyn Bridge",
+            "New York",
+            "Fictional locations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy II: The Golden Army",
+                "Hellboy franchise",
+                "Film: Hellboy II: The Golden Army",
+                "2008",
+                "Storyline",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Troll Market",
+                "Brooklyn Bridge",
+                "New York",
+                "Fictional locations"
+            ]
+        }
     },
     {
         "id": "film_15516",
@@ -307,8 +701,37 @@ module.exports = [
             "Film: Hellboy II: The Golden Army",
             "2008",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hellboy_II:_The_Golden_Army"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy_II:_The_Golden_Army",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Character: Prince Nuada",
+            "Character: Princess Nuala",
+            "Twins",
+            "Supernatural links"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy II: The Golden Army",
+                "Hellboy franchise",
+                "Film: Hellboy II: The Golden Army",
+                "2008",
+                "Storyline",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Character: Prince Nuada",
+                "Character: Princess Nuala",
+                "Twins",
+                "Supernatural links"
+            ]
+        }
     },
     {
         "id": "film_15517",
@@ -329,7 +752,34 @@ module.exports = [
             "Film: Hellboy II: The Golden Army",
             "2008",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Hellboy_II:_The_Golden_Army"
+            "Source: https://en.wikipedia.org/wiki/Hellboy_II:_The_Golden_Army",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Character: Prince Nuada",
+            "Actor: Luke Goss"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy II: The Golden Army",
+                "Hellboy franchise",
+                "Film: Hellboy II: The Golden Army",
+                "2008",
+                "Cast",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Character: Prince Nuada"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15514"
         ]
     },
     {
@@ -351,8 +801,36 @@ module.exports = [
             "Film: Hellboy II: The Golden Army",
             "2008",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Hellboy_II:_The_Golden_Army"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy_II:_The_Golden_Army",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Character: Johann Krauss",
+            "Actor: Seth MacFarlane",
+            "Ectoplasm",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy II: The Golden Army",
+                "Hellboy franchise",
+                "Film: Hellboy II: The Golden Army",
+                "2008",
+                "Voice cast",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Character: Johann Krauss",
+                "Ectoplasm",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15519",
@@ -373,8 +851,44 @@ module.exports = [
             "Film: Hellboy II: The Golden Army",
             "2008",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Hellboy_II:_The_Golden_Army"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy_II:_The_Golden_Army",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Artist: Barry Manilow",
+            "Song: Can’t Smile Without You",
+            "Character: Hellboy",
+            "Character: Abe Sapien",
+            "Musical performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy II: The Golden Army",
+                "Hellboy franchise",
+                "Film: Hellboy II: The Golden Army",
+                "2008",
+                "Music",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Artist: Barry Manilow",
+                "Character: Hellboy",
+                "Character: Abe Sapien",
+                "Musical performances"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s",
+                "Artist: Barry Manilow"
+            ]
+        }
     },
     {
         "id": "film_15520",
@@ -395,7 +909,37 @@ module.exports = [
             "Film: Hellboy II: The Golden Army",
             "2008",
             "Awards",
-            "Source: https://www.oscars.org/oscars/ceremonies/2009"
+            "Source: https://www.oscars.org/oscars/ceremonies/2009",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Academy Awards",
+            "Make-up",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy II: The Golden Army",
+                "Hellboy franchise",
+                "Film: Hellboy II: The Golden Army",
+                "2008",
+                "Awards",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Academy Awards",
+                "Make-up",
+                "Nominations"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16375"
         ]
     },
     {
@@ -410,14 +954,45 @@ module.exports = [
         "correctAnswer": "Nimue",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Hellboy",
+        "topic": "Hellboy (2019 film)",
         "category": "Film",
         "tags": [
             "Hellboy franchise",
-            "Film: Hellboy",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hellboy_(2019_film)"
+            "Source: https://en.wikipedia.org/wiki/Hellboy_(2019_film)",
+            "Film: Hellboy (2019 film)",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2010s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Reboots",
+            "Character: Nimue",
+            "Alias: Blood Queen",
+            "Villains"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy (2019 film)",
+                "Hellboy franchise",
+                "2019",
+                "Storyline",
+                "Film: Hellboy (2019 film)",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2010s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Reboots",
+                "Alias: Blood Queen",
+                "Villains"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15524"
         ]
     },
     {
@@ -432,15 +1007,45 @@ module.exports = [
         "correctAnswer": "Excalibur",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Hellboy",
+        "topic": "Hellboy (2019 film)",
         "category": "Film",
         "tags": [
             "Hellboy franchise",
-            "Film: Hellboy",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hellboy_(2019_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy_(2019_film)",
+            "Film: Hellboy (2019 film)",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2010s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Reboots",
+            "Character: Hellboy",
+            "Excalibur",
+            "Arthurian legends",
+            "Legendary swords"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy (2019 film)",
+                "Hellboy franchise",
+                "2019",
+                "Storyline",
+                "Film: Hellboy (2019 film)",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2010s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Reboots",
+                "Character: Hellboy",
+                "Arthurian legends",
+                "Legendary swords"
+            ]
+        }
     },
     {
         "id": "film_15523",
@@ -454,15 +1059,43 @@ module.exports = [
         "correctAnswer": "David Harbour",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Hellboy",
+        "topic": "Hellboy (2019 film)",
         "category": "Film",
         "tags": [
             "Hellboy franchise",
-            "Film: Hellboy",
             "2019",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Hellboy_(2019_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy_(2019_film)",
+            "Film: Hellboy (2019 film)",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2010s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Reboots",
+            "Character: Hellboy",
+            "Actor: David Harbour",
+            "Recasting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy (2019 film)",
+                "Hellboy franchise",
+                "2019",
+                "Cast",
+                "Film: Hellboy (2019 film)",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2010s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Reboots",
+                "Character: Hellboy",
+                "Recasting"
+            ]
+        }
     },
     {
         "id": "film_15524",
@@ -476,14 +1109,43 @@ module.exports = [
         "correctAnswer": "Milla Jovovich",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Hellboy",
+        "topic": "Hellboy (2019 film)",
         "category": "Film",
         "tags": [
             "Hellboy franchise",
-            "Film: Hellboy",
             "2019",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Hellboy_(2019_film)"
+            "Source: https://en.wikipedia.org/wiki/Hellboy_(2019_film)",
+            "Film: Hellboy (2019 film)",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2010s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Reboots",
+            "Character: Nimue",
+            "Actor: Milla Jovovich"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy (2019 film)",
+                "Hellboy franchise",
+                "2019",
+                "Cast",
+                "Film: Hellboy (2019 film)",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2010s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Reboots",
+                "Character: Nimue"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15521"
         ]
     },
     {
@@ -498,15 +1160,41 @@ module.exports = [
         "correctAnswer": "Neil Marshall",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Hellboy",
+        "topic": "Hellboy (2019 film)",
         "category": "Film",
         "tags": [
             "Hellboy franchise",
-            "Film: Hellboy",
             "2019",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Hellboy_(2019_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy_(2019_film)",
+            "Film: Hellboy (2019 film)",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2010s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Reboots",
+            "Director: Neil Marshall",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy (2019 film)",
+                "Hellboy franchise",
+                "2019",
+                "Production",
+                "Film: Hellboy (2019 film)",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2010s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Reboots",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_15526",
@@ -527,8 +1215,34 @@ module.exports = [
             "Film: Hellboy: The Crooked Man",
             "2024",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hellboy:_The_Crooked_Man"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy:_The_Crooked_Man",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2020s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Appalachia",
+            "United States",
+            "Geographical settings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy: The Crooked Man",
+                "Hellboy franchise",
+                "Film: Hellboy: The Crooked Man",
+                "2024",
+                "Storyline",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2020s",
+                "Live-action adaptations",
+                "Superhero films",
+                "United States",
+                "Geographical settings"
+            ]
+        }
     },
     {
         "id": "film_15527",
@@ -549,7 +1263,38 @@ module.exports = [
             "Film: Hellboy: The Crooked Man",
             "2024",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hellboy:_The_Crooked_Man"
+            "Source: https://en.wikipedia.org/wiki/Hellboy:_The_Crooked_Man",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2020s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Character: Bobbie Jo Song",
+            "Character: Hellboy",
+            "B.P.R.D.",
+            "Fictional agents"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy: The Crooked Man",
+                "Hellboy franchise",
+                "Film: Hellboy: The Crooked Man",
+                "2024",
+                "Storyline",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2020s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Character: Hellboy",
+                "B.P.R.D.",
+                "Fictional agents"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15678"
         ]
     },
     {
@@ -571,8 +1316,32 @@ module.exports = [
             "Film: Hellboy: The Crooked Man",
             "2024",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Hellboy:_The_Crooked_Man"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy:_The_Crooked_Man",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2020s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Character: Hellboy",
+            "Actor: Jack Kesy"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy: The Crooked Man",
+                "Hellboy franchise",
+                "Film: Hellboy: The Crooked Man",
+                "2024",
+                "Cast",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2020s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Character: Hellboy"
+            ]
+        }
     },
     {
         "id": "film_15529",
@@ -593,8 +1362,34 @@ module.exports = [
             "Film: Hellboy: The Crooked Man",
             "2024",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Hellboy:_The_Crooked_Man"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy:_The_Crooked_Man",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2020s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Character: Tom Ferrell",
+            "Actor: Jefferson White",
+            "War veterans"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy: The Crooked Man",
+                "Hellboy franchise",
+                "Film: Hellboy: The Crooked Man",
+                "2024",
+                "Cast",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2020s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Character: Tom Ferrell",
+                "War veterans"
+            ]
+        }
     },
     {
         "id": "film_15530",
@@ -615,8 +1410,32 @@ module.exports = [
             "Film: Hellboy: The Crooked Man",
             "2024",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Hellboy:_The_Crooked_Man"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy:_The_Crooked_Man",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2020s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Director: Brian Taylor",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy: The Crooked Man",
+                "Hellboy franchise",
+                "Film: Hellboy: The Crooked Man",
+                "2024",
+                "Production",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2020s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_15664",
@@ -630,15 +1449,44 @@ module.exports = [
         "correctAnswer": "The Bureau for Paranormal Research and Defense",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Hellboy",
+        "topic": "Hellboy (2004 film)",
         "category": "Film",
         "tags": [
             "Hellboy franchise",
-            "Film: Hellboy",
             "2004",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hellboy_(2004_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy_(2004_film)",
+            "Film: Hellboy (2004 film)",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Character: Hellboy",
+            "Character: Abe Sapien",
+            "B.P.R.D.",
+            "Fictional organisations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy (2004 film)",
+                "Hellboy franchise",
+                "2004",
+                "Storyline",
+                "Film: Hellboy (2004 film)",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Character: Hellboy",
+                "Character: Abe Sapien",
+                "B.P.R.D.",
+                "Fictional organisations"
+            ]
+        }
     },
     {
         "id": "film_15665",
@@ -652,15 +1500,43 @@ module.exports = [
         "correctAnswer": "Karel Roden",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Hellboy",
+        "topic": "Hellboy (2004 film)",
         "category": "Film",
         "tags": [
             "Hellboy franchise",
-            "Film: Hellboy",
             "2004",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Hellboy_(2004_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy_(2004_film)",
+            "Film: Hellboy (2004 film)",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Character: Grigori Rasputin",
+            "Actor: Karel Roden",
+            "Resurrection",
+            "Historical characters in fiction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy (2004 film)",
+                "Hellboy franchise",
+                "2004",
+                "Cast",
+                "Film: Hellboy (2004 film)",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Character: Grigori Rasputin",
+                "Resurrection",
+                "Historical characters in fiction"
+            ]
+        }
     },
     {
         "id": "film_15666",
@@ -674,15 +1550,41 @@ module.exports = [
         "correctAnswer": "Ladislav Beran",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Hellboy",
+        "topic": "Hellboy (2004 film)",
         "category": "Film",
         "tags": [
             "Hellboy franchise",
-            "Film: Hellboy",
             "2004",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Hellboy_(2004_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy_(2004_film)",
+            "Film: Hellboy (2004 film)",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Character: Kroenen",
+            "Actor: Ladislav Beran",
+            "Clockwork"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy (2004 film)",
+                "Hellboy franchise",
+                "2004",
+                "Cast",
+                "Film: Hellboy (2004 film)",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Character: Kroenen",
+                "Clockwork"
+            ]
+        }
     },
     {
         "id": "film_15667",
@@ -696,15 +1598,41 @@ module.exports = [
         "correctAnswer": "Prague",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Hellboy",
+        "topic": "Hellboy (2004 film)",
         "category": "Film",
         "tags": [
             "Hellboy franchise",
-            "Film: Hellboy",
             "2004",
             "Filming locations",
-            "Source: https://en.wikipedia.org/wiki/Hellboy_(2004_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy_(2004_film)",
+            "Film: Hellboy (2004 film)",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Prague",
+            "Czech Republic",
+            "Director: Guillermo del Toro"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy (2004 film)",
+                "Hellboy franchise",
+                "2004",
+                "Filming locations",
+                "Film: Hellboy (2004 film)",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Czech Republic",
+                "Director: Guillermo del Toro"
+            ]
+        }
     },
     {
         "id": "film_15668",
@@ -725,8 +1653,47 @@ module.exports = [
             "Film: Hellboy Animated: Sword of Storms",
             "2006",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Hellboy:_Sword_of_Storms"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy:_Sword_of_Storms",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Television films",
+            "Composer: Christopher Drake",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy Animated: Sword of Storms",
+                "Hellboy franchise",
+                "Film: Hellboy Animated: Sword of Storms",
+                "2006",
+                "Music",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Television films",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Television": [
+                "Animation",
+                "Television films",
+                "TV programme: Hellboy Animated: Sword of Storms",
+                "2000s"
+            ],
+            "Music": [
+                "Television music",
+                "Soundtracks",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_15669",
@@ -747,7 +1714,46 @@ module.exports = [
             "Film: Hellboy Animated: Blood and Iron",
             "2007",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Hellboy:_Blood_and_Iron"
+            "Source: https://en.wikipedia.org/wiki/Hellboy:_Blood_and_Iron",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Television films",
+            "Character: Erzsebet Ondrushko",
+            "Actor: Kath Soucie",
+            "Vampires",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy Animated: Blood and Iron",
+                "Hellboy franchise",
+                "Film: Hellboy Animated: Blood and Iron",
+                "2007",
+                "Voice cast",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Television films",
+                "Character: Erzsebet Ondrushko",
+                "Vampires",
+                "Voice performances"
+            ],
+            "Television": [
+                "Animation",
+                "Television films",
+                "TV programme: Hellboy Animated: Blood and Iron",
+                "2000s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15511"
         ]
     },
     {
@@ -769,8 +1775,38 @@ module.exports = [
             "Film: Iron Shoes",
             "2007",
             "Production",
-            "Source: https://evolutionmusicpartners.com/wp-content/uploads/2021/09/Christopher-Drake-Credits.pdf#page=4"
-        ]
+            "Source: https://evolutionmusicpartners.com/wp-content/uploads/2021/09/Christopher-Drake-Credits.pdf#page=4",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Short films",
+            "Home video extras",
+            "Director: Victor Cook",
+            "Direction",
+            "Animated shorts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Iron Shoes",
+                "Hellboy franchise",
+                "Film: Iron Shoes",
+                "2007",
+                "Production",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Short films",
+                "Home video extras",
+                "Direction",
+                "Animated shorts"
+            ]
+        }
     },
     {
         "id": "film_15671",
@@ -791,8 +1827,39 @@ module.exports = [
             "Film: Hellboy II: The Golden Army",
             "2008",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hellboy_II:_The_Golden_Army"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy_II:_The_Golden_Army",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Character: Liz Sherman",
+            "Character: Hellboy",
+            "Pregnancy",
+            "Twins",
+            "Endings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy II: The Golden Army",
+                "Hellboy franchise",
+                "Film: Hellboy II: The Golden Army",
+                "2008",
+                "Storyline",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Character: Liz Sherman",
+                "Character: Hellboy",
+                "Pregnancy",
+                "Twins",
+                "Endings"
+            ]
+        }
     },
     {
         "id": "film_15672",
@@ -813,8 +1880,32 @@ module.exports = [
             "Film: Hellboy II: The Golden Army",
             "2008",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Hellboy_II:_The_Golden_Army"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy_II:_The_Golden_Army",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Character: Princess Nuala",
+            "Actor: Anna Walton"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy II: The Golden Army",
+                "Hellboy franchise",
+                "Film: Hellboy II: The Golden Army",
+                "2008",
+                "Cast",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Character: Princess Nuala"
+            ]
+        }
     },
     {
         "id": "film_15673",
@@ -835,8 +1926,32 @@ module.exports = [
             "Film: Hellboy II: The Golden Army",
             "2008",
             "Filming locations",
-            "Source: https://en.wikipedia.org/wiki/Hellboy_II:_The_Golden_Army"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy_II:_The_Golden_Army",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Budapest",
+            "Hungary"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy II: The Golden Army",
+                "Hellboy franchise",
+                "Film: Hellboy II: The Golden Army",
+                "2008",
+                "Filming locations",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Hungary"
+            ]
+        }
     },
     {
         "id": "film_15674",
@@ -857,8 +1972,39 @@ module.exports = [
             "Film: Hellboy II: The Golden Army",
             "2008",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Hellboy_II:_The_Golden_Army"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy_II:_The_Golden_Army",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Composer: Danny Elfman",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy II: The Golden Army",
+                "Hellboy franchise",
+                "Film: Hellboy II: The Golden Army",
+                "2008",
+                "Music",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_15675",
@@ -872,14 +2018,46 @@ module.exports = [
         "correctAnswer": "A jaguar",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Hellboy",
+        "topic": "Hellboy (2019 film)",
         "category": "Film",
         "tags": [
             "Hellboy franchise",
-            "Film: Hellboy",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hellboy_(2019_film)"
+            "Source: https://en.wikipedia.org/wiki/Hellboy_(2019_film)",
+            "Film: Hellboy (2019 film)",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2010s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Reboots",
+            "Character: Ben Daimio",
+            "Jaguars",
+            "Animal transformations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy (2019 film)",
+                "Hellboy franchise",
+                "2019",
+                "Storyline",
+                "Film: Hellboy (2019 film)",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2010s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Reboots",
+                "Character: Ben Daimio",
+                "Jaguars",
+                "Animal transformations"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15677"
         ]
     },
     {
@@ -894,15 +2072,41 @@ module.exports = [
         "correctAnswer": "Sasha Lane",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Hellboy",
+        "topic": "Hellboy (2019 film)",
         "category": "Film",
         "tags": [
             "Hellboy franchise",
-            "Film: Hellboy",
             "2019",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Hellboy_(2019_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hellboy_(2019_film)",
+            "Film: Hellboy (2019 film)",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2010s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Reboots",
+            "Character: Alice Monaghan",
+            "Actor: Sasha Lane"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy (2019 film)",
+                "Hellboy franchise",
+                "2019",
+                "Cast",
+                "Film: Hellboy (2019 film)",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2010s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Reboots",
+                "Character: Alice Monaghan"
+            ]
+        }
     },
     {
         "id": "film_15677",
@@ -916,14 +2120,45 @@ module.exports = [
         "correctAnswer": "Daniel Dae Kim",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Hellboy",
+        "topic": "Hellboy (2019 film)",
         "category": "Film",
         "tags": [
             "Hellboy franchise",
-            "Film: Hellboy",
             "2019",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Hellboy_(2019_film)"
+            "Source: https://en.wikipedia.org/wiki/Hellboy_(2019_film)",
+            "Film: Hellboy (2019 film)",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2010s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Reboots",
+            "Character: Ben Daimio",
+            "Actor: Daniel Dae Kim",
+            "B.P.R.D."
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy (2019 film)",
+                "Hellboy franchise",
+                "2019",
+                "Cast",
+                "Film: Hellboy (2019 film)",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2010s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Reboots",
+                "Character: Ben Daimio",
+                "B.P.R.D."
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15675"
         ]
     },
     {
@@ -945,7 +2180,34 @@ module.exports = [
             "Film: Hellboy: The Crooked Man",
             "2024",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Hellboy:_The_Crooked_Man"
+            "Source: https://en.wikipedia.org/wiki/Hellboy:_The_Crooked_Man",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2020s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Character: Bobbie Jo Song",
+            "Actor: Adeline Rudolph"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy: The Crooked Man",
+                "Hellboy franchise",
+                "Film: Hellboy: The Crooked Man",
+                "2024",
+                "Cast",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2020s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Character: Bobbie Jo Song"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15527"
         ]
     },
     {
@@ -967,7 +2229,240 @@ module.exports = [
             "Film: Hellboy: The Crooked Man",
             "2024",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Hellboy:_The_Crooked_Man"
+            "Source: https://en.wikipedia.org/wiki/Hellboy:_The_Crooked_Man",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2020s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Character: Reverend Watts",
+            "Actor: Joseph Marcell"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy: The Crooked Man",
+                "Hellboy franchise",
+                "Film: Hellboy: The Crooked Man",
+                "2024",
+                "Cast",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2020s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Character: Reverend Watts"
+            ]
+        }
+    },
+    {
+        "id": "film_16375",
+        "question": "Who shared the Oscar make-up nomination for Hellboy II: The Golden Army with Mike Elizalde?",
+        "answers": [
+            "Thom Floutz",
+            "Rick Baker",
+            "Greg Cannom",
+            "Ve Neill"
+        ],
+        "correctAnswer": "Thom Floutz",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Hellboy II: The Golden Army",
+        "category": "Film",
+        "tags": [
+            "Hellboy franchise",
+            "Film: Hellboy II: The Golden Army",
+            "2008",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/2009",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2000s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Make-up artist: Thom Floutz",
+            "Make-up artist: Mike Elizalde",
+            "Academy Awards",
+            "2009",
+            "Make-up",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy II: The Golden Army",
+                "Hellboy franchise",
+                "Film: Hellboy II: The Golden Army",
+                "2008",
+                "Awards",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2000s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Make-up artist: Mike Elizalde",
+                "Academy Awards",
+                "2009",
+                "Make-up",
+                "Nominations"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15520"
         ]
+    },
+    {
+        "id": "film_16376",
+        "question": "Which Somerset cathedral was used as a filming location for the 2019 Hellboy reboot?",
+        "answers": [
+            "Bath Abbey",
+            "Wells Cathedral",
+            "Salisbury Cathedral",
+            "Exeter Cathedral"
+        ],
+        "correctAnswer": "Wells Cathedral",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Hellboy (2019 film)",
+        "category": "Film",
+        "tags": [
+            "Hellboy franchise",
+            "2019",
+            "Filming locations",
+            "Source: https://www.thebottleyard.com/portfolio-items/hellboy/",
+            "Film: Hellboy (2019 film)",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2010s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Reboots",
+            "Wells Cathedral",
+            "Wells",
+            "Somerset",
+            "England",
+            "United Kingdom"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy (2019 film)",
+                "Hellboy franchise",
+                "2019",
+                "Filming locations",
+                "Film: Hellboy (2019 film)",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2010s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Reboots",
+                "Wells",
+                "Somerset",
+                "England",
+                "United Kingdom"
+            ]
+        }
+    },
+    {
+        "id": "film_16377",
+        "question": "Which city hosted the armoured-vehicle night shoot at Waring House for Hellboy (2019)?",
+        "answers": [
+            "Gloucester",
+            "Bristol",
+            "Plymouth",
+            "Cardiff"
+        ],
+        "correctAnswer": "Bristol",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Hellboy (2019 film)",
+        "category": "Film",
+        "tags": [
+            "Hellboy franchise",
+            "2019",
+            "Filming locations",
+            "Source: https://www.thebottleyard.com/portfolio-items/hellboy/",
+            "Film: Hellboy (2019 film)",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2010s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Reboots",
+            "Waring House",
+            "Bristol",
+            "England",
+            "United Kingdom"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy (2019 film)",
+                "Hellboy franchise",
+                "2019",
+                "Filming locations",
+                "Film: Hellboy (2019 film)",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2010s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Reboots",
+                "Waring House",
+                "England",
+                "United Kingdom"
+            ]
+        }
+    },
+    {
+        "id": "film_16462",
+        "question": "Which country hosted principal photography for Hellboy: The Crooked Man?",
+        "answers": [
+            "Romania",
+            "Slovakia",
+            "Bulgaria",
+            "Poland"
+        ],
+        "correctAnswer": "Bulgaria",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Hellboy: The Crooked Man",
+        "category": "Film",
+        "tags": [
+            "Hellboy franchise",
+            "Film: Hellboy: The Crooked Man",
+            "2024",
+            "Filming locations",
+            "Source: https://www.cinemaexpress.com/english/news/2023/May/16/hellboy-the-crooked-man-wraps-filming-43517.html",
+            "Film",
+            "Comic book adaptations",
+            "Supernatural fantasy",
+            "2020s",
+            "Live-action adaptations",
+            "Superhero films",
+            "Bulgaria",
+            "Principal photography"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hellboy: The Crooked Man",
+                "Hellboy franchise",
+                "Film: Hellboy: The Crooked Man",
+                "2024",
+                "Filming locations",
+                "Film",
+                "Comic book adaptations",
+                "Supernatural fantasy",
+                "2020s",
+                "Live-action adaptations",
+                "Superhero films",
+                "Principal photography"
+            ]
+        }
     }
 ];
