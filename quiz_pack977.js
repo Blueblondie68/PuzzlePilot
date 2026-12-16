@@ -21,7 +21,41 @@ module.exports = [
             "Film: Insidious",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Insidious_(film)"
+            "Source: https://en.wikipedia.org/wiki/Insidious_(film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2010s",
+            "Character: Elise Rainier",
+            "Character: Dalton Lambert",
+            "The Further",
+            "Fictional realms",
+            "Spirits",
+            "Astral projection"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious",
+                "Insidious franchise",
+                "Film: Insidious",
+                "2010",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2010s",
+                "Character: Elise Rainier",
+                "Character: Dalton Lambert",
+                "Fictional realms",
+                "Spirits",
+                "Astral projection"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16288",
+            "film_16101"
         ]
     },
     {
@@ -43,8 +77,36 @@ module.exports = [
             "Film: Insidious",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Insidious_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Insidious_(film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2010s",
+            "Character: Dalton Lambert",
+            "Character: Josh Lambert",
+            "Astral projection",
+            "Supernatural abilities",
+            "Father–son relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious",
+                "Insidious franchise",
+                "Film: Insidious",
+                "2010",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2010s",
+                "Character: Dalton Lambert",
+                "Character: Josh Lambert",
+                "Supernatural abilities",
+                "Father–son relationships"
+            ]
+        }
     },
     {
         "id": "film_16086",
@@ -65,8 +127,34 @@ module.exports = [
             "Film: Insidious",
             "2010",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Insidious_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Insidious_(film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2010s",
+            "Character: Dalton Lambert",
+            "Actor: Ty Simpkins",
+            "Screen performances",
+            "Lambert family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious",
+                "Insidious franchise",
+                "Film: Insidious",
+                "2010",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2010s",
+                "Character: Dalton Lambert",
+                "Screen performances",
+                "Lambert family"
+            ]
+        }
     },
     {
         "id": "film_16087",
@@ -87,8 +175,34 @@ module.exports = [
             "Film: Insidious",
             "2010",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Insidious_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Insidious_(film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2010s",
+            "Character: Elise Rainier",
+            "Actor: Lin Shaye",
+            "Psychic mediums",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious",
+                "Insidious franchise",
+                "Film: Insidious",
+                "2010",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2010s",
+                "Character: Elise Rainier",
+                "Psychic mediums",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16088",
@@ -109,8 +223,32 @@ module.exports = [
             "Film: Insidious",
             "2010",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Insidious_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Insidious_(film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2010s",
+            "Director: James Wan",
+            "Film direction",
+            "Filmmakers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious",
+                "Insidious franchise",
+                "Film: Insidious",
+                "2010",
+                "Production",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2010s",
+                "Film direction",
+                "Filmmakers"
+            ]
+        }
     },
     {
         "id": "film_16089",
@@ -131,8 +269,40 @@ module.exports = [
             "Film: Insidious",
             "2010",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Insidious_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Insidious_(film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2010s",
+            "Composer: Joseph Bishara",
+            "Film scores",
+            "Film music",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious",
+                "Insidious franchise",
+                "Film: Insidious",
+                "2010",
+                "Music",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2010s",
+                "Film scores",
+                "Film music",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_16090",
@@ -153,7 +323,39 @@ module.exports = [
             "Film: Insidious: Chapter 2",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_2"
+            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_2",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2010s",
+            "Film sequels",
+            "Character: Parker Crane",
+            "Alias: Bride in Black",
+            "Character: Josh Lambert",
+            "Spirit possession",
+            "Fictional villains"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious: Chapter 2",
+                "Insidious franchise",
+                "Film: Insidious: Chapter 2",
+                "2013",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2010s",
+                "Film sequels",
+                "Character: Josh Lambert",
+                "Spirit possession",
+                "Fictional villains"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16091"
         ]
     },
     {
@@ -175,7 +377,39 @@ module.exports = [
             "Film: Insidious: Chapter 2",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_2"
+            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_2",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2010s",
+            "Film sequels",
+            "Character: Parker Crane",
+            "Character: Michelle Crane",
+            "Mother–son relationships",
+            "The Further",
+            "Spirits"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious: Chapter 2",
+                "Insidious franchise",
+                "Film: Insidious: Chapter 2",
+                "2013",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2010s",
+                "Film sequels",
+                "Character: Parker Crane",
+                "The Further",
+                "Spirits"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16090"
         ]
     },
     {
@@ -197,8 +431,36 @@ module.exports = [
             "Film: Insidious: Chapter 2",
             "2013",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_2",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2010s",
+            "Film sequels",
+            "Character: Carl",
+            "Actor: Steve Coulter",
+            "Psychic mediums",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious: Chapter 2",
+                "Insidious franchise",
+                "Film: Insidious: Chapter 2",
+                "2013",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2010s",
+                "Film sequels",
+                "Character: Carl",
+                "Psychic mediums",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16093",
@@ -219,8 +481,37 @@ module.exports = [
             "Film: Insidious: Chapter 3",
             "2015",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_3",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2010s",
+            "Film prequels",
+            "Character: Quinn Brenner",
+            "Character: Lillith Brenner",
+            "Mother–daughter relationships",
+            "Spirits",
+            "Bereavement"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious: Chapter 3",
+                "Insidious franchise",
+                "Film: Insidious: Chapter 3",
+                "2015",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2010s",
+                "Film prequels",
+                "Character: Quinn Brenner",
+                "Spirits",
+                "Bereavement"
+            ]
+        }
     },
     {
         "id": "film_16094",
@@ -241,8 +532,37 @@ module.exports = [
             "Film: Insidious: Chapter 3",
             "2015",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_3",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2010s",
+            "Film prequels",
+            "Character: Quinn Brenner",
+            "Leg fractures",
+            "Road accidents",
+            "Injuries",
+            "Recovery"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious: Chapter 3",
+                "Insidious franchise",
+                "Film: Insidious: Chapter 3",
+                "2015",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2010s",
+                "Film prequels",
+                "Character: Quinn Brenner",
+                "Road accidents",
+                "Recovery"
+            ]
+        }
     },
     {
         "id": "film_16095",
@@ -263,8 +583,34 @@ module.exports = [
             "Film: Insidious: Chapter 3",
             "2015",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_3",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2010s",
+            "Film prequels",
+            "Character: Quinn Brenner",
+            "Actor: Stefanie Scott",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious: Chapter 3",
+                "Insidious franchise",
+                "Film: Insidious: Chapter 3",
+                "2015",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2010s",
+                "Film prequels",
+                "Character: Quinn Brenner",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16096",
@@ -285,7 +631,39 @@ module.exports = [
             "Film: Insidious: Chapter 3",
             "2015",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_3"
+            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_3",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2010s",
+            "Film prequels",
+            "Director: Leigh Whannell",
+            "Screenwriter: Leigh Whannell",
+            "Film direction",
+            "Directorial debuts",
+            "Filmmakers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious: Chapter 3",
+                "Insidious franchise",
+                "Film: Insidious: Chapter 3",
+                "2015",
+                "Production",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2010s",
+                "Film prequels",
+                "Film direction",
+                "Directorial debuts",
+                "Filmmakers"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16279"
         ]
     },
     {
@@ -307,8 +685,40 @@ module.exports = [
             "Film: Insidious: The Last Key",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Insidious:_The_Last_Key"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Insidious:_The_Last_Key",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2010s",
+            "Film prequels",
+            "Character: Elise Rainier",
+            "Five Keys",
+            "New Mexico",
+            "Haunted houses",
+            "Childhood homes",
+            "Film settings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious: The Last Key",
+                "Insidious franchise",
+                "Film: Insidious: The Last Key",
+                "2018",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2010s",
+                "Film prequels",
+                "Character: Elise Rainier",
+                "Five Keys",
+                "New Mexico",
+                "Childhood homes",
+                "Film settings"
+            ]
+        }
     },
     {
         "id": "film_16098",
@@ -329,8 +739,36 @@ module.exports = [
             "Film: Insidious: The Last Key",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Insidious:_The_Last_Key"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Insidious:_The_Last_Key",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2010s",
+            "Film prequels",
+            "Character: KeyFace",
+            "Demons",
+            "Keys",
+            "Supernatural villains"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious: The Last Key",
+                "Insidious franchise",
+                "Film: Insidious: The Last Key",
+                "2018",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2010s",
+                "Film prequels",
+                "Demons",
+                "Keys",
+                "Supernatural villains"
+            ]
+        }
     },
     {
         "id": "film_16099",
@@ -351,8 +789,38 @@ module.exports = [
             "Film: Insidious: The Last Key",
             "2018",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Insidious:_The_Last_Key"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Insidious:_The_Last_Key",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2010s",
+            "Film prequels",
+            "Character: Christian Rainier",
+            "Character: Elise Rainier",
+            "Actor: Bruce Davison",
+            "Sibling relationships",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious: The Last Key",
+                "Insidious franchise",
+                "Film: Insidious: The Last Key",
+                "2018",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2010s",
+                "Film prequels",
+                "Character: Christian Rainier",
+                "Character: Elise Rainier",
+                "Sibling relationships",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16100",
@@ -373,8 +841,34 @@ module.exports = [
             "Film: Insidious: The Last Key",
             "2018",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Insidious:_The_Last_Key"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Insidious:_The_Last_Key",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2010s",
+            "Film prequels",
+            "Director: Adam Robitel",
+            "Film direction",
+            "Filmmakers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious: The Last Key",
+                "Insidious franchise",
+                "Film: Insidious: The Last Key",
+                "2018",
+                "Production",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2010s",
+                "Film prequels",
+                "Film direction",
+                "Filmmakers"
+            ]
+        }
     },
     {
         "id": "film_16101",
@@ -395,7 +889,40 @@ module.exports = [
             "Film: Insidious: The Red Door",
             "2023",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Insidious:_The_Red_Door"
+            "Source: https://en.wikipedia.org/wiki/Insidious:_The_Red_Door",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2020s",
+            "Film sequels",
+            "Character: Dalton Lambert",
+            "The Further",
+            "Paintings",
+            "Red doors",
+            "Art",
+            "Supernatural portals"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious: The Red Door",
+                "Insidious franchise",
+                "Film: Insidious: The Red Door",
+                "2023",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2020s",
+                "Film sequels",
+                "Character: Dalton Lambert",
+                "The Further",
+                "Supernatural portals"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16084"
         ]
     },
     {
@@ -417,8 +944,38 @@ module.exports = [
             "Film: Insidious: The Red Door",
             "2023",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Insidious:_The_Red_Door"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Insidious:_The_Red_Door",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2020s",
+            "Film sequels",
+            "Character: Chris Winslow",
+            "Character: Dalton Lambert",
+            "Actor: Sinclair Daniel",
+            "College students",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious: The Red Door",
+                "Insidious franchise",
+                "Film: Insidious: The Red Door",
+                "2023",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2020s",
+                "Film sequels",
+                "Character: Chris Winslow",
+                "Character: Dalton Lambert",
+                "College students",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16103",
@@ -439,7 +996,41 @@ module.exports = [
             "Film: Insidious: The Red Door",
             "2023",
             "Production",
-            "Source: https://www.sonypictures.co.uk/movies/insidious-red-door"
+            "Source: https://www.sonypictures.co.uk/movies/insidious-red-door",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2020s",
+            "Film sequels",
+            "Director: Patrick Wilson",
+            "Actor: Patrick Wilson",
+            "Character: Josh Lambert",
+            "Film direction",
+            "Directorial debuts",
+            "Returning cast"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious: The Red Door",
+                "Insidious franchise",
+                "Film: Insidious: The Red Door",
+                "2023",
+                "Production",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2020s",
+                "Film sequels",
+                "Character: Josh Lambert",
+                "Film direction",
+                "Directorial debuts",
+                "Returning cast"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16287"
         ]
     },
     {
@@ -461,7 +1052,39 @@ module.exports = [
             "Film: Insidious: Out of the Further",
             "2026",
             "Cast",
-            "Source: https://insidious.movie/synopsis/"
+            "Source: https://insidious.movie/synopsis/",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2020s",
+            "Film sequels",
+            "Character: Gemma Hall",
+            "Actor: Amelia Eve",
+            "Screen performances",
+            "Supernatural abilities",
+            "Source: https://www.sonypictures.co.uk/movies/insidious-out-further"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious: Out of the Further",
+                "Insidious franchise",
+                "Film: Insidious: Out of the Further",
+                "2026",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2020s",
+                "Film sequels",
+                "Character: Gemma Hall",
+                "Screen performances",
+                "Supernatural abilities"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16416"
         ]
     },
     {
@@ -483,8 +1106,36 @@ module.exports = [
             "Film: Insidious: Out of the Further",
             "2026",
             "Production",
-            "Source: https://insidious.movie/synopsis/"
-        ]
+            "Source: https://insidious.movie/synopsis/",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2020s",
+            "Film sequels",
+            "Director: Jacob Chase",
+            "Screenwriter: Jacob Chase",
+            "Film direction",
+            "Screenwriting",
+            "Source: https://www.bbfc.co.uk/release/insidious-out-of-the-further-q29sbgvjdglvbjpwwc0xmte4nju5"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious: Out of the Further",
+                "Insidious franchise",
+                "Film: Insidious: Out of the Further",
+                "2026",
+                "Production",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2020s",
+                "Film sequels",
+                "Film direction",
+                "Screenwriting"
+            ]
+        }
     },
     {
         "id": "film_16278",
@@ -505,8 +1156,36 @@ module.exports = [
             "Film: Insidious",
             "2010",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Insidious_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Insidious_(film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2010s",
+            "Character: Lorraine Lambert",
+            "Character: Josh Lambert",
+            "Actor: Barbara Hershey",
+            "Mother–son relationships",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious",
+                "Insidious franchise",
+                "Film: Insidious",
+                "2010",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2010s",
+                "Character: Lorraine Lambert",
+                "Character: Josh Lambert",
+                "Mother–son relationships",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16279",
@@ -527,7 +1206,39 @@ module.exports = [
             "Film: Insidious",
             "2010",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Insidious_(film)"
+            "Source: https://en.wikipedia.org/wiki/Insidious_(film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2010s",
+            "Character: Specs",
+            "Character: Elise Rainier",
+            "Actor: Leigh Whannell",
+            "Screenwriter: Leigh Whannell",
+            "Paranormal investigators",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious",
+                "Insidious franchise",
+                "Film: Insidious",
+                "2010",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2010s",
+                "Character: Specs",
+                "Character: Elise Rainier",
+                "Paranormal investigators",
+                "Screen performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16096"
         ]
     },
     {
@@ -549,8 +1260,36 @@ module.exports = [
             "Film: Insidious",
             "2010",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Insidious_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Insidious_(film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2010s",
+            "Character: Tucker",
+            "Character: Elise Rainier",
+            "Actor: Angus Sampson",
+            "Paranormal investigators",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious",
+                "Insidious franchise",
+                "Film: Insidious",
+                "2010",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2010s",
+                "Character: Tucker",
+                "Character: Elise Rainier",
+                "Paranormal investigators",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16281",
@@ -571,8 +1310,53 @@ module.exports = [
             "Film: Insidious",
             "2010",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Insidious_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Insidious_(film)",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2010s",
+            "Artist: Tiny Tim",
+            "Song: Tiptoe Through the Tulips",
+            "Song: Tip Toe Thru' the Tulips with Me",
+            "1968",
+            "1960s",
+            "Novelty songs",
+            "Film music",
+            "Soundtracks",
+            "Demons",
+            "Source: https://cinvibe.com/insidious/soundtrack/"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious",
+                "Insidious franchise",
+                "Film: Insidious",
+                "2010",
+                "Music",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2010s",
+                "Song: Tiptoe Through the Tulips",
+                "Song: Tip Toe Thru' the Tulips with Me",
+                "1968",
+                "1960s",
+                "Novelty songs",
+                "Film music",
+                "Soundtracks",
+                "Demons"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "Song: Tiptoe Through the Tulips",
+                "1960s",
+                "1968",
+                "Novelty songs"
+            ]
+        }
     },
     {
         "id": "film_16282",
@@ -593,8 +1377,36 @@ module.exports = [
             "Film: Insidious: Chapter 2",
             "2013",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_2",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2010s",
+            "Film sequels",
+            "Character: Elise Rainier",
+            "Actor: Lindsay Seim",
+            "Younger characters",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious: Chapter 2",
+                "Insidious franchise",
+                "Film: Insidious: Chapter 2",
+                "2013",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2010s",
+                "Film sequels",
+                "Character: Elise Rainier",
+                "Younger characters",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16283",
@@ -615,8 +1427,38 @@ module.exports = [
             "Film: Insidious: Chapter 3",
             "2015",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_3",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2010s",
+            "Film prequels",
+            "Character: Sean Brenner",
+            "Character: Quinn Brenner",
+            "Actor: Dermot Mulroney",
+            "Father–daughter relationships",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious: Chapter 3",
+                "Insidious franchise",
+                "Film: Insidious: Chapter 3",
+                "2015",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2010s",
+                "Film prequels",
+                "Character: Sean Brenner",
+                "Character: Quinn Brenner",
+                "Father–daughter relationships",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16284",
@@ -637,8 +1479,36 @@ module.exports = [
             "Film: Insidious: Chapter 3",
             "2015",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_3",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2010s",
+            "Film prequels",
+            "Character: Man Who Can't Breathe",
+            "Character: Quinn Brenner",
+            "Demons",
+            "Supernatural villains"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious: Chapter 3",
+                "Insidious franchise",
+                "Film: Insidious: Chapter 3",
+                "2015",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2010s",
+                "Film prequels",
+                "Character: Quinn Brenner",
+                "Demons",
+                "Supernatural villains"
+            ]
+        }
     },
     {
         "id": "film_16285",
@@ -659,8 +1529,37 @@ module.exports = [
             "Film: Insidious: The Last Key",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Insidious:_The_Last_Key"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Insidious:_The_Last_Key",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2010s",
+            "Film prequels",
+            "Character: Imogen Rainier",
+            "Character: Melissa Rainier",
+            "Character: Elise Rainier",
+            "Family relationships",
+            "Nieces"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious: The Last Key",
+                "Insidious franchise",
+                "Film: Insidious: The Last Key",
+                "2018",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2010s",
+                "Film prequels",
+                "Character: Elise Rainier",
+                "Family relationships",
+                "Nieces"
+            ]
+        }
     },
     {
         "id": "film_16286",
@@ -681,8 +1580,38 @@ module.exports = [
             "Film: Insidious: The Last Key",
             "2018",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Insidious:_The_Last_Key"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Insidious:_The_Last_Key",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2010s",
+            "Film prequels",
+            "Character: Gerald Rainier",
+            "Character: Elise Rainier",
+            "Actor: Josh Stewart",
+            "Father–daughter relationships",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious: The Last Key",
+                "Insidious franchise",
+                "Film: Insidious: The Last Key",
+                "2018",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2010s",
+                "Film prequels",
+                "Character: Gerald Rainier",
+                "Character: Elise Rainier",
+                "Father–daughter relationships",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16287",
@@ -703,7 +1632,63 @@ module.exports = [
             "Film: Insidious: The Red Door",
             "2023",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Insidious:_The_Red_Door"
+            "Source: https://en.wikipedia.org/wiki/Insidious:_The_Red_Door",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2020s",
+            "Film sequels",
+            "Artist: Ghost",
+            "Artist: Patrick Wilson",
+            "Song: Stay",
+            "Original artist: Shakespears Sister",
+            "1992",
+            "Cover versions",
+            "Swedish rock",
+            "Rock music",
+            "Film music",
+            "Soundtracks",
+            "Closing credits",
+            "Source: https://www.kerrang.com/ghost-have-covered-stay-for-insidious-the-red-door"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious: The Red Door",
+                "Insidious franchise",
+                "Film: Insidious: The Red Door",
+                "2023",
+                "Music",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2020s",
+                "Film sequels",
+                "Artist: Patrick Wilson",
+                "Song: Stay",
+                "1992",
+                "Cover versions",
+                "Swedish rock",
+                "Rock music",
+                "Film music",
+                "Soundtracks",
+                "Closing credits"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "Song: Stay",
+                "Artist: Patrick Wilson",
+                "Cover versions",
+                "Swedish rock",
+                "Rock music",
+                "2020s",
+                "2023"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16103"
         ]
     },
     {
@@ -725,7 +1710,323 @@ module.exports = [
             "Film: Insidious: Out of the Further",
             "2026",
             "Storyline",
-            "Source: https://insidious.movie/synopsis/"
+            "Source: https://insidious.movie/synopsis/",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2020s",
+            "Film sequels",
+            "Character: Gemma Hall",
+            "The Further",
+            "Supernatural abilities",
+            "Spirits",
+            "Fictional realms",
+            "Courier abilities",
+            "Source: https://www.sonypictures.co.uk/movies/insidious-out-further"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious: Out of the Further",
+                "Insidious franchise",
+                "Film: Insidious: Out of the Further",
+                "2026",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2020s",
+                "Film sequels",
+                "Character: Gemma Hall",
+                "The Further",
+                "Supernatural abilities",
+                "Spirits",
+                "Fictional realms"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16084",
+            "film_16474"
+        ]
+    },
+    {
+        "id": "film_16416",
+        "question": "Who plays Maya Hall, Gemma’s daughter, in Insidious: Out of the Further?",
+        "answers": [
+            "Amelia Eve",
+            "Ava Kolker",
+            "Maisie Richardson-Sellers",
+            "Island Austin"
+        ],
+        "correctAnswer": "Island Austin",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Insidious: Out of the Further",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious: Out of the Further",
+            "2026",
+            "Supporting cast",
+            "Source: https://www.sonypictures.co.uk/index.php/movies/insidious-out-further",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2020s",
+            "Film sequels",
+            "Character: Maya Hall",
+            "Character: Gemma Hall",
+            "Actor: Island Austin",
+            "Mother–daughter relationships",
+            "Screen performances",
+            "Source: https://www.sonypictures.co.uk/movies/insidious-out-further"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious: Out of the Further",
+                "Insidious franchise",
+                "Film: Insidious: Out of the Further",
+                "2026",
+                "Supporting cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2020s",
+                "Film sequels",
+                "Character: Maya Hall",
+                "Character: Gemma Hall",
+                "Mother–daughter relationships",
+                "Screen performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16104",
+            "film_16474"
+        ]
+    },
+    {
+        "id": "film_16417",
+        "question": "What is Nick Mendoza’s job in Insidious: Out of the Further?",
+        "answers": [
+            "Police officer",
+            "Newspaper reporter",
+            "Schoolteacher",
+            "Paramedic"
+        ],
+        "correctAnswer": "Police officer",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Insidious: Out of the Further",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious: Out of the Further",
+            "2026",
+            "Supporting characters",
+            "Source: https://www.sonypictures.co.uk/index.php/movies/insidious-out-further",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2020s",
+            "Film sequels",
+            "Character: Nick Mendoza",
+            "Police officers",
+            "Occupations",
+            "Law enforcement",
+            "Source: https://www.sonypictures.co.uk/movies/insidious-out-further"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious: Out of the Further",
+                "Insidious franchise",
+                "Film: Insidious: Out of the Further",
+                "2026",
+                "Supporting characters",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2020s",
+                "Film sequels",
+                "Character: Nick Mendoza",
+                "Occupations"
+            ]
+        }
+    },
+    {
+        "id": "film_16418",
+        "question": "Who plays Cyrus Lam in Insidious: Out of the Further?",
+        "answers": [
+            "Brandon Perea",
+            "Sam Spruell",
+            "Angus Sampson",
+            "Patrick Wilson"
+        ],
+        "correctAnswer": "Sam Spruell",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Insidious: Out of the Further",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious: Out of the Further",
+            "2026",
+            "Supporting cast",
+            "Source: https://www.sonypictures.co.uk/index.php/movies/insidious-out-further",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2020s",
+            "Film sequels",
+            "Character: Cyrus Lam",
+            "Actor: Sam Spruell",
+            "Supernatural villains",
+            "Screen performances",
+            "Source: https://www.sonypictures.co.uk/movies/insidious-out-further"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious: Out of the Further",
+                "Insidious franchise",
+                "Film: Insidious: Out of the Further",
+                "2026",
+                "Supporting cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2020s",
+                "Film sequels",
+                "Character: Cyrus Lam",
+                "Supernatural villains",
+                "Screen performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16473",
+            "film_16474"
+        ]
+    },
+    {
+        "id": "film_16473",
+        "question": "What does Gemma send into the Further to contain Cyrus and his followers at the end of Insidious: Out of the Further?",
+        "answers": [
+            "A neighbouring church",
+            "An empty ambulance",
+            "A music box",
+            "The entire house"
+        ],
+        "correctAnswer": "The entire house",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Insidious: Out of the Further",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious: Out of the Further",
+            "2026",
+            "Story",
+            "Source: https://www.looper.com/2240569/insidious-out-of-the-further-ending-explained/",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2020s",
+            "Film sequels",
+            "Character: Gemma Hall",
+            "Character: Cyrus Lam",
+            "The Further",
+            "Haunted houses",
+            "Supernatural portals",
+            "Film endings",
+            "Source: https://www.slashfilm.com/2241312/insidious-out-of-the-further-post-credits-scene-explained/"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious: Out of the Further",
+                "Insidious franchise",
+                "Film: Insidious: Out of the Further",
+                "2026",
+                "Story",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2020s",
+                "Film sequels",
+                "Character: Gemma Hall",
+                "Character: Cyrus Lam",
+                "The Further",
+                "Supernatural portals",
+                "Film endings"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16418"
+        ]
+    },
+    {
+        "id": "film_16474",
+        "question": "Which member of Gemma’s family does Cyrus use to cross into the living world in Insidious: Out of the Further?",
+        "answers": [
+            "Her mother Ingrid",
+            "Her daughter Maya",
+            "Her grandmother",
+            "Her aunt"
+        ],
+        "correctAnswer": "Her daughter Maya",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Insidious: Out of the Further",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious: Out of the Further",
+            "2026",
+            "Story",
+            "Source: https://www.looper.com/2240569/insidious-out-of-the-further-ending-explained/",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "American films",
+            "2020s",
+            "Film sequels",
+            "Character: Gemma Hall",
+            "Character: Maya Hall",
+            "Character: Cyrus Lam",
+            "Mother–daughter relationships",
+            "The Further",
+            "Supernatural abilities",
+            "Source: https://www.plotexplained.com/movie/insidious-out-of-the-further/ending"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Insidious: Out of the Further",
+                "Insidious franchise",
+                "Film: Insidious: Out of the Further",
+                "2026",
+                "Story",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "American films",
+                "2020s",
+                "Film sequels",
+                "Character: Gemma Hall",
+                "Character: Cyrus Lam",
+                "The Further",
+                "Supernatural abilities"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16288",
+            "film_16416",
+            "film_16418"
         ]
     }
 ];
