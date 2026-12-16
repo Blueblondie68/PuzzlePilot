@@ -21,8 +21,42 @@ module.exports = [
             "Film: Frozen",
             "2013",
             "Storyline",
-            "Source: https://movies.disney.com/frozen"
-        ]
+            "Source: https://movies.disney.com/frozen",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Character: Elsa",
+            "Location: Arendelle",
+            "Fictional kingdoms",
+            "Coronations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen",
+                "Frozen franchise",
+                "Film: Frozen",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "Character: Elsa",
+                "Fictional kingdoms",
+                "Coronations"
+            ]
+        }
     },
     {
         "id": "film_15126",
@@ -43,7 +77,48 @@ module.exports = [
             "Film: Frozen",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Frozen_(2013_film)"
+            "Source: https://en.wikipedia.org/wiki/Frozen_(2013_film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Character: Grand Pabbie",
+            "Character: Anna",
+            "Character: Elsa",
+            "Trolls",
+            "Magic",
+            "Childhood"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen",
+                "Frozen franchise",
+                "Film: Frozen",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "Character: Anna",
+                "Character: Elsa",
+                "Trolls",
+                "Magic",
+                "Childhood"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15302"
         ]
     },
     {
@@ -65,8 +140,45 @@ module.exports = [
             "Film: Frozen",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Frozen_(2013_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Frozen_(2013_film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Character: Prince Hans",
+            "Character: Anna",
+            "Character: Elsa",
+            "Engagements",
+            "Coronations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen",
+                "Frozen franchise",
+                "Film: Frozen",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "Character: Prince Hans",
+                "Character: Anna",
+                "Character: Elsa",
+                "Engagements",
+                "Coronations"
+            ]
+        }
     },
     {
         "id": "film_15128",
@@ -87,8 +199,44 @@ module.exports = [
             "Film: Frozen",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Frozen_(2013_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Frozen_(2013_film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Character: Marshmallow",
+            "Character: Elsa",
+            "Character: Anna",
+            "Snow creatures",
+            "Magic"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen",
+                "Frozen franchise",
+                "Film: Frozen",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "Character: Elsa",
+                "Character: Anna",
+                "Snow creatures",
+                "Magic"
+            ]
+        }
     },
     {
         "id": "film_15129",
@@ -109,8 +257,47 @@ module.exports = [
             "Film: Frozen",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Frozen_(2013_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Frozen_(2013_film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Character: Anna",
+            "Character: Elsa",
+            "Character: Prince Hans",
+            "Sacrifice",
+            "Frozen hearts",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen",
+                "Frozen franchise",
+                "Film: Frozen",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "Character: Anna",
+                "Character: Elsa",
+                "Character: Prince Hans",
+                "Sacrifice",
+                "Frozen hearts",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_15130",
@@ -131,8 +318,42 @@ module.exports = [
             "Film: Frozen",
             "2013",
             "Voice cast",
-            "Source: https://movies.disney.com/frozen"
-        ]
+            "Source: https://movies.disney.com/frozen",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Character: Elsa",
+            "Actor: Idina Menzel",
+            "Adult characters",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen",
+                "Frozen franchise",
+                "Film: Frozen",
+                "2013",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "Character: Elsa",
+                "Adult characters",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15131",
@@ -153,8 +374,42 @@ module.exports = [
             "Film: Frozen",
             "2013",
             "Voice cast",
-            "Source: https://movies.disney.com/frozen"
-        ]
+            "Source: https://movies.disney.com/frozen",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Character: Anna",
+            "Actor: Kristen Bell",
+            "Adult characters",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen",
+                "Frozen franchise",
+                "Film: Frozen",
+                "2013",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "Character: Anna",
+                "Adult characters",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15132",
@@ -175,7 +430,42 @@ module.exports = [
             "Film: Frozen",
             "2013",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Frozen_(2013_film)"
+            "Source: https://en.wikipedia.org/wiki/Frozen_(2013_film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Character: Duke of Weselton",
+            "Actor: Alan Tudyk",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen",
+                "Frozen franchise",
+                "Film: Frozen",
+                "2013",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "Character: Duke of Weselton",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15156"
         ]
     },
     {
@@ -197,8 +487,42 @@ module.exports = [
             "Film: Frozen",
             "2013",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Frozen_(2013_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Frozen_(2013_film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Director: Jennifer Lee",
+            "Director: Chris Buck",
+            "Co-directors",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen",
+                "Frozen franchise",
+                "Film: Frozen",
+                "2013",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "Director: Chris Buck",
+                "Co-directors",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_15134",
@@ -219,8 +543,45 @@ module.exports = [
             "Film: Frozen",
             "2013",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Frozen_(2013_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Frozen_(2013_film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Composer: Christophe Beck",
+            "Instrumental scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen",
+                "Frozen franchise",
+                "Film: Frozen",
+                "2013",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "Instrumental scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_15135",
@@ -241,7 +602,54 @@ module.exports = [
             "Film: Frozen",
             "2013",
             "Awards",
-            "Source: https://www.oscars.org/oscars/ceremonies/2014"
+            "Source: https://www.oscars.org/oscars/ceremonies/2014",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Song: Let It Go",
+            "Academy Awards",
+            "2014",
+            "Original Song",
+            "Award winners",
+            "Film songs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen",
+                "Frozen franchise",
+                "Film: Frozen",
+                "2013",
+                "Awards",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "Academy Awards",
+                "2014",
+                "Original Song",
+                "Award winners",
+                "Film songs"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15303",
+            "film_15304"
         ]
     },
     {
@@ -263,8 +671,41 @@ module.exports = [
             "Film: Frozen II",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Frozen_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Frozen_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "People: Northuldra",
+            "Location: Enchanted Forest",
+            "Fictional communities"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen II",
+                "Frozen franchise",
+                "Film: Frozen II",
+                "2019",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "People: Northuldra",
+                "Location: Enchanted Forest",
+                "Fictional communities"
+            ]
+        }
     },
     {
         "id": "film_15137",
@@ -285,8 +726,44 @@ module.exports = [
             "Film: Frozen II",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Frozen_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Frozen_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Character: King Runeard",
+            "People: Northuldra",
+            "Dams",
+            "Conflict",
+            "Fictional monarchs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen II",
+                "Frozen franchise",
+                "Film: Frozen II",
+                "2019",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "People: Northuldra",
+                "Dams",
+                "Conflict",
+                "Fictional monarchs"
+            ]
+        }
     },
     {
         "id": "film_15138",
@@ -307,8 +784,42 @@ module.exports = [
             "Film: Frozen II",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Frozen_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Frozen_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Location: Ahtohallan",
+            "Character: Elsa",
+            "Rivers of memory",
+            "Magic"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen II",
+                "Frozen franchise",
+                "Film: Frozen II",
+                "2019",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "Character: Elsa",
+                "Rivers of memory",
+                "Magic"
+            ]
+        }
     },
     {
         "id": "film_15139",
@@ -329,8 +840,43 @@ module.exports = [
             "Film: Frozen II",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Frozen_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Frozen_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Character: Bruni",
+            "Salamanders",
+            "Fire spirits",
+            "Elemental spirits"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen II",
+                "Frozen franchise",
+                "Film: Frozen II",
+                "2019",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "Character: Bruni",
+                "Salamanders",
+                "Fire spirits",
+                "Elemental spirits"
+            ]
+        }
     },
     {
         "id": "film_15140",
@@ -351,8 +897,45 @@ module.exports = [
             "Film: Frozen II",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Frozen_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Frozen_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Character: Anna",
+            "Earth Giants",
+            "Elemental spirits",
+            "Dams",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen II",
+                "Frozen franchise",
+                "Film: Frozen II",
+                "2019",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "Character: Anna",
+                "Earth Giants",
+                "Elemental spirits",
+                "Dams",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_15141",
@@ -373,8 +956,42 @@ module.exports = [
             "Film: Frozen II",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Frozen_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Frozen_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Character: Anna",
+            "Location: Arendelle",
+            "Fictional monarchs",
+            "Endings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen II",
+                "Frozen franchise",
+                "Film: Frozen II",
+                "2019",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "Location: Arendelle",
+                "Fictional monarchs",
+                "Endings"
+            ]
+        }
     },
     {
         "id": "film_15142",
@@ -395,8 +1012,40 @@ module.exports = [
             "Film: Frozen II",
             "2019",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Frozen_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Frozen_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Character: Lieutenant Mattias",
+            "Actor: Sterling K. Brown",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen II",
+                "Frozen franchise",
+                "Film: Frozen II",
+                "2019",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "Character: Lieutenant Mattias",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15143",
@@ -417,7 +1066,48 @@ module.exports = [
             "Film: Frozen II",
             "2019",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Frozen_2"
+            "Source: https://en.wikipedia.org/wiki/Frozen_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Character: Iduna",
+            "Character: Elsa",
+            "Character: Anna",
+            "Actor: Evan Rachel Wood",
+            "Family",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen II",
+                "Frozen franchise",
+                "Film: Frozen II",
+                "2019",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "Character: Iduna",
+                "Character: Elsa",
+                "Character: Anna",
+                "Family",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15313"
         ]
     },
     {
@@ -439,8 +1129,49 @@ module.exports = [
             "Film: Frozen II",
             "2019",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Frozen_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Frozen_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Character: Kristoff",
+            "Song: Lost in the Woods",
+            "Power ballads",
+            "Film songs",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen II",
+                "Frozen franchise",
+                "Film: Frozen II",
+                "2019",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "Character: Kristoff",
+                "Power ballads",
+                "Film songs",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_15145",
@@ -461,8 +1192,49 @@ module.exports = [
             "Film: Frozen II",
             "2019",
             "Awards",
-            "Source: https://www.oscars.org/oscars/ceremonies/2020"
-        ]
+            "Source: https://www.oscars.org/oscars/ceremonies/2020",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Song: Into the Unknown",
+            "Academy Awards",
+            "Original Song",
+            "Nominations",
+            "Film songs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen II",
+                "Frozen franchise",
+                "Film: Frozen II",
+                "2019",
+                "Awards",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "Academy Awards",
+                "Original Song",
+                "Nominations",
+                "Film songs"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_15146",
@@ -483,8 +1255,37 @@ module.exports = [
             "Film: Frozen Fever",
             "2015",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Frozen_Fever"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Frozen_Fever",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Short films",
+            "Character: Elsa",
+            "Character: Anna",
+            "Birthdays",
+            "Celebrations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen Fever",
+                "Frozen franchise",
+                "Film: Frozen Fever",
+                "2015",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Short films",
+                "Character: Elsa",
+                "Character: Anna",
+                "Birthdays",
+                "Celebrations"
+            ]
+        }
     },
     {
         "id": "film_15147",
@@ -505,8 +1306,39 @@ module.exports = [
             "Film: Frozen Fever",
             "2015",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Frozen_Fever"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Frozen_Fever",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Short films",
+            "Character: Elsa",
+            "Snowgies",
+            "Snowmen",
+            "Sneezing",
+            "Magic"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen Fever",
+                "Frozen franchise",
+                "Film: Frozen Fever",
+                "2015",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Short films",
+                "Character: Elsa",
+                "Snowgies",
+                "Snowmen",
+                "Sneezing",
+                "Magic"
+            ]
+        }
     },
     {
         "id": "film_15148",
@@ -527,8 +1359,34 @@ module.exports = [
             "Film: Frozen Fever",
             "2015",
             "Release",
-            "Source: https://en.wikipedia.org/wiki/Frozen_Fever"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Frozen_Fever",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Short films",
+            "Related film: Cinderella (2015 film)",
+            "Theatrical releases",
+            "Accompanying shorts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen Fever",
+                "Frozen franchise",
+                "Film: Frozen Fever",
+                "2015",
+                "Release",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Short films",
+                "Theatrical releases",
+                "Accompanying shorts"
+            ]
+        }
     },
     {
         "id": "film_15149",
@@ -549,8 +1407,45 @@ module.exports = [
             "Film: Olaf’s Frozen Adventure",
             "2017",
             "Storyline",
-            "Source: https://d23.com/josh-gad-olafs-frozen-adventure-filmmakers-celebrate-season/"
-        ]
+            "Source: https://d23.com/josh-gad-olafs-frozen-adventure-filmmakers-celebrate-season/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Short films",
+            "Christmas",
+            "Christmas films",
+            "Holiday specials",
+            "Character: Olaf",
+            "Character: Anna",
+            "Character: Elsa",
+            "Location: Arendelle",
+            "Holiday traditions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Olaf’s Frozen Adventure",
+                "Frozen franchise",
+                "Film: Olaf’s Frozen Adventure",
+                "2017",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Short films",
+                "Christmas",
+                "Christmas films",
+                "Holiday specials",
+                "Character: Olaf",
+                "Character: Anna",
+                "Character: Elsa",
+                "Location: Arendelle",
+                "Holiday traditions"
+            ]
+        }
     },
     {
         "id": "film_15150",
@@ -571,8 +1466,50 @@ module.exports = [
             "Film: Olaf’s Frozen Adventure",
             "2017",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Olaf%27s_Frozen_Adventure"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Olaf%27s_Frozen_Adventure",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Short films",
+            "Christmas",
+            "Christmas films",
+            "Holiday specials",
+            "Character: Olaf",
+            "Song: That Time of Year",
+            "Holiday traditions",
+            "Christmas music",
+            "Film songs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Olaf’s Frozen Adventure",
+                "Frozen franchise",
+                "Film: Olaf’s Frozen Adventure",
+                "2017",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Short films",
+                "Christmas",
+                "Christmas films",
+                "Holiday specials",
+                "Character: Olaf",
+                "Holiday traditions",
+                "Christmas music",
+                "Film songs"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s",
+                "Christmas music"
+            ]
+        }
     },
     {
         "id": "film_15151",
@@ -593,8 +1530,42 @@ module.exports = [
             "Film: Olaf’s Frozen Adventure",
             "2017",
             "Release",
-            "Source: https://en.wikipedia.org/wiki/Olaf%27s_Frozen_Adventure"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Olaf%27s_Frozen_Adventure",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Short films",
+            "Christmas",
+            "Christmas films",
+            "Holiday specials",
+            "Related film: Coco",
+            "Pixar",
+            "Theatrical releases",
+            "Accompanying shorts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Olaf’s Frozen Adventure",
+                "Frozen franchise",
+                "Film: Olaf’s Frozen Adventure",
+                "2017",
+                "Release",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Short films",
+                "Christmas",
+                "Christmas films",
+                "Holiday specials",
+                "Pixar",
+                "Theatrical releases",
+                "Accompanying shorts"
+            ]
+        }
     },
     {
         "id": "film_15152",
@@ -615,8 +1586,37 @@ module.exports = [
             "Film: Myth: A Frozen Tale",
             "2019",
             "Storyline",
-            "Source: https://www.disneyplus.com/en-gb/browse/entity-43f22270-b233-484c-bf5f-3e188571d2b3"
-        ]
+            "Source: https://www.disneyplus.com/en-gb/browse/entity-43f22270-b233-484c-bf5f-3e188571d2b3",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Short films",
+            "Virtual reality",
+            "Elemental spirits",
+            "Bedtime stories",
+            "Narrative framing"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Myth: A Frozen Tale",
+                "Frozen franchise",
+                "Film: Myth: A Frozen Tale",
+                "2019",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Short films",
+                "Virtual reality",
+                "Elemental spirits",
+                "Bedtime stories",
+                "Narrative framing"
+            ]
+        }
     },
     {
         "id": "film_15153",
@@ -637,8 +1637,34 @@ module.exports = [
             "Film: Myth: A Frozen Tale",
             "2019",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Myth:_A_Frozen_Tale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Myth:_A_Frozen_Tale",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Short films",
+            "Virtual reality",
+            "Director: Jeff Gipson",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Myth: A Frozen Tale",
+                "Frozen franchise",
+                "Film: Myth: A Frozen Tale",
+                "2019",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Short films",
+                "Virtual reality",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_15154",
@@ -659,8 +1685,36 @@ module.exports = [
             "Film: Once Upon a Snowman",
             "2020",
             "Storyline",
-            "Source: https://d23.com/a-to-z/once-upon-a-snowman/"
-        ]
+            "Source: https://d23.com/a-to-z/once-upon-a-snowman/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2020s",
+            "Short films",
+            "Character: Olaf",
+            "Identity",
+            "Origin stories",
+            "Snowmen"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Once Upon a Snowman",
+                "Frozen franchise",
+                "Film: Once Upon a Snowman",
+                "2020",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2020s",
+                "Short films",
+                "Identity",
+                "Origin stories",
+                "Snowmen"
+            ]
+        }
     },
     {
         "id": "film_15155",
@@ -681,8 +1735,36 @@ module.exports = [
             "Film: Once Upon a Snowman",
             "2020",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Once_Upon_a_Snowman"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Once_Upon_a_Snowman",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2020s",
+            "Short films",
+            "Character: Olaf",
+            "Character: Oaken",
+            "Shopkeepers",
+            "Noses"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Once Upon a Snowman",
+                "Frozen franchise",
+                "Film: Once Upon a Snowman",
+                "2020",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2020s",
+                "Short films",
+                "Character: Olaf",
+                "Shopkeepers",
+                "Noses"
+            ]
+        }
     },
     {
         "id": "film_15156",
@@ -703,7 +1785,43 @@ module.exports = [
             "Film: LEGO Frozen: Operation Puffins",
             "2025",
             "Storyline",
-            "Source: https://www.disneyplus.com/en-gb/browse/entity-bd54d1d3-5c5a-4c7d-a755-5b530e460285"
+            "Source: https://www.disneyplus.com/en-gb/browse/entity-bd54d1d3-5c5a-4c7d-a755-5b530e460285",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2020s",
+            "Short films",
+            "LEGO",
+            "Animated specials",
+            "Character: Duke of Weselton",
+            "Location: Arendelle",
+            "Puffins",
+            "Birds"
+        ],
+        "quizSelection": {
+            "Film": [
+                "LEGO Frozen: Operation Puffins",
+                "Frozen franchise",
+                "Film: LEGO Frozen: Operation Puffins",
+                "2025",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2020s",
+                "Short films",
+                "LEGO",
+                "Animated specials",
+                "Character: Duke of Weselton",
+                "Location: Arendelle",
+                "Puffins",
+                "Birds"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15132"
         ]
     },
     {
@@ -725,8 +1843,42 @@ module.exports = [
             "Film: Frozen",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Frozen_(2013_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Frozen_(2013_film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Character: Sven",
+            "Character: Kristoff",
+            "Reindeer",
+            "Animal characters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen",
+                "Frozen franchise",
+                "Film: Frozen",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "Character: Kristoff",
+                "Reindeer",
+                "Animal characters"
+            ]
+        }
     },
     {
         "id": "film_15301",
@@ -747,8 +1899,42 @@ module.exports = [
             "Film: Frozen",
             "2013",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Frozen_(2013_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Frozen_(2013_film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Character: Oaken",
+            "Actor: Chris Williams",
+            "Shopkeepers",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen",
+                "Frozen franchise",
+                "Film: Frozen",
+                "2013",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "Character: Oaken",
+                "Shopkeepers",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15302",
@@ -769,7 +1955,44 @@ module.exports = [
             "Film: Frozen",
             "2013",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Frozen_(2013_film)"
+            "Source: https://en.wikipedia.org/wiki/Frozen_(2013_film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Character: Grand Pabbie",
+            "Actor: Ciarán Hinds",
+            "Trolls",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen",
+                "Frozen franchise",
+                "Film: Frozen",
+                "2013",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "Character: Grand Pabbie",
+                "Trolls",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15126"
         ]
     },
     {
@@ -791,7 +2014,52 @@ module.exports = [
             "Film: Frozen",
             "2013",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Frozen_(2013_film)"
+            "Source: https://en.wikipedia.org/wiki/Frozen_(2013_film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Artist: Demi Lovato",
+            "Song: Let It Go",
+            "Pop versions",
+            "End credits",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen",
+                "Frozen franchise",
+                "Film: Frozen",
+                "2013",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "Song: Let It Go",
+                "Pop versions",
+                "End credits",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s",
+                "Song: Let It Go"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15135"
         ]
     },
     {
@@ -813,7 +2081,46 @@ module.exports = [
             "Film: Frozen",
             "2013",
             "Awards",
-            "Source: https://www.oscars.org/oscars/ceremonies/2014"
+            "Source: https://www.oscars.org/oscars/ceremonies/2014",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Academy Awards",
+            "2014",
+            "Animated Feature Film",
+            "Original Song",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen",
+                "Frozen franchise",
+                "Film: Frozen",
+                "2013",
+                "Awards",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "Academy Awards",
+                "2014",
+                "Original Song",
+                "Award winners"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15135"
         ]
     },
     {
@@ -835,8 +2142,43 @@ module.exports = [
             "Film: Frozen II",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Frozen_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Frozen_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Character: Nokk",
+            "Horses",
+            "Water spirits",
+            "Elemental spirits"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen II",
+                "Frozen franchise",
+                "Film: Frozen II",
+                "2019",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "Character: Nokk",
+                "Horses",
+                "Water spirits",
+                "Elemental spirits"
+            ]
+        }
     },
     {
         "id": "film_15306",
@@ -857,7 +2199,44 @@ module.exports = [
             "Film: Frozen II",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Frozen_2"
+            "Source: https://en.wikipedia.org/wiki/Frozen_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Character: Yelena",
+            "People: Northuldra",
+            "Location: Enchanted Forest",
+            "Leadership"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen II",
+                "Frozen franchise",
+                "Film: Frozen II",
+                "2019",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "People: Northuldra",
+                "Location: Enchanted Forest",
+                "Leadership"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15307"
         ]
     },
     {
@@ -879,7 +2258,44 @@ module.exports = [
             "Film: Frozen II",
             "2019",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Frozen_2"
+            "Source: https://en.wikipedia.org/wiki/Frozen_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Character: Yelena",
+            "Actor: Martha Plimpton",
+            "People: Northuldra",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen II",
+                "Frozen franchise",
+                "Film: Frozen II",
+                "2019",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "Character: Yelena",
+                "People: Northuldra",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15306"
         ]
     },
     {
@@ -901,8 +2317,49 @@ module.exports = [
             "Film: Frozen II",
             "2019",
             "Music",
-            "Source: https://www.vanityfair.com/hollywood/2019/12/little-gold-men-frozen-2-songs"
-        ]
+            "Source: https://www.vanityfair.com/hollywood/2019/12/little-gold-men-frozen-2-songs",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Artist: Aurora",
+            "Character: Elsa",
+            "Norwegian music",
+            "Vocal performances",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen II",
+                "Frozen franchise",
+                "Film: Frozen II",
+                "2019",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "Character: Elsa",
+                "Norwegian music",
+                "Vocal performances",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_15309",
@@ -923,8 +2380,48 @@ module.exports = [
             "Film: Frozen II",
             "2019",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Frozen_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Frozen_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Musical films",
+            "Fantasy films",
+            "Family films",
+            "Artist: Kacey Musgraves",
+            "Song: All Is Found",
+            "End credits",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen II",
+                "Frozen franchise",
+                "Film: Frozen II",
+                "2019",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Musical films",
+                "Fantasy films",
+                "Family films",
+                "Song: All Is Found",
+                "End credits",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s",
+                "Song: All Is Found"
+            ]
+        }
     },
     {
         "id": "film_15310",
@@ -945,8 +2442,43 @@ module.exports = [
             "Film: Frozen Fever",
             "2015",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Frozen_Fever"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Frozen_Fever",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Short films",
+            "Song: Making Today a Perfect Day",
+            "Character: Elsa",
+            "Character: Anna",
+            "Birthdays",
+            "Film songs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Frozen Fever",
+                "Frozen franchise",
+                "Film: Frozen Fever",
+                "2015",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Short films",
+                "Character: Elsa",
+                "Character: Anna",
+                "Birthdays",
+                "Film songs"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_15311",
@@ -967,8 +2499,49 @@ module.exports = [
             "Film: Olaf’s Frozen Adventure",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Olaf%27s_Frozen_Adventure"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Olaf%27s_Frozen_Adventure",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Short films",
+            "Christmas",
+            "Christmas films",
+            "Holiday specials",
+            "Character: Olaf",
+            "Character: Anna",
+            "Character: Elsa",
+            "Childhood",
+            "Gifts",
+            "Drawings",
+            "Holiday traditions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Olaf’s Frozen Adventure",
+                "Frozen franchise",
+                "Film: Olaf’s Frozen Adventure",
+                "2017",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Short films",
+                "Christmas",
+                "Christmas films",
+                "Holiday specials",
+                "Character: Olaf",
+                "Character: Anna",
+                "Character: Elsa",
+                "Childhood",
+                "Gifts",
+                "Drawings",
+                "Holiday traditions"
+            ]
+        }
     },
     {
         "id": "film_15312",
@@ -989,8 +2562,54 @@ module.exports = [
             "Film: Olaf’s Frozen Adventure",
             "2017",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Olaf%27s_Frozen_Adventure"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Olaf%27s_Frozen_Adventure",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Short films",
+            "Christmas",
+            "Christmas films",
+            "Holiday specials",
+            "Song: When We’re Together",
+            "Character: Olaf",
+            "Character: Anna",
+            "Character: Elsa",
+            "Reunions",
+            "Christmas music",
+            "Film songs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Olaf’s Frozen Adventure",
+                "Frozen franchise",
+                "Film: Olaf’s Frozen Adventure",
+                "2017",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Short films",
+                "Christmas",
+                "Christmas films",
+                "Holiday specials",
+                "Character: Olaf",
+                "Character: Anna",
+                "Character: Elsa",
+                "Reunions",
+                "Christmas music",
+                "Film songs"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s",
+                "Christmas music"
+            ]
+        }
     },
     {
         "id": "film_15313",
@@ -1011,7 +2630,38 @@ module.exports = [
             "Film: Myth: A Frozen Tale",
             "2019",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Myth:_A_Frozen_Tale"
+            "Source: https://en.wikipedia.org/wiki/Myth:_A_Frozen_Tale",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Short films",
+            "Virtual reality",
+            "Actor: Evan Rachel Wood",
+            "Narration",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Myth: A Frozen Tale",
+                "Frozen franchise",
+                "Film: Myth: A Frozen Tale",
+                "2019",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Short films",
+                "Virtual reality",
+                "Narration",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15143"
         ]
     },
     {
@@ -1033,8 +2683,41 @@ module.exports = [
             "Film: Myth: A Frozen Tale",
             "2019",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Myth:_A_Frozen_Tale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Myth:_A_Frozen_Tale",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2010s",
+            "Short films",
+            "Virtual reality",
+            "Composer: Joseph Trapanese",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Myth: A Frozen Tale",
+                "Frozen franchise",
+                "Film: Myth: A Frozen Tale",
+                "2019",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2010s",
+                "Short films",
+                "Virtual reality",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_15315",
@@ -1055,8 +2738,37 @@ module.exports = [
             "Film: Once Upon a Snowman",
             "2020",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Once_Upon_a_Snowman"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Once_Upon_a_Snowman",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2020s",
+            "Short films",
+            "Character: Olaf",
+            "Sausages",
+            "Noses",
+            "Food"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Once Upon a Snowman",
+                "Frozen franchise",
+                "Film: Once Upon a Snowman",
+                "2020",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2020s",
+                "Short films",
+                "Character: Olaf",
+                "Sausages",
+                "Noses",
+                "Food"
+            ]
+        }
     },
     {
         "id": "film_15316",
@@ -1077,8 +2789,36 @@ module.exports = [
             "Film: Once Upon a Snowman",
             "2020",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Once_Upon_a_Snowman"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Once_Upon_a_Snowman",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2020s",
+            "Short films",
+            "Director: Dan Abraham",
+            "Director: Trent Correy",
+            "Co-directors",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Once Upon a Snowman",
+                "Frozen franchise",
+                "Film: Once Upon a Snowman",
+                "2020",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2020s",
+                "Short films",
+                "Director: Trent Correy",
+                "Co-directors",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_15317",
@@ -1099,7 +2839,40 @@ module.exports = [
             "Film: LEGO Frozen: Operation Puffins",
             "2025",
             "Storyline",
-            "Source: https://www.disneyplus.com/browse/entity-bd54d1d3-5c5a-4c7d-a755-5b530e460285"
-        ]
+            "Source: https://www.disneyplus.com/browse/entity-bd54d1d3-5c5a-4c7d-a755-5b530e460285",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "2020s",
+            "Short films",
+            "LEGO",
+            "Animated specials",
+            "Character: Anna",
+            "Character: Elsa",
+            "Castles",
+            "Home improvements"
+        ],
+        "quizSelection": {
+            "Film": [
+                "LEGO Frozen: Operation Puffins",
+                "Frozen franchise",
+                "Film: LEGO Frozen: Operation Puffins",
+                "2025",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "2020s",
+                "Short films",
+                "LEGO",
+                "Animated specials",
+                "Character: Anna",
+                "Character: Elsa",
+                "Castles",
+                "Home improvements"
+            ]
+        }
     }
 ];
