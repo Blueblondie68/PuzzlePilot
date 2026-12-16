@@ -21,8 +21,37 @@ module.exports = [
             "Film: Dolphin Tale",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Character: Sawyer Nelson",
+            "Animal: Winter",
+            "Dolphins",
+            "Crab traps",
+            "Marine animal rescue"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale",
+                "2011",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Character: Sawyer Nelson",
+                "Animal: Winter",
+                "Dolphins",
+                "Crab traps",
+                "Marine animal rescue"
+            ]
+        }
     },
     {
         "id": "film_14236",
@@ -43,8 +72,36 @@ module.exports = [
             "Film: Dolphin Tale",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Character: Hazel Haskett",
+            "Animal: Winter",
+            "Dolphins",
+            "Naming animals",
+            "Marine animal rescue"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale",
+                "2011",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Animal: Winter",
+                "Dolphins",
+                "Naming animals",
+                "Marine animal rescue"
+            ]
+        }
     },
     {
         "id": "film_14237",
@@ -65,8 +122,33 @@ module.exports = [
             "Film: Dolphin Tale",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Animal character: Rufus",
+            "Pelicans",
+            "Birds"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale",
+                "2011",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Animal character: Rufus",
+                "Pelicans",
+                "Birds"
+            ]
+        }
     },
     {
         "id": "film_14238",
@@ -87,8 +169,37 @@ module.exports = [
             "Film: Dolphin Tale",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Animal: Winter",
+            "Dolphins",
+            "Swimming",
+            "Spine",
+            "Rehabilitation"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale",
+                "2011",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Animal: Winter",
+                "Dolphins",
+                "Swimming",
+                "Spine",
+                "Rehabilitation"
+            ]
+        }
     },
     {
         "id": "film_14239",
@@ -109,8 +220,36 @@ module.exports = [
             "Film: Dolphin Tale",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Character: Sawyer Nelson",
+            "Character: Kyle",
+            "Swimming",
+            "Olympics",
+            "Sporting ambitions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale",
+                "2011",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Character: Sawyer Nelson",
+                "Character: Kyle",
+                "Olympics",
+                "Sporting ambitions"
+            ]
+        }
     },
     {
         "id": "film_14240",
@@ -131,8 +270,34 @@ module.exports = [
             "Film: Dolphin Tale",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Character: Kyle",
+            "Character: Donovan Peck",
+            "Swimming races",
+            "Fundraising"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale",
+                "2011",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Character: Kyle",
+                "Swimming races",
+                "Fundraising"
+            ]
+        }
     },
     {
         "id": "film_14241",
@@ -153,8 +318,35 @@ module.exports = [
             "Film: Dolphin Tale",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Marine aquariums",
+            "Hurricanes",
+            "Storm damage",
+            "Financial difficulties"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale",
+                "2011",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Marine aquariums",
+                "Hurricanes",
+                "Storm damage",
+                "Financial difficulties"
+            ]
+        }
     },
     {
         "id": "film_14242",
@@ -175,8 +367,36 @@ module.exports = [
             "Film: Dolphin Tale",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Character: Sawyer Nelson",
+            "Animal: Winter",
+            "Event: Save Winter Day",
+            "Fundraising",
+            "Marine aquariums"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale",
+                "2011",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Character: Sawyer Nelson",
+                "Animal: Winter",
+                "Fundraising",
+                "Marine aquariums"
+            ]
+        }
     },
     {
         "id": "film_14243",
@@ -196,9 +416,33 @@ module.exports = [
             "Dolphin Tale franchise",
             "Film: Dolphin Tale",
             "2011",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale",
+            "Cast",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Character: Cameron McCarthy",
+            "Actor: Morgan Freeman",
+            "Prosthetics"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale",
+                "2011",
+                "Cast",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Character: Cameron McCarthy",
+                "Prosthetics"
+            ]
+        }
     },
     {
         "id": "film_14244",
@@ -218,9 +462,33 @@ module.exports = [
             "Dolphin Tale franchise",
             "Film: Dolphin Tale",
             "2011",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale",
+            "Cast",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Character: Lorraine Nelson",
+            "Actor: Ashley Judd",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale",
+                "2011",
+                "Cast",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Character: Lorraine Nelson",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_14245",
@@ -240,9 +508,33 @@ module.exports = [
             "Dolphin Tale franchise",
             "Film: Dolphin Tale",
             "2011",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale",
+            "Cast",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Character: Clay Haskett",
+            "Actor: Harry Connick Jr.",
+            "Veterinarians"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale",
+                "2011",
+                "Cast",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Character: Clay Haskett",
+                "Veterinarians"
+            ]
+        }
     },
     {
         "id": "film_14246",
@@ -263,8 +555,37 @@ module.exports = [
             "Film: Dolphin Tale",
             "2011",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Composer: Mark Isham",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale",
+                "2011",
+                "Music",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_14247",
@@ -285,8 +606,37 @@ module.exports = [
             "Film: Dolphin Tale",
             "2011",
             "Awards",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Organisation: Humane Society of the United States",
+            "Genesis Awards",
+            "Feature Film",
+            "Nominations",
+            "Animal welfare"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale",
+                "2011",
+                "Awards",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Organisation: Humane Society of the United States",
+                "Genesis Awards",
+                "Feature Film",
+                "Nominations",
+                "Animal welfare"
+            ]
+        }
     },
     {
         "id": "film_14248",
@@ -307,8 +657,36 @@ module.exports = [
             "Film: Dolphin Tale 2",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale_2",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Animal: Panama",
+            "Animal: Winter",
+            "Dolphins",
+            "Companionship",
+            "Animal deaths"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale 2",
+                "2014",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Animal: Winter",
+                "Dolphins",
+                "Companionship",
+                "Animal deaths"
+            ]
+        }
     },
     {
         "id": "film_14249",
@@ -329,8 +707,37 @@ module.exports = [
             "Film: Dolphin Tale 2",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale_2",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Character: George Hatton",
+            "Animal: Winter",
+            "Marine aquariums",
+            "Inspections",
+            "Companionship"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale 2",
+                "2014",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Character: George Hatton",
+                "Animal: Winter",
+                "Marine aquariums",
+                "Inspections",
+                "Companionship"
+            ]
+        }
     },
     {
         "id": "film_14250",
@@ -351,8 +758,37 @@ module.exports = [
             "Film: Dolphin Tale 2",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale_2",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Animal: Mandy",
+            "Animal: Winter",
+            "Dolphins",
+            "Rehabilitation",
+            "Release into the wild"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale 2",
+                "2014",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Animal: Mandy",
+                "Animal: Winter",
+                "Dolphins",
+                "Rehabilitation",
+                "Release into the wild"
+            ]
+        }
     },
     {
         "id": "film_14251",
@@ -373,8 +809,37 @@ module.exports = [
             "Film: Dolphin Tale 2",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale_2",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Animal character: Rufus",
+            "Animal: Mavis",
+            "Sea turtles",
+            "Pelicans",
+            "Animal companionship"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale 2",
+                "2014",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Animal character: Rufus",
+                "Animal: Mavis",
+                "Sea turtles",
+                "Pelicans",
+                "Animal companionship"
+            ]
+        }
     },
     {
         "id": "film_14252",
@@ -395,8 +860,35 @@ module.exports = [
             "Film: Dolphin Tale 2",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale_2",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Character: Sawyer Nelson",
+            "Marine research",
+            "Research programmes",
+            "Career opportunities"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale 2",
+                "2014",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Character: Sawyer Nelson",
+                "Marine research",
+                "Research programmes",
+                "Career opportunities"
+            ]
+        }
     },
     {
         "id": "film_14253",
@@ -416,9 +908,37 @@ module.exports = [
             "Dolphin Tale franchise",
             "Film: Dolphin Tale 2",
             "2014",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale_2",
+            "Cameos",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Person: Bethany Hamilton",
+            "Character: Sawyer Nelson",
+            "Animal: Winter",
+            "Surfing",
+            "Swimming"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale 2",
+                "2014",
+                "Cameos",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Character: Sawyer Nelson",
+                "Animal: Winter",
+                "Surfing",
+                "Swimming"
+            ]
+        }
     },
     {
         "id": "film_14254",
@@ -439,8 +959,37 @@ module.exports = [
             "Film: Dolphin Tale 2",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale_2",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Animal: Hope",
+            "Dolphins",
+            "Marine animal rescue",
+            "Hunting skills",
+            "Animal rehabilitation"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale 2",
+                "2014",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Animal: Hope",
+                "Dolphins",
+                "Marine animal rescue",
+                "Hunting skills",
+                "Animal rehabilitation"
+            ]
+        }
     },
     {
         "id": "film_14255",
@@ -461,8 +1010,37 @@ module.exports = [
             "Film: Dolphin Tale 2",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale_2",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Animal: Winter",
+            "Animal: Hope",
+            "Dolphins",
+            "Prosthetic tails",
+            "Animal introductions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale 2",
+                "2014",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Animal: Winter",
+                "Animal: Hope",
+                "Dolphins",
+                "Prosthetic tails",
+                "Animal introductions"
+            ]
+        }
     },
     {
         "id": "film_14256",
@@ -483,8 +1061,37 @@ module.exports = [
             "Film: Dolphin Tale 2",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale_2",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Character: Hazel Haskett",
+            "Character: Sawyer Nelson",
+            "Balloons",
+            "Farewells",
+            "Endings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale 2",
+                "2014",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Character: Hazel Haskett",
+                "Character: Sawyer Nelson",
+                "Balloons",
+                "Farewells",
+                "Endings"
+            ]
+        }
     },
     {
         "id": "film_14257",
@@ -504,8 +1111,33 @@ module.exports = [
             "Dolphin Tale franchise",
             "Film: Dolphin Tale 2",
             "2014",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale_2"
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale_2",
+            "Cast",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Character: Hazel Haskett",
+            "Actor: Cozi Zuehlsdorff"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale 2",
+                "2014",
+                "Cast",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Character: Hazel Haskett"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14811"
         ]
     },
     {
@@ -527,7 +1159,36 @@ module.exports = [
             "Film: Dolphin Tale 2",
             "2014",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale_2"
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale_2",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Director: Charles Martin Smith",
+            "Screenwriter: Charles Martin Smith",
+            "Direction",
+            "Screenplays"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale 2",
+                "2014",
+                "Production",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Direction",
+                "Screenplays"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14806",
+            "film_14807"
         ]
     },
     {
@@ -549,8 +1210,37 @@ module.exports = [
             "Film: Dolphin Tale 2",
             "2014",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale_2",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Composer: Rachel Portman",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale 2",
+                "2014",
+                "Music",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_14800",
@@ -571,8 +1261,37 @@ module.exports = [
             "Film: Dolphin Tale",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Character: Sawyer Nelson",
+            "Character: Cameron McCarthy",
+            "Veterans’ hospitals",
+            "Prosthetics",
+            "First meetings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale",
+                "2011",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Character: Sawyer Nelson",
+                "Character: Cameron McCarthy",
+                "Veterans’ hospitals",
+                "Prosthetics",
+                "First meetings"
+            ]
+        }
     },
     {
         "id": "film_14801",
@@ -593,8 +1312,35 @@ module.exports = [
             "Film: Dolphin Tale",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Marine aquariums",
+            "Real estate developers",
+            "Fundraising",
+            "Endings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale",
+                "2011",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Marine aquariums",
+                "Real estate developers",
+                "Fundraising",
+                "Endings"
+            ]
+        }
     },
     {
         "id": "film_14802",
@@ -615,8 +1361,36 @@ module.exports = [
             "Film: Dolphin Tale",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Character: Cameron McCarthy",
+            "Animal: Winter",
+            "Winter’s Gel",
+            "Prosthetics",
+            "Skin protection"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale",
+                "2011",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Character: Cameron McCarthy",
+                "Animal: Winter",
+                "Prosthetics",
+                "Skin protection"
+            ]
+        }
     },
     {
         "id": "film_14803",
@@ -637,8 +1411,32 @@ module.exports = [
             "Film: Dolphin Tale",
             "2011",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Character: Sawyer Nelson",
+            "Actor: Nathan Gamble",
+            "Marine animal rescue"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale",
+                "2011",
+                "Cast",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Character: Sawyer Nelson",
+                "Marine animal rescue"
+            ]
+        }
     },
     {
         "id": "film_14804",
@@ -659,8 +1457,36 @@ module.exports = [
             "Film: Dolphin Tale",
             "2011",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Character: Reed Haskett",
+            "Character: Clay Haskett",
+            "Character: Hazel Haskett",
+            "Actor: Kris Kristofferson",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale",
+                "2011",
+                "Cast",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Character: Reed Haskett",
+                "Character: Clay Haskett",
+                "Character: Hazel Haskett",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_14805",
@@ -681,8 +1507,34 @@ module.exports = [
             "Film: Dolphin Tale",
             "2011",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Character: Kyle",
+            "Character: Sawyer Nelson",
+            "Actor: Austin Stowell",
+            "Swimming"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale",
+                "2011",
+                "Cast",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Character: Kyle",
+                "Character: Sawyer Nelson",
+                "Swimming"
+            ]
+        }
     },
     {
         "id": "film_14806",
@@ -703,7 +1555,33 @@ module.exports = [
             "Film: Dolphin Tale",
             "2011",
             "Production",
-            "Source: https://watch.afi.com/movie/dolphin-tale"
+            "Source: https://watch.afi.com/movie/dolphin-tale",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Director: Charles Martin Smith",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale",
+                "2011",
+                "Production",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Direction"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14258",
+            "film_14807"
         ]
     },
     {
@@ -725,7 +1603,38 @@ module.exports = [
             "Film: Dolphin Tale 2",
             "2014",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale_2"
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale_2",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Character: George Hatton",
+            "Actor: Charles Martin Smith",
+            "Director: Charles Martin Smith",
+            "Inspections",
+            "Filmmaker appearances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale 2",
+                "2014",
+                "Cast",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Character: George Hatton",
+                "Inspections",
+                "Filmmaker appearances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14258",
+            "film_14806"
         ]
     },
     {
@@ -747,8 +1656,36 @@ module.exports = [
             "Film: Dolphin Tale 2",
             "2014",
             "Filming locations",
-            "Source: https://www.americanhumane.org/production/dolphin-tale-2/"
-        ]
+            "Source: https://www.americanhumane.org/production/dolphin-tale-2/",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Clearwater Marine Aquarium",
+            "Clearwater",
+            "Florida",
+            "United States",
+            "Marine aquariums"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale 2",
+                "2014",
+                "Filming locations",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Clearwater",
+                "Florida",
+                "United States",
+                "Marine aquariums"
+            ]
+        }
     },
     {
         "id": "film_14809",
@@ -769,8 +1706,36 @@ module.exports = [
             "Film: Dolphin Tale 2",
             "2014",
             "Production",
-            "Source: https://www.americanhumane.org/production/dolphin-tale-2/"
-        ]
+            "Source: https://www.americanhumane.org/production/dolphin-tale-2/",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Animal: Hope",
+            "Animal: Winter",
+            "Dolphins",
+            "Animal performers",
+            "Marine animal rescue"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale 2",
+                "2014",
+                "Production",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Animal: Winter",
+                "Dolphins",
+                "Animal performers",
+                "Marine animal rescue"
+            ]
+        }
     },
     {
         "id": "film_14810",
@@ -791,8 +1756,40 @@ module.exports = [
             "Film: Dolphin Tale 2",
             "2014",
             "Music",
-            "Source: https://www.imdb.com/title/tt2978462/soundtrack/"
-        ]
+            "Source: https://www.imdb.com/title/tt2978462/soundtrack/",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Artist: Gavin DeGraw",
+            "Song: You Got Me",
+            "Film songs",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale 2",
+                "2014",
+                "Music",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Song: You Got Me",
+                "Film songs",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s",
+                "Song: You Got Me"
+            ]
+        }
     },
     {
         "id": "film_14811",
@@ -813,7 +1810,45 @@ module.exports = [
             "Film: Dolphin Tale 2",
             "2014",
             "Music",
-            "Source: https://www.imdb.com/title/tt2978462/soundtrack/"
+            "Source: https://www.imdb.com/title/tt2978462/soundtrack/",
+            "Film",
+            "Family films",
+            "Drama films",
+            "2010s",
+            "Films inspired by real events",
+            "Artist: Cozi Zuehlsdorff",
+            "Songwriter: Eric Berdon",
+            "Song: Brave Souls",
+            "Songwriting",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dolphin Tale",
+                "Dolphin Tale franchise",
+                "Film: Dolphin Tale 2",
+                "2014",
+                "Music",
+                "Film",
+                "Family films",
+                "Drama films",
+                "2010s",
+                "Films inspired by real events",
+                "Songwriter: Eric Berdon",
+                "Song: Brave Souls",
+                "Songwriting",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s",
+                "Songwriter: Eric Berdon",
+                "Song: Brave Souls"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14257"
         ]
     }
 ];
