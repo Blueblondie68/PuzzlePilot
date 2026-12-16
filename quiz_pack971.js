@@ -21,8 +21,38 @@ module.exports = [
             "Film: Ice Age",
             "2002",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age_(2002_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ice_Age_(2002_film)",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Character: Roshan",
+            "Human infants",
+            "Family reunions",
+            "Rescue journeys"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age",
+                "Ice Age franchise",
+                "Film: Ice Age",
+                "2002",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Human infants",
+                "Family reunions",
+                "Rescue journeys"
+            ]
+        }
     },
     {
         "id": "film_15906",
@@ -43,7 +73,42 @@ module.exports = [
             "Film: Ice Age",
             "2002",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age_(2002_film)"
+            "Source: https://en.wikipedia.org/wiki/Ice_Age_(2002_film)",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Character: Soto",
+            "Character: Diego",
+            "Sabre-toothed cats",
+            "Pack leaders",
+            "Villains"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age",
+                "Ice Age franchise",
+                "Film: Ice Age",
+                "2002",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Character: Diego",
+                "Sabre-toothed cats",
+                "Pack leaders",
+                "Villains"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15937"
         ]
     },
     {
@@ -65,8 +130,38 @@ module.exports = [
             "Film: Ice Age",
             "2002",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age_(2002_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ice_Age_(2002_film)",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Character: Manny",
+            "Actor: Ray Romano",
+            "Woolly mammoths",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age",
+                "Ice Age franchise",
+                "Film: Ice Age",
+                "2002",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Character: Manny",
+                "Woolly mammoths",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15908",
@@ -87,7 +182,41 @@ module.exports = [
             "Film: Ice Age",
             "2002",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age_(2002_film)"
+            "Source: https://en.wikipedia.org/wiki/Ice_Age_(2002_film)",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Character: Sid",
+            "Actor: John Leguizamo",
+            "Ground sloths",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age",
+                "Ice Age franchise",
+                "Film: Ice Age",
+                "2002",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Character: Sid",
+                "Ground sloths",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15939",
+            "film_16471"
         ]
     },
     {
@@ -109,8 +238,44 @@ module.exports = [
             "Film: Ice Age",
             "2002",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age_(2002_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ice_Age_(2002_film)",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Composer: David Newman",
+            "Film scores",
+            "Film music",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age",
+                "Ice Age franchise",
+                "Film: Ice Age",
+                "2002",
+                "Music",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Film scores",
+                "Film music",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_15910",
@@ -131,8 +296,40 @@ module.exports = [
             "Film: Ice Age",
             "2002",
             "Awards",
-            "Source: https://www.oscars.org/oscars/ceremonies/2003"
-        ]
+            "Source: https://www.oscars.org/oscars/ceremonies/2003",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Academy Awards",
+            "2003",
+            "75th Academy Awards",
+            "Animated Feature Film",
+            "Film awards",
+            "Award nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age",
+                "Ice Age franchise",
+                "Film: Ice Age",
+                "2002",
+                "Awards",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Blue Sky Studios",
+                "Academy Awards",
+                "2003",
+                "75th Academy Awards",
+                "Film awards",
+                "Award nominations"
+            ]
+        }
     },
     {
         "id": "film_15911",
@@ -153,8 +350,42 @@ module.exports = [
             "Film: Ice Age: The Meltdown",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age:_The_Meltdown"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_The_Meltdown",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Ellie",
+            "Opossums",
+            "Woolly mammoths",
+            "Adoption",
+            "Identity"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age: The Meltdown",
+                "Ice Age franchise",
+                "Film: Ice Age: The Meltdown",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Ellie",
+                "Woolly mammoths",
+                "Adoption",
+                "Identity"
+            ]
+        }
     },
     {
         "id": "film_15912",
@@ -175,7 +406,45 @@ module.exports = [
             "Film: Ice Age: The Meltdown",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age:_The_Meltdown"
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_The_Meltdown",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Ellie",
+            "Character: Crash",
+            "Character: Eddie",
+            "Opossums",
+            "Adoption",
+            "Sibling relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age: The Meltdown",
+                "Ice Age franchise",
+                "Film: Ice Age: The Meltdown",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Ellie",
+                "Opossums",
+                "Adoption",
+                "Sibling relationships"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15913"
         ]
     },
     {
@@ -197,7 +466,42 @@ module.exports = [
             "Film: Ice Age: The Meltdown",
             "2006",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age:_The_Meltdown"
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_The_Meltdown",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Ellie",
+            "Actor: Queen Latifah",
+            "Woolly mammoths",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age: The Meltdown",
+                "Ice Age franchise",
+                "Film: Ice Age: The Meltdown",
+                "2006",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Ellie",
+                "Woolly mammoths",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15912"
         ]
     },
     {
@@ -219,8 +523,42 @@ module.exports = [
             "Film: Ice Age: Dawn of the Dinosaurs",
             "2009",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Dawn_of_the_Dinosaurs"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Dawn_of_the_Dinosaurs",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Sid",
+            "Dinosaurs",
+            "Underground worlds",
+            "Rescue journeys",
+            "Lost World"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age: Dawn of the Dinosaurs",
+                "Ice Age franchise",
+                "Film: Ice Age: Dawn of the Dinosaurs",
+                "2009",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Sid",
+                "Dinosaurs",
+                "Underground worlds",
+                "Lost World"
+            ]
+        }
     },
     {
         "id": "film_15915",
@@ -241,7 +579,42 @@ module.exports = [
             "Film: Ice Age: Dawn of the Dinosaurs",
             "2009",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Dawn_of_the_Dinosaurs"
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Dawn_of_the_Dinosaurs",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Buck",
+            "Weasels",
+            "Mammals",
+            "Animal characters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age: Dawn of the Dinosaurs",
+                "Ice Age franchise",
+                "Film: Ice Age: Dawn of the Dinosaurs",
+                "2009",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Buck",
+                "Mammals",
+                "Animal characters"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15917"
         ]
     },
     {
@@ -263,8 +636,42 @@ module.exports = [
             "Film: Ice Age: Dawn of the Dinosaurs",
             "2009",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Dawn_of_the_Dinosaurs"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Dawn_of_the_Dinosaurs",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Buck",
+            "Character: Rudy",
+            "Baryonyx",
+            "Dinosaurs",
+            "Prehistoric animals"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age: Dawn of the Dinosaurs",
+                "Ice Age franchise",
+                "Film: Ice Age: Dawn of the Dinosaurs",
+                "2009",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Buck",
+                "Character: Rudy",
+                "Dinosaurs",
+                "Prehistoric animals"
+            ]
+        }
     },
     {
         "id": "film_15917",
@@ -285,7 +692,42 @@ module.exports = [
             "Film: Ice Age: Dawn of the Dinosaurs",
             "2009",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Dawn_of_the_Dinosaurs"
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Dawn_of_the_Dinosaurs",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Buck",
+            "Actor: Simon Pegg",
+            "Weasels",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age: Dawn of the Dinosaurs",
+                "Ice Age franchise",
+                "Film: Ice Age: Dawn of the Dinosaurs",
+                "2009",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Buck",
+                "Weasels",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15915"
         ]
     },
     {
@@ -307,7 +749,46 @@ module.exports = [
             "Film: Ice Age: Continental Drift",
             "2012",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Continental_Drift"
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Continental_Drift",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2010s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Captain Gutt",
+            "Character: Manny",
+            "Character: Sid",
+            "Character: Diego",
+            "Pirates",
+            "Pirate captains"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age: Continental Drift",
+                "Ice Age franchise",
+                "Film: Ice Age: Continental Drift",
+                "2012",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2010s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Manny",
+                "Character: Sid",
+                "Character: Diego",
+                "Pirates",
+                "Pirate captains"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15944"
         ]
     },
     {
@@ -329,8 +810,42 @@ module.exports = [
             "Film: Ice Age: Continental Drift",
             "2012",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Continental_Drift"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Continental_Drift",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2010s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Shira",
+            "Character: Diego",
+            "Actor: Jennifer Lopez",
+            "Sabre-toothed cats",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age: Continental Drift",
+                "Ice Age franchise",
+                "Film: Ice Age: Continental Drift",
+                "2012",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2010s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Shira",
+                "Character: Diego",
+                "Sabre-toothed cats",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15920",
@@ -351,8 +866,44 @@ module.exports = [
             "Film: Ice Age: Continental Drift",
             "2012",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Continental_Drift"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Continental_Drift",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2010s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Granny",
+            "Character: Sid",
+            "Actor: Wanda Sykes",
+            "Ground sloths",
+            "Family relationships",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age: Continental Drift",
+                "Ice Age franchise",
+                "Film: Ice Age: Continental Drift",
+                "2012",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2010s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Granny",
+                "Character: Sid",
+                "Ground sloths",
+                "Family relationships",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15921",
@@ -373,8 +924,43 @@ module.exports = [
             "Film: Ice Age: Collision Course",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Collision_Course"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Collision_Course",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2010s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Scrat",
+            "Asteroids",
+            "Space",
+            "Earth",
+            "Impact events",
+            "Astronomy themes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age: Collision Course",
+                "Ice Age franchise",
+                "Film: Ice Age: Collision Course",
+                "2016",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2010s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Scrat",
+                "Space",
+                "Earth",
+                "Astronomy themes"
+            ]
+        }
     },
     {
         "id": "film_15922",
@@ -395,7 +981,44 @@ module.exports = [
             "Film: Ice Age: Collision Course",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Collision_Course"
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Collision_Course",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2010s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Peaches",
+            "Character: Julian",
+            "Engagements",
+            "Woolly mammoths",
+            "Romance"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age: Collision Course",
+                "Ice Age franchise",
+                "Film: Ice Age: Collision Course",
+                "2016",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2010s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Peaches",
+                "Engagements",
+                "Woolly mammoths",
+                "Romance"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15942"
         ]
     },
     {
@@ -417,7 +1040,42 @@ module.exports = [
             "Film: Ice Age: Collision Course",
             "2016",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Collision_Course"
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Collision_Course",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2010s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Shangri Llama",
+            "Actor: Jesse Tyler Ferguson",
+            "Llamas",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age: Collision Course",
+                "Ice Age franchise",
+                "Film: Ice Age: Collision Course",
+                "2016",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2010s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Shangri Llama",
+                "Llamas",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15946"
         ]
     },
     {
@@ -439,8 +1097,44 @@ module.exports = [
             "Film: The Ice Age Adventures of Buck Wild",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Ice_Age_Adventures_of_Buck_Wild"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Ice_Age_Adventures_of_Buck_Wild",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2020s",
+            "Disney+",
+            "Streaming films",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Orson",
+            "Character: Buck",
+            "Protoceratops",
+            "Dinosaurs",
+            "Villains"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Ice Age Adventures of Buck Wild",
+                "Ice Age franchise",
+                "Film: The Ice Age Adventures of Buck Wild",
+                "2022",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2020s",
+                "Disney+",
+                "Streaming films",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Buck",
+                "Protoceratops",
+                "Dinosaurs",
+                "Villains"
+            ]
+        }
     },
     {
         "id": "film_15925",
@@ -461,7 +1155,45 @@ module.exports = [
             "Film: The Ice Age Adventures of Buck Wild",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Ice_Age_Adventures_of_Buck_Wild"
+            "Source: https://en.wikipedia.org/wiki/The_Ice_Age_Adventures_of_Buck_Wild",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2020s",
+            "Disney+",
+            "Streaming films",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Zee",
+            "Character: Buck",
+            "Zorillas",
+            "Striped polecats",
+            "Mammals"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Ice Age Adventures of Buck Wild",
+                "Ice Age franchise",
+                "Film: The Ice Age Adventures of Buck Wild",
+                "2022",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2020s",
+                "Disney+",
+                "Streaming films",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Zee",
+                "Character: Buck",
+                "Mammals"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15926"
         ]
     },
     {
@@ -483,7 +1215,44 @@ module.exports = [
             "Film: The Ice Age Adventures of Buck Wild",
             "2022",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/The_Ice_Age_Adventures_of_Buck_Wild"
+            "Source: https://en.wikipedia.org/wiki/The_Ice_Age_Adventures_of_Buck_Wild",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2020s",
+            "Disney+",
+            "Streaming films",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Zee",
+            "Actor: Justina Machado",
+            "Zorillas",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Ice Age Adventures of Buck Wild",
+                "Ice Age franchise",
+                "Film: The Ice Age Adventures of Buck Wild",
+                "2022",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2020s",
+                "Disney+",
+                "Streaming films",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Zee",
+                "Zorillas",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15925"
         ]
     },
     {
@@ -505,8 +1274,57 @@ module.exports = [
             "Film: Ice Age: A Mammoth Christmas",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age:_A_Mammoth_Christmas"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_A_Mammoth_Christmas",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2010s",
+            "Blue Sky Studios",
+            "Animated television specials",
+            "Christmas",
+            "Christmas specials",
+            "Character: Sid",
+            "Character: Manny",
+            "Christmas rock",
+            "North Pole",
+            "Christmas traditions",
+            "Accidents"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age: A Mammoth Christmas",
+                "Ice Age franchise",
+                "Film: Ice Age: A Mammoth Christmas",
+                "2011",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2010s",
+                "Blue Sky Studios",
+                "Animated television specials",
+                "Christmas",
+                "Christmas specials",
+                "Character: Sid",
+                "Character: Manny",
+                "North Pole",
+                "Christmas traditions",
+                "Accidents"
+            ],
+            "TV": [
+                "Ice Age: A Mammoth Christmas",
+                "Animated television specials",
+                "2011",
+                "2010s",
+                "Christmas",
+                "Christmas specials",
+                "Character: Sid",
+                "Character: Manny",
+                "Christmas traditions"
+            ]
+        }
     },
     {
         "id": "film_15928",
@@ -527,7 +1345,57 @@ module.exports = [
             "Film: Ice Age: The Great Egg-Scapade",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age:_The_Great_Egg-Scapade"
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_The_Great_Egg-Scapade",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2010s",
+            "Blue Sky Studios",
+            "Animated television specials",
+            "Easter",
+            "Easter specials",
+            "Character: Squint",
+            "Rabbits",
+            "Eggs",
+            "Easter egg hunts",
+            "Theft",
+            "Villains"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age: The Great Egg-Scapade",
+                "Ice Age franchise",
+                "Film: Ice Age: The Great Egg-Scapade",
+                "2016",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2010s",
+                "Blue Sky Studios",
+                "Animated television specials",
+                "Easter",
+                "Easter specials",
+                "Rabbits",
+                "Eggs",
+                "Easter egg hunts",
+                "Theft",
+                "Villains"
+            ],
+            "TV": [
+                "Ice Age: The Great Egg-Scapade",
+                "Animated television specials",
+                "2016",
+                "2010s",
+                "Easter",
+                "Easter specials",
+                "Easter egg hunts"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15950"
         ]
     },
     {
@@ -549,7 +1417,40 @@ module.exports = [
             "Film: Gone Nutty",
             "2002",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Gone_Nutty"
+            "Source: https://en.wikipedia.org/wiki/Gone_Nutty",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Blue Sky Studios",
+            "Animated short films",
+            "Character: Scrat",
+            "Acorns",
+            "Squirrels",
+            "Food storage"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gone Nutty",
+                "Ice Age franchise",
+                "Film: Gone Nutty",
+                "2002",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Blue Sky Studios",
+                "Animated short films",
+                "Acorns",
+                "Squirrels",
+                "Food storage"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15952"
         ]
     },
     {
@@ -571,7 +1472,39 @@ module.exports = [
             "Film: No Time for Nuts",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/No_Time_for_Nuts"
+            "Source: https://en.wikipedia.org/wiki/No_Time_for_Nuts",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Blue Sky Studios",
+            "Animated short films",
+            "Character: Scrat",
+            "Time machines",
+            "Time travel",
+            "Science fiction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "No Time for Nuts",
+                "Ice Age franchise",
+                "Film: No Time for Nuts",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Blue Sky Studios",
+                "Animated short films",
+                "Character: Scrat",
+                "Science fiction"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15952"
         ]
     },
     {
@@ -593,8 +1526,40 @@ module.exports = [
             "Film: Surviving Sid",
             "2008",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Surviving_Sid"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Surviving_Sid",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Blue Sky Studios",
+            "Animated short films",
+            "Character: Sid",
+            "Camp counsellors",
+            "Camping",
+            "Young animals",
+            "Occupations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Surviving Sid",
+                "Ice Age franchise",
+                "Film: Surviving Sid",
+                "2008",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Blue Sky Studios",
+                "Animated short films",
+                "Character: Sid",
+                "Camping",
+                "Young animals",
+                "Occupations"
+            ]
+        }
     },
     {
         "id": "film_15932",
@@ -615,8 +1580,40 @@ module.exports = [
             "Film: Scrat’s Continental Crack-Up",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age_(franchise)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ice_Age_(franchise)",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2010s",
+            "Blue Sky Studios",
+            "Animated short films",
+            "Character: Scrat",
+            "Continents",
+            "Continental drift",
+            "Geology themes",
+            "Fictional catastrophes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Scrat’s Continental Crack-Up",
+                "Ice Age franchise",
+                "Film: Scrat’s Continental Crack-Up",
+                "2010",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2010s",
+                "Blue Sky Studios",
+                "Animated short films",
+                "Character: Scrat",
+                "Continents",
+                "Geology themes",
+                "Fictional catastrophes"
+            ]
+        }
     },
     {
         "id": "film_15933",
@@ -637,8 +1634,36 @@ module.exports = [
             "Film: Scrat’s Continental Crack-Up: Part 2",
             "2011",
             "Release",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age_(franchise)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ice_Age_(franchise)",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2010s",
+            "Blue Sky Studios",
+            "Animated short films",
+            "Related film: Alvin and the Chipmunks: Chipwrecked",
+            "Theatrical releases",
+            "Companion screenings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Scrat’s Continental Crack-Up: Part 2",
+                "Ice Age franchise",
+                "Film: Scrat’s Continental Crack-Up: Part 2",
+                "2011",
+                "Release",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2010s",
+                "Blue Sky Studios",
+                "Animated short films",
+                "Theatrical releases",
+                "Companion screenings"
+            ]
+        }
     },
     {
         "id": "film_15934",
@@ -659,8 +1684,39 @@ module.exports = [
             "Film: Cosmic Scrat-tastrophe",
             "2015",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age_(franchise)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ice_Age_(franchise)",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2010s",
+            "Blue Sky Studios",
+            "Animated short films",
+            "Character: Scrat",
+            "Flying saucers",
+            "Spacecraft",
+            "Ice",
+            "Science fiction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cosmic Scrat-tastrophe",
+                "Ice Age franchise",
+                "Film: Cosmic Scrat-tastrophe",
+                "2015",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2010s",
+                "Blue Sky Studios",
+                "Animated short films",
+                "Character: Scrat",
+                "Ice",
+                "Science fiction"
+            ]
+        }
     },
     {
         "id": "film_15935",
@@ -681,8 +1737,40 @@ module.exports = [
             "Film: Scrat: Spaced Out",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age_(franchise)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ice_Age_(franchise)",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2010s",
+            "Blue Sky Studios",
+            "Animated short films",
+            "Scratazons",
+            "Alien squirrels",
+            "Character: Scrat",
+            "Extraterrestrials",
+            "Science fiction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Scrat: Spaced Out",
+                "Ice Age franchise",
+                "Film: Scrat: Spaced Out",
+                "2016",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2010s",
+                "Blue Sky Studios",
+                "Animated short films",
+                "Alien squirrels",
+                "Character: Scrat",
+                "Extraterrestrials",
+                "Science fiction"
+            ]
+        }
     },
     {
         "id": "film_15936",
@@ -703,8 +1791,38 @@ module.exports = [
             "Film: Ice Age",
             "2002",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age_(2002_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ice_Age_(2002_film)",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Character: Diego",
+            "Actor: Denis Leary",
+            "Sabre-toothed cats",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age",
+                "Ice Age franchise",
+                "Film: Ice Age",
+                "2002",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Character: Diego",
+                "Sabre-toothed cats",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15937",
@@ -725,7 +1843,42 @@ module.exports = [
             "Film: Ice Age",
             "2002",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age_(2002_film)"
+            "Source: https://en.wikipedia.org/wiki/Ice_Age_(2002_film)",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Character: Soto",
+            "Actor: Goran Višnjić",
+            "Sabre-toothed cats",
+            "Pack leaders",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age",
+                "Ice Age franchise",
+                "Film: Ice Age",
+                "2002",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Character: Soto",
+                "Sabre-toothed cats",
+                "Pack leaders",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15906"
         ]
     },
     {
@@ -747,8 +1900,36 @@ module.exports = [
             "Film: Ice Age",
             "2002",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age_(2002_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ice_Age_(2002_film)",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Director: Chris Wedge",
+            "Film direction",
+            "Animation direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age",
+                "Ice Age franchise",
+                "Film: Ice Age",
+                "2002",
+                "Production",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Film direction",
+                "Animation direction"
+            ]
+        }
     },
     {
         "id": "film_15939",
@@ -769,7 +1950,43 @@ module.exports = [
             "Film: Ice Age: The Meltdown",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age:_The_Meltdown"
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_The_Meltdown",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Sid",
+            "Ground sloths",
+            "Miniature sloths",
+            "Kidnapping"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age: The Meltdown",
+                "Ice Age franchise",
+                "Film: Ice Age: The Meltdown",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Film sequels",
+                "Ground sloths",
+                "Miniature sloths",
+                "Kidnapping"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15908",
+            "film_16471"
         ]
     },
     {
@@ -791,8 +2008,40 @@ module.exports = [
             "Film: Ice Age: The Meltdown",
             "2006",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age:_The_Meltdown"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_The_Meltdown",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Fast Tony",
+            "Actor: Jay Leno",
+            "Vultures",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age: The Meltdown",
+                "Ice Age franchise",
+                "Film: Ice Age: The Meltdown",
+                "2006",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Fast Tony",
+                "Vultures",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15941",
@@ -813,8 +2062,48 @@ module.exports = [
             "Film: Ice Age: The Meltdown",
             "2006",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age:_The_Meltdown"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_The_Meltdown",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Film sequels",
+            "Composer: John Powell",
+            "Film scores",
+            "Film music",
+            "Soundtracks",
+            "Returning franchise composers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age: The Meltdown",
+                "Ice Age franchise",
+                "Film: Ice Age: The Meltdown",
+                "2006",
+                "Music",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Film sequels",
+                "Film scores",
+                "Film music",
+                "Soundtracks",
+                "Returning franchise composers"
+            ],
+            "Music": [
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_15942",
@@ -835,7 +2124,46 @@ module.exports = [
             "Film: Ice Age: Dawn of the Dinosaurs",
             "2009",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Dawn_of_the_Dinosaurs"
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Dawn_of_the_Dinosaurs",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Peaches",
+            "Character: Manny",
+            "Character: Ellie",
+            "Woolly mammoths",
+            "Parent–child relationships",
+            "Births"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age: Dawn of the Dinosaurs",
+                "Ice Age franchise",
+                "Film: Ice Age: Dawn of the Dinosaurs",
+                "2009",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Manny",
+                "Character: Ellie",
+                "Woolly mammoths",
+                "Parent–child relationships",
+                "Births"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15922"
         ]
     },
     {
@@ -857,8 +2185,38 @@ module.exports = [
             "Film: Ice Age: Dawn of the Dinosaurs",
             "2009",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Dawn_of_the_Dinosaurs"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Dawn_of_the_Dinosaurs",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Film sequels",
+            "Director: Carlos Saldanha",
+            "Film direction",
+            "Animation direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age: Dawn of the Dinosaurs",
+                "Ice Age franchise",
+                "Film: Ice Age: Dawn of the Dinosaurs",
+                "2009",
+                "Production",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Film sequels",
+                "Film direction",
+                "Animation direction"
+            ]
+        }
     },
     {
         "id": "film_15944",
@@ -879,7 +2237,42 @@ module.exports = [
             "Film: Ice Age: Continental Drift",
             "2012",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Continental_Drift"
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Continental_Drift",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2010s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Captain Gutt",
+            "Actor: Peter Dinklage",
+            "Pirates",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age: Continental Drift",
+                "Ice Age franchise",
+                "Film: Ice Age: Continental Drift",
+                "2012",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2010s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Captain Gutt",
+                "Pirates",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15918"
         ]
     },
     {
@@ -901,8 +2294,40 @@ module.exports = [
             "Film: Ice Age: Continental Drift",
             "2012",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Continental_Drift"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Continental_Drift",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2010s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Ethan",
+            "Actor: Drake",
+            "Woolly mammoths",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age: Continental Drift",
+                "Ice Age franchise",
+                "Film: Ice Age: Continental Drift",
+                "2012",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2010s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Ethan",
+                "Woolly mammoths",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15946",
@@ -923,7 +2348,42 @@ module.exports = [
             "Film: Ice Age: Collision Course",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Collision_Course"
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Collision_Course",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2010s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Film sequels",
+            "Geotopia",
+            "Crystals",
+            "Fictional settlements",
+            "Character: Shangri Llama"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age: Collision Course",
+                "Ice Age franchise",
+                "Film: Ice Age: Collision Course",
+                "2016",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2010s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Film sequels",
+                "Crystals",
+                "Fictional settlements",
+                "Character: Shangri Llama"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15923"
         ]
     },
     {
@@ -945,8 +2405,46 @@ module.exports = [
             "Film: Ice Age: Collision Course",
             "2016",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Collision_Course"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Collision_Course",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2010s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Film sequels",
+            "Composer: John Debney",
+            "Film scores",
+            "Film music",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age: Collision Course",
+                "Ice Age franchise",
+                "Film: Ice Age: Collision Course",
+                "2016",
+                "Music",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2010s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Film sequels",
+                "Film scores",
+                "Film music",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_15948",
@@ -967,8 +2465,40 @@ module.exports = [
             "Film: The Ice Age Adventures of Buck Wild",
             "2022",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/The_Ice_Age_Adventures_of_Buck_Wild"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Ice_Age_Adventures_of_Buck_Wild",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2020s",
+            "Disney+",
+            "Streaming films",
+            "Animated feature films",
+            "Film sequels",
+            "Director: John C. Donkin",
+            "Film direction",
+            "Animation direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Ice Age Adventures of Buck Wild",
+                "Ice Age franchise",
+                "Film: The Ice Age Adventures of Buck Wild",
+                "2022",
+                "Production",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2020s",
+                "Disney+",
+                "Streaming films",
+                "Animated feature films",
+                "Film sequels",
+                "Film direction",
+                "Animation direction"
+            ]
+        }
     },
     {
         "id": "film_15949",
@@ -989,8 +2519,55 @@ module.exports = [
             "Film: Ice Age: A Mammoth Christmas",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age:_A_Mammoth_Christmas"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_A_Mammoth_Christmas",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2010s",
+            "Blue Sky Studios",
+            "Animated television specials",
+            "Christmas",
+            "Christmas specials",
+            "Character: Prancer",
+            "Character: Sid",
+            "Character: Santa Claus",
+            "Reindeer",
+            "Christmas folklore"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age: A Mammoth Christmas",
+                "Ice Age franchise",
+                "Film: Ice Age: A Mammoth Christmas",
+                "2011",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2010s",
+                "Blue Sky Studios",
+                "Animated television specials",
+                "Christmas",
+                "Christmas specials",
+                "Character: Sid",
+                "Character: Santa Claus",
+                "Reindeer",
+                "Christmas folklore"
+            ],
+            "TV": [
+                "Ice Age: A Mammoth Christmas",
+                "Animated television specials",
+                "2011",
+                "2010s",
+                "Christmas",
+                "Christmas specials",
+                "Character: Sid",
+                "Character: Santa Claus",
+                "Christmas folklore"
+            ]
+        }
     },
     {
         "id": "film_15950",
@@ -1011,7 +2588,56 @@ module.exports = [
             "Film: Ice Age: The Great Egg-Scapade",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Ice_Age:_The_Great_Egg-Scapade"
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_The_Great_Egg-Scapade",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2010s",
+            "Blue Sky Studios",
+            "Animated television specials",
+            "Easter",
+            "Easter specials",
+            "Character: Clint",
+            "Character: Squint",
+            "Rabbits",
+            "Easter egg hunts",
+            "Eggs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age: The Great Egg-Scapade",
+                "Ice Age franchise",
+                "Film: Ice Age: The Great Egg-Scapade",
+                "2016",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2010s",
+                "Blue Sky Studios",
+                "Animated television specials",
+                "Easter",
+                "Easter specials",
+                "Character: Squint",
+                "Rabbits",
+                "Easter egg hunts",
+                "Eggs"
+            ],
+            "TV": [
+                "Ice Age: The Great Egg-Scapade",
+                "Animated television specials",
+                "2016",
+                "2010s",
+                "Easter",
+                "Easter specials",
+                "Character: Squint",
+                "Easter egg hunts"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15928"
         ]
     },
     {
@@ -1033,8 +2659,40 @@ module.exports = [
             "Film: Gone Nutty",
             "2002",
             "Awards",
-            "Source: https://www.oscars.org/oscars/ceremonies/2004"
-        ]
+            "Source: https://www.oscars.org/oscars/ceremonies/2004",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Blue Sky Studios",
+            "Animated short films",
+            "Academy Awards",
+            "2004",
+            "76th Academy Awards",
+            "Animated Short Film",
+            "Film awards",
+            "Award nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gone Nutty",
+                "Ice Age franchise",
+                "Film: Gone Nutty",
+                "2002",
+                "Awards",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Blue Sky Studios",
+                "Academy Awards",
+                "2004",
+                "76th Academy Awards",
+                "Film awards",
+                "Award nominations"
+            ]
+        }
     },
     {
         "id": "film_15952",
@@ -1055,7 +2713,45 @@ module.exports = [
             "Film: No Time for Nuts",
             "2006",
             "Awards",
-            "Source: https://www.oscars.org/oscars/ceremonies/2007"
+            "Source: https://www.oscars.org/oscars/ceremonies/2007",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Blue Sky Studios",
+            "Animated short films",
+            "Academy Awards",
+            "2007",
+            "79th Academy Awards",
+            "Animated Short Film",
+            "Award nominations",
+            "Related film: Happy Feet",
+            "Character: Scrat"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age franchise",
+                "2006",
+                "Awards",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Blue Sky Studios",
+                "Animated short films",
+                "Academy Awards",
+                "2007",
+                "79th Academy Awards",
+                "Animated Short Film",
+                "Award nominations",
+                "Character: Scrat"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15929",
+            "film_15930"
         ]
     },
     {
@@ -1077,8 +2773,51 @@ module.exports = [
             "Film: Nuts About You",
             "2022",
             "Storyline",
-            "Source: https://press.disney.co.uk/news/disney%2B-original-shorts-ice-age%3A-scrat-tales-key-art-available-now"
-        ]
+            "Source: https://press.disney.co.uk/news/disney%2B-original-shorts-ice-age%3A-scrat-tales-key-art-available-now",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2020s",
+            "Blue Sky Studios",
+            "Animated short films",
+            "TV: Ice Age: Scrat Tales",
+            "Disney+",
+            "Character: Scrat",
+            "Character: Baby Scrat",
+            "Father–son relationships",
+            "Squirrels",
+            "First encounters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Nuts About You",
+                "Ice Age franchise",
+                "Film: Nuts About You",
+                "2022",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2020s",
+                "Blue Sky Studios",
+                "Animated short films",
+                "Disney+",
+                "Character: Scrat",
+                "Father–son relationships",
+                "Squirrels",
+                "First encounters"
+            ],
+            "TV": [
+                "Nuts About You",
+                "TV: Ice Age: Scrat Tales",
+                "2022",
+                "2020s",
+                "Disney+",
+                "Character: Scrat"
+            ]
+        }
     },
     {
         "id": "film_15954",
@@ -1099,8 +2838,55 @@ module.exports = [
             "Film: LoFi Scrat Beats to Sleep/Chill to",
             "2022",
             "Storyline",
-            "Source: https://press.disney.co.uk/news/disney%2B-original-shorts-ice-age%3A-scrat-tales-key-art-available-now"
-        ]
+            "Source: https://press.disney.co.uk/news/disney%2B-original-shorts-ice-age%3A-scrat-tales-key-art-available-now",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2020s",
+            "Blue Sky Studios",
+            "Animated short films",
+            "TV: Ice Age: Scrat Tales",
+            "Disney+",
+            "Character: Scrat",
+            "Character: Baby Scrat",
+            "Lullabies",
+            "Percussion",
+            "Sleep",
+            "Parenting",
+            "Music in animation"
+        ],
+        "quizSelection": {
+            "Film": [
+                "LoFi Scrat Beats to Sleep/Chill to",
+                "Ice Age franchise",
+                "Film: LoFi Scrat Beats to Sleep/Chill to",
+                "2022",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2020s",
+                "Blue Sky Studios",
+                "Animated short films",
+                "Disney+",
+                "Character: Scrat",
+                "Character: Baby Scrat",
+                "Sleep",
+                "Parenting",
+                "Music in animation"
+            ],
+            "TV": [
+                "LoFi Scrat Beats to Sleep/Chill to",
+                "TV: Ice Age: Scrat Tales",
+                "2022",
+                "2020s",
+                "Disney+",
+                "Character: Scrat",
+                "Character: Baby Scrat"
+            ]
+        }
     },
     {
         "id": "film_15955",
@@ -1121,8 +2907,53 @@ module.exports = [
             "Film: X’s and Uh-O’s",
             "2022",
             "Storyline",
-            "Source: https://press.disney.co.uk/news/disney%2B-original-shorts-ice-age%3A-scrat-tales-key-art-available-now"
-        ]
+            "Source: https://press.disney.co.uk/news/disney%2B-original-shorts-ice-age%3A-scrat-tales-key-art-available-now",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2020s",
+            "Blue Sky Studios",
+            "Animated short films",
+            "TV: Ice Age: Scrat Tales",
+            "Disney+",
+            "Character: Scrat",
+            "Character: Baby Scrat",
+            "Acorns",
+            "Planting",
+            "Parenting",
+            "Learning"
+        ],
+        "quizSelection": {
+            "Film": [
+                "X’s and Uh-O’s",
+                "Ice Age franchise",
+                "Film: X’s and Uh-O’s",
+                "2022",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2020s",
+                "Blue Sky Studios",
+                "Animated short films",
+                "Disney+",
+                "Character: Scrat",
+                "Character: Baby Scrat",
+                "Parenting",
+                "Learning"
+            ],
+            "TV": [
+                "X’s and Uh-O’s",
+                "TV: Ice Age: Scrat Tales",
+                "2022",
+                "2020s",
+                "Disney+",
+                "Character: Scrat",
+                "Character: Baby Scrat"
+            ]
+        }
     },
     {
         "id": "film_15956",
@@ -1143,8 +2974,53 @@ module.exports = [
             "Film: Nutty Reflections",
             "2022",
             "Storyline",
-            "Source: https://press.disney.co.uk/news/disney%2B-original-shorts-ice-age%3A-scrat-tales-key-art-available-now"
-        ]
+            "Source: https://press.disney.co.uk/news/disney%2B-original-shorts-ice-age%3A-scrat-tales-key-art-available-now",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2020s",
+            "Blue Sky Studios",
+            "Animated short films",
+            "TV: Ice Age: Scrat Tales",
+            "Disney+",
+            "Character: Scrat",
+            "Character: Baby Scrat",
+            "Acorns",
+            "Caves",
+            "Chases",
+            "Darkness"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Nutty Reflections",
+                "Ice Age franchise",
+                "Film: Nutty Reflections",
+                "2022",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2020s",
+                "Blue Sky Studios",
+                "Animated short films",
+                "Disney+",
+                "Character: Scrat",
+                "Character: Baby Scrat",
+                "Acorns",
+                "Chases"
+            ],
+            "TV": [
+                "Nutty Reflections",
+                "TV: Ice Age: Scrat Tales",
+                "2022",
+                "2020s",
+                "Disney+",
+                "Character: Scrat",
+                "Character: Baby Scrat"
+            ]
+        }
     },
     {
         "id": "film_15957",
@@ -1165,8 +3041,53 @@ module.exports = [
             "Film: Teeter Toddler",
             "2022",
             "Storyline",
-            "Source: https://press.disney.co.uk/news/disney%2B-original-shorts-ice-age%3A-scrat-tales-key-art-available-now"
-        ]
+            "Source: https://press.disney.co.uk/news/disney%2B-original-shorts-ice-age%3A-scrat-tales-key-art-available-now",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2020s",
+            "Blue Sky Studios",
+            "Animated short films",
+            "TV: Ice Age: Scrat Tales",
+            "Disney+",
+            "Character: Scrat",
+            "Character: Baby Scrat",
+            "Dodos",
+            "Extinct birds",
+            "Logs",
+            "Balancing"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Teeter Toddler",
+                "Ice Age franchise",
+                "Film: Teeter Toddler",
+                "2022",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2020s",
+                "Blue Sky Studios",
+                "Animated short films",
+                "Disney+",
+                "Character: Scrat",
+                "Character: Baby Scrat",
+                "Logs",
+                "Balancing"
+            ],
+            "TV": [
+                "Teeter Toddler",
+                "TV: Ice Age: Scrat Tales",
+                "2022",
+                "2020s",
+                "Disney+",
+                "Character: Scrat",
+                "Character: Baby Scrat"
+            ]
+        }
     },
     {
         "id": "film_15958",
@@ -1187,8 +3108,52 @@ module.exports = [
             "Film: Nut The End",
             "2022",
             "Storyline",
-            "Source: https://press.disney.co.uk/news/disney%2B-original-shorts-ice-age%3A-scrat-tales-key-art-available-now"
-        ]
+            "Source: https://press.disney.co.uk/news/disney%2B-original-shorts-ice-age%3A-scrat-tales-key-art-available-now",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2020s",
+            "Blue Sky Studios",
+            "Animated short films",
+            "TV: Ice Age: Scrat Tales",
+            "Disney+",
+            "Character: Scrat",
+            "Character: Baby Scrat",
+            "Acorns",
+            "Cliffs",
+            "Lost possessions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Nut The End",
+                "Ice Age franchise",
+                "Film: Nut The End",
+                "2022",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2020s",
+                "Blue Sky Studios",
+                "Animated short films",
+                "Disney+",
+                "Character: Scrat",
+                "Character: Baby Scrat",
+                "Acorns",
+                "Lost possessions"
+            ],
+            "TV": [
+                "Nut The End",
+                "TV: Ice Age: Scrat Tales",
+                "2022",
+                "2020s",
+                "Disney+",
+                "Character: Scrat",
+                "Character: Baby Scrat"
+            ]
+        }
     },
     {
         "id": "film_15959",
@@ -1209,7 +3174,318 @@ module.exports = [
             "Film: The End",
             "2022",
             "Storyline",
-            "Source: https://www.gamespot.com/articles/ice-age-scrat-finally-gets-his-acorn-in-blue-skys-final-video/1100-6502480/"
+            "Source: https://www.gamespot.com/articles/ice-age-scrat-finally-gets-his-acorn-in-blue-skys-final-video/1100-6502480/",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2020s",
+            "Blue Sky Studios",
+            "Animated short films",
+            "Character: Scrat",
+            "Acorns",
+            "Eating",
+            "Studio closure",
+            "Farewell shorts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The End",
+                "Ice Age franchise",
+                "Film: The End",
+                "2022",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2020s",
+                "Blue Sky Studios",
+                "Animated short films",
+                "Character: Scrat",
+                "Acorns",
+                "Studio closure",
+                "Farewell shorts"
+            ]
+        }
+    },
+    {
+        "id": "film_16411",
+        "question": "Who composed the score for Ice Age: A Mammoth Christmas?",
+        "answers": [
+            "John Paesano",
+            "David Newman",
+            "John Powell",
+            "Mark Mothersbaugh"
+        ],
+        "correctAnswer": "John Paesano",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Ice Age: A Mammoth Christmas",
+        "category": "Film",
+        "tags": [
+            "Ice Age franchise",
+            "Film: Ice Age: A Mammoth Christmas",
+            "2011",
+            "Music",
+            "Source: https://www.tvguide.com/movies/ice-age-a-mammoth-christmas/cast/2030304363/",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2010s",
+            "Blue Sky Studios",
+            "Animated television specials",
+            "Christmas",
+            "Christmas specials",
+            "Composer: John Paesano",
+            "Film scores",
+            "Film music",
+            "Soundtracks",
+            "Christmas music",
+            "Television scores",
+            "Source: https://filmmusic.com/tv/ice-age-a-mammoth-christmas-tv/"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age: A Mammoth Christmas",
+                "Ice Age franchise",
+                "Film: Ice Age: A Mammoth Christmas",
+                "2011",
+                "Music",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2010s",
+                "Blue Sky Studios",
+                "Animated television specials",
+                "Christmas",
+                "Christmas specials",
+                "Film scores",
+                "Film music",
+                "Soundtracks",
+                "Christmas music",
+                "Television scores"
+            ],
+            "TV": [
+                "Ice Age: A Mammoth Christmas",
+                "Animated television specials",
+                "2011",
+                "2010s",
+                "Christmas",
+                "Christmas specials",
+                "Christmas music",
+                "Television scores"
+            ],
+            "Music": [
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "2010s",
+                "Television scores",
+                "Christmas music"
+            ]
+        }
+    },
+    {
+        "id": "film_16412",
+        "question": "Who is credited as composer on Ice Age: The Great Egg-Scapade?",
+        "answers": [
+            "John Paesano",
+            "John Powell",
+            "David Newman",
+            "Mark Mothersbaugh"
+        ],
+        "correctAnswer": "Mark Mothersbaugh",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Ice Age: The Great Egg-Scapade",
+        "category": "Film",
+        "tags": [
+            "Ice Age franchise",
+            "Film: Ice Age: The Great Egg-Scapade",
+            "2016",
+            "Music",
+            "Source: https://www.tvguide.com/movies/ice-age-the-great-egg-scapade/cast/2000221857/",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2010s",
+            "Blue Sky Studios",
+            "Animated television specials",
+            "Easter",
+            "Easter specials",
+            "Composer: Mark Mothersbaugh",
+            "Film scores",
+            "Film music",
+            "Soundtracks",
+            "Television scores",
+            "Related artist: Devo",
+            "Source: https://iceage.fandom.com/wiki/Ice_Age:_The_Great_Egg-Scapade"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age: The Great Egg-Scapade",
+                "Ice Age franchise",
+                "Film: Ice Age: The Great Egg-Scapade",
+                "2016",
+                "Music",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2010s",
+                "Blue Sky Studios",
+                "Animated television specials",
+                "Easter",
+                "Easter specials",
+                "Film scores",
+                "Film music",
+                "Soundtracks",
+                "Television scores"
+            ],
+            "TV": [
+                "Ice Age: The Great Egg-Scapade",
+                "Animated television specials",
+                "2016",
+                "2010s",
+                "Easter",
+                "Easter specials",
+                "Television scores"
+            ],
+            "Music": [
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "2010s",
+                "Television scores"
+            ]
+        }
+    },
+    {
+        "id": "film_16413",
+        "question": "Who received an Outstanding Character Animation Annie nomination for the original Ice Age?",
+        "answers": [
+            "Peter de Séve",
+            "Chris Wedge",
+            "Michael Thurmeier",
+            "David Newman"
+        ],
+        "correctAnswer": "Michael Thurmeier",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Ice Age",
+        "category": "Film",
+        "tags": [
+            "Ice Age franchise",
+            "Film: Ice Age",
+            "2002",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt0268380/awards/",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Animator: Michael Thurmeier",
+            "Animator: Mike Thurmeier",
+            "Annie Awards",
+            "2003",
+            "30th Annie Awards",
+            "Character animation",
+            "Animation awards",
+            "Award nominations",
+            "Source: https://www.upi.com/Archives/2003/01/06/Nominees-for-30th-Annie-Awards/7501041829200/"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age",
+                "Ice Age franchise",
+                "Film: Ice Age",
+                "2002",
+                "Awards",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Annie Awards",
+                "2003",
+                "30th Annie Awards",
+                "Character animation",
+                "Animation awards",
+                "Award nominations"
+            ]
+        }
+    },
+    {
+        "id": "film_16471",
+        "question": "Which character’s performance earned an Annie Award voice acting nomination for Ice Age: Dawn of the Dinosaurs?",
+        "answers": [
+            "Manny",
+            "Diego",
+            "Buck",
+            "Sid"
+        ],
+        "correctAnswer": "Sid",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Ice Age: Dawn of the Dinosaurs",
+        "category": "Film",
+        "tags": [
+            "Ice Age franchise",
+            "Film: Ice Age: Dawn of the Dinosaurs",
+            "2009",
+            "Animation awards",
+            "Source: https://www.awn.com/news/37th-annual-annie-award-nominations-announced",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Blue Sky Studios",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Sid",
+            "Actor: John Leguizamo",
+            "Annie Awards",
+            "2010",
+            "37th Annie Awards",
+            "Voice acting awards",
+            "Award nominations",
+            "Source: https://iceage.fandom.com/wiki/Ice_Age%3A_Dawn_of_the_Dinosaurs/Awards"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Ice Age: Dawn of the Dinosaurs",
+                "Ice Age franchise",
+                "Film: Ice Age: Dawn of the Dinosaurs",
+                "2009",
+                "Animation awards",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Blue Sky Studios",
+                "Animated feature films",
+                "Film sequels",
+                "Annie Awards",
+                "2010",
+                "37th Annie Awards",
+                "Voice acting awards",
+                "Award nominations"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15908",
+            "film_15939"
         ]
     }
 ];
