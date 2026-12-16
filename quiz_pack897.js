@@ -21,8 +21,30 @@ module.exports = [
             "Film: Deadpool",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Character: Ajax",
+            "Alias: Francis",
+            "Secret identities"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Character: Ajax",
+                "Secret identities"
+            ]
+        }
     },
     {
         "id": "film_14041",
@@ -43,8 +65,33 @@ module.exports = [
             "Film: Deadpool",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Character: Wade Wilson",
+            "Character: Weasel",
+            "Betting pools",
+            "Superhero aliases"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Character: Wade Wilson",
+                "Character: Weasel",
+                "Betting pools",
+                "Superhero aliases"
+            ]
+        }
     },
     {
         "id": "film_14042",
@@ -65,8 +112,33 @@ module.exports = [
             "Film: Deadpool",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Character: Wade Wilson",
+            "Character: Vanessa Carlysle",
+            "Scarring",
+            "Relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Character: Wade Wilson",
+                "Character: Vanessa Carlysle",
+                "Scarring",
+                "Relationships"
+            ]
+        }
     },
     {
         "id": "film_14043",
@@ -87,8 +159,35 @@ module.exports = [
             "Film: Deadpool",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Character: Ajax",
+            "Character: Vanessa Carlysle",
+            "Helicarriers",
+            "Scrapyards",
+            "Kidnapping"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Character: Ajax",
+                "Character: Vanessa Carlysle",
+                "Helicarriers",
+                "Scrapyards",
+                "Kidnapping"
+            ]
+        }
     },
     {
         "id": "film_14044",
@@ -108,9 +207,35 @@ module.exports = [
             "Deadpool franchise",
             "Film: Deadpool",
             "2016",
+            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)"
-        ]
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Character: Wade Wilson",
+            "Character: Cable",
+            "Film: Ferris Bueller’s Day Off",
+            "Parodies",
+            "Post-credits scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Character: Wade Wilson",
+                "Character: Cable",
+                "Parodies",
+                "Post-credits scenes"
+            ]
+        }
     },
     {
         "id": "film_14045",
@@ -130,9 +255,29 @@ module.exports = [
             "Deadpool franchise",
             "Film: Deadpool",
             "2016",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)",
+            "Cast",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Character: Vanessa Carlysle",
+            "Actor: Morena Baccarin"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool",
+                "2016",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Character: Vanessa Carlysle"
+            ]
+        }
     },
     {
         "id": "film_14046",
@@ -152,9 +297,29 @@ module.exports = [
             "Deadpool franchise",
             "Film: Deadpool",
             "2016",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)",
+            "Cast",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Character: Angel Dust",
+            "Actor: Gina Carano"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool",
+                "2016",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Character: Angel Dust"
+            ]
+        }
     },
     {
         "id": "film_14047",
@@ -174,9 +339,31 @@ module.exports = [
             "Deadpool franchise",
             "Film: Deadpool",
             "2016",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)",
+            "Cast",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Character: Dopinder",
+            "Actor: Karan Soni",
+            "Taxi drivers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool",
+                "2016",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Character: Dopinder",
+                "Taxi drivers"
+            ]
+        }
     },
     {
         "id": "film_14048",
@@ -197,8 +384,35 @@ module.exports = [
             "Film: Deadpool",
             "2016",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Composer: Junkie XL",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool",
+                "2016",
+                "Music",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_14049",
@@ -219,8 +433,33 @@ module.exports = [
             "Film: Deadpool: No Good Deed",
             "2017",
             "Storyline",
-            "Source: https://www.imdb.com/title/tt6612630/trivia/"
-        ]
+            "Source: https://www.imdb.com/title/tt6612630/trivia/",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Short films",
+            "Character: Wade Wilson",
+            "Phone boxes",
+            "Costume changes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool: No Good Deed",
+                "2017",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Short films",
+                "Character: Wade Wilson",
+                "Phone boxes",
+                "Costume changes"
+            ]
+        }
     },
     {
         "id": "film_14050",
@@ -240,9 +479,31 @@ module.exports = [
             "Deadpool franchise",
             "Film: Deadpool: No Good Deed",
             "2017",
-            "Storyline",
-            "Source: https://www.imdb.com/title/tt6612630/trivia/"
-        ]
+            "Source: https://www.imdb.com/title/tt6612630/trivia/",
+            "Release",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Short films",
+            "Film: Logan",
+            "Theatrical screenings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool: No Good Deed",
+                "2017",
+                "Release",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Short films",
+                "Theatrical screenings"
+            ]
+        }
     },
     {
         "id": "film_14051",
@@ -262,9 +523,42 @@ module.exports = [
             "Deadpool franchise",
             "Film: Deadpool: No Good Deed",
             "2017",
-            "Storyline",
-            "Source: https://www.imdb.com/title/tt6612630/trivia/"
-        ]
+            "Source: https://www.imdb.com/title/tt6612630/trivia/",
+            "Music",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Short films",
+            "Film: Superman",
+            "Theme music",
+            "Costume changes",
+            "Character: Wade Wilson",
+            "Parodies"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool: No Good Deed",
+                "2017",
+                "Music",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Short films",
+                "Theme music",
+                "Costume changes",
+                "Character: Wade Wilson",
+                "Parodies"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_14052",
@@ -285,8 +579,32 @@ module.exports = [
             "Film: Deadpool 2",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_2",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Character: Russell Collins",
+            "Character: Firefist",
+            "Mutants",
+            "Aliases"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool 2",
+                "2018",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Character: Russell Collins",
+                "Mutants",
+                "Aliases"
+            ]
+        }
     },
     {
         "id": "film_14053",
@@ -307,8 +625,35 @@ module.exports = [
             "Film: Deadpool 2",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_2",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Character: Wade Wilson",
+            "Character: Russell Collins",
+            "Location: Ice Box",
+            "Prisons",
+            "Power suppression"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool 2",
+                "2018",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Character: Wade Wilson",
+                "Character: Russell Collins",
+                "Location: Ice Box",
+                "Prisons",
+                "Power suppression"
+            ]
+        }
     },
     {
         "id": "film_14054",
@@ -329,8 +674,32 @@ module.exports = [
             "Film: Deadpool 2",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_2",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Character: Domino",
+            "Luck",
+            "Superpowers",
+            "Parachuting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool 2",
+                "2018",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Character: Domino",
+                "Superpowers",
+                "Parachuting"
+            ]
+        }
     },
     {
         "id": "film_14055",
@@ -351,8 +720,32 @@ module.exports = [
             "Film: Deadpool 2",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_2",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Character: Russell Collins",
+            "Character: Juggernaut",
+            "Prisoners",
+            "Convoys"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool 2",
+                "2018",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Character: Russell Collins",
+                "Prisoners",
+                "Convoys"
+            ]
+        }
     },
     {
         "id": "film_14056",
@@ -373,8 +766,35 @@ module.exports = [
             "Film: Deadpool 2",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_2",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Character: Cable",
+            "Character: Russell Collins",
+            "Headmasters",
+            "Time travel",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool 2",
+                "2018",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Character: Cable",
+                "Character: Russell Collins",
+                "Headmasters",
+                "Time travel",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_14057",
@@ -395,8 +815,35 @@ module.exports = [
             "Film: Deadpool 2",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_2",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Character: Cable",
+            "Character: Wade Wilson",
+            "Character: Vanessa Carlysle",
+            "Skee-Ball token",
+            "Time travel"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool 2",
+                "2018",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Character: Cable",
+                "Character: Wade Wilson",
+                "Character: Vanessa Carlysle",
+                "Skee-Ball token",
+                "Time travel"
+            ]
+        }
     },
     {
         "id": "film_14058",
@@ -417,8 +864,34 @@ module.exports = [
             "Film: Deadpool 2",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_2",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Character: Yukio",
+            "Character: Negasonic Teenage Warhead",
+            "Character: Wade Wilson",
+            "Time travel",
+            "Repairs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool 2",
+                "2018",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Character: Negasonic Teenage Warhead",
+                "Character: Wade Wilson",
+                "Time travel",
+                "Repairs"
+            ]
+        }
     },
     {
         "id": "film_14059",
@@ -438,9 +911,29 @@ module.exports = [
             "Deadpool franchise",
             "Film: Deadpool 2",
             "2018",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_2",
+            "Cast",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Character: Russell Collins",
+            "Actor: Julian Dennison"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool 2",
+                "2018",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Character: Russell Collins"
+            ]
+        }
     },
     {
         "id": "film_14060",
@@ -460,9 +953,29 @@ module.exports = [
             "Deadpool franchise",
             "Film: Deadpool 2",
             "2018",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_2",
+            "Cast",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Character: Domino",
+            "Actor: Zazie Beetz"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool 2",
+                "2018",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Character: Domino"
+            ]
+        }
     },
     {
         "id": "film_14061",
@@ -483,8 +996,28 @@ module.exports = [
             "Film: Deadpool 2",
             "2018",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_2",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Director: David Leitch",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool 2",
+                "2018",
+                "Production",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_14062",
@@ -505,8 +1038,38 @@ module.exports = [
             "Film: Deadpool 2",
             "2018",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_2",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Artist: Céline Dion",
+            "Song: Ashes",
+            "Opening titles",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool 2",
+                "2018",
+                "Music",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Song: Ashes",
+                "Opening titles",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s",
+                "Song: Ashes"
+            ]
+        }
     },
     {
         "id": "film_14063",
@@ -526,9 +1089,33 @@ module.exports = [
             "Deadpool franchise",
             "Film: Once Upon a Deadpool",
             "2018",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_2#Once_Upon_a_Deadpool"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_2#Once_Upon_a_Deadpool",
+            "Cameos",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Alternate cuts",
+            "Actor: Fred Savage",
+            "Character: Wade Wilson",
+            "Framing scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Once Upon a Deadpool",
+                "2018",
+                "Cameos",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Alternate cuts",
+                "Character: Wade Wilson",
+                "Framing scenes"
+            ]
+        }
     },
     {
         "id": "film_14064",
@@ -548,9 +1135,35 @@ module.exports = [
             "Deadpool franchise",
             "Film: Once Upon a Deadpool",
             "2018",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_2#Once_Upon_a_Deadpool"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_2#Once_Upon_a_Deadpool",
+            "Production",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Alternate cuts",
+            "Film: The Princess Bride",
+            "Parodies",
+            "Bedtime stories",
+            "Framing scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Once Upon a Deadpool",
+                "2018",
+                "Production",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Alternate cuts",
+                "Parodies",
+                "Bedtime stories",
+                "Framing scenes"
+            ]
+        }
     },
     {
         "id": "film_14065",
@@ -571,8 +1184,36 @@ module.exports = [
             "Film: Deadpool & Wolverine",
             "2024",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Happy Hogan",
+            "Character: Wade Wilson",
+            "Team: Avengers",
+            "Earth-616",
+            "Recruitment"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool & Wolverine",
+                "2024",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Wade Wilson",
+                "Team: Avengers",
+                "Earth-616",
+                "Recruitment"
+            ]
+        }
     },
     {
         "id": "film_14066",
@@ -593,8 +1234,35 @@ module.exports = [
             "Film: Deadpool & Wolverine",
             "2024",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Wade Wilson",
+            "Character: Peter",
+            "Used-car sales",
+            "Retirement"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool & Wolverine",
+                "2024",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Wade Wilson",
+                "Character: Peter",
+                "Used-car sales",
+                "Retirement"
+            ]
+        }
     },
     {
         "id": "film_14067",
@@ -615,8 +1283,37 @@ module.exports = [
             "Film: Deadpool & Wolverine",
             "2024",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Logan",
+            "Character: Wolverine",
+            "Character: Wade Wilson",
+            "Timelines",
+            "Anchor beings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool & Wolverine",
+                "2024",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Logan",
+                "Character: Wolverine",
+                "Character: Wade Wilson",
+                "Timelines",
+                "Anchor beings"
+            ]
+        }
     },
     {
         "id": "film_14068",
@@ -637,8 +1334,37 @@ module.exports = [
             "Film: Deadpool & Wolverine",
             "2024",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Mr Paradox",
+            "Character: Wade Wilson",
+            "Time Ripper",
+            "Timelines",
+            "Multiverse"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool & Wolverine",
+                "2024",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Mr Paradox",
+                "Character: Wade Wilson",
+                "Time Ripper",
+                "Timelines",
+                "Multiverse"
+            ]
+        }
     },
     {
         "id": "film_14069",
@@ -659,8 +1385,35 @@ module.exports = [
             "Film: Deadpool & Wolverine",
             "2024",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Cassandra Nova",
+            "Character: Charles Xavier",
+            "Twins",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool & Wolverine",
+                "2024",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Cassandra Nova",
+                "Character: Charles Xavier",
+                "Twins",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_14070",
@@ -681,8 +1434,35 @@ module.exports = [
             "Film: Deadpool & Wolverine",
             "2024",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Cassandra Nova",
+            "Character: Juggernaut",
+            "Helmets",
+            "Power suppression"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool & Wolverine",
+                "2024",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Cassandra Nova",
+                "Character: Juggernaut",
+                "Helmets",
+                "Power suppression"
+            ]
+        }
     },
     {
         "id": "film_14071",
@@ -703,7 +1483,36 @@ module.exports = [
             "Film: Deadpool & Wolverine",
             "2024",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine"
+            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Peter",
+            "Deadpool variants",
+            "Costumes",
+            "Street fights"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool & Wolverine",
+                "2024",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Deadpool variants",
+                "Costumes",
+                "Street fights"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14684"
         ]
     },
     {
@@ -725,8 +1534,36 @@ module.exports = [
             "Film: Deadpool & Wolverine",
             "2024",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Hunter B-15",
+            "Character: Mr Paradox",
+            "Time Variance Authority",
+            "Arrests",
+            "Endings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool & Wolverine",
+                "2024",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Mr Paradox",
+                "Time Variance Authority",
+                "Arrests",
+                "Endings"
+            ]
+        }
     },
     {
         "id": "film_14073",
@@ -746,9 +1583,31 @@ module.exports = [
             "Deadpool franchise",
             "Film: Deadpool & Wolverine",
             "2024",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine",
+            "Cast",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Mr Paradox",
+            "Actor: Matthew Macfadyen"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool & Wolverine",
+                "2024",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Mr Paradox"
+            ]
+        }
     },
     {
         "id": "film_14074",
@@ -768,9 +1627,31 @@ module.exports = [
             "Deadpool franchise",
             "Film: Deadpool & Wolverine",
             "2024",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine",
+            "Cast",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Cassandra Nova",
+            "Actor: Emma Corrin"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool & Wolverine",
+                "2024",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Cassandra Nova"
+            ]
+        }
     },
     {
         "id": "film_14075",
@@ -790,9 +1671,33 @@ module.exports = [
             "Deadpool franchise",
             "Film: Deadpool & Wolverine",
             "2024",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine",
+            "Cast",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Gambit",
+            "Actor: Channing Tatum",
+            "Resistance"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool & Wolverine",
+                "2024",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Gambit",
+                "Resistance"
+            ]
+        }
     },
     {
         "id": "film_14076",
@@ -813,8 +1718,32 @@ module.exports = [
             "Film: Deadpool & Wolverine",
             "2024",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Director: Shawn Levy",
+            "Direction",
+            "Crossovers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool & Wolverine",
+                "2024",
+                "Production",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Direction",
+                "Crossovers"
+            ]
+        }
     },
     {
         "id": "film_14077",
@@ -835,8 +1764,37 @@ module.exports = [
             "Film: Deadpool & Wolverine",
             "2024",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Composer: Rob Simonsen",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool & Wolverine",
+                "2024",
+                "Music",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2020s"
+            ]
+        }
     },
     {
         "id": "film_14674",
@@ -857,8 +1815,34 @@ module.exports = [
             "Film: Deadpool",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Character: Colossus",
+            "Character: Wade Wilson",
+            "Team: X-Men",
+            "Recruitment",
+            "Scrapyards"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Character: Wade Wilson",
+                "Team: X-Men",
+                "Recruitment",
+                "Scrapyards"
+            ]
+        }
     },
     {
         "id": "film_14675",
@@ -879,8 +1863,30 @@ module.exports = [
             "Film: Deadpool",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Character: Blind Al",
+            "Character: Wade Wilson",
+            "Flatmates"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool",
+                "2016",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Character: Wade Wilson",
+                "Flatmates"
+            ]
+        }
     },
     {
         "id": "film_14676",
@@ -901,8 +1907,28 @@ module.exports = [
             "Film: Deadpool",
             "2016",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Character: Blind Al",
+            "Actor: Leslie Uggams"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool",
+                "2016",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Character: Blind Al"
+            ]
+        }
     },
     {
         "id": "film_14677",
@@ -923,8 +1949,28 @@ module.exports = [
             "Film: Deadpool",
             "2016",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Character: Negasonic Teenage Warhead",
+            "Actor: Brianna Hildebrand"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool",
+                "2016",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Character: Negasonic Teenage Warhead"
+            ]
+        }
     },
     {
         "id": "film_14678",
@@ -945,8 +1991,35 @@ module.exports = [
             "Film: Deadpool",
             "2016",
             "Filming locations",
-            "Source: https://www.imdb.com/title/tt1431045/locations/?item=lc1212102"
-        ]
+            "Source: https://www.imdb.com/title/tt1431045/locations/?item=lc1212102",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Georgia Viaduct",
+            "Vancouver",
+            "Canada",
+            "British Columbia",
+            "Opening scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool",
+                "2016",
+                "Filming locations",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Georgia Viaduct",
+                "Vancouver",
+                "Canada",
+                "British Columbia",
+                "Opening scenes"
+            ]
+        }
     },
     {
         "id": "film_14679",
@@ -967,8 +2040,38 @@ module.exports = [
             "Film: Deadpool",
             "2016",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Artist: Juice Newton",
+            "Song: Angel of the Morning",
+            "Opening credits",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool",
+                "2016",
+                "Music",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Song: Angel of the Morning",
+                "Opening credits",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s",
+                "Song: Angel of the Morning"
+            ]
+        }
     },
     {
         "id": "film_14680",
@@ -989,8 +2092,32 @@ module.exports = [
             "Film: Deadpool",
             "2016",
             "Awards",
-            "Source: https://www.imdb.com/title/tt1431045/awards/"
-        ]
+            "Source: https://www.imdb.com/title/tt1431045/awards/",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Golden Globe Awards",
+            "Best Motion Picture",
+            "Musical or Comedy",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool",
+                "2016",
+                "Awards",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Golden Globe Awards",
+                "Best Motion Picture",
+                "Nominations"
+            ]
+        }
     },
     {
         "id": "film_14681",
@@ -1011,8 +2138,35 @@ module.exports = [
             "Film: Deadpool: No Good Deed",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool:_No_Good_Deed"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool:_No_Good_Deed",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Short films",
+            "Character: Wade Wilson",
+            "Costume changes",
+            "Muggings",
+            "Character deaths"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool: No Good Deed",
+                "2017",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Short films",
+                "Character: Wade Wilson",
+                "Costume changes",
+                "Muggings",
+                "Character deaths"
+            ]
+        }
     },
     {
         "id": "film_14682",
@@ -1033,8 +2187,32 @@ module.exports = [
             "Film: Deadpool: No Good Deed",
             "2017",
             "Cameos",
-            "Source: https://en.wikipedia.org/wiki/Deadpool:_No_Good_Deed"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool:_No_Good_Deed",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Short films",
+            "Person: Stan Lee",
+            "Marvel Comics",
+            "Online releases"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool: No Good Deed",
+                "2017",
+                "Cameos",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Short films",
+                "Marvel Comics",
+                "Online releases"
+            ]
+        }
     },
     {
         "id": "film_14683",
@@ -1055,8 +2233,33 @@ module.exports = [
             "Film: Deadpool 2",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_2",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Character: Russell Collins",
+            "Character: Wade Wilson",
+            "Mutant orphanages",
+            "Rescues"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool 2",
+                "2018",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Character: Russell Collins",
+                "Character: Wade Wilson",
+                "Mutant orphanages",
+                "Rescues"
+            ]
+        }
     },
     {
         "id": "film_14684",
@@ -1077,7 +2280,36 @@ module.exports = [
             "Film: Deadpool 2",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_2"
+            "Source: https://en.wikipedia.org/wiki/Deadpool_2",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Character: Peter",
+            "Team: X-Force",
+            "Character: Wade Wilson",
+            "Time travel",
+            "Parachuting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool 2",
+                "2018",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Team: X-Force",
+                "Character: Wade Wilson",
+                "Time travel",
+                "Parachuting"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14071"
         ]
     },
     {
@@ -1099,8 +2331,30 @@ module.exports = [
             "Film: Deadpool 2",
             "2018",
             "Cameos",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_2",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Character: Vanisher",
+            "Actor: Brad Pitt",
+            "Invisibility"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool 2",
+                "2018",
+                "Cameos",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Character: Vanisher",
+                "Invisibility"
+            ]
+        }
     },
     {
         "id": "film_14686",
@@ -1121,8 +2375,32 @@ module.exports = [
             "Film: Deadpool 2",
             "2018",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_2",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Character: Yukio",
+            "Character: Negasonic Teenage Warhead",
+            "Actor: Shioli Kutsuna",
+            "Relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool 2",
+                "2018",
+                "Cast",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Character: Yukio",
+                "Character: Negasonic Teenage Warhead",
+                "Relationships"
+            ]
+        }
     },
     {
         "id": "film_14687",
@@ -1143,8 +2421,35 @@ module.exports = [
             "Film: Deadpool 2",
             "2018",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_2",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Composer: Tyler Bates",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool 2",
+                "2018",
+                "Music",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_14688",
@@ -1165,8 +2470,32 @@ module.exports = [
             "Film: Once Upon a Deadpool",
             "2018",
             "Production",
-            "Source: https://www.thewrap.com/once-upon-a-deadpool-film-review-ryan-reynolds-fred-savage/"
-        ]
+            "Source: https://www.thewrap.com/once-upon-a-deadpool-film-review-ryan-reynolds-fred-savage/",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Alternate cuts",
+            "PG-13",
+            "US film classifications",
+            "Editing"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Once Upon a Deadpool",
+                "2018",
+                "Production",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Alternate cuts",
+                "US film classifications",
+                "Editing"
+            ]
+        }
     },
     {
         "id": "film_14689",
@@ -1187,8 +2516,34 @@ module.exports = [
             "Film: Deadpool & Wolverine",
             "2024",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Laura",
+            "Character: X-23",
+            "Aliases",
+            "Resistance"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool & Wolverine",
+                "2024",
+                "Storyline",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Laura",
+                "Aliases",
+                "Resistance"
+            ]
+        }
     },
     {
         "id": "film_14690",
@@ -1209,8 +2564,34 @@ module.exports = [
             "Film: Deadpool & Wolverine",
             "2024",
             "Cameos",
-            "Source: https://au.variety.com/2024/film/features/shawn-levy-deadpool-and-wolverine-spoilers-cameos-16778/"
-        ]
+            "Source: https://au.variety.com/2024/film/features/shawn-levy-deadpool-and-wolverine-spoilers-cameos-16778/",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Wolverine",
+            "Actor: Henry Cavill",
+            "Variants",
+            "Cavillrine"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool & Wolverine",
+                "2024",
+                "Cameos",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Wolverine",
+                "Variants",
+                "Cavillrine"
+            ]
+        }
     },
     {
         "id": "film_14691",
@@ -1231,8 +2612,34 @@ module.exports = [
             "Film: Deadpool & Wolverine",
             "2024",
             "Cameos",
-            "Source: https://au.variety.com/2024/film/features/shawn-levy-deadpool-and-wolverine-spoilers-cameos-16778/"
-        ]
+            "Source: https://au.variety.com/2024/film/features/shawn-levy-deadpool-and-wolverine-spoilers-cameos-16778/",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Character: Elektra",
+            "Actor: Jennifer Garner",
+            "Location: The Void",
+            "Returning cast"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool & Wolverine",
+                "2024",
+                "Cameos",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Character: Elektra",
+                "Location: The Void",
+                "Returning cast"
+            ]
+        }
     },
     {
         "id": "film_14692",
@@ -1253,8 +2660,42 @@ module.exports = [
             "Film: Deadpool & Wolverine",
             "2024",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Artist: NSYNC",
+            "Song: Bye Bye Bye",
+            "Time Variance Authority",
+            "Opening scenes",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool & Wolverine",
+                "2024",
+                "Music",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Artist: NSYNC",
+                "Time Variance Authority",
+                "Opening scenes",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2020s",
+                "Artist: NSYNC"
+            ]
+        }
     },
     {
         "id": "film_14693",
@@ -1275,8 +2716,34 @@ module.exports = [
             "Film: Deadpool & Wolverine",
             "2024",
             "Awards",
-            "Source: https://saturnawards.tv/52roster/"
-        ]
+            "Source: https://saturnawards.tv/52roster/",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2020s",
+            "Marvel Cinematic Universe",
+            "Saturn Awards",
+            "52nd Saturn Awards",
+            "Best Action/Adventure Film",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Deadpool & Wolverine",
+                "2024",
+                "Awards",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2020s",
+                "Marvel Cinematic Universe",
+                "Saturn Awards",
+                "52nd Saturn Awards",
+                "Award winners"
+            ]
+        }
     },
     {
         "id": "film_14694",
@@ -1297,7 +2764,34 @@ module.exports = [
             "Film: Once Upon a Deadpool",
             "2018",
             "Release",
-            "Source: https://www.youtube.com/watch?v=PCf03KXyzIg"
-        ]
+            "Source: https://www.youtube.com/watch?v=PCf03KXyzIg",
+            "Film",
+            "Superhero films",
+            "Marvel Comics adaptations",
+            "2010s",
+            "Alternate cuts",
+            "Charity fundraising",
+            "Cancer charities",
+            "Ticket sales",
+            "Theatrical releases"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Deadpool",
+                "Deadpool franchise",
+                "Film: Once Upon a Deadpool",
+                "2018",
+                "Release",
+                "Film",
+                "Superhero films",
+                "Marvel Comics adaptations",
+                "2010s",
+                "Alternate cuts",
+                "Charity fundraising",
+                "Cancer charities",
+                "Ticket sales",
+                "Theatrical releases"
+            ]
+        }
     }
 ];
