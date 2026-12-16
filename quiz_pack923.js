@@ -21,8 +21,41 @@ module.exports = [
             "Film: Finding Nemo",
             "2003",
             "Storyline",
-            "Source: https://www.pixar.com/finding-nemo"
-        ]
+            "Source: https://www.pixar.com/finding-nemo",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2000s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Character: Marlin",
+            "Character: Coral",
+            "Barracudas",
+            "Fish",
+            "Opening scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Nemo",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Nemo",
+                "2003",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2000s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Character: Marlin",
+                "Character: Coral",
+                "Barracudas",
+                "Fish",
+                "Opening scenes"
+            ]
+        }
     },
     {
         "id": "film_15011",
@@ -43,7 +76,43 @@ module.exports = [
             "Film: Finding Nemo",
             "2003",
             "Storyline",
-            "Source: https://www.pixar.com/finding-nemo"
+            "Source: https://www.pixar.com/finding-nemo",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2000s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Character: Nemo",
+            "Character: Philip Sherman",
+            "Dentists",
+            "Divers",
+            "Captivity"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Nemo",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Nemo",
+                "2003",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2000s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Character: Nemo",
+                "Character: Philip Sherman",
+                "Dentists",
+                "Divers",
+                "Captivity"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15243"
         ]
     },
     {
@@ -65,8 +134,38 @@ module.exports = [
             "Film: Finding Nemo",
             "2003",
             "Storyline",
-            "Source: https://www.pixar.com/finding-nemo"
-        ]
+            "Source: https://www.pixar.com/finding-nemo",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2000s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Character: Darla",
+            "Character: Philip Sherman",
+            "Family relationships",
+            "Dentists"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Nemo",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Nemo",
+                "2003",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2000s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Character: Philip Sherman",
+                "Family relationships",
+                "Dentists"
+            ]
+        }
     },
     {
         "id": "film_15013",
@@ -87,7 +186,44 @@ module.exports = [
             "Film: Finding Nemo",
             "2003",
             "Storyline",
-            "Source: https://www.pixar.com/finding-nemo"
+            "Source: https://www.pixar.com/finding-nemo",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2000s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Character: Nigel",
+            "Character: Nemo",
+            "Character: Marlin",
+            "Pelicans",
+            "Messages",
+            "Family reunions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Nemo",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Nemo",
+                "2003",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2000s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Character: Nemo",
+                "Character: Marlin",
+                "Pelicans",
+                "Messages",
+                "Family reunions"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15241"
         ]
     },
     {
@@ -109,8 +245,41 @@ module.exports = [
             "Film: Finding Nemo",
             "2003",
             "Storyline",
-            "Source: https://www.pixar.com/finding-nemo"
-        ]
+            "Source: https://www.pixar.com/finding-nemo",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2000s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Character: Gill",
+            "Team: Tank Gang",
+            "Moorish idols",
+            "Fish",
+            "Aquariums"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Nemo",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Nemo",
+                "2003",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2000s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Character: Gill",
+                "Team: Tank Gang",
+                "Moorish idols",
+                "Fish",
+                "Aquariums"
+            ]
+        }
     },
     {
         "id": "film_15015",
@@ -131,8 +300,41 @@ module.exports = [
             "Film: Finding Nemo",
             "2003",
             "Storyline",
-            "Source: https://www.pixar.com/finding-nemo"
-        ]
+            "Source: https://www.pixar.com/finding-nemo",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2000s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Character: Crush",
+            "East Australian Current",
+            "Sea turtles",
+            "Ocean currents",
+            "Ocean journeys"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Nemo",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Nemo",
+                "2003",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2000s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Character: Crush",
+                "East Australian Current",
+                "Sea turtles",
+                "Ocean currents",
+                "Ocean journeys"
+            ]
+        }
     },
     {
         "id": "film_15016",
@@ -153,8 +355,41 @@ module.exports = [
             "Film: Finding Nemo",
             "2003",
             "Storyline",
-            "Source: https://www.pixar.com/finding-nemo"
-        ]
+            "Source: https://www.pixar.com/finding-nemo",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2000s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Character: Nemo",
+            "Character: Dory",
+            "Fishing nets",
+            "Cooperation",
+            "Rescues"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Nemo",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Nemo",
+                "2003",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2000s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Character: Nemo",
+                "Character: Dory",
+                "Fishing nets",
+                "Cooperation",
+                "Rescues"
+            ]
+        }
     },
     {
         "id": "film_15017",
@@ -174,9 +409,37 @@ module.exports = [
             "Finding Nemo / Finding Dory franchise",
             "Film: Finding Nemo",
             "2003",
-            "Cast",
-            "Source: https://en.wikipedia.org/wiki/Finding_Nemo"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Finding_Nemo",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2000s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Character: Marlin",
+            "Actor: Albert Brooks",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Nemo",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Nemo",
+                "2003",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2000s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Character: Marlin",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15018",
@@ -196,9 +459,37 @@ module.exports = [
             "Finding Nemo / Finding Dory franchise",
             "Film: Finding Nemo",
             "2003",
-            "Cast",
-            "Source: https://en.wikipedia.org/wiki/Finding_Nemo"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Finding_Nemo",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2000s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Character: Gill",
+            "Actor: Willem Dafoe",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Nemo",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Nemo",
+                "2003",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2000s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Character: Gill",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15019",
@@ -218,9 +509,39 @@ module.exports = [
             "Finding Nemo / Finding Dory franchise",
             "Film: Finding Nemo",
             "2003",
-            "Cast",
-            "Source: https://en.wikipedia.org/wiki/Finding_Nemo"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Finding_Nemo",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2000s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Character: Bruce",
+            "Actor: Barry Humphries",
+            "Sharks",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Nemo",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Nemo",
+                "2003",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2000s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Character: Bruce",
+                "Sharks",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15020",
@@ -240,9 +561,42 @@ module.exports = [
             "Finding Nemo / Finding Dory franchise",
             "Film: Finding Nemo",
             "2003",
-            "Cast",
-            "Source: https://en.wikipedia.org/wiki/Finding_Nemo"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Finding_Nemo",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2000s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Director: Andrew Stanton",
+            "Actor: Andrew Stanton",
+            "Character: Crush",
+            "Sea turtles",
+            "Filmmaker voice appearances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Nemo",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Nemo",
+                "2003",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2000s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Director: Andrew Stanton",
+                "Actor: Andrew Stanton",
+                "Character: Crush",
+                "Sea turtles",
+                "Filmmaker voice appearances"
+            ]
+        }
     },
     {
         "id": "film_15021",
@@ -263,7 +617,43 @@ module.exports = [
             "Film: Finding Nemo",
             "2003",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Finding_Nemo"
+            "Source: https://en.wikipedia.org/wiki/Finding_Nemo",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2000s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Composer: Thomas Newman",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Nemo",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Nemo",
+                "2003",
+                "Music",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2000s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15250"
         ]
     },
     {
@@ -285,8 +675,46 @@ module.exports = [
             "Film: Finding Nemo",
             "2003",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Finding_Nemo"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Finding_Nemo",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2000s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Artist: Robbie Williams",
+            "Song: Beyond the Sea",
+            "Cover versions",
+            "End credits",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Nemo",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Nemo",
+                "2003",
+                "Music",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2000s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Song: Beyond the Sea",
+                "Cover versions",
+                "End credits",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s",
+                "Song: Beyond the Sea"
+            ]
+        }
     },
     {
         "id": "film_15023",
@@ -307,8 +735,38 @@ module.exports = [
             "Film: Finding Nemo",
             "2003",
             "Awards",
-            "Source: https://www.oscars.org/oscars/ceremonies/2004"
-        ]
+            "Source: https://www.oscars.org/oscars/ceremonies/2004",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2000s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Academy Awards",
+            "2004",
+            "Animated Feature Film",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Nemo",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Nemo",
+                "2003",
+                "Awards",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2000s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Academy Awards",
+                "2004",
+                "Award winners"
+            ]
+        }
     },
     {
         "id": "film_15024",
@@ -329,8 +787,43 @@ module.exports = [
             "Film: Finding Dory",
             "2016",
             "Storyline",
-            "Source: https://www.pixar.com/finding-dory"
-        ]
+            "Source: https://www.pixar.com/finding-dory",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2010s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Character: Dory",
+            "Character: Hank",
+            "Aquariums",
+            "Cleveland",
+            "Animal transfers",
+            "Identification tags"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Dory",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Dory",
+                "2016",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2010s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Character: Dory",
+                "Character: Hank",
+                "Aquariums",
+                "Cleveland",
+                "Animal transfers",
+                "Identification tags"
+            ]
+        }
     },
     {
         "id": "film_15025",
@@ -351,8 +844,42 @@ module.exports = [
             "Film: Finding Dory",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Finding_Dory"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Finding_Dory",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2010s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Character: Becky",
+            "Character: Marlin",
+            "Character: Nemo",
+            "Birds",
+            "Buckets",
+            "Transport"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Dory",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Dory",
+                "2016",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2010s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Character: Marlin",
+                "Character: Nemo",
+                "Birds",
+                "Buckets",
+                "Transport"
+            ]
+        }
     },
     {
         "id": "film_15026",
@@ -373,8 +900,41 @@ module.exports = [
             "Film: Finding Dory",
             "2016",
             "Storyline",
-            "Source: https://www.pixar.com/finding-dory"
-        ]
+            "Source: https://www.pixar.com/finding-dory",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2010s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Character: Destiny",
+            "Character: Dory",
+            "Whale sharks",
+            "Childhood friends",
+            "Marine animals"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Dory",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Dory",
+                "2016",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2010s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Character: Destiny",
+                "Character: Dory",
+                "Whale sharks",
+                "Childhood friends",
+                "Marine animals"
+            ]
+        }
     },
     {
         "id": "film_15027",
@@ -395,7 +955,44 @@ module.exports = [
             "Film: Finding Dory",
             "2016",
             "Storyline",
-            "Source: https://www.pixar.com/finding-dory"
+            "Source: https://www.pixar.com/finding-dory",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2010s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Character: Bailey",
+            "Character: Dory",
+            "Beluga whales",
+            "Echolocation",
+            "Navigation",
+            "Pipes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Dory",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Dory",
+                "2016",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2010s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Character: Bailey",
+                "Character: Dory",
+                "Beluga whales",
+                "Navigation",
+                "Pipes"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15249"
         ]
     },
     {
@@ -417,8 +1014,41 @@ module.exports = [
             "Film: Finding Dory",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Finding_Dory"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Finding_Dory",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2010s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Character: Dory",
+            "Character: Jenny",
+            "Character: Charlie",
+            "Shell trails",
+            "Family reunions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Dory",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Dory",
+                "2016",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2010s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Character: Dory",
+                "Character: Jenny",
+                "Character: Charlie",
+                "Shell trails",
+                "Family reunions"
+            ]
+        }
     },
     {
         "id": "film_15029",
@@ -439,8 +1069,41 @@ module.exports = [
             "Film: Finding Dory",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Finding_Dory"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Finding_Dory",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2010s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Character: Hank",
+            "Lorries",
+            "Vehicles",
+            "Rescues",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Dory",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Dory",
+                "2016",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2010s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Character: Hank",
+                "Lorries",
+                "Vehicles",
+                "Rescues",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_15030",
@@ -460,9 +1123,39 @@ module.exports = [
             "Finding Nemo / Finding Dory franchise",
             "Film: Finding Dory",
             "2016",
-            "Cast",
-            "Source: https://en.wikipedia.org/wiki/Finding_Dory"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Finding_Dory",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2010s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Character: Hank",
+            "Actor: Ed O’Neill",
+            "Octopuses",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Dory",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Dory",
+                "2016",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2010s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Character: Hank",
+                "Octopuses",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15031",
@@ -482,9 +1175,41 @@ module.exports = [
             "Finding Nemo / Finding Dory franchise",
             "Film: Finding Dory",
             "2016",
-            "Cast",
-            "Source: https://en.wikipedia.org/wiki/Finding_Dory"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Finding_Dory",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2010s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Character: Jenny",
+            "Character: Dory",
+            "Actor: Diane Keaton",
+            "Family",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Dory",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Dory",
+                "2016",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2010s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Character: Jenny",
+                "Character: Dory",
+                "Family",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15032",
@@ -504,9 +1229,39 @@ module.exports = [
             "Finding Nemo / Finding Dory franchise",
             "Film: Finding Dory",
             "2016",
-            "Cast",
-            "Source: https://en.wikipedia.org/wiki/Finding_Dory"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Finding_Dory",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2010s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Actor: Sigourney Weaver",
+            "Location: Marine Life Institute",
+            "Recorded announcements",
+            "Voice cameos"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Dory",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Dory",
+                "2016",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2010s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Location: Marine Life Institute",
+                "Recorded announcements",
+                "Voice cameos"
+            ]
+        }
     },
     {
         "id": "film_15033",
@@ -527,8 +1282,46 @@ module.exports = [
             "Film: Finding Dory",
             "2016",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Finding_Dory"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Finding_Dory",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2010s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Artist: Sia",
+            "Song: Unforgettable",
+            "Cover versions",
+            "End credits",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Dory",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Dory",
+                "2016",
+                "Music",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2010s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Song: Unforgettable",
+                "Cover versions",
+                "End credits",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s",
+                "Song: Unforgettable"
+            ]
+        }
     },
     {
         "id": "film_15034",
@@ -549,8 +1342,38 @@ module.exports = [
             "Film: Finding Dory",
             "2016",
             "Production",
-            "Source: https://www.bfi.org.uk/interviews/pixar-directors-animation-secrets-finding-dory"
-        ]
+            "Source: https://www.bfi.org.uk/interviews/pixar-directors-animation-secrets-finding-dory",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2010s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Director: Angus MacLane",
+            "Director: Andrew Stanton",
+            "Co-directors",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Dory",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Dory",
+                "2016",
+                "Production",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2010s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Director: Andrew Stanton",
+                "Co-directors",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_15035",
@@ -571,7 +1394,39 @@ module.exports = [
             "Film: Exploring the Reef with Jean-Michel Cousteau",
             "2003",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Exploring_the_Reef_with_Jean-Michel_Cousteau"
+            "Source: https://en.wikipedia.org/wiki/Exploring_the_Reef_with_Jean-Michel_Cousteau",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2000s",
+            "Short films",
+            "Person: Jean-Michel Cousteau",
+            "Coral reefs",
+            "Marine habitats",
+            "Marine education",
+            "Documentary shorts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Exploring the Reef with Jean-Michel Cousteau",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Exploring the Reef with Jean-Michel Cousteau",
+                "2003",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2000s",
+                "Short films",
+                "Person: Jean-Michel Cousteau",
+                "Coral reefs",
+                "Marine habitats",
+                "Marine education",
+                "Documentary shorts"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15253"
         ]
     },
     {
@@ -592,9 +1447,34 @@ module.exports = [
             "Finding Nemo / Finding Dory franchise",
             "Film: Exploring the Reef with Jean-Michel Cousteau",
             "2003",
-            "Production",
-            "Source: https://en.wikipedia.org/wiki/Exploring_the_Reef_with_Jean-Michel_Cousteau"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Exploring_the_Reef_with_Jean-Michel_Cousteau",
+            "Release",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2000s",
+            "Short films",
+            "Related film: Finding Nemo",
+            "DVD",
+            "Bonus features",
+            "Home video releases"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Exploring the Reef with Jean-Michel Cousteau",
+                "Film: Exploring the Reef with Jean-Michel Cousteau",
+                "2003",
+                "Release",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2000s",
+                "Short films",
+                "DVD",
+                "Bonus features",
+                "Home video releases"
+            ]
+        }
     },
     {
         "id": "film_15037",
@@ -615,8 +1495,35 @@ module.exports = [
             "Film: Marine Life Interviews",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Finding_Nemo_(franchise)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Finding_Nemo_(franchise)",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2010s",
+            "Short films",
+            "Location: Marine Life Institute",
+            "Aquariums",
+            "Interviews",
+            "Mockumentaries"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Marine Life Interviews",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Marine Life Interviews",
+                "2016",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2010s",
+                "Short films",
+                "Location: Marine Life Institute",
+                "Aquariums",
+                "Interviews",
+                "Mockumentaries"
+            ]
+        }
     },
     {
         "id": "film_15038",
@@ -637,8 +1544,32 @@ module.exports = [
             "Film: Dory’s Reef Cam",
             "2020",
             "Production",
-            "Source: https://www.pixar.com/dorys-reef-cam"
-        ]
+            "Source: https://www.pixar.com/dorys-reef-cam",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2020s",
+            "Ambient animation",
+            "Director: Michal Makarewicz",
+            "Direction",
+            "Aquarium viewing"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dory’s Reef Cam",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Dory’s Reef Cam",
+                "2020",
+                "Production",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2020s",
+                "Ambient animation",
+                "Direction",
+                "Aquarium viewing"
+            ]
+        }
     },
     {
         "id": "film_15238",
@@ -659,8 +1590,41 @@ module.exports = [
             "Film: Finding Nemo",
             "2003",
             "Storyline",
-            "Source: https://www.pixar.com/finding-nemo"
-        ]
+            "Source: https://www.pixar.com/finding-nemo",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2000s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Character: Deb",
+            "Character: Flo",
+            "Reflections",
+            "Tank Gang",
+            "Fictional siblings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Nemo",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Nemo",
+                "2003",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2000s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Character: Deb",
+                "Character: Flo",
+                "Reflections",
+                "Tank Gang",
+                "Fictional siblings"
+            ]
+        }
     },
     {
         "id": "film_15239",
@@ -681,8 +1645,45 @@ module.exports = [
             "Film: Finding Nemo",
             "2003",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Finding_Nemo"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Finding_Nemo",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2000s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Character: Dory",
+            "Sydney",
+            "Australia",
+            "P Sherman",
+            "Wallaby Way",
+            "Diving masks",
+            "Addresses"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Nemo",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Nemo",
+                "2003",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2000s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Character: Dory",
+                "Sydney",
+                "Australia",
+                "P Sherman",
+                "Wallaby Way",
+                "Diving masks",
+                "Addresses"
+            ]
+        }
     },
     {
         "id": "film_15240",
@@ -703,8 +1704,38 @@ module.exports = [
             "Film: Finding Nemo",
             "2003",
             "Storyline",
-            "Source: https://www.pixar.com/finding-nemo"
-        ]
+            "Source: https://www.pixar.com/finding-nemo",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2000s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Character: Jacques",
+            "Team: Tank Gang",
+            "Cleaner shrimp",
+            "Aquariums"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Nemo",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Nemo",
+                "2003",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2000s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Team: Tank Gang",
+                "Cleaner shrimp",
+                "Aquariums"
+            ]
+        }
     },
     {
         "id": "film_15241",
@@ -724,8 +1755,41 @@ module.exports = [
             "Finding Nemo / Finding Dory franchise",
             "Film: Finding Nemo",
             "2003",
-            "Cast",
-            "Source: https://en.wikipedia.org/wiki/Finding_Nemo"
+            "Source: https://en.wikipedia.org/wiki/Finding_Nemo",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2000s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Character: Nigel",
+            "Actor: Geoffrey Rush",
+            "Pelicans",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Nemo",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Nemo",
+                "2003",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2000s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Character: Nigel",
+                "Pelicans",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15013"
         ]
     },
     {
@@ -746,9 +1810,39 @@ module.exports = [
             "Finding Nemo / Finding Dory franchise",
             "Film: Finding Nemo",
             "2003",
-            "Cast",
-            "Source: https://en.wikipedia.org/wiki/Finding_Nemo"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Finding_Nemo",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2000s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Character: Bloat",
+            "Actor: Brad Garrett",
+            "Pufferfish",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Nemo",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Nemo",
+                "2003",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2000s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Character: Bloat",
+                "Pufferfish",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15243",
@@ -768,8 +1862,41 @@ module.exports = [
             "Finding Nemo / Finding Dory franchise",
             "Film: Finding Nemo",
             "2003",
-            "Cast",
-            "Source: https://en.wikipedia.org/wiki/Finding_Nemo"
+            "Source: https://en.wikipedia.org/wiki/Finding_Nemo",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2000s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Character: Philip Sherman",
+            "Actor: Bill Hunter",
+            "Dentists",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Nemo",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Nemo",
+                "2003",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2000s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Character: Philip Sherman",
+                "Dentists",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15011"
         ]
     },
     {
@@ -791,8 +1918,40 @@ module.exports = [
             "Film: Finding Nemo",
             "2003",
             "Awards",
-            "Source: https://www.oscars.org/oscars/ceremonies/2004"
-        ]
+            "Source: https://www.oscars.org/oscars/ceremonies/2004",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2000s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Academy Awards",
+            "2004",
+            "Original Screenplay",
+            "Nominations",
+            "Screenwriting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Nemo",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Nemo",
+                "2003",
+                "Awards",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2000s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Academy Awards",
+                "2004",
+                "Nominations",
+                "Screenwriting"
+            ]
+        }
     },
     {
         "id": "film_15245",
@@ -813,8 +1972,41 @@ module.exports = [
             "Film: Finding Dory",
             "2016",
             "Storyline",
-            "Source: https://www.pixar.com/finding-dory"
-        ]
+            "Source: https://www.pixar.com/finding-dory",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2010s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Character: Dory",
+            "Character: Hank",
+            "Octopuses",
+            "Seven arms",
+            "Nicknames"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Dory",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Dory",
+                "2016",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2010s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Character: Dory",
+                "Character: Hank",
+                "Octopuses",
+                "Seven arms",
+                "Nicknames"
+            ]
+        }
     },
     {
         "id": "film_15246",
@@ -835,8 +2027,40 @@ module.exports = [
             "Film: Finding Dory",
             "2016",
             "Storyline",
-            "Source: https://www.pixar.com/finding-dory"
-        ]
+            "Source: https://www.pixar.com/finding-dory",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2010s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Character: Fluke",
+            "Character: Rudder",
+            "Character: Gerald",
+            "Sea lions",
+            "Territorial behaviour"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Dory",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Dory",
+                "2016",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2010s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Character: Fluke",
+                "Character: Rudder",
+                "Sea lions",
+                "Territorial behaviour"
+            ]
+        }
     },
     {
         "id": "film_15247",
@@ -856,9 +2080,41 @@ module.exports = [
             "Finding Nemo / Finding Dory franchise",
             "Film: Finding Dory",
             "2016",
-            "Cast",
-            "Source: https://en.wikipedia.org/wiki/Finding_Dory"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Finding_Dory",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2010s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Character: Charlie",
+            "Character: Dory",
+            "Actor: Eugene Levy",
+            "Family",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Dory",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Dory",
+                "2016",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2010s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Character: Charlie",
+                "Character: Dory",
+                "Family",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15248",
@@ -878,9 +2134,39 @@ module.exports = [
             "Finding Nemo / Finding Dory franchise",
             "Film: Finding Dory",
             "2016",
-            "Cast",
-            "Source: https://en.wikipedia.org/wiki/Finding_Dory"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Finding_Dory",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2010s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Character: Fluke",
+            "Actor: Idris Elba",
+            "Sea lions",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Dory",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Dory",
+                "2016",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2010s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Character: Fluke",
+                "Sea lions",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15249",
@@ -900,8 +2186,41 @@ module.exports = [
             "Finding Nemo / Finding Dory franchise",
             "Film: Finding Dory",
             "2016",
-            "Cast",
-            "Source: https://en.wikipedia.org/wiki/Finding_Dory"
+            "Source: https://en.wikipedia.org/wiki/Finding_Dory",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2010s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Character: Bailey",
+            "Actor: Ty Burrell",
+            "Beluga whales",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Dory",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Dory",
+                "2016",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2010s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Character: Bailey",
+                "Beluga whales",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15027"
         ]
     },
     {
@@ -923,7 +2242,45 @@ module.exports = [
             "Film: Finding Dory",
             "2016",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Finding_Dory"
+            "Source: https://en.wikipedia.org/wiki/Finding_Dory",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2010s",
+            "Animated feature films",
+            "Family films",
+            "Adventure films",
+            "Composer: Thomas Newman",
+            "Film scores",
+            "Soundtracks",
+            "Returning composers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Finding Dory",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Finding Dory",
+                "2016",
+                "Music",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2010s",
+                "Animated feature films",
+                "Family films",
+                "Adventure films",
+                "Film scores",
+                "Soundtracks",
+                "Returning composers"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15021"
         ]
     },
     {
@@ -945,8 +2302,36 @@ module.exports = [
             "Film: Exploring the Reef with Jean-Michel Cousteau",
             "2003",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Exploring_the_Reef_with_Jean-Michel_Cousteau"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Exploring_the_Reef_with_Jean-Michel_Cousteau",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2000s",
+            "Short films",
+            "Director: Roger Gould",
+            "Person: Jean-Michel Cousteau",
+            "Live action and animation",
+            "Direction",
+            "Documentary shorts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Exploring the Reef with Jean-Michel Cousteau",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Exploring the Reef with Jean-Michel Cousteau",
+                "2003",
+                "Production",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2000s",
+                "Short films",
+                "Person: Jean-Michel Cousteau",
+                "Live action and animation",
+                "Direction",
+                "Documentary shorts"
+            ]
+        }
     },
     {
         "id": "film_15252",
@@ -967,8 +2352,32 @@ module.exports = [
             "Film: Marine Life Interviews",
             "2016",
             "Production",
-            "Source: https://www.imdb.com/title/tt6233934/fullcredits/"
-        ]
+            "Source: https://www.imdb.com/title/tt6233934/fullcredits/",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2010s",
+            "Short films",
+            "Director: Ross Stevenson",
+            "Direction",
+            "Mockumentaries"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Marine Life Interviews",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Marine Life Interviews",
+                "2016",
+                "Production",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2010s",
+                "Short films",
+                "Direction",
+                "Mockumentaries"
+            ]
+        }
     },
     {
         "id": "film_15253",
@@ -989,7 +2398,33 @@ module.exports = [
             "Film: Dory’s Reef Cam",
             "2020",
             "Setting",
-            "Source: https://www.pixar.com/dorys-reef-cam"
+            "Source: https://www.pixar.com/dorys-reef-cam",
+            "Film",
+            "Animation",
+            "Pixar",
+            "2020s",
+            "Ambient animation",
+            "Coral reefs",
+            "Marine habitats"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dory’s Reef Cam",
+                "Finding Nemo / Finding Dory franchise",
+                "Film: Dory’s Reef Cam",
+                "2020",
+                "Setting",
+                "Film",
+                "Animation",
+                "Pixar",
+                "2020s",
+                "Ambient animation",
+                "Coral reefs",
+                "Marine habitats"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15035"
         ]
     }
 ];
