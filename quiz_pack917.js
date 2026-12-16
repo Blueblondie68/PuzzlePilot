@@ -21,8 +21,34 @@ module.exports = [
             "Film: The Exorcist",
             "1973",
             "Storyline",
-            "Source: https://catalog.afi.com/Catalog/moviedetails/54970"
-        ]
+            "Source: https://catalog.afi.com/Catalog/moviedetails/54970",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1970s",
+            "Character: Father Lankester Merrin",
+            "Iraq",
+            "Archaeology",
+            "Excavations",
+            "Opening scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist",
+                "The Exorcist franchise",
+                "Film: The Exorcist",
+                "1973",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1970s",
+                "Character: Father Lankester Merrin",
+                "Archaeology",
+                "Excavations",
+                "Opening scenes"
+            ]
+        }
     },
     {
         "id": "film_14913",
@@ -43,7 +69,34 @@ module.exports = [
             "Film: The Exorcist",
             "1973",
             "Storyline",
-            "Source: https://catalog.afi.com/Catalog/moviedetails/54970"
+            "Source: https://catalog.afi.com/Catalog/moviedetails/54970",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1970s",
+            "Character: Regan MacNeil",
+            "Alias: Captain Howdy",
+            "Ouija boards",
+            "Supernatural communication"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist",
+                "The Exorcist franchise",
+                "Film: The Exorcist",
+                "1973",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1970s",
+                "Character: Regan MacNeil",
+                "Ouija boards",
+                "Supernatural communication"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14922"
         ]
     },
     {
@@ -65,8 +118,30 @@ module.exports = [
             "Film: The Exorcist",
             "1973",
             "Storyline",
-            "Source: https://catalog.afi.com/Catalog/moviedetails/54970"
-        ]
+            "Source: https://catalog.afi.com/Catalog/moviedetails/54970",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1970s",
+            "Character: Chris MacNeil",
+            "Acting",
+            "Occupations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist",
+                "The Exorcist franchise",
+                "Film: The Exorcist",
+                "1973",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1970s",
+                "Character: Chris MacNeil",
+                "Occupations"
+            ]
+        }
     },
     {
         "id": "film_14915",
@@ -87,7 +162,34 @@ module.exports = [
             "Film: The Exorcist",
             "1973",
             "Storyline",
-            "Source: https://catalog.afi.com/Catalog/moviedetails/54970"
+            "Source: https://catalog.afi.com/Catalog/moviedetails/54970",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1970s",
+            "Character: Lieutenant Kinderman",
+            "Character: Burke Dennings",
+            "Detectives",
+            "Death investigations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist",
+                "The Exorcist franchise",
+                "Film: The Exorcist",
+                "1973",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1970s",
+                "Character: Burke Dennings",
+                "Detectives",
+                "Death investigations"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15195"
         ]
     },
     {
@@ -109,8 +211,37 @@ module.exports = [
             "Film: The Exorcist",
             "1973",
             "Storyline",
-            "Source: https://catalog.afi.com/Catalog/moviedetails/54970"
-        ]
+            "Source: https://catalog.afi.com/Catalog/moviedetails/54970",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1970s",
+            "Character: Father Damien Karras",
+            "Character: Regan MacNeil",
+            "Demons",
+            "Possession",
+            "Exorcisms",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist",
+                "The Exorcist franchise",
+                "Film: The Exorcist",
+                "1973",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1970s",
+                "Character: Father Damien Karras",
+                "Character: Regan MacNeil",
+                "Demons",
+                "Possession",
+                "Exorcisms",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_14917",
@@ -131,8 +262,30 @@ module.exports = [
             "Film: The Exorcist",
             "1973",
             "Cast",
-            "Source: https://catalog.afi.com/Catalog/moviedetails/54970"
-        ]
+            "Source: https://catalog.afi.com/Catalog/moviedetails/54970",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1970s",
+            "Character: Father Damien Karras",
+            "Actor: Jason Miller",
+            "Priests"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist",
+                "The Exorcist franchise",
+                "Film: The Exorcist",
+                "1973",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1970s",
+                "Character: Father Damien Karras",
+                "Priests"
+            ]
+        }
     },
     {
         "id": "film_14918",
@@ -153,8 +306,32 @@ module.exports = [
             "Film: The Exorcist",
             "1973",
             "Cast",
-            "Source: https://catalog.afi.com/Catalog/moviedetails/54970"
-        ]
+            "Source: https://catalog.afi.com/Catalog/moviedetails/54970",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1970s",
+            "Actor: Mercedes McCambridge",
+            "Demon voices",
+            "Voice cast",
+            "Possession"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist",
+                "The Exorcist franchise",
+                "Film: The Exorcist",
+                "1973",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1970s",
+                "Demon voices",
+                "Voice cast",
+                "Possession"
+            ]
+        }
     },
     {
         "id": "film_14919",
@@ -175,8 +352,28 @@ module.exports = [
             "Film: The Exorcist",
             "1973",
             "Production",
-            "Source: https://catalog.afi.com/Catalog/moviedetails/54970"
-        ]
+            "Source: https://catalog.afi.com/Catalog/moviedetails/54970",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1970s",
+            "Director: William Friedkin",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist",
+                "The Exorcist franchise",
+                "Film: The Exorcist",
+                "1973",
+                "Production",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1970s",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_14920",
@@ -197,8 +394,39 @@ module.exports = [
             "Film: The Exorcist",
             "1973",
             "Awards",
-            "Source: https://www.oscars.org/oscars/ceremonies/1974"
-        ]
+            "Source: https://www.oscars.org/oscars/ceremonies/1974",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1970s",
+            "Author: William Peter Blatty",
+            "Screenwriter: William Peter Blatty",
+            "Academy Awards",
+            "Adapted Screenplay",
+            "Award winners",
+            "Literary adaptations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist",
+                "The Exorcist franchise",
+                "Film: The Exorcist",
+                "1973",
+                "Awards",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1970s",
+                "Academy Awards",
+                "Adapted Screenplay",
+                "Award winners",
+                "Literary adaptations"
+            ],
+            "Literature": [
+                "Literary adaptations",
+                "Novels"
+            ]
+        }
     },
     {
         "id": "film_14921",
@@ -219,8 +447,30 @@ module.exports = [
             "Film: The Exorcist",
             "1973",
             "Awards",
-            "Source: https://www.oscars.org/oscars/ceremonies/1974"
-        ]
+            "Source: https://www.oscars.org/oscars/ceremonies/1974",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1970s",
+            "Academy Awards",
+            "Sound",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist",
+                "The Exorcist franchise",
+                "Film: The Exorcist",
+                "1973",
+                "Awards",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1970s",
+                "Academy Awards",
+                "Award winners"
+            ]
+        }
     },
     {
         "id": "film_14922",
@@ -241,7 +491,36 @@ module.exports = [
             "Film: Exorcist II: The Heretic",
             "1977",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Exorcist_II:_The_Heretic"
+            "Source: https://en.wikipedia.org/wiki/Exorcist_II:_The_Heretic",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1970s",
+            "Character: Regan MacNeil",
+            "Character: Father Lamont",
+            "Synchronisers",
+            "Mental experiences",
+            "Fictional technology"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Exorcist II: The Heretic",
+                "The Exorcist franchise",
+                "Film: Exorcist II: The Heretic",
+                "1977",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1970s",
+                "Character: Regan MacNeil",
+                "Character: Father Lamont",
+                "Mental experiences",
+                "Fictional technology"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14913"
         ]
     },
     {
@@ -263,8 +542,34 @@ module.exports = [
             "Film: Exorcist II: The Heretic",
             "1977",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Exorcist_II:_The_Heretic"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Exorcist_II:_The_Heretic",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1970s",
+            "Character: Pazuzu",
+            "Character: Kokumo",
+            "Locusts",
+            "Insects",
+            "Research"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Exorcist II: The Heretic",
+                "The Exorcist franchise",
+                "Film: Exorcist II: The Heretic",
+                "1977",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1970s",
+                "Character: Pazuzu",
+                "Character: Kokumo",
+                "Insects",
+                "Research"
+            ]
+        }
     },
     {
         "id": "film_14924",
@@ -285,8 +590,28 @@ module.exports = [
             "Film: Exorcist II: The Heretic",
             "1977",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Exorcist_II:_The_Heretic"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Exorcist_II:_The_Heretic",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1970s",
+            "Character: Father Lamont",
+            "Actor: Richard Burton"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Exorcist II: The Heretic",
+                "The Exorcist franchise",
+                "Film: Exorcist II: The Heretic",
+                "1977",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1970s",
+                "Character: Father Lamont"
+            ]
+        }
     },
     {
         "id": "film_14925",
@@ -307,8 +632,30 @@ module.exports = [
             "Film: Exorcist II: The Heretic",
             "1977",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Exorcist_II:_The_Heretic"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Exorcist_II:_The_Heretic",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1970s",
+            "Character: Kokumo",
+            "Actor: James Earl Jones",
+            "Adult characters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Exorcist II: The Heretic",
+                "The Exorcist franchise",
+                "Film: Exorcist II: The Heretic",
+                "1977",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1970s",
+                "Character: Kokumo",
+                "Adult characters"
+            ]
+        }
     },
     {
         "id": "film_14926",
@@ -329,8 +676,28 @@ module.exports = [
             "Film: Exorcist II: The Heretic",
             "1977",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Exorcist_II:_The_Heretic"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Exorcist_II:_The_Heretic",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1970s",
+            "Director: John Boorman",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Exorcist II: The Heretic",
+                "The Exorcist franchise",
+                "Film: Exorcist II: The Heretic",
+                "1977",
+                "Production",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1970s",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_14927",
@@ -351,8 +718,35 @@ module.exports = [
             "Film: Exorcist II: The Heretic",
             "1977",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Exorcist_II:_The_Heretic"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Exorcist_II:_The_Heretic",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1970s",
+            "Composer: Ennio Morricone",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Exorcist II: The Heretic",
+                "The Exorcist franchise",
+                "Film: Exorcist II: The Heretic",
+                "1977",
+                "Music",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1970s",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1970s"
+            ]
+        }
     },
     {
         "id": "film_14928",
@@ -373,7 +767,34 @@ module.exports = [
             "Film: The Exorcist III",
             "1990",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Exorcist_III"
+            "Source: https://en.wikipedia.org/wiki/The_Exorcist_III",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1990s",
+            "Character: Gemini Killer",
+            "Fictional murder investigations",
+            "Executed criminals",
+            "Supernatural phenomena"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist III",
+                "The Exorcist franchise",
+                "Film: The Exorcist III",
+                "1990",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1990s",
+                "Fictional murder investigations",
+                "Executed criminals",
+                "Supernatural phenomena"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14930"
         ]
     },
     {
@@ -395,8 +816,30 @@ module.exports = [
             "Film: The Exorcist III",
             "1990",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Exorcist_III"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Exorcist_III",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1990s",
+            "Character: Lieutenant Kinderman",
+            "Actor: George C. Scott",
+            "Recasting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist III",
+                "The Exorcist franchise",
+                "Film: The Exorcist III",
+                "1990",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1990s",
+                "Character: Lieutenant Kinderman",
+                "Recasting"
+            ]
+        }
     },
     {
         "id": "film_14930",
@@ -417,7 +860,30 @@ module.exports = [
             "Film: The Exorcist III",
             "1990",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Exorcist_III"
+            "Source: https://en.wikipedia.org/wiki/The_Exorcist_III",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1990s",
+            "Character: Gemini Killer",
+            "Actor: Brad Dourif"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist III",
+                "The Exorcist franchise",
+                "Film: The Exorcist III",
+                "1990",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1990s",
+                "Character: Gemini Killer"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14928"
         ]
     },
     {
@@ -439,7 +905,41 @@ module.exports = [
             "Film: The Exorcist III",
             "1990",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/The_Exorcist_III"
+            "Source: https://en.wikipedia.org/wiki/The_Exorcist_III",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1990s",
+            "Author: William Peter Blatty",
+            "Director: William Peter Blatty",
+            "Book: Legion",
+            "Literary adaptations",
+            "Novels"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist III",
+                "The Exorcist franchise",
+                "Film: The Exorcist III",
+                "1990",
+                "Production",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1990s",
+                "Author: William Peter Blatty",
+                "Director: William Peter Blatty",
+                "Literary adaptations",
+                "Novels"
+            ],
+            "Literature": [
+                "Literary adaptations",
+                "Novels",
+                "Author: William Peter Blatty"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14932"
         ]
     },
     {
@@ -461,7 +961,38 @@ module.exports = [
             "Film: The Exorcist III",
             "1990",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/The_Exorcist_III"
+            "Source: https://en.wikipedia.org/wiki/The_Exorcist_III",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1990s",
+            "Alternate cuts",
+            "Alternate title: Legion",
+            "2016",
+            "2010s",
+            "Home video",
+            "Film restoration"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist III",
+                "The Exorcist franchise",
+                "Film: The Exorcist III",
+                "1990",
+                "Production",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1990s",
+                "Alternate cuts",
+                "2016",
+                "2010s",
+                "Home video",
+                "Film restoration"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14931"
         ]
     },
     {
@@ -483,8 +1014,34 @@ module.exports = [
             "Film: Exorcist: The Beginning",
             "2004",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Exorcist:_The_Beginning"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Exorcist:_The_Beginning",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2000s",
+            "Prequels",
+            "Character: Father Lankester Merrin",
+            "Actor: Stellan Skarsgård",
+            "Archaeologists",
+            "Priests"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Exorcist: The Beginning",
+                "The Exorcist franchise",
+                "Film: Exorcist: The Beginning",
+                "2004",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2000s",
+                "Prequels",
+                "Character: Father Lankester Merrin",
+                "Archaeologists",
+                "Priests"
+            ]
+        }
     },
     {
         "id": "film_14934",
@@ -505,8 +1062,32 @@ module.exports = [
             "Film: Exorcist: The Beginning",
             "2004",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Exorcist:_The_Beginning"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Exorcist:_The_Beginning",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2000s",
+            "Prequels",
+            "Character: Sarah",
+            "Actor: Izabella Scorupco",
+            "Doctors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Exorcist: The Beginning",
+                "The Exorcist franchise",
+                "Film: Exorcist: The Beginning",
+                "2004",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2000s",
+                "Prequels",
+                "Character: Sarah",
+                "Doctors"
+            ]
+        }
     },
     {
         "id": "film_14935",
@@ -527,8 +1108,30 @@ module.exports = [
             "Film: Exorcist: The Beginning",
             "2004",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Exorcist:_The_Beginning"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Exorcist:_The_Beginning",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2000s",
+            "Prequels",
+            "Director: Renny Harlin",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Exorcist: The Beginning",
+                "The Exorcist franchise",
+                "Film: Exorcist: The Beginning",
+                "2004",
+                "Production",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2000s",
+                "Prequels",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_14936",
@@ -549,8 +1152,37 @@ module.exports = [
             "Film: Exorcist: The Beginning",
             "2004",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Exorcist:_The_Beginning"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Exorcist:_The_Beginning",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2000s",
+            "Prequels",
+            "Composer: Trevor Rabin",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Exorcist: The Beginning",
+                "The Exorcist franchise",
+                "Film: Exorcist: The Beginning",
+                "2004",
+                "Music",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2000s",
+                "Prequels",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_14937",
@@ -571,7 +1203,36 @@ module.exports = [
             "Film: Dominion: Prequel to the Exorcist",
             "2005",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Dominion:_Prequel_to_the_Exorcist"
+            "Source: https://en.wikipedia.org/wiki/Dominion:_Prequel_to_the_Exorcist",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2000s",
+            "Prequels",
+            "Character: Cheche",
+            "Character: Father Lankester Merrin",
+            "Exorcisms",
+            "Patients"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dominion: Prequel to the Exorcist",
+                "The Exorcist franchise",
+                "Film: Dominion: Prequel to the Exorcist",
+                "2005",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2000s",
+                "Prequels",
+                "Character: Father Lankester Merrin",
+                "Exorcisms",
+                "Patients"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15206"
         ]
     },
     {
@@ -593,8 +1254,32 @@ module.exports = [
             "Film: Dominion: Prequel to the Exorcist",
             "2005",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Dominion:_Prequel_to_the_Exorcist"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dominion:_Prequel_to_the_Exorcist",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2000s",
+            "Prequels",
+            "Character: Dr Rachel Lesno",
+            "Actor: Clara Bellar",
+            "Doctors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dominion: Prequel to the Exorcist",
+                "The Exorcist franchise",
+                "Film: Dominion: Prequel to the Exorcist",
+                "2005",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2000s",
+                "Prequels",
+                "Character: Dr Rachel Lesno",
+                "Doctors"
+            ]
+        }
     },
     {
         "id": "film_14939",
@@ -615,8 +1300,32 @@ module.exports = [
             "Film: Dominion: Prequel to the Exorcist",
             "2005",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Dominion:_Prequel_to_the_Exorcist"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dominion:_Prequel_to_the_Exorcist",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2000s",
+            "Prequels",
+            "Director: Paul Schrader",
+            "Direction",
+            "Alternate productions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dominion: Prequel to the Exorcist",
+                "The Exorcist franchise",
+                "Film: Dominion: Prequel to the Exorcist",
+                "2005",
+                "Production",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2000s",
+                "Prequels",
+                "Direction",
+                "Alternate productions"
+            ]
+        }
     },
     {
         "id": "film_14940",
@@ -637,8 +1346,33 @@ module.exports = [
             "Film: The Exorcist: Believer",
             "2023",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Exorcist:_Believer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Exorcist:_Believer",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2020s",
+            "Character: Angela Fielding",
+            "Character: Katherine",
+            "Missing children",
+            "Time spans"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist: Believer",
+                "The Exorcist franchise",
+                "Film: The Exorcist: Believer",
+                "2023",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2020s",
+                "Character: Angela Fielding",
+                "Character: Katherine",
+                "Missing children",
+                "Time spans"
+            ]
+        }
     },
     {
         "id": "film_14941",
@@ -659,7 +1393,32 @@ module.exports = [
             "Film: The Exorcist: Believer",
             "2023",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Exorcist:_Believer"
+            "Source: https://en.wikipedia.org/wiki/The_Exorcist:_Believer",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2020s",
+            "Character: Angela Fielding",
+            "Character: Victor Fielding",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist: Believer",
+                "The Exorcist franchise",
+                "Film: The Exorcist: Believer",
+                "2023",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2020s",
+                "Character: Angela Fielding",
+                "Family"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14944"
         ]
     },
     {
@@ -681,8 +1440,32 @@ module.exports = [
             "Film: The Exorcist: Believer",
             "2023",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Exorcist:_Believer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Exorcist:_Believer",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2020s",
+            "Character: Angela Fielding",
+            "Character: Katherine",
+            "Exorcisms",
+            "Survival"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist: Believer",
+                "The Exorcist franchise",
+                "Film: The Exorcist: Believer",
+                "2023",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2020s",
+                "Character: Katherine",
+                "Exorcisms",
+                "Survival"
+            ]
+        }
     },
     {
         "id": "film_14943",
@@ -703,8 +1486,30 @@ module.exports = [
             "Film: The Exorcist: Believer",
             "2023",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Exorcist:_Believer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Exorcist:_Believer",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2020s",
+            "Character: Chris MacNeil",
+            "Actor: Ellen Burstyn",
+            "Returning cast"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist: Believer",
+                "The Exorcist franchise",
+                "Film: The Exorcist: Believer",
+                "2023",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2020s",
+                "Character: Chris MacNeil",
+                "Returning cast"
+            ]
+        }
     },
     {
         "id": "film_14944",
@@ -725,7 +1530,34 @@ module.exports = [
             "Film: The Exorcist: Believer",
             "2023",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Exorcist:_Believer"
+            "Source: https://en.wikipedia.org/wiki/The_Exorcist:_Believer",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2020s",
+            "Character: Victor Fielding",
+            "Character: Angela Fielding",
+            "Actor: Leslie Odom Jr.",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist: Believer",
+                "The Exorcist franchise",
+                "Film: The Exorcist: Believer",
+                "2023",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2020s",
+                "Character: Victor Fielding",
+                "Character: Angela Fielding",
+                "Family"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14941"
         ]
     },
     {
@@ -747,8 +1579,28 @@ module.exports = [
             "Film: The Exorcist: Believer",
             "2023",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/The_Exorcist:_Believer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Exorcist:_Believer",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2020s",
+            "Director: David Gordon Green",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist: Believer",
+                "The Exorcist franchise",
+                "Film: The Exorcist: Believer",
+                "2023",
+                "Production",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2020s",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_15194",
@@ -769,8 +1621,32 @@ module.exports = [
             "Film: The Exorcist",
             "1973",
             "Cast",
-            "Source: https://catalog.afi.com/Catalog/moviedetails/54970"
-        ]
+            "Source: https://catalog.afi.com/Catalog/moviedetails/54970",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1970s",
+            "Character: Sharon Spencer",
+            "Character: Chris MacNeil",
+            "Actor: Kitty Winn",
+            "Assistants"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist",
+                "The Exorcist franchise",
+                "Film: The Exorcist",
+                "1973",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1970s",
+                "Character: Sharon Spencer",
+                "Character: Chris MacNeil",
+                "Assistants"
+            ]
+        }
     },
     {
         "id": "film_15195",
@@ -791,7 +1667,32 @@ module.exports = [
             "Film: The Exorcist",
             "1973",
             "Cast",
-            "Source: https://catalog.afi.com/Catalog/moviedetails/54970"
+            "Source: https://catalog.afi.com/Catalog/moviedetails/54970",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1970s",
+            "Character: Burke Dennings",
+            "Actor: Jack MacGowran",
+            "Fictional film directors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist",
+                "The Exorcist franchise",
+                "Film: The Exorcist",
+                "1973",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1970s",
+                "Character: Burke Dennings",
+                "Fictional film directors"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14915"
         ]
     },
     {
@@ -813,8 +1714,32 @@ module.exports = [
             "Film: The Exorcist",
             "1973",
             "Filming locations",
-            "Source: https://library.georgetown.edu/exhibition/filming-exorcist"
-        ]
+            "Source: https://library.georgetown.edu/exhibition/filming-exorcist",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1970s",
+            "Georgetown University",
+            "Washington DC",
+            "United States",
+            "Universities"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist",
+                "The Exorcist franchise",
+                "Film: The Exorcist",
+                "1973",
+                "Filming locations",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1970s",
+                "Washington DC",
+                "United States",
+                "Universities"
+            ]
+        }
     },
     {
         "id": "film_15197",
@@ -835,8 +1760,38 @@ module.exports = [
             "Film: The Exorcist",
             "1973",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/The_Exorcist"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Exorcist",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1970s",
+            "Artist: Mike Oldfield",
+            "Composition: Tubular Bells",
+            "Instrumental music",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist",
+                "The Exorcist franchise",
+                "Film: The Exorcist",
+                "1973",
+                "Music",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1970s",
+                "Artist: Mike Oldfield",
+                "Instrumental music",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1970s",
+                "Artist: Mike Oldfield"
+            ]
+        }
     },
     {
         "id": "film_15198",
@@ -857,8 +1812,32 @@ module.exports = [
             "Film: Exorcist II: The Heretic",
             "1977",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Exorcist_II:_The_Heretic"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Exorcist_II:_The_Heretic",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1970s",
+            "Character: Dr Gene Tuskin",
+            "Character: Regan MacNeil",
+            "Actor: Louise Fletcher",
+            "Psychiatry"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Exorcist II: The Heretic",
+                "The Exorcist franchise",
+                "Film: Exorcist II: The Heretic",
+                "1977",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1970s",
+                "Character: Dr Gene Tuskin",
+                "Character: Regan MacNeil",
+                "Psychiatry"
+            ]
+        }
     },
     {
         "id": "film_15199",
@@ -879,8 +1858,32 @@ module.exports = [
             "Film: Exorcist II: The Heretic",
             "1977",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Exorcist_II:_The_Heretic"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Exorcist_II:_The_Heretic",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1970s",
+            "Character: Father Lamont",
+            "Character: Kokumo",
+            "Ethiopia",
+            "Journeys"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Exorcist II: The Heretic",
+                "The Exorcist franchise",
+                "Film: Exorcist II: The Heretic",
+                "1977",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1970s",
+                "Character: Father Lamont",
+                "Character: Kokumo",
+                "Journeys"
+            ]
+        }
     },
     {
         "id": "film_15200",
@@ -901,8 +1904,32 @@ module.exports = [
             "Film: The Exorcist III",
             "1990",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Exorcist_III"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Exorcist_III",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1990s",
+            "Character: Father Dyer",
+            "Character: Lieutenant Kinderman",
+            "Actor: Ed Flanders",
+            "Friendship"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist III",
+                "The Exorcist franchise",
+                "Film: The Exorcist III",
+                "1990",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1990s",
+                "Character: Father Dyer",
+                "Character: Lieutenant Kinderman",
+                "Friendship"
+            ]
+        }
     },
     {
         "id": "film_15201",
@@ -923,8 +1950,34 @@ module.exports = [
             "Film: The Exorcist III",
             "1990",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Exorcist_III"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Exorcist_III",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1990s",
+            "Character: Father Morning",
+            "Actor: Nicol Williamson",
+            "Theatrical cuts",
+            "Exorcisms",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist III",
+                "The Exorcist franchise",
+                "Film: The Exorcist III",
+                "1990",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1990s",
+                "Character: Father Morning",
+                "Theatrical cuts",
+                "Exorcisms",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_15202",
@@ -945,8 +1998,35 @@ module.exports = [
             "Film: The Exorcist III",
             "1990",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/The_Exorcist_III"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Exorcist_III",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "1990s",
+            "Composer: Barry De Vorzon",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist III",
+                "The Exorcist franchise",
+                "Film: The Exorcist III",
+                "1990",
+                "Music",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "1990s",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1990s"
+            ]
+        }
     },
     {
         "id": "film_15203",
@@ -967,8 +2047,32 @@ module.exports = [
             "Film: Exorcist: The Beginning",
             "2004",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Exorcist:_The_Beginning"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Exorcist:_The_Beginning",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2000s",
+            "Prequels",
+            "Character: Father Francis",
+            "Actor: James D’Arcy",
+            "Director: Renny Harlin"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Exorcist: The Beginning",
+                "The Exorcist franchise",
+                "Film: Exorcist: The Beginning",
+                "2004",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2000s",
+                "Prequels",
+                "Character: Father Francis",
+                "Director: Renny Harlin"
+            ]
+        }
     },
     {
         "id": "film_15204",
@@ -989,8 +2093,34 @@ module.exports = [
             "Film: Exorcist: The Beginning",
             "2004",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Exorcist:_The_Beginning"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Exorcist:_The_Beginning",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2000s",
+            "Prequels",
+            "Kenya",
+            "Churches",
+            "Archaeology",
+            "Geographical settings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Exorcist: The Beginning",
+                "The Exorcist franchise",
+                "Film: Exorcist: The Beginning",
+                "2004",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2000s",
+                "Prequels",
+                "Churches",
+                "Archaeology",
+                "Geographical settings"
+            ]
+        }
     },
     {
         "id": "film_15205",
@@ -1011,8 +2141,30 @@ module.exports = [
             "Film: Dominion: Prequel to the Exorcist",
             "2005",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Dominion:_Prequel_to_the_Exorcist"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Dominion:_Prequel_to_the_Exorcist",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2000s",
+            "Prequels",
+            "Character: Father Francis",
+            "Actor: Gabriel Mann"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dominion: Prequel to the Exorcist",
+                "The Exorcist franchise",
+                "Film: Dominion: Prequel to the Exorcist",
+                "2005",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2000s",
+                "Prequels",
+                "Character: Father Francis"
+            ]
+        }
     },
     {
         "id": "film_15206",
@@ -1033,7 +2185,32 @@ module.exports = [
             "Film: Dominion: Prequel to the Exorcist",
             "2005",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Dominion:_Prequel_to_the_Exorcist"
+            "Source: https://en.wikipedia.org/wiki/Dominion:_Prequel_to_the_Exorcist",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2000s",
+            "Prequels",
+            "Character: Cheche",
+            "Actor: Billy Crawford"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Dominion: Prequel to the Exorcist",
+                "The Exorcist franchise",
+                "Film: Dominion: Prequel to the Exorcist",
+                "2005",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2000s",
+                "Prequels",
+                "Character: Cheche"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14937"
         ]
     },
     {
@@ -1055,8 +2232,32 @@ module.exports = [
             "Film: The Exorcist: Believer",
             "2023",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Exorcist:_Believer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Exorcist:_Believer",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2020s",
+            "Character: Ann",
+            "Actor: Ann Dowd",
+            "Nurses",
+            "Former novices"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist: Believer",
+                "The Exorcist franchise",
+                "Film: The Exorcist: Believer",
+                "2023",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2020s",
+                "Character: Ann",
+                "Nurses",
+                "Former novices"
+            ]
+        }
     },
     {
         "id": "film_15208",
@@ -1077,8 +2278,28 @@ module.exports = [
             "Film: The Exorcist: Believer",
             "2023",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Exorcist:_Believer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Exorcist:_Believer",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2020s",
+            "Character: Katherine",
+            "Actor: Olivia O’Neill"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist: Believer",
+                "The Exorcist franchise",
+                "Film: The Exorcist: Believer",
+                "2023",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2020s",
+                "Character: Katherine"
+            ]
+        }
     },
     {
         "id": "film_15209",
@@ -1099,7 +2320,39 @@ module.exports = [
             "Film: The Exorcist: Believer",
             "2023",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/The_Exorcist:_Believer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Exorcist:_Believer",
+            "Film",
+            "Horror films",
+            "Supernatural horror",
+            "2020s",
+            "Composer: Amman Abbasi",
+            "Composer: David Wingo",
+            "Co-composers",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Exorcist: Believer",
+                "The Exorcist franchise",
+                "Film: The Exorcist: Believer",
+                "2023",
+                "Music",
+                "Film",
+                "Horror films",
+                "Supernatural horror",
+                "2020s",
+                "Composer: David Wingo",
+                "Co-composers",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2020s",
+                "Composer: David Wingo"
+            ]
+        }
     }
 ];
