@@ -21,8 +21,38 @@ module.exports = [
             "Film: Honey, I Shrunk the Kids",
             "1989",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1980s",
+            "Family films",
+            "Feature films",
+            "Character: Wayne Szalinski",
+            "Baseballs",
+            "Shrinking machines",
+            "Accidents"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Shrunk the Kids",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Shrunk the Kids",
+                "1989",
+                "Storyline",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1980s",
+                "Family films",
+                "Feature films",
+                "Character: Wayne Szalinski",
+                "Shrinking machines",
+                "Accidents"
+            ]
+        }
     },
     {
         "id": "film_15743",
@@ -43,8 +73,37 @@ module.exports = [
             "Film: Honey, I Shrunk the Kids",
             "1989",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1980s",
+            "Family films",
+            "Feature films",
+            "Character: Wayne Szalinski",
+            "Shrunken children",
+            "Household rubbish",
+            "Accidental disposal"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Shrunk the Kids",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Shrunk the Kids",
+                "1989",
+                "Storyline",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1980s",
+                "Family films",
+                "Feature films",
+                "Character: Wayne Szalinski",
+                "Shrunken children"
+            ]
+        }
     },
     {
         "id": "film_15744",
@@ -65,7 +124,41 @@ module.exports = [
             "Film: Honey, I Shrunk the Kids",
             "1989",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids"
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1980s",
+            "Family films",
+            "Feature films",
+            "Ants",
+            "Insects",
+            "Animal companions",
+            "Shrunken children"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Shrunk the Kids",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Shrunk the Kids",
+                "1989",
+                "Storyline",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1980s",
+                "Family films",
+                "Feature films",
+                "Insects",
+                "Animal companions",
+                "Shrunken children"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16001",
+            "film_15745"
         ]
     },
     {
@@ -87,7 +180,40 @@ module.exports = [
             "Film: Honey, I Shrunk the Kids",
             "1989",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids"
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1980s",
+            "Family films",
+            "Feature films",
+            "Scorpions",
+            "Character: Antie",
+            "Animal encounters",
+            "Fictional deaths"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Shrunk the Kids",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Shrunk the Kids",
+                "1989",
+                "Storyline",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1980s",
+                "Family films",
+                "Feature films",
+                "Character: Antie",
+                "Animal encounters",
+                "Fictional deaths"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15744"
         ]
     },
     {
@@ -109,7 +235,40 @@ module.exports = [
             "Film: Honey, I Shrunk the Kids",
             "1989",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids"
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1980s",
+            "Family films",
+            "Feature films",
+            "Character: Wayne Szalinski",
+            "Character: Nick Szalinski",
+            "Breakfast cereal",
+            "Shrinking"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Shrunk the Kids",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Shrunk the Kids",
+                "1989",
+                "Storyline",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1980s",
+                "Family films",
+                "Feature films",
+                "Character: Wayne Szalinski",
+                "Character: Nick Szalinski",
+                "Shrinking"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16003"
         ]
     },
     {
@@ -131,8 +290,36 @@ module.exports = [
             "Film: Honey, I Shrunk the Kids",
             "1989",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1980s",
+            "Family films",
+            "Feature films",
+            "Character: Wayne Szalinski",
+            "Actor: Rick Moranis",
+            "Inventors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Shrunk the Kids",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Shrunk the Kids",
+                "1989",
+                "Cast",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1980s",
+                "Family films",
+                "Feature films",
+                "Character: Wayne Szalinski",
+                "Inventors"
+            ]
+        }
     },
     {
         "id": "film_15748",
@@ -153,8 +340,36 @@ module.exports = [
             "Film: Honey, I Shrunk the Kids",
             "1989",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1980s",
+            "Family films",
+            "Feature films",
+            "Character: Big Russ Thompson",
+            "Actor: Matt Frewer",
+            "Neighbours"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Shrunk the Kids",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Shrunk the Kids",
+                "1989",
+                "Cast",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1980s",
+                "Family films",
+                "Feature films",
+                "Character: Big Russ Thompson",
+                "Neighbours"
+            ]
+        }
     },
     {
         "id": "film_15749",
@@ -175,8 +390,34 @@ module.exports = [
             "Film: Honey, I Shrunk the Kids",
             "1989",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1980s",
+            "Family films",
+            "Feature films",
+            "Character: Diane Szalinski",
+            "Actor: Marcia Strassman"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Shrunk the Kids",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Shrunk the Kids",
+                "1989",
+                "Cast",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1980s",
+                "Family films",
+                "Feature films",
+                "Character: Diane Szalinski"
+            ]
+        }
     },
     {
         "id": "film_15750",
@@ -197,8 +438,34 @@ module.exports = [
             "Film: Honey, I Shrunk the Kids",
             "1989",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1980s",
+            "Family films",
+            "Feature films",
+            "Director: Joe Johnston",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Shrunk the Kids",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Shrunk the Kids",
+                "1989",
+                "Production",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1980s",
+                "Family films",
+                "Feature films",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_15751",
@@ -219,8 +486,41 @@ module.exports = [
             "Film: Honey, I Shrunk the Kids",
             "1989",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1980s",
+            "Family films",
+            "Feature films",
+            "Composer: James Horner",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Shrunk the Kids",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Shrunk the Kids",
+                "1989",
+                "Music",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1980s",
+                "Family films",
+                "Feature films",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1980s"
+            ]
+        }
     },
     {
         "id": "film_15752",
@@ -241,7 +541,40 @@ module.exports = [
             "Film: Honey, I Blew Up the Kid",
             "1992",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Honey,_I_Blew_Up_the_Kid"
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Blew_Up_the_Kid",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1990s",
+            "Family films",
+            "Feature films",
+            "Character: Adam Szalinski",
+            "Character: Wayne Szalinski",
+            "Toddlers",
+            "Enlargement"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Blew Up the Kid",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Blew Up the Kid",
+                "1992",
+                "Storyline",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1990s",
+                "Family films",
+                "Feature films",
+                "Character: Wayne Szalinski",
+                "Toddlers",
+                "Enlargement"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15753"
         ]
     },
     {
@@ -263,7 +596,38 @@ module.exports = [
             "Film: Honey, I Blew Up the Kid",
             "1992",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Honey,_I_Blew_Up_the_Kid"
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Blew_Up_the_Kid",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1990s",
+            "Family films",
+            "Feature films",
+            "Character: Adam Szalinski",
+            "Electricity",
+            "Fictional enlargement"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Blew Up the Kid",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Blew Up the Kid",
+                "1992",
+                "Storyline",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1990s",
+                "Family films",
+                "Feature films",
+                "Character: Adam Szalinski",
+                "Fictional enlargement"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15752"
         ]
     },
     {
@@ -285,8 +649,39 @@ module.exports = [
             "Film: Honey, I Blew Up the Kid",
             "1992",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Honey,_I_Blew_Up_the_Kid"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Blew_Up_the_Kid",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1990s",
+            "Family films",
+            "Feature films",
+            "Character: Adam Szalinski",
+            "Las Vegas",
+            "Nevada",
+            "United States",
+            "Las Vegas Strip"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Blew Up the Kid",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Blew Up the Kid",
+                "1992",
+                "Storyline",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1990s",
+                "Family films",
+                "Feature films",
+                "Character: Adam Szalinski",
+                "Nevada",
+                "United States"
+            ]
+        }
     },
     {
         "id": "film_15755",
@@ -307,8 +702,40 @@ module.exports = [
             "Film: Honey, I Blew Up the Kid",
             "1992",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Honey,_I_Blew_Up_the_Kid"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Blew_Up_the_Kid",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1990s",
+            "Family films",
+            "Feature films",
+            "Character: Diane Szalinski",
+            "Character: Adam Szalinski",
+            "Character: Wayne Szalinski",
+            "Enlargement",
+            "Family reunions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Blew Up the Kid",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Blew Up the Kid",
+                "1992",
+                "Storyline",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1990s",
+                "Family films",
+                "Feature films",
+                "Character: Diane Szalinski",
+                "Character: Adam Szalinski",
+                "Character: Wayne Szalinski",
+                "Family reunions"
+            ]
+        }
     },
     {
         "id": "film_15756",
@@ -329,8 +756,38 @@ module.exports = [
             "Film: Honey, I Blew Up the Kid",
             "1992",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Honey,_I_Blew_Up_the_Kid"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Blew_Up_the_Kid",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1990s",
+            "Family films",
+            "Feature films",
+            "Character: Mandy",
+            "Character: Adam Szalinski",
+            "Actor: Keri Russell",
+            "Babysitters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Blew Up the Kid",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Blew Up the Kid",
+                "1992",
+                "Cast",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1990s",
+                "Family films",
+                "Feature films",
+                "Character: Mandy",
+                "Character: Adam Szalinski",
+                "Babysitters"
+            ]
+        }
     },
     {
         "id": "film_15757",
@@ -351,8 +808,34 @@ module.exports = [
             "Film: Honey, I Blew Up the Kid",
             "1992",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Honey,_I_Blew_Up_the_Kid"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Blew_Up_the_Kid",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1990s",
+            "Family films",
+            "Feature films",
+            "Director: Randal Kleiser",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Blew Up the Kid",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Blew Up the Kid",
+                "1992",
+                "Production",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1990s",
+                "Family films",
+                "Feature films",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_15758",
@@ -373,8 +856,41 @@ module.exports = [
             "Film: Honey, I Blew Up the Kid",
             "1992",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Honey,_I_Blew_Up_the_Kid"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Blew_Up_the_Kid",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1990s",
+            "Family films",
+            "Feature films",
+            "Composer: Bruce Broughton",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Blew Up the Kid",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Blew Up the Kid",
+                "1992",
+                "Music",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1990s",
+                "Family films",
+                "Feature films",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1990s"
+            ]
+        }
     },
     {
         "id": "film_15759",
@@ -395,7 +911,40 @@ module.exports = [
             "Film: Honey, We Shrunk Ourselves",
             "1997",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Honey,_We_Shrunk_Ourselves"
+            "Source: https://en.wikipedia.org/wiki/Honey,_We_Shrunk_Ourselves",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1990s",
+            "Family films",
+            "Feature films",
+            "Family: Szalinski",
+            "Shrinking",
+            "Adults",
+            "Accidents"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, We Shrunk Ourselves",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, We Shrunk Ourselves",
+                "1997",
+                "Storyline",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1990s",
+                "Family films",
+                "Feature films",
+                "Family: Szalinski",
+                "Shrinking",
+                "Accidents"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16448"
         ]
     },
     {
@@ -417,8 +966,36 @@ module.exports = [
             "Film: Honey, We Shrunk Ourselves",
             "1997",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Honey,_We_Shrunk_Ourselves"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Honey,_We_Shrunk_Ourselves",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1990s",
+            "Family films",
+            "Feature films",
+            "Character: Diane Szalinski",
+            "Actor: Eve Gordon",
+            "Recasting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, We Shrunk Ourselves",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, We Shrunk Ourselves",
+                "1997",
+                "Cast",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1990s",
+                "Family films",
+                "Feature films",
+                "Character: Diane Szalinski",
+                "Recasting"
+            ]
+        }
     },
     {
         "id": "film_15761",
@@ -439,8 +1016,34 @@ module.exports = [
             "Film: Honey, We Shrunk Ourselves",
             "1997",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Honey,_We_Shrunk_Ourselves"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Honey,_We_Shrunk_Ourselves",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1990s",
+            "Family films",
+            "Feature films",
+            "Character: Jenny Szalinski",
+            "Actor: Allison Mack"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, We Shrunk Ourselves",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, We Shrunk Ourselves",
+                "1997",
+                "Cast",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1990s",
+                "Family films",
+                "Feature films",
+                "Character: Jenny Szalinski"
+            ]
+        }
     },
     {
         "id": "film_15762",
@@ -461,8 +1064,36 @@ module.exports = [
             "Film: Honey, We Shrunk Ourselves",
             "1997",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Honey,_We_Shrunk_Ourselves"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Honey,_We_Shrunk_Ourselves",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1990s",
+            "Family films",
+            "Feature films",
+            "Director: Dean Cundey",
+            "Cinematographers",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, We Shrunk Ourselves",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, We Shrunk Ourselves",
+                "1997",
+                "Production",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1990s",
+                "Family films",
+                "Feature films",
+                "Cinematographers",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_15763",
@@ -483,8 +1114,40 @@ module.exports = [
             "Film: Honey, I Shrunk the Audience",
             "1994",
             "Release",
-            "Source: https://d23.com/a-to-z/honey-i-shrunk-the-audience-film/"
-        ]
+            "Source: https://d23.com/a-to-z/honey-i-shrunk-the-audience-film/",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1990s",
+            "Theme park films",
+            "3D attractions",
+            "Epcot",
+            "Walt Disney World",
+            "Florida",
+            "United States",
+            "Theme park premieres"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Shrunk the Audience",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Shrunk the Audience",
+                "1994",
+                "Release",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1990s",
+                "Theme park films",
+                "3D attractions",
+                "Walt Disney World",
+                "Florida",
+                "United States",
+                "Theme park premieres"
+            ]
+        }
     },
     {
         "id": "film_15764",
@@ -505,8 +1168,35 @@ module.exports = [
             "Film: Honey, I Shrunk the Audience",
             "1994",
             "Production",
-            "Source: https://d23.com/a-to-z/honey-i-shrunk-the-audience-film/"
-        ]
+            "Source: https://d23.com/a-to-z/honey-i-shrunk-the-audience-film/",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1990s",
+            "Theme park films",
+            "3D attractions",
+            "3D cinema",
+            "Exhibition formats",
+            "Theme park attractions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Shrunk the Audience",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Shrunk the Audience",
+                "1994",
+                "Production",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1990s",
+                "Theme park films",
+                "Exhibition formats",
+                "Theme park attractions"
+            ]
+        }
     },
     {
         "id": "film_16001",
@@ -527,7 +1217,42 @@ module.exports = [
             "Film: Honey, I Shrunk the Kids",
             "1989",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids"
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1980s",
+            "Family films",
+            "Feature films",
+            "Character: Antie",
+            "Ants",
+            "Insects",
+            "Nicknames",
+            "Animal companions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Shrunk the Kids",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Shrunk the Kids",
+                "1989",
+                "Storyline",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1980s",
+                "Family films",
+                "Feature films",
+                "Ants",
+                "Insects",
+                "Nicknames",
+                "Animal companions"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15744"
         ]
     },
     {
@@ -549,8 +1274,34 @@ module.exports = [
             "Film: Honey, I Shrunk the Kids",
             "1989",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1980s",
+            "Family films",
+            "Feature films",
+            "Character: Amy Szalinski",
+            "Actor: Amy O’Neill"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Shrunk the Kids",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Shrunk the Kids",
+                "1989",
+                "Cast",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1980s",
+                "Family films",
+                "Feature films",
+                "Character: Amy Szalinski"
+            ]
+        }
     },
     {
         "id": "film_16003",
@@ -571,7 +1322,36 @@ module.exports = [
             "Film: Honey, I Shrunk the Kids",
             "1989",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids"
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1980s",
+            "Family films",
+            "Feature films",
+            "Character: Nick Szalinski",
+            "Actor: Robert Oliveri"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Shrunk the Kids",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Shrunk the Kids",
+                "1989",
+                "Cast",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1980s",
+                "Family films",
+                "Feature films",
+                "Character: Nick Szalinski"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15746"
         ]
     },
     {
@@ -593,8 +1373,36 @@ module.exports = [
             "Film: Honey, I Shrunk the Kids",
             "1989",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1980s",
+            "Family films",
+            "Feature films",
+            "Character: Ron Thompson",
+            "Actor: Jared Rushton",
+            "Neighbours"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Shrunk the Kids",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Shrunk the Kids",
+                "1989",
+                "Cast",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1980s",
+                "Family films",
+                "Feature films",
+                "Character: Ron Thompson",
+                "Neighbours"
+            ]
+        }
     },
     {
         "id": "film_16005",
@@ -615,8 +1423,34 @@ module.exports = [
             "Film: Honey, I Shrunk the Kids",
             "1989",
             "Filming locations",
-            "Source: https://d23.com/a-to-z/honey-i-shrunk-the-kids-film/"
-        ]
+            "Source: https://d23.com/a-to-z/honey-i-shrunk-the-kids-film/",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1980s",
+            "Family films",
+            "Feature films",
+            "Mexico",
+            "Studio production"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Shrunk the Kids",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Shrunk the Kids",
+                "1989",
+                "Filming locations",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1980s",
+                "Family films",
+                "Feature films",
+                "Studio production"
+            ]
+        }
     },
     {
         "id": "film_16006",
@@ -637,8 +1471,34 @@ module.exports = [
             "Film: Honey, I Blew Up the Kid",
             "1992",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Honey,_I_Blew_Up_the_Kid"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Blew_Up_the_Kid",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1990s",
+            "Family films",
+            "Feature films",
+            "Character: Dr Charles Hendrickson",
+            "Actor: John Shea"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Blew Up the Kid",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Blew Up the Kid",
+                "1992",
+                "Cast",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1990s",
+                "Family films",
+                "Feature films",
+                "Character: Dr Charles Hendrickson"
+            ]
+        }
     },
     {
         "id": "film_16007",
@@ -659,8 +1519,36 @@ module.exports = [
             "Film: Honey, I Blew Up the Kid",
             "1992",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Honey,_I_Blew_Up_the_Kid"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Blew_Up_the_Kid",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1990s",
+            "Family films",
+            "Feature films",
+            "Character: Clifford Sterling",
+            "Actor: Lloyd Bridges",
+            "Scientists"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Blew Up the Kid",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Blew Up the Kid",
+                "1992",
+                "Cast",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1990s",
+                "Family films",
+                "Feature films",
+                "Character: Clifford Sterling",
+                "Scientists"
+            ]
+        }
     },
     {
         "id": "film_16008",
@@ -681,8 +1569,38 @@ module.exports = [
             "Film: Honey, We Shrunk Ourselves",
             "1997",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Honey,_We_Shrunk_Ourselves"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Honey,_We_Shrunk_Ourselves",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1990s",
+            "Family films",
+            "Feature films",
+            "Character: Gordon Szalinski",
+            "Character: Wayne Szalinski",
+            "Actor: Stuart Pankin",
+            "Siblings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, We Shrunk Ourselves",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, We Shrunk Ourselves",
+                "1997",
+                "Cast",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1990s",
+                "Family films",
+                "Feature films",
+                "Character: Gordon Szalinski",
+                "Character: Wayne Szalinski",
+                "Siblings"
+            ]
+        }
     },
     {
         "id": "film_16009",
@@ -703,7 +1621,362 @@ module.exports = [
             "Film: Honey, I Shrunk the Audience",
             "1994",
             "Storyline",
-            "Source: https://d23.com/a-to-z/honey-i-shrunk-the-audience-film/"
+            "Source: https://d23.com/a-to-z/honey-i-shrunk-the-audience-film/",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1990s",
+            "Theme park films",
+            "3D attractions",
+            "Character: Wayne Szalinski",
+            "Inventors",
+            "Fictional awards",
+            "Award ceremonies"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Shrunk the Audience",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Shrunk the Audience",
+                "1994",
+                "Storyline",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1990s",
+                "Theme park films",
+                "3D attractions",
+                "Character: Wayne Szalinski",
+                "Fictional awards",
+                "Award ceremonies"
+            ]
+        }
+    },
+    {
+        "id": "film_16386",
+        "question": "Which BAFTA did Honey, I Shrunk the Kids win at the 1991 Film Awards?",
+        "answers": [
+            "Best Editing",
+            "Achievement in Special Visual Effects",
+            "Achievement in Production Design",
+            "Best Make Up Artist"
+        ],
+        "correctAnswer": "Achievement in Special Visual Effects",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Honey, I Shrunk the Kids",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Shrunk the Kids",
+            "1989",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=1991",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1980s",
+            "Family films",
+            "Feature films",
+            "BAFTA Film Awards",
+            "1991",
+            "Achievement in Special Visual Effects",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Shrunk the Kids",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Shrunk the Kids",
+                "1989",
+                "Awards",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1980s",
+                "Family films",
+                "Feature films",
+                "BAFTA Film Awards",
+                "1991",
+                "Award winners"
+            ]
+        }
+    },
+    {
+        "id": "film_16387",
+        "question": "What title did the version of Honey, I Shrunk the Audience with specially filmed sequences use at Tokyo Disneyland?",
+        "answers": [
+            "MicroAdventure",
+            "Magic Journeys",
+            "Muppet*Vision 3D",
+            "Captain EO"
+        ],
+        "correctAnswer": "MicroAdventure",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Honey, I Shrunk the Audience",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Shrunk the Audience",
+            "1994",
+            "Release editions",
+            "Source: https://d23.com/a-to-z/honey-i-shrunk-the-audience-film/",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1990s",
+            "Theme park films",
+            "3D attractions",
+            "Alternate title: MicroAdventure",
+            "Tokyo Disneyland",
+            "Japan",
+            "Alternate versions",
+            "Theme park attractions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Shrunk the Audience",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Shrunk the Audience",
+                "1994",
+                "Release editions",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1990s",
+                "Theme park films",
+                "3D attractions",
+                "Tokyo Disneyland",
+                "Japan",
+                "Alternate versions",
+                "Theme park attractions"
+            ]
+        }
+    },
+    {
+        "id": "film_16388",
+        "question": "Which Disney resort presented Honey, I Shrunk the Audience under the name Chérie, J’ai Rétréci le Public?",
+        "answers": [
+            "Tokyo Disney Resort",
+            "Disneyland Resort in California",
+            "Walt Disney World",
+            "Disneyland Paris"
+        ],
+        "correctAnswer": "Disneyland Paris",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Honey, I Shrunk the Audience",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Shrunk the Audience",
+            "1994",
+            "Release editions",
+            "Source: https://d23.com/a-to-z/honey-i-shrunk-the-audience-film/",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1990s",
+            "Theme park films",
+            "3D attractions",
+            "Disneyland Paris",
+            "France",
+            "Alternate title: Chérie, J’ai Rétréci le Public",
+            "French-language versions",
+            "Theme park attractions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Shrunk the Audience",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Shrunk the Audience",
+                "1994",
+                "Release editions",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1990s",
+                "Theme park films",
+                "3D attractions",
+                "France",
+                "Alternate title: Chérie, J’ai Rétréci le Public",
+                "French-language versions",
+                "Theme park attractions"
+            ]
+        }
+    },
+    {
+        "id": "film_16447",
+        "question": "Which effects animator supplied animated lightning for Honey, I Blew Up the Kid?",
+        "answers": [
+            "John Dykstra",
+            "Dennis Muren",
+            "Phil Tippett",
+            "John Van Vliet"
+        ],
+        "correctAnswer": "John Van Vliet",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Honey, I Blew Up the Kid",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Blew Up the Kid",
+            "1992",
+            "Production",
+            "Source: https://www.latimes.com/archives/la-xpm-1992-07-31-va-4269-story.html",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1990s",
+            "Family films",
+            "Feature films",
+            "Effects animator: John Van Vliet",
+            "Animated lightning",
+            "Visual effects",
+            "Animation"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, I Blew Up the Kid",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Blew Up the Kid",
+                "1992",
+                "Production",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1990s",
+                "Family films",
+                "Feature films",
+                "Animated lightning",
+                "Visual effects",
+                "Animation"
+            ]
+        }
+    },
+    {
+        "id": "film_16448",
+        "question": "What does Wayne shrink shortly before the machine accidentally shrinks him and Gordon in Honey, We Shrunk Ourselves?",
+        "answers": [
+            "A Tiki Man sculpture",
+            "A model aeroplane",
+            "An old television",
+            "A billiard table"
+        ],
+        "correctAnswer": "A Tiki Man sculpture",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Honey, We Shrunk Ourselves",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, We Shrunk Ourselves",
+            "1997",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Honey,_We_Shrunk_Ourselves",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1990s",
+            "Family films",
+            "Feature films",
+            "Character: Wayne Szalinski",
+            "Character: Gordon Szalinski",
+            "Tiki Man sculpture",
+            "Shrinking machines",
+            "Accidents",
+            "Source: https://www.americanhumane.org/production/honey-we-shrunk-ourselves/"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, We Shrunk Ourselves",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, We Shrunk Ourselves",
+                "1997",
+                "Storyline",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1990s",
+                "Family films",
+                "Feature films",
+                "Character: Wayne Szalinski",
+                "Character: Gordon Szalinski",
+                "Shrinking machines",
+                "Accidents"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15759"
         ]
+    },
+    {
+        "id": "film_16449",
+        "question": "How do Wayne and Gordon make Gordon’s voice loud enough to be heard during the party in Honey, We Shrunk Ourselves?",
+        "answers": [
+            "They find a toy megaphone",
+            "They activate a talking doll",
+            "They rewire the stereo",
+            "They use the telephone intercom"
+        ],
+        "correctAnswer": "They rewire the stereo",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Honey, We Shrunk Ourselves",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, We Shrunk Ourselves",
+            "1997",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Honey,_We_Shrunk_Ourselves",
+            "Film",
+            "Disney",
+            "Live-action films",
+            "Science fiction comedy",
+            "1990s",
+            "Family films",
+            "Feature films",
+            "Character: Wayne Szalinski",
+            "Character: Gordon Szalinski",
+            "Stereo systems",
+            "Amplification",
+            "Party scenes",
+            "Source: https://www.stockq.org/moviescript/H/honey-we-shrunk-ourselves.php"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Honey, We Shrunk Ourselves",
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, We Shrunk Ourselves",
+                "1997",
+                "Storyline",
+                "Film",
+                "Disney",
+                "Live-action films",
+                "Science fiction comedy",
+                "1990s",
+                "Family films",
+                "Feature films",
+                "Character: Wayne Szalinski",
+                "Character: Gordon Szalinski",
+                "Amplification",
+                "Party scenes"
+            ]
+        }
     }
 ];
