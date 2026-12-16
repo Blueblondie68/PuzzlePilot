@@ -21,8 +21,41 @@ module.exports = [
             "Film: Clash of the Titans (1981 film)",
             "1981",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS"
-        ]
+            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "1980s",
+            "Character: Acrisius",
+            "Character: Danae",
+            "Character: Perseus",
+            "Family",
+            "Exile",
+            "Coffins",
+            "Sea"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (1981 film)",
+                "1981",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "1980s",
+                "Character: Acrisius",
+                "Character: Danae",
+                "Character: Perseus",
+                "Family",
+                "Exile",
+                "Coffins",
+                "Sea"
+            ]
+        }
     },
     {
         "id": "film_13818",
@@ -43,8 +76,34 @@ module.exports = [
             "Film: Clash of the Titans (1981 film)",
             "1981",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS"
-        ]
+            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "1980s",
+            "Character: Perseus",
+            "Serifos",
+            "Greek islands",
+            "Childhood"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (1981 film)",
+                "1981",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "1980s",
+                "Character: Perseus",
+                "Greek islands",
+                "Childhood"
+            ]
+        }
     },
     {
         "id": "film_13819",
@@ -65,8 +124,35 @@ module.exports = [
             "Film: Clash of the Titans (1981 film)",
             "1981",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS"
-        ]
+            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "1980s",
+            "Character: Zeus",
+            "Character: Calibos",
+            "Winged horses",
+            "Punishment"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (1981 film)",
+                "1981",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "1980s",
+                "Character: Zeus",
+                "Character: Calibos",
+                "Winged horses",
+                "Punishment"
+            ]
+        }
     },
     {
         "id": "film_13820",
@@ -87,8 +173,36 @@ module.exports = [
             "Film: Clash of the Titans (1981 film)",
             "1981",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS"
-        ]
+            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "1980s",
+            "Character: Perseus",
+            "Character: Ammon",
+            "Joppa",
+            "Amphitheatres",
+            "Poets"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (1981 film)",
+                "1981",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "1980s",
+                "Character: Perseus",
+                "Joppa",
+                "Amphitheatres",
+                "Poets"
+            ]
+        }
     },
     {
         "id": "film_13821",
@@ -109,8 +223,37 @@ module.exports = [
             "Film: Clash of the Titans (1981 film)",
             "1981",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS"
-        ]
+            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "1980s",
+            "Character: Perseus",
+            "Character: Andromeda",
+            "Divine gifts",
+            "Invisibility",
+            "Helmets"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (1981 film)",
+                "1981",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "1980s",
+                "Character: Perseus",
+                "Character: Andromeda",
+                "Divine gifts",
+                "Invisibility",
+                "Helmets"
+            ]
+        }
     },
     {
         "id": "film_13822",
@@ -131,8 +274,35 @@ module.exports = [
             "Film: Clash of the Titans (1981 film)",
             "1981",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS"
-        ]
+            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "1980s",
+            "Character: Perseus",
+            "Character: Calibos",
+            "Riddles",
+            "Pearl rings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (1981 film)",
+                "1981",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "1980s",
+                "Character: Perseus",
+                "Character: Calibos",
+                "Riddles",
+                "Pearl rings"
+            ]
+        }
     },
     {
         "id": "film_13823",
@@ -153,8 +323,37 @@ module.exports = [
             "Film: Clash of the Titans (1981 film)",
             "1981",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS"
-        ]
+            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "1980s",
+            "Character: Cassiopeia",
+            "Character: Andromeda",
+            "Character: Thetis",
+            "Weddings",
+            "Boasts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (1981 film)",
+                "1981",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "1980s",
+                "Character: Cassiopeia",
+                "Character: Andromeda",
+                "Character: Thetis",
+                "Weddings",
+                "Boasts"
+            ]
+        }
     },
     {
         "id": "film_13824",
@@ -175,8 +374,33 @@ module.exports = [
             "Film: Clash of the Titans (1981 film)",
             "1981",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS"
-        ]
+            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "1980s",
+            "Character: Bubo",
+            "Owls",
+            "Mechanical creatures"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (1981 film)",
+                "1981",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "1980s",
+                "Character: Bubo",
+                "Owls",
+                "Mechanical creatures"
+            ]
+        }
     },
     {
         "id": "film_13825",
@@ -197,8 +421,37 @@ module.exports = [
             "Film: Clash of the Titans (1981 film)",
             "1981",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS"
-        ]
+            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "1980s",
+            "Character: Bubo",
+            "Character: Kraken",
+            "Stygian witches",
+            "Shared eye",
+            "Prophecies"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (1981 film)",
+                "1981",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "1980s",
+                "Character: Bubo",
+                "Character: Kraken",
+                "Stygian witches",
+                "Shared eye",
+                "Prophecies"
+            ]
+        }
     },
     {
         "id": "film_13826",
@@ -219,8 +472,37 @@ module.exports = [
             "Film: Clash of the Titans (1981 film)",
             "1981",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS"
-        ]
+            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "1980s",
+            "Character: Bubo",
+            "Character: Medusa",
+            "Sea",
+            "Rescues",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (1981 film)",
+                "1981",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "1980s",
+                "Character: Bubo",
+                "Character: Medusa",
+                "Sea",
+                "Rescues",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_13827",
@@ -240,9 +522,31 @@ module.exports = [
             "Clash of the Titans franchise",
             "Film: Clash of the Titans (1981 film)",
             "1981",
-            "Storyline",
-            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS"
-        ]
+            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS",
+            "Cast",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "1980s",
+            "Character: Perseus",
+            "Actor: Harry Hamlin"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (1981 film)",
+                "1981",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "1980s",
+                "Character: Perseus"
+            ]
+        }
     },
     {
         "id": "film_13828",
@@ -262,9 +566,31 @@ module.exports = [
             "Clash of the Titans franchise",
             "Film: Clash of the Titans (1981 film)",
             "1981",
-            "Storyline",
-            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS"
-        ]
+            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS",
+            "Cast",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "1980s",
+            "Character: Zeus",
+            "Actor: Laurence Olivier"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (1981 film)",
+                "1981",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "1980s",
+                "Character: Zeus"
+            ]
+        }
     },
     {
         "id": "film_13829",
@@ -284,9 +610,31 @@ module.exports = [
             "Clash of the Titans franchise",
             "Film: Clash of the Titans (1981 film)",
             "1981",
-            "Storyline",
-            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS"
-        ]
+            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS",
+            "Cast",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "1980s",
+            "Character: Thetis",
+            "Actor: Maggie Smith"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (1981 film)",
+                "1981",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "1980s",
+                "Character: Thetis"
+            ]
+        }
     },
     {
         "id": "film_13830",
@@ -307,8 +655,30 @@ module.exports = [
             "Film: Clash of the Titans (1981 film)",
             "1981",
             "Production",
-            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS"
-        ]
+            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "1980s",
+            "Director: Desmond Davis",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (1981 film)",
+                "1981",
+                "Production",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "1980s",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_13831",
@@ -328,9 +698,33 @@ module.exports = [
             "Clash of the Titans franchise",
             "Film: Clash of the Titans (1981 film)",
             "1981",
-            "Storyline",
-            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS"
-        ]
+            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS",
+            "Visual effects",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "1980s",
+            "Visual effects artist: Ray Harryhausen",
+            "Stop-motion animation",
+            "Creature effects"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (1981 film)",
+                "1981",
+                "Visual effects",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "1980s",
+                "Stop-motion animation",
+                "Creature effects"
+            ]
+        }
     },
     {
         "id": "film_13832",
@@ -351,8 +745,37 @@ module.exports = [
             "Film: Clash of the Titans (1981 film)",
             "1981",
             "Music",
-            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS"
-        ]
+            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "1980s",
+            "Composer: Laurence Rosenthal",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (1981 film)",
+                "1981",
+                "Music",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "1980s",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1980s"
+            ]
+        }
     },
     {
         "id": "film_13833",
@@ -373,8 +796,34 @@ module.exports = [
             "Film: Clash of the Titans (2010 film)",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Spyros",
+            "Character: Perseus",
+            "Fishermen",
+            "Adoption"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (2010 film)",
+                "2010",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Perseus",
+                "Fishermen",
+                "Adoption"
+            ]
+        }
     },
     {
         "id": "film_13834",
@@ -395,8 +844,36 @@ module.exports = [
             "Film: Clash of the Titans (2010 film)",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Hades",
+            "Character: Perseus",
+            "Adoptive family",
+            "Sea",
+            "Family tragedy"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (2010 film)",
+                "2010",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Perseus",
+                "Adoptive family",
+                "Sea",
+                "Family tragedy"
+            ]
+        }
     },
     {
         "id": "film_13835",
@@ -417,7 +894,36 @@ module.exports = [
             "Film: Clash of the Titans (2010 film)",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)"
+            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Io",
+            "Character: Perseus",
+            "Divine parentage",
+            "Companions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (2010 film)",
+                "2010",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Perseus",
+                "Divine parentage",
+                "Companions"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_13840"
         ]
     },
     {
@@ -439,8 +945,36 @@ module.exports = [
             "Film: Clash of the Titans (2010 film)",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Calibos",
+            "Character: Acrisius",
+            "Character: Zeus",
+            "Transformation",
+            "Identities"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (2010 film)",
+                "2010",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Calibos",
+                "Character: Zeus",
+                "Transformation",
+                "Identities"
+            ]
+        }
     },
     {
         "id": "film_13837",
@@ -461,7 +995,34 @@ module.exports = [
             "Film: Clash of the Titans (2010 film)",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)"
+            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Calibos",
+            "Giant scorpions",
+            "Mythical creatures"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (2010 film)",
+                "2010",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Calibos",
+                "Mythical creatures"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14549"
         ]
     },
     {
@@ -483,8 +1044,35 @@ module.exports = [
             "Film: Clash of the Titans (2010 film)",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Djinn",
+            "Giant scorpions",
+            "Character: Perseus",
+            "Allies"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (2010 film)",
+                "2010",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Djinn",
+                "Giant scorpions",
+                "Character: Perseus",
+                "Allies"
+            ]
+        }
     },
     {
         "id": "film_13839",
@@ -505,8 +1093,37 @@ module.exports = [
             "Film: Clash of the Titans (2010 film)",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Perseus",
+            "Character: Medusa",
+            "Shields",
+            "Reflections",
+            "Petrification"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (2010 film)",
+                "2010",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Perseus",
+                "Character: Medusa",
+                "Shields",
+                "Reflections",
+                "Petrification"
+            ]
+        }
     },
     {
         "id": "film_13840",
@@ -527,7 +1144,38 @@ module.exports = [
             "Film: Clash of the Titans (2010 film)",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)"
+            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Zeus",
+            "Character: Io",
+            "Resurrection",
+            "Theatrical cuts",
+            "Endings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (2010 film)",
+                "2010",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Zeus",
+                "Resurrection",
+                "Theatrical cuts",
+                "Endings"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_13835"
         ]
     },
     {
@@ -548,9 +1196,31 @@ module.exports = [
             "Clash of the Titans franchise",
             "Film: Clash of the Titans (2010 film)",
             "2010",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)",
+            "Cast",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Perseus",
+            "Actor: Sam Worthington"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (2010 film)",
+                "2010",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Perseus"
+            ]
+        }
     },
     {
         "id": "film_13842",
@@ -570,9 +1240,31 @@ module.exports = [
             "Clash of the Titans franchise",
             "Film: Clash of the Titans (2010 film)",
             "2010",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)",
+            "Cast",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Hades",
+            "Actor: Ralph Fiennes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (2010 film)",
+                "2010",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Hades"
+            ]
+        }
     },
     {
         "id": "film_13843",
@@ -592,9 +1284,31 @@ module.exports = [
             "Clash of the Titans franchise",
             "Film: Clash of the Titans (2010 film)",
             "2010",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)",
+            "Cast",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Io",
+            "Actor: Gemma Arterton"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (2010 film)",
+                "2010",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Io"
+            ]
+        }
     },
     {
         "id": "film_13844",
@@ -615,8 +1329,30 @@ module.exports = [
             "Film: Clash of the Titans (2010 film)",
             "2010",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Director: Louis Leterrier",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (2010 film)",
+                "2010",
+                "Production",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_13845",
@@ -637,8 +1373,37 @@ module.exports = [
             "Film: Clash of the Titans (2010 film)",
             "2010",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Composer: Ramin Djawadi",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (2010 film)",
+                "2010",
+                "Music",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_13846",
@@ -659,8 +1424,32 @@ module.exports = [
             "Film: Wrath of the Titans",
             "2012",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Perseus",
+            "Character: Helius",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Wrath of the Titans",
+                "2012",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Perseus",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_13847",
@@ -681,8 +1470,32 @@ module.exports = [
             "Film: Wrath of the Titans",
             "2012",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Kronos",
+            "Tartarus",
+            "Imprisonment"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Wrath of the Titans",
+                "2012",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Kronos",
+                "Imprisonment"
+            ]
+        }
     },
     {
         "id": "film_13848",
@@ -703,8 +1516,35 @@ module.exports = [
             "Film: Wrath of the Titans",
             "2012",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Perseus",
+            "Chimera",
+            "Mythical creatures",
+            "Fishing villages"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Wrath of the Titans",
+                "2012",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Perseus",
+                "Chimera",
+                "Mythical creatures",
+                "Fishing villages"
+            ]
+        }
     },
     {
         "id": "film_13849",
@@ -725,7 +1565,38 @@ module.exports = [
             "Film: Wrath of the Titans",
             "2012",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans"
+            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Poseidon",
+            "Character: Perseus",
+            "Character: Agenor",
+            "Tridents",
+            "Divine gifts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Wrath of the Titans",
+                "2012",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Perseus",
+                "Character: Agenor",
+                "Tridents",
+                "Divine gifts"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14564"
         ]
     },
     {
@@ -747,8 +1618,34 @@ module.exports = [
             "Film: Wrath of the Titans",
             "2012",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Hephaestus",
+            "Tartarus",
+            "Journeys",
+            "Divine characters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Wrath of the Titans",
+                "2012",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Tartarus",
+                "Journeys",
+                "Divine characters"
+            ]
+        }
     },
     {
         "id": "film_13851",
@@ -769,8 +1666,35 @@ module.exports = [
             "Film: Wrath of the Titans",
             "2012",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Perseus",
+            "Minotaur",
+            "Labyrinths",
+            "Mythical creatures"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Wrath of the Titans",
+                "2012",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Perseus",
+                "Minotaur",
+                "Labyrinths",
+                "Mythical creatures"
+            ]
+        }
     },
     {
         "id": "film_13852",
@@ -791,7 +1715,43 @@ module.exports = [
             "Film: Wrath of the Titans",
             "2012",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans"
+            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Zeus",
+            "Character: Hades",
+            "Character: Poseidon",
+            "Character: Kronos",
+            "Spear of Triam",
+            "Divine weapons",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Wrath of the Titans",
+                "2012",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Zeus",
+                "Character: Hades",
+                "Character: Poseidon",
+                "Character: Kronos",
+                "Spear of Triam",
+                "Divine weapons",
+                "Climax"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14565"
         ]
     },
     {
@@ -812,9 +1772,31 @@ module.exports = [
             "Clash of the Titans franchise",
             "Film: Wrath of the Titans",
             "2012",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans",
+            "Cast",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Andromeda",
+            "Actor: Rosamund Pike"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Wrath of the Titans",
+                "2012",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Andromeda"
+            ]
+        }
     },
     {
         "id": "film_13854",
@@ -834,9 +1816,31 @@ module.exports = [
             "Clash of the Titans franchise",
             "Film: Wrath of the Titans",
             "2012",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans",
+            "Cast",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Agenor",
+            "Actor: Toby Kebbell"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Wrath of the Titans",
+                "2012",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Agenor"
+            ]
+        }
     },
     {
         "id": "film_13855",
@@ -856,9 +1860,31 @@ module.exports = [
             "Clash of the Titans franchise",
             "Film: Wrath of the Titans",
             "2012",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans",
+            "Cast",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Hephaestus",
+            "Actor: Bill Nighy"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Wrath of the Titans",
+                "2012",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Hephaestus"
+            ]
+        }
     },
     {
         "id": "film_13856",
@@ -879,8 +1905,30 @@ module.exports = [
             "Film: Wrath of the Titans",
             "2012",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Director: Jonathan Liebesman",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Wrath of the Titans",
+                "2012",
+                "Production",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_13857",
@@ -901,8 +1949,37 @@ module.exports = [
             "Film: Wrath of the Titans",
             "2012",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Composer: Javier Navarrete",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Wrath of the Titans",
+                "2012",
+                "Music",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_14547",
@@ -923,8 +2000,34 @@ module.exports = [
             "Film: Clash of the Titans (1981 film)",
             "1981",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS"
-        ]
+            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "1980s",
+            "Character: Perseus",
+            "Character: Andromeda",
+            "Pegasus",
+            "Winged horses"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (1981 film)",
+                "1981",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "1980s",
+                "Character: Perseus",
+                "Character: Andromeda",
+                "Winged horses"
+            ]
+        }
     },
     {
         "id": "film_14548",
@@ -945,8 +2048,35 @@ module.exports = [
             "Film: Clash of the Titans (1981 film)",
             "1981",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS"
-        ]
+            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "1980s",
+            "Character: Medusa",
+            "Two-headed dogs",
+            "Mythical creatures",
+            "Guardians"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (1981 film)",
+                "1981",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "1980s",
+                "Character: Medusa",
+                "Two-headed dogs",
+                "Mythical creatures",
+                "Guardians"
+            ]
+        }
     },
     {
         "id": "film_14549",
@@ -967,7 +2097,34 @@ module.exports = [
             "Film: Clash of the Titans (1981 film)",
             "1981",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS"
+            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "1980s",
+            "Character: Medusa",
+            "Giant scorpions",
+            "Mythical creatures"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (1981 film)",
+                "1981",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "1980s",
+                "Character: Medusa",
+                "Mythical creatures"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_13837"
         ]
     },
     {
@@ -989,8 +2146,30 @@ module.exports = [
             "Film: Clash of the Titans (1981 film)",
             "1981",
             "Cast",
-            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS"
-        ]
+            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "1980s",
+            "Character: Andromeda",
+            "Actor: Judi Bowker"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (1981 film)",
+                "1981",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "1980s",
+                "Character: Andromeda"
+            ]
+        }
     },
     {
         "id": "film_14551",
@@ -1011,8 +2190,30 @@ module.exports = [
             "Film: Clash of the Titans (1981 film)",
             "1981",
             "Cast",
-            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS"
-        ]
+            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "1980s",
+            "Character: Aphrodite",
+            "Actor: Ursula Andress"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (1981 film)",
+                "1981",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "1980s",
+                "Character: Aphrodite"
+            ]
+        }
     },
     {
         "id": "film_14552",
@@ -1033,8 +2234,32 @@ module.exports = [
             "Film: Clash of the Titans (1981 film)",
             "1981",
             "Cast",
-            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS"
-        ]
+            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "1980s",
+            "Character: Calibos",
+            "Actor: Neil McCarthy",
+            "Revenge"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (1981 film)",
+                "1981",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "1980s",
+                "Character: Calibos",
+                "Revenge"
+            ]
+        }
     },
     {
         "id": "film_14553",
@@ -1055,8 +2280,34 @@ module.exports = [
             "Film: Clash of the Titans (1981 film)",
             "1981",
             "Filming locations",
-            "Source: https://www.imdb.com/title/tt0082186/locations/"
-        ]
+            "Source: https://www.imdb.com/title/tt0082186/locations/",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "1980s",
+            "Gozo",
+            "Malta",
+            "Azure Window",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (1981 film)",
+                "1981",
+                "Filming locations",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "1980s",
+                "Malta",
+                "Azure Window",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_14554",
@@ -1077,8 +2328,34 @@ module.exports = [
             "Film: Clash of the Titans (1981 film)",
             "1981",
             "Awards",
-            "Source: https://www.imdb.com/title/tt0082186/awards"
-        ]
+            "Source: https://www.imdb.com/title/tt0082186/awards",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "1980s",
+            "Actor: Burgess Meredith",
+            "Saturn Awards",
+            "Best Supporting Actor",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (1981 film)",
+                "1981",
+                "Awards",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "1980s",
+                "Saturn Awards",
+                "Best Supporting Actor",
+                "Award winners"
+            ]
+        }
     },
     {
         "id": "film_14555",
@@ -1099,8 +2376,34 @@ module.exports = [
             "Film: Clash of the Titans (1981 film)",
             "1981",
             "Awards",
-            "Source: https://www.imdb.com/title/tt0082186/awards"
-        ]
+            "Source: https://www.imdb.com/title/tt0082186/awards",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "1980s",
+            "Costume designer: Emma Porteous",
+            "Saturn Awards",
+            "Costumes",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (1981 film)",
+                "1981",
+                "Awards",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "1980s",
+                "Costume designer: Emma Porteous",
+                "Saturn Awards",
+                "Nominations"
+            ]
+        }
     },
     {
         "id": "film_14556",
@@ -1121,8 +2424,34 @@ module.exports = [
             "Film: Clash of the Titans (2010 film)",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Draco",
+            "Character: Perseus",
+            "Argive guard",
+            "Soldiers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (2010 film)",
+                "2010",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Perseus",
+                "Argive guard",
+                "Soldiers"
+            ]
+        }
     },
     {
         "id": "film_14557",
@@ -1143,8 +2472,34 @@ module.exports = [
             "Film: Clash of the Titans (2010 film)",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Sheikh Suleiman",
+            "Character: Medusa",
+            "Djinn",
+            "Petrification"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (2010 film)",
+                "2010",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Medusa",
+                "Djinn",
+                "Petrification"
+            ]
+        }
     },
     {
         "id": "film_14558",
@@ -1165,8 +2520,39 @@ module.exports = [
             "Film: Clash of the Titans (2010 film)",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Perseus",
+            "Character: Medusa",
+            "Character: Kraken",
+            "Petrification",
+            "Sea",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (2010 film)",
+                "2010",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Perseus",
+                "Character: Medusa",
+                "Character: Kraken",
+                "Petrification",
+                "Sea",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_14559",
@@ -1187,8 +2573,32 @@ module.exports = [
             "Film: Clash of the Titans (2010 film)",
             "2010",
             "Cast",
-            "Source: https://www.rottentomatoes.com/m/clash_of_the_titans_2010/cast-and-crew"
-        ]
+            "Source: https://www.rottentomatoes.com/m/clash_of_the_titans_2010/cast-and-crew",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Draco",
+            "Actor: Mads Mikkelsen",
+            "Argive guard"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (2010 film)",
+                "2010",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Draco",
+                "Argive guard"
+            ]
+        }
     },
     {
         "id": "film_14560",
@@ -1209,8 +2619,34 @@ module.exports = [
             "Film: Clash of the Titans (2010 film)",
             "2010",
             "Cast",
-            "Source: https://www.rottentomatoes.com/m/clash_of_the_titans_2010/cast-and-crew"
-        ]
+            "Source: https://www.rottentomatoes.com/m/clash_of_the_titans_2010/cast-and-crew",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Spyros",
+            "Character: Perseus",
+            "Actor: Pete Postlethwaite",
+            "Adoption"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (2010 film)",
+                "2010",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Spyros",
+                "Character: Perseus",
+                "Adoption"
+            ]
+        }
     },
     {
         "id": "film_14561",
@@ -1231,8 +2667,36 @@ module.exports = [
             "Film: Clash of the Titans (2010 film)",
             "2010",
             "Cast",
-            "Source: https://www.rottentomatoes.com/m/clash_of_the_titans_2010/cast-and-crew"
-        ]
+            "Source: https://www.rottentomatoes.com/m/clash_of_the_titans_2010/cast-and-crew",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Acrisius",
+            "Character: Calibos",
+            "Actor: Jason Flemyng",
+            "Transformation",
+            "Dual roles"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (2010 film)",
+                "2010",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Acrisius",
+                "Character: Calibos",
+                "Transformation",
+                "Dual roles"
+            ]
+        }
     },
     {
         "id": "film_14562",
@@ -1253,8 +2717,34 @@ module.exports = [
             "Film: Clash of the Titans (2010 film)",
             "2010",
             "Filming locations",
-            "Source: https://www.webtenerife.co.uk/tenerifefilm/how-shoot/productions-on-tenerife/2010/set-de-furia-de-titanes/"
-        ]
+            "Source: https://www.webtenerife.co.uk/tenerifefilm/how-shoot/productions-on-tenerife/2010/set-de-furia-de-titanes/",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Tenerife",
+            "Canary Islands",
+            "Spain",
+            "Volcanic landscapes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Clash of the Titans (2010 film)",
+                "2010",
+                "Filming locations",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Canary Islands",
+                "Spain",
+                "Volcanic landscapes"
+            ]
+        }
     },
     {
         "id": "film_14563",
@@ -1275,8 +2765,38 @@ module.exports = [
             "Film: Wrath of the Titans",
             "2012",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Ares",
+            "Character: Zeus",
+            "Character: Hades",
+            "Tartarus",
+            "Betrayal",
+            "Imprisonment"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Wrath of the Titans",
+                "2012",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Zeus",
+                "Character: Hades",
+                "Tartarus",
+                "Betrayal",
+                "Imprisonment"
+            ]
+        }
     },
     {
         "id": "film_14564",
@@ -1297,7 +2817,36 @@ module.exports = [
             "Film: Wrath of the Titans",
             "2012",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans"
+            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Agenor",
+            "Character: Poseidon",
+            "Divine parentage",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Wrath of the Titans",
+                "2012",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Agenor",
+                "Divine parentage",
+                "Family"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_13849"
         ]
     },
     {
@@ -1319,7 +2868,35 @@ module.exports = [
             "Film: Wrath of the Titans",
             "2012",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans"
+            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Spear of Triam",
+            "Divine weapons",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Wrath of the Titans",
+                "2012",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Spear of Triam",
+                "Divine weapons",
+                "Climax"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_13852"
         ]
     },
     {
@@ -1341,8 +2918,35 @@ module.exports = [
             "Film: Wrath of the Titans",
             "2012",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Perseus",
+            "Character: Kronos",
+            "Spear of Triam",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Wrath of the Titans",
+                "2012",
+                "Storyline",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Perseus",
+                "Character: Kronos",
+                "Spear of Triam",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_14567",
@@ -1363,8 +2967,32 @@ module.exports = [
             "Film: Wrath of the Titans",
             "2012",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Ares",
+            "Actor: Édgar Ramírez",
+            "God of war"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Wrath of the Titans",
+                "2012",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Ares",
+                "God of war"
+            ]
+        }
     },
     {
         "id": "film_14568",
@@ -1385,7 +3013,30 @@ module.exports = [
             "Film: Wrath of the Titans",
             "2012",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans",
+            "Film",
+            "Fantasy films",
+            "Mythological films",
+            "Greek mythology",
+            "2010s",
+            "Character: Korrina",
+            "Actor: Lily James",
+            "Related film: Cinderella"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clash of the Titans",
+                "Clash of the Titans franchise",
+                "Film: Wrath of the Titans",
+                "2012",
+                "Cast",
+                "Film",
+                "Fantasy films",
+                "Mythological films",
+                "Greek mythology",
+                "2010s",
+                "Character: Korrina"
+            ]
+        }
     }
 ];
