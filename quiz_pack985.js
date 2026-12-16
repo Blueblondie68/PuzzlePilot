@@ -21,8 +21,48 @@ module.exports = [
             "Film: The Hunt for Red October",
             "1990",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Hunt_for_Red_October_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Hunt_for_Red_October_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "1990s",
+            "Theatrical films",
+            "Literary adaptations",
+            "1990s Jack Ryan films",
+            "Submarine: Red October",
+            "Submarines",
+            "Fictional technology",
+            "Propulsion systems",
+            "Caterpillar drive"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Hunt for Red October",
+                "Jack Ryan franchise",
+                "Film: The Hunt for Red October",
+                "1990",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "1990s",
+                "Theatrical films",
+                "Literary adaptations",
+                "1990s Jack Ryan films",
+                "Submarine: Red October",
+                "Submarines",
+                "Fictional technology",
+                "Propulsion systems"
+            ]
+        }
     },
     {
         "id": "film_16163",
@@ -43,8 +83,49 @@ module.exports = [
             "Film: The Hunt for Red October",
             "1990",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Hunt_for_Red_October_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Hunt_for_Red_October_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "1990s",
+            "Theatrical films",
+            "Literary adaptations",
+            "1990s Jack Ryan films",
+            "Character: Marko Ramius",
+            "Cold War",
+            "Soviet Union",
+            "United States",
+            "Defection",
+            "Submarine captains"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Hunt for Red October",
+                "Jack Ryan franchise",
+                "Film: The Hunt for Red October",
+                "1990",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "1990s",
+                "Theatrical films",
+                "Literary adaptations",
+                "1990s Jack Ryan films",
+                "Character: Marko Ramius",
+                "Cold War",
+                "Soviet Union",
+                "Submarine captains"
+            ]
+        }
     },
     {
         "id": "film_16164",
@@ -65,8 +146,46 @@ module.exports = [
             "Film: The Hunt for Red October",
             "1990",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Hunt_for_Red_October_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Hunt_for_Red_October_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "1990s",
+            "Theatrical films",
+            "Literary adaptations",
+            "1990s Jack Ryan films",
+            "Character: Marko Ramius",
+            "Actor: Sean Connery",
+            "Submarine captains",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Hunt for Red October",
+                "Jack Ryan franchise",
+                "Film: The Hunt for Red October",
+                "1990",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "1990s",
+                "Theatrical films",
+                "Literary adaptations",
+                "1990s Jack Ryan films",
+                "Character: Marko Ramius",
+                "Submarine captains",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16165",
@@ -87,8 +206,44 @@ module.exports = [
             "Film: The Hunt for Red October",
             "1990",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Hunt_for_Red_October_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Hunt_for_Red_October_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "1990s",
+            "Theatrical films",
+            "Literary adaptations",
+            "1990s Jack Ryan films",
+            "Actor: Alec Baldwin",
+            "CIA analysts",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Hunt for Red October",
+                "Jack Ryan franchise",
+                "Film: The Hunt for Red October",
+                "1990",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "1990s",
+                "Theatrical films",
+                "Literary adaptations",
+                "1990s Jack Ryan films",
+                "CIA analysts",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16166",
@@ -109,8 +264,52 @@ module.exports = [
             "Film: The Hunt for Red October",
             "1990",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/The_Hunt_for_Red_October_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Hunt_for_Red_October_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "1990s",
+            "Theatrical films",
+            "Literary adaptations",
+            "1990s Jack Ryan films",
+            "Composer: Basil Poledouris",
+            "Film scores",
+            "Film music",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Hunt for Red October",
+                "Jack Ryan franchise",
+                "Film: The Hunt for Red October",
+                "1990",
+                "Music",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "1990s",
+                "Theatrical films",
+                "Literary adaptations",
+                "1990s Jack Ryan films",
+                "Film scores",
+                "Film music",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "1990s"
+            ]
+        }
     },
     {
         "id": "film_16167",
@@ -131,7 +330,52 @@ module.exports = [
             "Film: The Hunt for Red October",
             "1990",
             "Awards",
-            "Source: https://www.oscars.org/oscars/ceremonies/1991"
+            "Source: https://www.oscars.org/oscars/ceremonies/1991",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "1990s",
+            "Theatrical films",
+            "Literary adaptations",
+            "1990s Jack Ryan films",
+            "Academy Awards",
+            "63rd Academy Awards",
+            "1991",
+            "Sound Effects Editing",
+            "Film awards",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Hunt for Red October",
+                "Jack Ryan franchise",
+                "Film: The Hunt for Red October",
+                "1990",
+                "Awards",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "1990s",
+                "Theatrical films",
+                "Literary adaptations",
+                "1990s Jack Ryan films",
+                "Academy Awards",
+                "63rd Academy Awards",
+                "1991",
+                "Film awards",
+                "Award winners"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16427"
         ]
     },
     {
@@ -153,8 +397,48 @@ module.exports = [
             "Film: Patriot Games",
             "1992",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Patriot_Games_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Patriot_Games_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "1990s",
+            "Theatrical films",
+            "Literary adaptations",
+            "1990s Jack Ryan films",
+            "Character: Lord Holmes",
+            "London",
+            "England",
+            "United Kingdom",
+            "Film settings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Patriot Games",
+                "Jack Ryan franchise",
+                "Film: Patriot Games",
+                "1992",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "1990s",
+                "Theatrical films",
+                "Literary adaptations",
+                "1990s Jack Ryan films",
+                "Character: Lord Holmes",
+                "England",
+                "United Kingdom",
+                "Film settings"
+            ]
+        }
     },
     {
         "id": "film_16169",
@@ -175,8 +459,46 @@ module.exports = [
             "Film: Patriot Games",
             "1992",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Patriot_Games_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Patriot_Games_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "1990s",
+            "Theatrical films",
+            "Literary adaptations",
+            "1990s Jack Ryan films",
+            "Character: Sean Miller",
+            "Actor: Sean Bean",
+            "Fictional villains",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Patriot Games",
+                "Jack Ryan franchise",
+                "Film: Patriot Games",
+                "1992",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "1990s",
+                "Theatrical films",
+                "Literary adaptations",
+                "1990s Jack Ryan films",
+                "Character: Sean Miller",
+                "Fictional villains",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16170",
@@ -197,8 +519,42 @@ module.exports = [
             "Film: Patriot Games",
             "1992",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Patriot_Games_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Patriot_Games_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "1990s",
+            "Theatrical films",
+            "Literary adaptations",
+            "1990s Jack Ryan films",
+            "Actor: Harrison Ford",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Patriot Games",
+                "Jack Ryan franchise",
+                "Film: Patriot Games",
+                "1992",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "1990s",
+                "Theatrical films",
+                "Literary adaptations",
+                "1990s Jack Ryan films",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16171",
@@ -219,8 +575,52 @@ module.exports = [
             "Film: Patriot Games",
             "1992",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Patriot_Games_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Patriot_Games_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "1990s",
+            "Theatrical films",
+            "Literary adaptations",
+            "1990s Jack Ryan films",
+            "Composer: James Horner",
+            "Film scores",
+            "Film music",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Patriot Games",
+                "Jack Ryan franchise",
+                "Film: Patriot Games",
+                "1992",
+                "Music",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "1990s",
+                "Theatrical films",
+                "Literary adaptations",
+                "1990s Jack Ryan films",
+                "Film scores",
+                "Film music",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "1990s"
+            ]
+        }
     },
     {
         "id": "film_16172",
@@ -241,8 +641,47 @@ module.exports = [
             "Film: Clear and Present Danger",
             "1994",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Clear_and_Present_Danger_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Clear_and_Present_Danger_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "1990s",
+            "Theatrical films",
+            "Literary adaptations",
+            "1990s Jack Ryan films",
+            "Colombia",
+            "South America",
+            "Film settings",
+            "Drug cartels",
+            "Military fiction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clear and Present Danger",
+                "Jack Ryan franchise",
+                "Film: Clear and Present Danger",
+                "1994",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "1990s",
+                "Theatrical films",
+                "Literary adaptations",
+                "1990s Jack Ryan films",
+                "Film settings",
+                "Drug cartels",
+                "Military fiction"
+            ]
+        }
     },
     {
         "id": "film_16173",
@@ -263,8 +702,46 @@ module.exports = [
             "Film: Clear and Present Danger",
             "1994",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Clear_and_Present_Danger_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Clear_and_Present_Danger_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "1990s",
+            "Theatrical films",
+            "Literary adaptations",
+            "1990s Jack Ryan films",
+            "Character: John Clark",
+            "Actor: Willem Dafoe",
+            "Screen performances",
+            "Intelligence operatives"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clear and Present Danger",
+                "Jack Ryan franchise",
+                "Film: Clear and Present Danger",
+                "1994",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "1990s",
+                "Theatrical films",
+                "Literary adaptations",
+                "1990s Jack Ryan films",
+                "Character: John Clark",
+                "Screen performances",
+                "Intelligence operatives"
+            ]
+        }
     },
     {
         "id": "film_16174",
@@ -285,8 +762,46 @@ module.exports = [
             "Film: Clear and Present Danger",
             "1994",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Clear_and_Present_Danger_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Clear_and_Present_Danger_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "1990s",
+            "Theatrical films",
+            "Literary adaptations",
+            "1990s Jack Ryan films",
+            "Character: Robert Ritter",
+            "Actor: Henry Czerny",
+            "CIA",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clear and Present Danger",
+                "Jack Ryan franchise",
+                "Film: Clear and Present Danger",
+                "1994",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "1990s",
+                "Theatrical films",
+                "Literary adaptations",
+                "1990s Jack Ryan films",
+                "Character: Robert Ritter",
+                "CIA",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16175",
@@ -307,8 +822,45 @@ module.exports = [
             "Film: Clear and Present Danger",
             "1994",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Clear_and_Present_Danger_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Clear_and_Present_Danger_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "1990s",
+            "Theatrical films",
+            "Literary adaptations",
+            "1990s Jack Ryan films",
+            "Director: Phillip Noyce",
+            "Film direction",
+            "Filmmakers",
+            "Film: Patriot Games"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clear and Present Danger",
+                "Jack Ryan franchise",
+                "Film: Clear and Present Danger",
+                "1994",
+                "Production",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "1990s",
+                "Theatrical films",
+                "Literary adaptations",
+                "1990s Jack Ryan films",
+                "Film direction",
+                "Filmmakers"
+            ]
+        }
     },
     {
         "id": "film_16176",
@@ -329,8 +881,46 @@ module.exports = [
             "Film: The Sum of All Fears",
             "2002",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Sum_of_All_Fears_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Sum_of_All_Fears_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "2000s",
+            "Theatrical films",
+            "Literary adaptations",
+            "Baltimore",
+            "Maryland",
+            "United States",
+            "Film settings",
+            "Fictional disasters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Sum of All Fears",
+                "Jack Ryan franchise",
+                "Film: The Sum of All Fears",
+                "2002",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "2000s",
+                "Theatrical films",
+                "Literary adaptations",
+                "Maryland",
+                "United States",
+                "Film settings",
+                "Fictional disasters"
+            ]
+        }
     },
     {
         "id": "film_16177",
@@ -351,8 +941,44 @@ module.exports = [
             "Film: The Sum of All Fears",
             "2002",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Sum_of_All_Fears_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Sum_of_All_Fears_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "2000s",
+            "Theatrical films",
+            "Literary adaptations",
+            "Character: William Cabot",
+            "Actor: Morgan Freeman",
+            "CIA",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Sum of All Fears",
+                "Jack Ryan franchise",
+                "Film: The Sum of All Fears",
+                "2002",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "2000s",
+                "Theatrical films",
+                "Literary adaptations",
+                "Character: William Cabot",
+                "CIA",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16178",
@@ -373,8 +999,42 @@ module.exports = [
             "Film: The Sum of All Fears",
             "2002",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Sum_of_All_Fears_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Sum_of_All_Fears_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "2000s",
+            "Theatrical films",
+            "Literary adaptations",
+            "Actor: Ben Affleck",
+            "CIA analysts",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Sum of All Fears",
+                "Jack Ryan franchise",
+                "Film: The Sum of All Fears",
+                "2002",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "2000s",
+                "Theatrical films",
+                "Literary adaptations",
+                "CIA analysts",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16179",
@@ -395,7 +1055,46 @@ module.exports = [
             "Film: Jack Ryan: Shadow Recruit",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jack_Ryan:_Shadow_Recruit"
+            "Source: https://en.wikipedia.org/wiki/Jack_Ryan:_Shadow_Recruit",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "2010s",
+            "Theatrical films",
+            "Film reboots",
+            "Character: Viktor Cherevin",
+            "Fictional villains",
+            "Economic thriller",
+            "Espionage"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Ryan: Shadow Recruit",
+                "Jack Ryan franchise",
+                "Film: Jack Ryan: Shadow Recruit",
+                "2014",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "2010s",
+                "Theatrical films",
+                "Film reboots",
+                "Fictional villains",
+                "Economic thriller",
+                "Espionage"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16182"
         ]
     },
     {
@@ -417,8 +1116,44 @@ module.exports = [
             "Film: Jack Ryan: Shadow Recruit",
             "2014",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jack_Ryan:_Shadow_Recruit"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jack_Ryan:_Shadow_Recruit",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "2010s",
+            "Theatrical films",
+            "Film reboots",
+            "Character: Cathy Muller",
+            "Actor: Keira Knightley",
+            "Romantic relationships",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Ryan: Shadow Recruit",
+                "Jack Ryan franchise",
+                "Film: Jack Ryan: Shadow Recruit",
+                "2014",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "2010s",
+                "Theatrical films",
+                "Film reboots",
+                "Character: Cathy Muller",
+                "Romantic relationships",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16181",
@@ -439,8 +1174,44 @@ module.exports = [
             "Film: Jack Ryan: Shadow Recruit",
             "2014",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jack_Ryan:_Shadow_Recruit"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jack_Ryan:_Shadow_Recruit",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "2010s",
+            "Theatrical films",
+            "Film reboots",
+            "Character: Thomas Harper",
+            "Actor: Kevin Costner",
+            "CIA",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Ryan: Shadow Recruit",
+                "Jack Ryan franchise",
+                "Film: Jack Ryan: Shadow Recruit",
+                "2014",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "2010s",
+                "Theatrical films",
+                "Film reboots",
+                "Character: Thomas Harper",
+                "CIA",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16182",
@@ -461,7 +1232,47 @@ module.exports = [
             "Film: Jack Ryan: Shadow Recruit",
             "2014",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Jack_Ryan:_Shadow_Recruit"
+            "Source: https://en.wikipedia.org/wiki/Jack_Ryan:_Shadow_Recruit",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "2010s",
+            "Theatrical films",
+            "Film reboots",
+            "Character: Viktor Cherevin",
+            "Actor: Kenneth Branagh",
+            "Director: Kenneth Branagh",
+            "Film direction",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Ryan: Shadow Recruit",
+                "Jack Ryan franchise",
+                "Film: Jack Ryan: Shadow Recruit",
+                "2014",
+                "Production",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "2010s",
+                "Theatrical films",
+                "Film reboots",
+                "Character: Viktor Cherevin",
+                "Film direction",
+                "Screen performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16179"
         ]
     },
     {
@@ -483,8 +1294,46 @@ module.exports = [
             "Film: Jack Ryan: Ghost War",
             "2026",
             "Cast",
-            "Source: https://www.aboutamazon.com/news/entertainment/watch-jack-ryan-prime-video"
-        ]
+            "Source: https://www.aboutamazon.com/news/entertainment/watch-jack-ryan-prime-video",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "2020s",
+            "Streaming films",
+            "Television series continuations",
+            "Film: Tom Clancy’s Jack Ryan: Ghost War",
+            "Actor: John Krasinski",
+            "Returning cast",
+            "Screen performances",
+            "TV: Tom Clancy's Jack Ryan"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Ryan: Ghost War",
+                "Tom Clancy’s Jack Ryan: Ghost War",
+                "Jack Ryan franchise",
+                "Film: Jack Ryan: Ghost War",
+                "2026",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "2020s",
+                "Streaming films",
+                "Television series continuations",
+                "Film: Tom Clancy’s Jack Ryan: Ghost War",
+                "Returning cast",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16184",
@@ -505,8 +1354,48 @@ module.exports = [
             "Film: Jack Ryan: Ghost War",
             "2026",
             "Cast",
-            "Source: https://www.aboutamazon.com/news/entertainment/watch-jack-ryan-prime-video"
-        ]
+            "Source: https://www.aboutamazon.com/news/entertainment/watch-jack-ryan-prime-video",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "2020s",
+            "Streaming films",
+            "Television series continuations",
+            "Film: Tom Clancy’s Jack Ryan: Ghost War",
+            "Character: Jim Greer",
+            "Actor: Wendell Pierce",
+            "Returning cast",
+            "Screen performances",
+            "TV: Tom Clancy's Jack Ryan"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Ryan: Ghost War",
+                "Tom Clancy’s Jack Ryan: Ghost War",
+                "Jack Ryan franchise",
+                "Film: Jack Ryan: Ghost War",
+                "2026",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "2020s",
+                "Streaming films",
+                "Television series continuations",
+                "Film: Tom Clancy’s Jack Ryan: Ghost War",
+                "Character: Jim Greer",
+                "Returning cast",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16185",
@@ -527,8 +1416,45 @@ module.exports = [
             "Film: Jack Ryan: Ghost War",
             "2026",
             "Release",
-            "Source: https://www.aboutamazon.com/news/entertainment/watch-jack-ryan-prime-video"
-        ]
+            "Source: https://www.aboutamazon.com/news/entertainment/watch-jack-ryan-prime-video",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "2020s",
+            "Streaming films",
+            "Television series continuations",
+            "Film: Tom Clancy’s Jack Ryan: Ghost War",
+            "Prime Video",
+            "Amazon MGM Studios",
+            "Digital releases"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Ryan: Ghost War",
+                "Tom Clancy’s Jack Ryan: Ghost War",
+                "Jack Ryan franchise",
+                "Film: Jack Ryan: Ghost War",
+                "2026",
+                "Release",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "2020s",
+                "Streaming films",
+                "Television series continuations",
+                "Film: Tom Clancy’s Jack Ryan: Ghost War",
+                "Amazon MGM Studios",
+                "Digital releases"
+            ]
+        }
     },
     {
         "id": "film_16329",
@@ -549,8 +1475,48 @@ module.exports = [
             "Film: The Hunt for Red October",
             "1990",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Hunt_for_Red_October_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Hunt_for_Red_October_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "1990s",
+            "Theatrical films",
+            "Literary adaptations",
+            "1990s Jack Ryan films",
+            "Character: Vasily Borodin",
+            "Character: Marko Ramius",
+            "Actor: Sam Neill",
+            "Submarines",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Hunt for Red October",
+                "Jack Ryan franchise",
+                "Film: The Hunt for Red October",
+                "1990",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "1990s",
+                "Theatrical films",
+                "Literary adaptations",
+                "1990s Jack Ryan films",
+                "Character: Vasily Borodin",
+                "Character: Marko Ramius",
+                "Submarines",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16330",
@@ -571,8 +1537,48 @@ module.exports = [
             "Film: The Hunt for Red October",
             "1990",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Hunt_for_Red_October_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Hunt_for_Red_October_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "1990s",
+            "Theatrical films",
+            "Literary adaptations",
+            "1990s Jack Ryan films",
+            "Character: Bart Mancuso",
+            "Actor: Scott Glenn",
+            "Submarine: USS Dallas",
+            "Submarine captains",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Hunt for Red October",
+                "Jack Ryan franchise",
+                "Film: The Hunt for Red October",
+                "1990",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "1990s",
+                "Theatrical films",
+                "Literary adaptations",
+                "1990s Jack Ryan films",
+                "Character: Bart Mancuso",
+                "Submarine: USS Dallas",
+                "Submarine captains",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16331",
@@ -593,8 +1599,44 @@ module.exports = [
             "Film: Patriot Games",
             "1992",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Patriot_Games_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Patriot_Games_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "1990s",
+            "Theatrical films",
+            "Literary adaptations",
+            "1990s Jack Ryan films",
+            "Character: Cathy Ryan",
+            "Actor: Anne Archer",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Patriot Games",
+                "Jack Ryan franchise",
+                "Film: Patriot Games",
+                "1992",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "1990s",
+                "Theatrical films",
+                "Literary adaptations",
+                "1990s Jack Ryan films",
+                "Character: Cathy Ryan",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16332",
@@ -615,8 +1657,46 @@ module.exports = [
             "Film: Clear and Present Danger",
             "1994",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Clear_and_Present_Danger_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Clear_and_Present_Danger_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "1990s",
+            "Theatrical films",
+            "Literary adaptations",
+            "1990s Jack Ryan films",
+            "Character: Ernesto Escobedo",
+            "Actor: Miguel Sandoval",
+            "Fictional villains",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clear and Present Danger",
+                "Jack Ryan franchise",
+                "Film: Clear and Present Danger",
+                "1994",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "1990s",
+                "Theatrical films",
+                "Literary adaptations",
+                "1990s Jack Ryan films",
+                "Character: Ernesto Escobedo",
+                "Fictional villains",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16333",
@@ -637,8 +1717,46 @@ module.exports = [
             "Film: The Sum of All Fears",
             "2002",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Sum_of_All_Fears_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Sum_of_All_Fears_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "2000s",
+            "Theatrical films",
+            "Literary adaptations",
+            "Character: Alexander Nemerov",
+            "Actor: Ciarán Hinds",
+            "Fictional presidents",
+            "Russia",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Sum of All Fears",
+                "Jack Ryan franchise",
+                "Film: The Sum of All Fears",
+                "2002",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "2000s",
+                "Theatrical films",
+                "Literary adaptations",
+                "Character: Alexander Nemerov",
+                "Fictional presidents",
+                "Russia",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16334",
@@ -659,8 +1777,50 @@ module.exports = [
             "Film: The Sum of All Fears",
             "2002",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/The_Sum_of_All_Fears_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Sum_of_All_Fears_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "2000s",
+            "Theatrical films",
+            "Literary adaptations",
+            "Composer: Jerry Goldsmith",
+            "Film scores",
+            "Film music",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Sum of All Fears",
+                "Jack Ryan franchise",
+                "Film: The Sum of All Fears",
+                "2002",
+                "Music",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "2000s",
+                "Theatrical films",
+                "Literary adaptations",
+                "Film scores",
+                "Film music",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_16335",
@@ -681,8 +1841,50 @@ module.exports = [
             "Film: Jack Ryan: Shadow Recruit",
             "2014",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Jack_Ryan:_Shadow_Recruit"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jack_Ryan:_Shadow_Recruit",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "2010s",
+            "Theatrical films",
+            "Film reboots",
+            "Composer: Patrick Doyle",
+            "Film scores",
+            "Film music",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Ryan: Shadow Recruit",
+                "Jack Ryan franchise",
+                "Film: Jack Ryan: Shadow Recruit",
+                "2014",
+                "Music",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "2010s",
+                "Theatrical films",
+                "Film reboots",
+                "Film scores",
+                "Film music",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_16336",
@@ -703,7 +1905,321 @@ module.exports = [
             "Film: Jack Ryan: Ghost War",
             "2026",
             "Storyline",
-            "Source: https://www.primevideo.com/detail/0SECUE0M0XPUAT47K4JWQT6573?tr=gb"
+            "Source: https://www.primevideo.com/detail/0SECUE0M0XPUAT47K4JWQT6573?tr=gb",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "2020s",
+            "Streaming films",
+            "Television series continuations",
+            "Film: Tom Clancy’s Jack Ryan: Ghost War",
+            "Character: Emma Marlow",
+            "MI6",
+            "British intelligence",
+            "Espionage",
+            "Intelligence agencies"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Ryan: Ghost War",
+                "Tom Clancy’s Jack Ryan: Ghost War",
+                "Jack Ryan franchise",
+                "Film: Jack Ryan: Ghost War",
+                "2026",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "2020s",
+                "Streaming films",
+                "Television series continuations",
+                "Film: Tom Clancy’s Jack Ryan: Ghost War",
+                "Character: Emma Marlow",
+                "Espionage",
+                "Intelligence agencies"
+            ]
+        }
+    },
+    {
+        "id": "film_16427",
+        "question": "Who shared the Sound Effects Editing Oscar for The Hunt for Red October with George Watters II?",
+        "answers": [
+            "Cecelia Hall",
+            "Kay Rose",
+            "Gloria S. Borders",
+            "Stephen Hunter Flick"
+        ],
+        "correctAnswer": "Cecelia Hall",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Hunt for Red October",
+        "category": "Film",
+        "tags": [
+            "Jack Ryan franchise",
+            "Film: The Hunt for Red October",
+            "1990",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/1991/R",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "1990s",
+            "Theatrical films",
+            "Literary adaptations",
+            "1990s Jack Ryan films",
+            "Sound editor: Cecelia Hall",
+            "Sound editor: George Watters II",
+            "Academy Awards",
+            "63rd Academy Awards",
+            "1991",
+            "Sound Effects Editing",
+            "Film awards",
+            "Award winners",
+            "Source: https://www.oscars.org/oscars/ceremonies/1991"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Hunt for Red October",
+                "Jack Ryan franchise",
+                "Film: The Hunt for Red October",
+                "1990",
+                "Awards",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "1990s",
+                "Theatrical films",
+                "Literary adaptations",
+                "1990s Jack Ryan films",
+                "Sound editor: George Watters II",
+                "Academy Awards",
+                "63rd Academy Awards",
+                "1991",
+                "Sound Effects Editing",
+                "Film awards",
+                "Award winners"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16167"
         ]
+    },
+    {
+        "id": "film_16428",
+        "question": "Who shared the Sound Effects Editing Oscar nomination for Clear and Present Danger with Bruce Stambler?",
+        "answers": [
+            "George Watters II",
+            "John Leveque",
+            "Randy Thom",
+            "Stephen Hunter Flick"
+        ],
+        "correctAnswer": "John Leveque",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Clear and Present Danger",
+        "category": "Film",
+        "tags": [
+            "Jack Ryan franchise",
+            "Film: Clear and Present Danger",
+            "1994",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/1995/P--T",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "1990s",
+            "Theatrical films",
+            "Literary adaptations",
+            "1990s Jack Ryan films",
+            "Sound editor: John Leveque",
+            "Sound editor: Bruce Stambler",
+            "Academy Awards",
+            "67th Academy Awards",
+            "1995",
+            "Sound Effects Editing",
+            "Film awards",
+            "Award nominations",
+            "Source: https://www.oscars.org/oscars/ceremonies/1995"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Clear and Present Danger",
+                "Jack Ryan franchise",
+                "Film: Clear and Present Danger",
+                "1994",
+                "Awards",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "1990s",
+                "Theatrical films",
+                "Literary adaptations",
+                "1990s Jack Ryan films",
+                "Sound editor: Bruce Stambler",
+                "Academy Awards",
+                "67th Academy Awards",
+                "1995",
+                "Sound Effects Editing",
+                "Film awards",
+                "Award nominations"
+            ]
+        }
+    },
+    {
+        "id": "film_16429",
+        "question": "Which English city’s business district stood in for Moscow in Jack Ryan: Shadow Recruit?",
+        "answers": [
+            "Leeds",
+            "Manchester",
+            "Liverpool",
+            "Birmingham"
+        ],
+        "correctAnswer": "Liverpool",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Jack Ryan: Shadow Recruit",
+        "category": "Film",
+        "tags": [
+            "Jack Ryan franchise",
+            "Film: Jack Ryan: Shadow Recruit",
+            "2014",
+            "Filming locations",
+            "Source: https://liverpoolfilmoffice.tv/press/insider-special-never-mind-chris-pine-keira-knightly-liverpool-star-new-jack-ryan-movie/",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "2010s",
+            "Theatrical films",
+            "Film reboots",
+            "Liverpool",
+            "Merseyside",
+            "England",
+            "United Kingdom",
+            "Moscow",
+            "Russia",
+            "UK filming locations",
+            "Location shooting",
+            "Setting versus filming location"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack Ryan: Shadow Recruit",
+                "Jack Ryan franchise",
+                "Film: Jack Ryan: Shadow Recruit",
+                "2014",
+                "Filming locations",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "2010s",
+                "Theatrical films",
+                "Film reboots",
+                "Merseyside",
+                "England",
+                "United Kingdom",
+                "Moscow",
+                "Russia",
+                "UK filming locations",
+                "Location shooting",
+                "Setting versus filming location"
+            ]
+        }
+    },
+    {
+        "id": "film_16475",
+        "question": "Which emirate’s media council confirmed that key scenes from Jack Ryan: Ghost War were filmed there?",
+        "answers": [
+            "Dubai",
+            "Abu Dhabi",
+            "Ajman",
+            "Sharjah"
+        ],
+        "correctAnswer": "Dubai",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Tom Clancy’s Jack Ryan: Ghost War",
+        "category": "Film",
+        "tags": [
+            "Jack Ryan franchise",
+            "Film: Tom Clancy’s Jack Ryan: Ghost War",
+            "2026",
+            "Filming locations",
+            "Source: https://www.mediaoffice.ae/en/news/2026/may/21-05/dubai-media-council-and-dubai-film-development-committee-strengthen-global-film-industry",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Spy films",
+            "American films",
+            "Character: Jack Ryan",
+            "Creator: Tom Clancy",
+            "2020s",
+            "Streaming films",
+            "Television series continuations",
+            "Film: Jack Ryan: Ghost War",
+            "Dubai",
+            "United Arab Emirates",
+            "Middle East",
+            "Dubai Media Council",
+            "Dubai Film Development Committee",
+            "Location shooting",
+            "International filming locations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Tom Clancy’s Jack Ryan: Ghost War",
+                "Jack Ryan: Ghost War",
+                "Jack Ryan franchise",
+                "Film: Tom Clancy’s Jack Ryan: Ghost War",
+                "2026",
+                "Filming locations",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Spy films",
+                "American films",
+                "Character: Jack Ryan",
+                "Creator: Tom Clancy",
+                "2020s",
+                "Streaming films",
+                "Television series continuations",
+                "Film: Jack Ryan: Ghost War",
+                "United Arab Emirates",
+                "Middle East",
+                "Location shooting",
+                "International filming locations"
+            ]
+        }
     }
 ];
