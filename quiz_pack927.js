@@ -14,15 +14,44 @@ module.exports = [
         "correctAnswer": "Her husband André’s",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Fly",
+        "topic": "The Fly (1958 film)",
         "category": "Film",
         "tags": [
             "The Fly franchise",
-            "Film: The Fly",
             "1958",
             "Storyline",
-            "Source: https://watch.afi.com/movie/the-fly-1958"
-        ]
+            "Source: https://watch.afi.com/movie/the-fly-1958",
+            "Film: The Fly (1958 film)",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1950s",
+            "Character: Hélène Delambre",
+            "Character: André Delambre",
+            "Family",
+            "Death investigations",
+            "Opening scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly (1958 film)",
+                "The Fly franchise",
+                "1958",
+                "Storyline",
+                "Film: The Fly (1958 film)",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1950s",
+                "Character: Hélène Delambre",
+                "Character: André Delambre",
+                "Family",
+                "Death investigations",
+                "Opening scenes"
+            ]
+        }
     },
     {
         "id": "film_15068",
@@ -36,15 +65,42 @@ module.exports = [
         "correctAnswer": "A hydraulic press",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Fly",
+        "topic": "The Fly (1958 film)",
         "category": "Film",
         "tags": [
             "The Fly franchise",
-            "Film: The Fly",
             "1958",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Fly_(1958_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Fly_(1958_film)",
+            "Film: The Fly (1958 film)",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1950s",
+            "Character: André Delambre",
+            "Hydraulic presses",
+            "Machinery",
+            "Character deaths"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly (1958 film)",
+                "The Fly franchise",
+                "1958",
+                "Storyline",
+                "Film: The Fly (1958 film)",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1950s",
+                "Character: André Delambre",
+                "Hydraulic presses",
+                "Machinery",
+                "Character deaths"
+            ]
+        }
     },
     {
         "id": "film_15069",
@@ -58,15 +114,46 @@ module.exports = [
         "correctAnswer": "Caught in a spider’s web",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Fly",
+        "topic": "The Fly (1958 film)",
         "category": "Film",
         "tags": [
             "The Fly franchise",
-            "Film: The Fly",
             "1958",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Fly_(1958_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Fly_(1958_film)",
+            "Film: The Fly (1958 film)",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1950s",
+            "Character: François Delambre",
+            "Character: Inspector Charas",
+            "Character: André Delambre",
+            "Flies",
+            "Spider webs",
+            "Transformation"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly (1958 film)",
+                "The Fly franchise",
+                "1958",
+                "Storyline",
+                "Film: The Fly (1958 film)",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1950s",
+                "Character: François Delambre",
+                "Character: Inspector Charas",
+                "Character: André Delambre",
+                "Flies",
+                "Spider webs",
+                "Transformation"
+            ]
+        }
     },
     {
         "id": "film_15070",
@@ -80,15 +167,39 @@ module.exports = [
         "correctAnswer": "Vincent Price",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Fly",
+        "topic": "The Fly (1958 film)",
         "category": "Film",
         "tags": [
             "The Fly franchise",
-            "Film: The Fly",
             "1958",
             "Cast",
-            "Source: https://watch.afi.com/movie/the-fly-1958"
-        ]
+            "Source: https://watch.afi.com/movie/the-fly-1958",
+            "Film: The Fly (1958 film)",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1950s",
+            "Character: François Delambre",
+            "Actor: Vincent Price",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly (1958 film)",
+                "The Fly franchise",
+                "1958",
+                "Cast",
+                "Film: The Fly (1958 film)",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1950s",
+                "Character: François Delambre",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_15071",
@@ -102,15 +213,37 @@ module.exports = [
         "correctAnswer": "Patricia Owens",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Fly",
+        "topic": "The Fly (1958 film)",
         "category": "Film",
         "tags": [
             "The Fly franchise",
-            "Film: The Fly",
             "1958",
             "Cast",
-            "Source: https://watch.afi.com/movie/the-fly-1958"
-        ]
+            "Source: https://watch.afi.com/movie/the-fly-1958",
+            "Film: The Fly (1958 film)",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1950s",
+            "Character: Hélène Delambre",
+            "Actor: Patricia Owens"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly (1958 film)",
+                "The Fly franchise",
+                "1958",
+                "Cast",
+                "Film: The Fly (1958 film)",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1950s",
+                "Character: Hélène Delambre"
+            ]
+        }
     },
     {
         "id": "film_15072",
@@ -124,15 +257,37 @@ module.exports = [
         "correctAnswer": "Kurt Neumann",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Fly",
+        "topic": "The Fly (1958 film)",
         "category": "Film",
         "tags": [
             "The Fly franchise",
-            "Film: The Fly",
             "1958",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/The_Fly_(1958_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Fly_(1958_film)",
+            "Film: The Fly (1958 film)",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1950s",
+            "Director: Kurt Neumann",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly (1958 film)",
+                "The Fly franchise",
+                "1958",
+                "Production",
+                "Film: The Fly (1958 film)",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1950s",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_15073",
@@ -146,15 +301,44 @@ module.exports = [
         "correctAnswer": "Paul Sawtell",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Fly",
+        "topic": "The Fly (1958 film)",
         "category": "Film",
         "tags": [
             "The Fly franchise",
-            "Film: The Fly",
             "1958",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/The_Fly_(1958_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Fly_(1958_film)",
+            "Film: The Fly (1958 film)",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1950s",
+            "Composer: Paul Sawtell",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly (1958 film)",
+                "The Fly franchise",
+                "1958",
+                "Music",
+                "Film: The Fly (1958 film)",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1950s",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1950s"
+            ]
+        }
     },
     {
         "id": "film_15074",
@@ -175,7 +359,37 @@ module.exports = [
             "Film: Return of the Fly",
             "1959",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/52999-RETURN-OF-THE-FLY"
+            "Source: https://catalog.afi.com/Film/52999-RETURN-OF-THE-FLY",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1950s",
+            "Character: Alan Hinds",
+            "Guinea pigs",
+            "Animal experiments",
+            "Transporters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Return of the Fly",
+                "The Fly franchise",
+                "Film: Return of the Fly",
+                "1959",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1950s",
+                "Character: Alan Hinds",
+                "Guinea pigs",
+                "Animal experiments",
+                "Transporters"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15271"
         ]
     },
     {
@@ -197,7 +411,36 @@ module.exports = [
             "Film: Return of the Fly",
             "1959",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/52999-RETURN-OF-THE-FLY"
+            "Source: https://catalog.afi.com/Film/52999-RETURN-OF-THE-FLY",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1950s",
+            "Character: Alan Hinds",
+            "Family: Delambre",
+            "Transporter research",
+            "Betrayal"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Return of the Fly",
+                "The Fly franchise",
+                "Film: Return of the Fly",
+                "1959",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1950s",
+                "Family: Delambre",
+                "Transporter research",
+                "Betrayal"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15271"
         ]
     },
     {
@@ -219,8 +462,32 @@ module.exports = [
             "Film: Return of the Fly",
             "1959",
             "Cast",
-            "Source: https://catalog.afi.com/Film/52999-RETURN-OF-THE-FLY"
-        ]
+            "Source: https://catalog.afi.com/Film/52999-RETURN-OF-THE-FLY",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1950s",
+            "Character: Philippe Delambre",
+            "Actor: Brett Halsey",
+            "Adult characters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Return of the Fly",
+                "The Fly franchise",
+                "Film: Return of the Fly",
+                "1959",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1950s",
+                "Character: Philippe Delambre",
+                "Adult characters"
+            ]
+        }
     },
     {
         "id": "film_15077",
@@ -241,8 +508,33 @@ module.exports = [
             "Film: Return of the Fly",
             "1959",
             "Production",
-            "Source: https://catalog.afi.com/Film/52999-RETURN-OF-THE-FLY"
-        ]
+            "Source: https://catalog.afi.com/Film/52999-RETURN-OF-THE-FLY",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1950s",
+            "Director: Edward Bernds",
+            "Screenwriter: Edward Bernds",
+            "Direction",
+            "Screenplays"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Return of the Fly",
+                "The Fly franchise",
+                "Film: Return of the Fly",
+                "1959",
+                "Production",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1950s",
+                "Direction",
+                "Screenplays"
+            ]
+        }
     },
     {
         "id": "film_15078",
@@ -263,8 +555,35 @@ module.exports = [
             "Film: Curse of the Fly",
             "1965",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Curse_of_the_Fly"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Curse_of_the_Fly",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1960s",
+            "Character: Patricia Stanley",
+            "Character: Martin Delambre",
+            "Psychiatric institutions",
+            "First meetings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Curse of the Fly",
+                "The Fly franchise",
+                "Film: Curse of the Fly",
+                "1965",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1960s",
+                "Character: Patricia Stanley",
+                "Character: Martin Delambre",
+                "Psychiatric institutions",
+                "First meetings"
+            ]
+        }
     },
     {
         "id": "film_15079",
@@ -285,7 +604,36 @@ module.exports = [
             "Film: Curse of the Fly",
             "1965",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Curse_of_the_Fly"
+            "Source: https://en.wikipedia.org/wiki/Curse_of_the_Fly",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1960s",
+            "Character: Martin Delambre",
+            "Genetic mutations",
+            "Accelerated ageing",
+            "Inheritance"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Curse of the Fly",
+                "The Fly franchise",
+                "Film: Curse of the Fly",
+                "1965",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1960s",
+                "Character: Martin Delambre",
+                "Genetic mutations",
+                "Inheritance"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15273"
         ]
     },
     {
@@ -307,8 +655,30 @@ module.exports = [
             "Film: Curse of the Fly",
             "1965",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Curse_of_the_Fly"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Curse_of_the_Fly",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1960s",
+            "Character: Henri Delambre",
+            "Actor: Brian Donlevy"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Curse of the Fly",
+                "The Fly franchise",
+                "Film: Curse of the Fly",
+                "1965",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1960s",
+                "Character: Henri Delambre"
+            ]
+        }
     },
     {
         "id": "film_15081",
@@ -329,8 +699,30 @@ module.exports = [
             "Film: Curse of the Fly",
             "1965",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Curse_of_the_Fly"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Curse_of_the_Fly",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1960s",
+            "Character: Patricia Stanley",
+            "Actor: Carole Gray"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Curse of the Fly",
+                "The Fly franchise",
+                "Film: Curse of the Fly",
+                "1965",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1960s",
+                "Character: Patricia Stanley"
+            ]
+        }
     },
     {
         "id": "film_15082",
@@ -351,8 +743,30 @@ module.exports = [
             "Film: Curse of the Fly",
             "1965",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Curse_of_the_Fly"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Curse_of_the_Fly",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1960s",
+            "Director: Don Sharp",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Curse of the Fly",
+                "The Fly franchise",
+                "Film: Curse of the Fly",
+                "1965",
+                "Production",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1960s",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_15083",
@@ -366,15 +780,47 @@ module.exports = [
         "correctAnswer": "Science journalism",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Fly",
+        "topic": "The Fly (1986 film)",
         "category": "Film",
         "tags": [
             "The Fly franchise",
-            "Film: The Fly",
             "1986",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Fly_(1986_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Fly_(1986_film)",
+            "Film: The Fly (1986 film)",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1980s",
+            "Remakes",
+            "Body horror",
+            "Character: Veronica Quaife",
+            "Character: Seth Brundle",
+            "Science journalism",
+            "Occupations",
+            "First meetings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly (1986 film)",
+                "The Fly franchise",
+                "1986",
+                "Storyline",
+                "Film: The Fly (1986 film)",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1980s",
+                "Remakes",
+                "Body horror",
+                "Character: Veronica Quaife",
+                "Character: Seth Brundle",
+                "Occupations",
+                "First meetings"
+            ]
+        }
     },
     {
         "id": "film_15084",
@@ -388,15 +834,46 @@ module.exports = [
         "correctAnswer": "A baboon",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Fly",
+        "topic": "The Fly (1986 film)",
         "category": "Film",
         "tags": [
             "The Fly franchise",
-            "Film: The Fly",
             "1986",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Fly_(1986_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Fly_(1986_film)",
+            "Film: The Fly (1986 film)",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1980s",
+            "Remakes",
+            "Body horror",
+            "Character: Seth Brundle",
+            "Baboons",
+            "Animal experiments",
+            "Telepods"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly (1986 film)",
+                "The Fly franchise",
+                "1986",
+                "Storyline",
+                "Film: The Fly (1986 film)",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1980s",
+                "Remakes",
+                "Body horror",
+                "Character: Seth Brundle",
+                "Baboons",
+                "Animal experiments",
+                "Telepods"
+            ]
+        }
     },
     {
         "id": "film_15085",
@@ -410,15 +887,45 @@ module.exports = [
         "correctAnswer": "Brundlefly",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Fly",
+        "topic": "The Fly (1986 film)",
         "category": "Film",
         "tags": [
             "The Fly franchise",
-            "Film: The Fly",
             "1986",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Fly_(1986_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Fly_(1986_film)",
+            "Film: The Fly (1986 film)",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1980s",
+            "Remakes",
+            "Body horror",
+            "Character: Seth Brundle",
+            "Alias: Brundlefly",
+            "Transformation",
+            "Genetic mutations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly (1986 film)",
+                "The Fly franchise",
+                "1986",
+                "Storyline",
+                "Film: The Fly (1986 film)",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1980s",
+                "Remakes",
+                "Body horror",
+                "Character: Seth Brundle",
+                "Transformation",
+                "Genetic mutations"
+            ]
+        }
     },
     {
         "id": "film_15086",
@@ -432,15 +939,41 @@ module.exports = [
         "correctAnswer": "Jeff Goldblum",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Fly",
+        "topic": "The Fly (1986 film)",
         "category": "Film",
         "tags": [
             "The Fly franchise",
-            "Film: The Fly",
             "1986",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Fly_(1986_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Fly_(1986_film)",
+            "Film: The Fly (1986 film)",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1980s",
+            "Remakes",
+            "Body horror",
+            "Character: Seth Brundle",
+            "Actor: Jeff Goldblum"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly (1986 film)",
+                "The Fly franchise",
+                "1986",
+                "Cast",
+                "Film: The Fly (1986 film)",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1980s",
+                "Remakes",
+                "Body horror",
+                "Character: Seth Brundle"
+            ]
+        }
     },
     {
         "id": "film_15087",
@@ -454,15 +987,41 @@ module.exports = [
         "correctAnswer": "Geena Davis",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Fly",
+        "topic": "The Fly (1986 film)",
         "category": "Film",
         "tags": [
             "The Fly franchise",
-            "Film: The Fly",
             "1986",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Fly_(1986_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Fly_(1986_film)",
+            "Film: The Fly (1986 film)",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1980s",
+            "Remakes",
+            "Body horror",
+            "Character: Veronica Quaife",
+            "Actor: Geena Davis"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly (1986 film)",
+                "The Fly franchise",
+                "1986",
+                "Cast",
+                "Film: The Fly (1986 film)",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1980s",
+                "Remakes",
+                "Body horror",
+                "Character: Veronica Quaife"
+            ]
+        }
     },
     {
         "id": "film_15088",
@@ -476,15 +1035,45 @@ module.exports = [
         "correctAnswer": "John Getz",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Fly",
+        "topic": "The Fly (1986 film)",
         "category": "Film",
         "tags": [
             "The Fly franchise",
-            "Film: The Fly",
             "1986",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Fly_(1986_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Fly_(1986_film)",
+            "Film: The Fly (1986 film)",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1980s",
+            "Remakes",
+            "Body horror",
+            "Character: Stathis Borans",
+            "Character: Veronica Quaife",
+            "Actor: John Getz",
+            "Editors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly (1986 film)",
+                "The Fly franchise",
+                "1986",
+                "Cast",
+                "Film: The Fly (1986 film)",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1980s",
+                "Remakes",
+                "Body horror",
+                "Character: Stathis Borans",
+                "Character: Veronica Quaife",
+                "Editors"
+            ]
+        }
     },
     {
         "id": "film_15089",
@@ -498,15 +1087,41 @@ module.exports = [
         "correctAnswer": "David Cronenberg",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Fly",
+        "topic": "The Fly (1986 film)",
         "category": "Film",
         "tags": [
             "The Fly franchise",
-            "Film: The Fly",
             "1986",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/The_Fly_(1986_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Fly_(1986_film)",
+            "Film: The Fly (1986 film)",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1980s",
+            "Remakes",
+            "Body horror",
+            "Director: David Cronenberg",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly (1986 film)",
+                "The Fly franchise",
+                "1986",
+                "Production",
+                "Film: The Fly (1986 film)",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1980s",
+                "Remakes",
+                "Body horror",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_15090",
@@ -520,15 +1135,48 @@ module.exports = [
         "correctAnswer": "Howard Shore",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Fly",
+        "topic": "The Fly (1986 film)",
         "category": "Film",
         "tags": [
             "The Fly franchise",
-            "Film: The Fly",
             "1986",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/The_Fly_(1986_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Fly_(1986_film)",
+            "Film: The Fly (1986 film)",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1980s",
+            "Remakes",
+            "Body horror",
+            "Composer: Howard Shore",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly (1986 film)",
+                "The Fly franchise",
+                "1986",
+                "Music",
+                "Film: The Fly (1986 film)",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1980s",
+                "Remakes",
+                "Body horror",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1980s"
+            ]
+        }
     },
     {
         "id": "film_15091",
@@ -542,14 +1190,49 @@ module.exports = [
         "correctAnswer": "Make-up",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Fly",
+        "topic": "The Fly (1986 film)",
         "category": "Film",
         "tags": [
             "The Fly franchise",
-            "Film: The Fly",
             "1986",
             "Awards",
-            "Source: https://www.oscars.org/oscars/ceremonies/1987"
+            "Source: https://www.oscars.org/oscars/ceremonies/1987",
+            "Film: The Fly (1986 film)",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1980s",
+            "Remakes",
+            "Body horror",
+            "Make-up artist: Chris Walas",
+            "Make-up artist: Stephan Dupuis",
+            "Academy Awards",
+            "Make-up",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly (1986 film)",
+                "The Fly franchise",
+                "1986",
+                "Awards",
+                "Film: The Fly (1986 film)",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1980s",
+                "Remakes",
+                "Body horror",
+                "Make-up artist: Chris Walas",
+                "Make-up artist: Stephan Dupuis",
+                "Academy Awards",
+                "Award winners"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15096"
         ]
     },
     {
@@ -571,8 +1254,38 @@ module.exports = [
             "Film: The Fly II",
             "1989",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Fly_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Fly_II",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1980s",
+            "Body horror",
+            "Character: Martin Brundle",
+            "Character: Seth Brundle",
+            "Company: Bartok Industries",
+            "Family",
+            "Fictional research"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly II",
+                "The Fly franchise",
+                "Film: The Fly II",
+                "1989",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1980s",
+                "Body horror",
+                "Character: Martin Brundle",
+                "Character: Seth Brundle",
+                "Family",
+                "Fictional research"
+            ]
+        }
     },
     {
         "id": "film_15093",
@@ -593,7 +1306,41 @@ module.exports = [
             "Film: The Fly II",
             "1989",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Fly_II"
+            "Source: https://en.wikipedia.org/wiki/The_Fly_II",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1980s",
+            "Body horror",
+            "Character: Martin Brundle",
+            "Character: Anton Bartok",
+            "Genes",
+            "Transformation",
+            "Fictional science"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly II",
+                "The Fly franchise",
+                "Film: The Fly II",
+                "1989",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1980s",
+                "Body horror",
+                "Character: Martin Brundle",
+                "Character: Anton Bartok",
+                "Genes",
+                "Transformation",
+                "Fictional science"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15278"
         ]
     },
     {
@@ -615,8 +1362,34 @@ module.exports = [
             "Film: The Fly II",
             "1989",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Fly_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Fly_II",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1980s",
+            "Body horror",
+            "Character: Martin Brundle",
+            "Actor: Eric Stoltz",
+            "Adult characters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly II",
+                "The Fly franchise",
+                "Film: The Fly II",
+                "1989",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1980s",
+                "Body horror",
+                "Character: Martin Brundle",
+                "Adult characters"
+            ]
+        }
     },
     {
         "id": "film_15095",
@@ -637,8 +1410,32 @@ module.exports = [
             "Film: The Fly II",
             "1989",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Fly_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Fly_II",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1980s",
+            "Body horror",
+            "Character: Beth Logan",
+            "Actor: Daphne Zuniga"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly II",
+                "The Fly franchise",
+                "Film: The Fly II",
+                "1989",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1980s",
+                "Body horror",
+                "Character: Beth Logan"
+            ]
+        }
     },
     {
         "id": "film_15096",
@@ -659,7 +1456,37 @@ module.exports = [
             "Film: The Fly II",
             "1989",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/The_Fly_II"
+            "Source: https://en.wikipedia.org/wiki/The_Fly_II",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1980s",
+            "Body horror",
+            "Director: Chris Walas",
+            "Make-up artist: Chris Walas",
+            "Direction",
+            "Special make-up effects"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly II",
+                "The Fly franchise",
+                "Film: The Fly II",
+                "1989",
+                "Production",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1980s",
+                "Body horror",
+                "Direction",
+                "Special make-up effects"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15091"
         ]
     },
     {
@@ -681,8 +1508,39 @@ module.exports = [
             "Film: The Fly II",
             "1989",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/The_Fly_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Fly_II",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1980s",
+            "Body horror",
+            "Composer: Christopher Young",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly II",
+                "The Fly franchise",
+                "Film: The Fly II",
+                "1989",
+                "Music",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1980s",
+                "Body horror",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1980s"
+            ]
+        }
     },
     {
         "id": "film_15268",
@@ -696,15 +1554,39 @@ module.exports = [
         "correctAnswer": "Herbert Marshall",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Fly",
+        "topic": "The Fly (1958 film)",
         "category": "Film",
         "tags": [
             "The Fly franchise",
-            "Film: The Fly",
             "1958",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Fly_(1958_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Fly_(1958_film)",
+            "Film: The Fly (1958 film)",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1950s",
+            "Character: Inspector Charas",
+            "Actor: Herbert Marshall",
+            "Detectives"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly (1958 film)",
+                "The Fly franchise",
+                "1958",
+                "Cast",
+                "Film: The Fly (1958 film)",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1950s",
+                "Character: Inspector Charas",
+                "Detectives"
+            ]
+        }
     },
     {
         "id": "film_15269",
@@ -718,15 +1600,46 @@ module.exports = [
         "correctAnswer": "George Langelaan",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Fly",
+        "topic": "The Fly (1958 film)",
         "category": "Film",
         "tags": [
             "The Fly franchise",
-            "Film: The Fly",
             "1958",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/The_Fly_(1958_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Fly_(1958_film)",
+            "Film: The Fly (1958 film)",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1950s",
+            "Author: George Langelaan",
+            "Short stories",
+            "Literary adaptations",
+            "Story: The Fly"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly (1958 film)",
+                "The Fly franchise",
+                "1958",
+                "Production",
+                "Film: The Fly (1958 film)",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1950s",
+                "Short stories",
+                "Literary adaptations",
+                "Story: The Fly"
+            ],
+            "Literature": [
+                "Short stories",
+                "Literary adaptations",
+                "Story: The Fly"
+            ]
+        }
     },
     {
         "id": "film_15270",
@@ -740,15 +1653,45 @@ module.exports = [
         "correctAnswer": "James Clavell",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Fly",
+        "topic": "The Fly (1958 film)",
         "category": "Film",
         "tags": [
             "The Fly franchise",
-            "Film: The Fly",
             "1958",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/The_Fly_(1958_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Fly_(1958_film)",
+            "Film: The Fly (1958 film)",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1950s",
+            "Screenwriter: James Clavell",
+            "Short stories",
+            "Literary adaptations",
+            "Screenplays"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly (1958 film)",
+                "The Fly franchise",
+                "1958",
+                "Production",
+                "Film: The Fly (1958 film)",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1950s",
+                "Short stories",
+                "Literary adaptations",
+                "Screenplays"
+            ],
+            "Literature": [
+                "Short stories",
+                "Literary adaptations"
+            ]
+        }
     },
     {
         "id": "film_15271",
@@ -769,7 +1712,37 @@ module.exports = [
             "Film: Return of the Fly",
             "1959",
             "Cast",
-            "Source: https://catalog.afi.com/Film/52999-RETURN-OF-THE-FLY"
+            "Source: https://catalog.afi.com/Film/52999-RETURN-OF-THE-FLY",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1950s",
+            "Character: Ronald Holmes",
+            "Alias: Alan Hinds",
+            "Actor: David Frankham",
+            "Secret identities"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Return of the Fly",
+                "The Fly franchise",
+                "Film: Return of the Fly",
+                "1959",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1950s",
+                "Character: Ronald Holmes",
+                "Alias: Alan Hinds",
+                "Secret identities"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15074",
+            "film_15075"
         ]
     },
     {
@@ -791,8 +1764,33 @@ module.exports = [
             "Film: Return of the Fly",
             "1959",
             "Production",
-            "Source: https://catalog.afi.com/Film/52999-RETURN-OF-THE-FLY"
-        ]
+            "Source: https://catalog.afi.com/Film/52999-RETURN-OF-THE-FLY",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1950s",
+            "Black-and-white films",
+            "Cinematography",
+            "Film photography"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Return of the Fly",
+                "The Fly franchise",
+                "Film: Return of the Fly",
+                "1959",
+                "Production",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1950s",
+                "Black-and-white films",
+                "Cinematography",
+                "Film photography"
+            ]
+        }
     },
     {
         "id": "film_15273",
@@ -813,7 +1811,36 @@ module.exports = [
             "Film: Curse of the Fly",
             "1965",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Curse_of_the_Fly"
+            "Source: https://en.wikipedia.org/wiki/Curse_of_the_Fly",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1960s",
+            "Character: Henri Delambre",
+            "Character: Martin Delambre",
+            "Actor: George Baker",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Curse of the Fly",
+                "The Fly franchise",
+                "Film: Curse of the Fly",
+                "1965",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1960s",
+                "Character: Henri Delambre",
+                "Character: Martin Delambre",
+                "Family"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15079"
         ]
     },
     {
@@ -835,8 +1862,34 @@ module.exports = [
             "Film: Curse of the Fly",
             "1965",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Curse_of_the_Fly"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Curse_of_the_Fly",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1960s",
+            "Character: Tai",
+            "Actor: Burt Kwouk",
+            "Family: Delambre",
+            "Household staff"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Curse of the Fly",
+                "The Fly franchise",
+                "Film: Curse of the Fly",
+                "1965",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1960s",
+                "Character: Tai",
+                "Family: Delambre",
+                "Household staff"
+            ]
+        }
     },
     {
         "id": "film_15275",
@@ -850,15 +1903,43 @@ module.exports = [
         "correctAnswer": "Toronto",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Fly",
+        "topic": "The Fly (1986 film)",
         "category": "Film",
         "tags": [
             "The Fly franchise",
-            "Film: The Fly",
             "1986",
             "Filming locations",
-            "Source: https://catalog.afi.com/Catalog/MovieDetails/68348"
-        ]
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/68348",
+            "Film: The Fly (1986 film)",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1980s",
+            "Remakes",
+            "Body horror",
+            "Toronto",
+            "Ontario",
+            "Canada"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly (1986 film)",
+                "The Fly franchise",
+                "1986",
+                "Filming locations",
+                "Film: The Fly (1986 film)",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1980s",
+                "Remakes",
+                "Body horror",
+                "Ontario",
+                "Canada"
+            ]
+        }
     },
     {
         "id": "film_15276",
@@ -872,15 +1953,48 @@ module.exports = [
         "correctAnswer": "He fuses with parts of the telepod",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Fly",
+        "topic": "The Fly (1986 film)",
         "category": "Film",
         "tags": [
             "The Fly franchise",
-            "Film: The Fly",
             "1986",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Fly_(1986_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Fly_(1986_film)",
+            "Film: The Fly (1986 film)",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1980s",
+            "Remakes",
+            "Body horror",
+            "Character: Seth Brundle",
+            "Telepods",
+            "Transformation",
+            "Climax",
+            "Fictional technology"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly (1986 film)",
+                "The Fly franchise",
+                "1986",
+                "Storyline",
+                "Film: The Fly (1986 film)",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1980s",
+                "Remakes",
+                "Body horror",
+                "Character: Seth Brundle",
+                "Telepods",
+                "Transformation",
+                "Climax",
+                "Fictional technology"
+            ]
+        }
     },
     {
         "id": "film_15277",
@@ -894,15 +2008,45 @@ module.exports = [
         "correctAnswer": "Best Horror Film",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Fly",
+        "topic": "The Fly (1986 film)",
         "category": "Film",
         "tags": [
             "The Fly franchise",
-            "Film: The Fly",
             "1986",
             "Awards",
-            "Source: https://www.imdb.com/title/tt0091064/awards/"
-        ]
+            "Source: https://www.imdb.com/title/tt0091064/awards/",
+            "Film: The Fly (1986 film)",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1980s",
+            "Remakes",
+            "Body horror",
+            "Saturn Awards",
+            "1987",
+            "Best Horror Film",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly (1986 film)",
+                "The Fly franchise",
+                "1986",
+                "Awards",
+                "Film: The Fly (1986 film)",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1980s",
+                "Remakes",
+                "Body horror",
+                "Saturn Awards",
+                "1987",
+                "Award winners"
+            ]
+        }
     },
     {
         "id": "film_15278",
@@ -923,7 +2067,38 @@ module.exports = [
             "Film: The Fly II",
             "1989",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Fly_II"
+            "Source: https://en.wikipedia.org/wiki/The_Fly_II",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1980s",
+            "Body horror",
+            "Character: Anton Bartok",
+            "Character: Martin Brundle",
+            "Actor: Lee Richardson",
+            "Company: Bartok Industries"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly II",
+                "The Fly franchise",
+                "Film: The Fly II",
+                "1989",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1980s",
+                "Body horror",
+                "Character: Anton Bartok",
+                "Character: Martin Brundle",
+                "Company: Bartok Industries"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15093"
         ]
     },
     {
@@ -945,7 +2120,38 @@ module.exports = [
             "Film: The Fly II",
             "1989",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Fly_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Fly_II",
+            "Film",
+            "Horror films",
+            "Science fiction films",
+            "Science fiction horror",
+            "1980s",
+            "Body horror",
+            "Character: Martin Brundle",
+            "Character: Anton Bartok",
+            "Dogs",
+            "Animal experiments",
+            "Teleportation"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Fly II",
+                "The Fly franchise",
+                "Film: The Fly II",
+                "1989",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Science fiction films",
+                "Science fiction horror",
+                "1980s",
+                "Body horror",
+                "Character: Martin Brundle",
+                "Character: Anton Bartok",
+                "Dogs",
+                "Animal experiments",
+                "Teleportation"
+            ]
+        }
     }
 ];
