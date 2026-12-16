@@ -21,8 +21,41 @@ module.exports = [
             "Film: The Man Called Flintstone",
             "1966",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Man_Called_Flintstone"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Man_Called_Flintstone",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "1960s",
+            "Related TV programme: The Flintstones",
+            "Animation",
+            "Animated films",
+            "Hanna-Barbera",
+            "Character: Fred Flintstone",
+            "Character: Rock Slag",
+            "Secret agents",
+            "Impersonation",
+            "Espionage"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Man Called Flintstone",
+                "The Flintstones franchise",
+                "Film: The Man Called Flintstone",
+                "1966",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "1960s",
+                "Animation",
+                "Animated films",
+                "Hanna-Barbera",
+                "Character: Fred Flintstone",
+                "Secret agents",
+                "Impersonation",
+                "Espionage"
+            ]
+        }
     },
     {
         "id": "film_15040",
@@ -43,8 +76,40 @@ module.exports = [
             "Film: The Man Called Flintstone",
             "1966",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Man_Called_Flintstone"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Man_Called_Flintstone",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "1960s",
+            "Related TV programme: The Flintstones",
+            "Animation",
+            "Animated films",
+            "Hanna-Barbera",
+            "Character: Green Goose",
+            "Villains",
+            "Aliases",
+            "Espionage"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Man Called Flintstone",
+                "The Flintstones franchise",
+                "Film: The Man Called Flintstone",
+                "1966",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "1960s",
+                "Animation",
+                "Animated films",
+                "Hanna-Barbera",
+                "Character: Green Goose",
+                "Villains",
+                "Aliases",
+                "Espionage"
+            ]
+        }
     },
     {
         "id": "film_15041",
@@ -64,9 +129,38 @@ module.exports = [
             "The Flintstones franchise",
             "Film: The Man Called Flintstone",
             "1966",
-            "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Man_Called_Flintstone"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Man_Called_Flintstone",
+            "Voice cast",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "1960s",
+            "Related TV programme: The Flintstones",
+            "Animation",
+            "Animated films",
+            "Hanna-Barbera",
+            "Character: Fred Flintstone",
+            "Actor: Alan Reed",
+            "Speaking voices"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Man Called Flintstone",
+                "The Flintstones franchise",
+                "Film: The Man Called Flintstone",
+                "1966",
+                "Voice cast",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "1960s",
+                "Animation",
+                "Animated films",
+                "Hanna-Barbera",
+                "Character: Fred Flintstone",
+                "Speaking voices"
+            ]
+        }
     },
     {
         "id": "film_15042",
@@ -87,8 +181,40 @@ module.exports = [
             "Film: The Man Called Flintstone",
             "1966",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/The_Man_Called_Flintstone"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Man_Called_Flintstone",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "1960s",
+            "Related TV programme: The Flintstones",
+            "Animation",
+            "Animated films",
+            "Hanna-Barbera",
+            "Composer: Hoyt Curtin",
+            "Film scores"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Man Called Flintstone",
+                "The Flintstones franchise",
+                "Film: The Man Called Flintstone",
+                "1966",
+                "Music",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "1960s",
+                "Animation",
+                "Animated films",
+                "Hanna-Barbera",
+                "Film scores"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1960s"
+            ]
+        }
     },
     {
         "id": "film_15043",
@@ -109,8 +235,52 @@ module.exports = [
             "Film: The Jetsons Meet the Flintstones",
             "1987",
             "Storyline",
-            "Source: https://hanna-barbera.fandom.com/wiki/The_Jetsons_Meet_the_Flintstones"
-        ]
+            "Source: https://hanna-barbera.fandom.com/wiki/The_Jetsons_Meet_the_Flintstones",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "1980s",
+            "Related TV programme: The Flintstones",
+            "Animation",
+            "Animated films",
+            "Hanna-Barbera",
+            "Television films",
+            "Crossovers",
+            "Related TV programme: The Jetsons",
+            "Character: Elroy Jetson",
+            "Time machines",
+            "Time travel",
+            "The Jetsons"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Jetsons Meet the Flintstones",
+                "The Flintstones franchise",
+                "Film: The Jetsons Meet the Flintstones",
+                "1987",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "1980s",
+                "Animation",
+                "Animated films",
+                "Hanna-Barbera",
+                "Television films",
+                "Crossovers",
+                "Time machines",
+                "Time travel",
+                "The Jetsons"
+            ],
+            "Television": [
+                "TV programme: The Jetsons Meet the Flintstones",
+                "Television films",
+                "Animation",
+                "TV programme: The Flintstones",
+                "TV programme: The Jetsons",
+                "1980s"
+            ]
+        }
     },
     {
         "id": "film_15044",
@@ -131,8 +301,53 @@ module.exports = [
             "Film: The Jetsons Meet the Flintstones",
             "1987",
             "Storyline",
-            "Source: https://hanna-barbera.fandom.com/wiki/The_Jetsons_Meet_the_Flintstones"
-        ]
+            "Source: https://hanna-barbera.fandom.com/wiki/The_Jetsons_Meet_the_Flintstones",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "1980s",
+            "Related TV programme: The Flintstones",
+            "Animation",
+            "Animated films",
+            "Hanna-Barbera",
+            "Television films",
+            "Crossovers",
+            "Related TV programme: The Jetsons",
+            "Character: Mr Spacely",
+            "Character: Mr Cogswell",
+            "Business rivals",
+            "The Jetsons"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Jetsons Meet the Flintstones",
+                "The Flintstones franchise",
+                "Film: The Jetsons Meet the Flintstones",
+                "1987",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "1980s",
+                "Animation",
+                "Animated films",
+                "Hanna-Barbera",
+                "Television films",
+                "Crossovers",
+                "Character: Mr Spacely",
+                "Character: Mr Cogswell",
+                "Business rivals",
+                "The Jetsons"
+            ],
+            "Television": [
+                "TV programme: The Jetsons Meet the Flintstones",
+                "Television films",
+                "Animation",
+                "TV programme: The Flintstones",
+                "TV programme: The Jetsons",
+                "1980s"
+            ]
+        }
     },
     {
         "id": "film_15045",
@@ -153,7 +368,52 @@ module.exports = [
             "Film: I Yabba-Dabba Do!",
             "1993",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/I_Yabba-Dabba_Do!"
+            "Source: https://en.wikipedia.org/wiki/I_Yabba-Dabba_Do!",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "1990s",
+            "Related TV programme: The Flintstones",
+            "Animation",
+            "Animated films",
+            "Hanna-Barbera",
+            "Television films",
+            "Character: Pebbles Flintstone",
+            "Character: Bamm-Bamm Rubble",
+            "Weddings",
+            "Adult characters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I Yabba-Dabba Do!",
+                "The Flintstones franchise",
+                "Film: I Yabba-Dabba Do!",
+                "1993",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "1990s",
+                "Animation",
+                "Animated films",
+                "Hanna-Barbera",
+                "Television films",
+                "Character: Pebbles Flintstone",
+                "Character: Bamm-Bamm Rubble",
+                "Weddings",
+                "Adult characters"
+            ],
+            "Television": [
+                "TV programme: I Yabba-Dabba Do!",
+                "Television films",
+                "Animation",
+                "TV programme: The Flintstones",
+                "1990s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15256",
+            "film_15046"
         ]
     },
     {
@@ -175,7 +435,48 @@ module.exports = [
             "Film: I Yabba-Dabba Do!",
             "1993",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/I_Yabba-Dabba_Do!"
+            "Source: https://en.wikipedia.org/wiki/I_Yabba-Dabba_Do!",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "1990s",
+            "Related TV programme: The Flintstones",
+            "Animation",
+            "Animated films",
+            "Hanna-Barbera",
+            "Television films",
+            "Character: Pebbles Flintstone",
+            "Actor: Megan Mullally",
+            "Adult characters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I Yabba-Dabba Do!",
+                "The Flintstones franchise",
+                "Film: I Yabba-Dabba Do!",
+                "1993",
+                "Voice cast",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "1990s",
+                "Animation",
+                "Animated films",
+                "Hanna-Barbera",
+                "Television films",
+                "Character: Pebbles Flintstone",
+                "Adult characters"
+            ],
+            "Television": [
+                "TV programme: I Yabba-Dabba Do!",
+                "Television films",
+                "Animation",
+                "TV programme: The Flintstones",
+                "1990s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15045"
         ]
     },
     {
@@ -197,7 +498,52 @@ module.exports = [
             "Film: Hollyrock-a-Bye Baby",
             "1993",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hollyrock-a-Bye_Baby"
+            "Source: https://en.wikipedia.org/wiki/Hollyrock-a-Bye_Baby",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "1990s",
+            "Related TV programme: The Flintstones",
+            "Animation",
+            "Animated films",
+            "Hanna-Barbera",
+            "Television films",
+            "Character: Pebbles Flintstone",
+            "Character: Bamm-Bamm Rubble",
+            "Location: Hollyrock",
+            "Pregnancy",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hollyrock-a-Bye Baby",
+                "The Flintstones franchise",
+                "Film: Hollyrock-a-Bye Baby",
+                "1993",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "1990s",
+                "Animation",
+                "Animated films",
+                "Hanna-Barbera",
+                "Television films",
+                "Character: Pebbles Flintstone",
+                "Character: Bamm-Bamm Rubble",
+                "Pregnancy",
+                "Family"
+            ],
+            "Television": [
+                "TV programme: Hollyrock-a-Bye Baby",
+                "Television films",
+                "Animation",
+                "TV programme: The Flintstones",
+                "1990s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15048"
         ]
     },
     {
@@ -219,7 +565,53 @@ module.exports = [
             "Film: Hollyrock-a-Bye Baby",
             "1993",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hollyrock-a-Bye_Baby"
+            "Source: https://en.wikipedia.org/wiki/Hollyrock-a-Bye_Baby",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "1990s",
+            "Related TV programme: The Flintstones",
+            "Animation",
+            "Animated films",
+            "Hanna-Barbera",
+            "Television films",
+            "Character: Chip Rubble",
+            "Character: Roxy Rubble",
+            "Twins",
+            "Births",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hollyrock-a-Bye Baby",
+                "The Flintstones franchise",
+                "Film: Hollyrock-a-Bye Baby",
+                "1993",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "1990s",
+                "Animation",
+                "Animated films",
+                "Hanna-Barbera",
+                "Television films",
+                "Character: Chip Rubble",
+                "Character: Roxy Rubble",
+                "Twins",
+                "Births",
+                "Family"
+            ],
+            "Television": [
+                "TV programme: Hollyrock-a-Bye Baby",
+                "Television films",
+                "Animation",
+                "TV programme: The Flintstones",
+                "1990s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15047"
         ]
     },
     {
@@ -234,15 +626,43 @@ module.exports = [
         "correctAnswer": "Barney switches their test papers",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Flintstones",
+        "topic": "The Flintstones (1994 film)",
         "category": "Film",
         "tags": [
             "The Flintstones franchise",
-            "Film: The Flintstones",
             "1994",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Flintstones_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Flintstones_(film)",
+            "Film: The Flintstones (1994 film)",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "1990s",
+            "Related TV programme: The Flintstones",
+            "Live-action adaptations",
+            "Character: Fred Flintstone",
+            "Character: Barney Rubble",
+            "Aptitude tests",
+            "Workplace"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Flintstones (1994 film)",
+                "The Flintstones franchise",
+                "1994",
+                "Storyline",
+                "Film: The Flintstones (1994 film)",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "1990s",
+                "Live-action adaptations",
+                "Character: Fred Flintstone",
+                "Character: Barney Rubble",
+                "Aptitude tests",
+                "Workplace"
+            ]
+        }
     },
     {
         "id": "film_15050",
@@ -256,14 +676,46 @@ module.exports = [
         "correctAnswer": "Cliff Vandercave",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Flintstones",
+        "topic": "The Flintstones (1994 film)",
         "category": "Film",
         "tags": [
             "The Flintstones franchise",
-            "Film: The Flintstones",
             "1994",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Flintstones_(film)"
+            "Source: https://en.wikipedia.org/wiki/The_Flintstones_(film)",
+            "Film: The Flintstones (1994 film)",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "1990s",
+            "Related TV programme: The Flintstones",
+            "Live-action adaptations",
+            "Character: Cliff Vandercave",
+            "Character: Fred Flintstone",
+            "Embezzlement",
+            "Workplace",
+            "Villains"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Flintstones (1994 film)",
+                "The Flintstones franchise",
+                "1994",
+                "Storyline",
+                "Film: The Flintstones (1994 film)",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "1990s",
+                "Live-action adaptations",
+                "Character: Fred Flintstone",
+                "Embezzlement",
+                "Workplace",
+                "Villains"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15261"
         ]
     },
     {
@@ -278,15 +730,38 @@ module.exports = [
         "correctAnswer": "John Goodman",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Flintstones",
+        "topic": "The Flintstones (1994 film)",
         "category": "Film",
         "tags": [
             "The Flintstones franchise",
-            "Film: The Flintstones",
             "1994",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Flintstones_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Flintstones_(film)",
+            "Film: The Flintstones (1994 film)",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "1990s",
+            "Related TV programme: The Flintstones",
+            "Live-action adaptations",
+            "Character: Fred Flintstone",
+            "Actor: John Goodman"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Flintstones (1994 film)",
+                "The Flintstones franchise",
+                "1994",
+                "Cast",
+                "Film: The Flintstones (1994 film)",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "1990s",
+                "Live-action adaptations",
+                "Character: Fred Flintstone"
+            ]
+        }
     },
     {
         "id": "film_15052",
@@ -300,15 +775,38 @@ module.exports = [
         "correctAnswer": "Rosie O’Donnell",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Flintstones",
+        "topic": "The Flintstones (1994 film)",
         "category": "Film",
         "tags": [
             "The Flintstones franchise",
-            "Film: The Flintstones",
             "1994",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Flintstones_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Flintstones_(film)",
+            "Film: The Flintstones (1994 film)",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "1990s",
+            "Related TV programme: The Flintstones",
+            "Live-action adaptations",
+            "Character: Betty Rubble",
+            "Actor: Rosie O’Donnell"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Flintstones (1994 film)",
+                "The Flintstones franchise",
+                "1994",
+                "Cast",
+                "Film: The Flintstones (1994 film)",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "1990s",
+                "Live-action adaptations",
+                "Character: Betty Rubble"
+            ]
+        }
     },
     {
         "id": "film_15053",
@@ -322,15 +820,40 @@ module.exports = [
         "correctAnswer": "Halle Berry",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Flintstones",
+        "topic": "The Flintstones (1994 film)",
         "category": "Film",
         "tags": [
             "The Flintstones franchise",
-            "Film: The Flintstones",
             "1994",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Flintstones_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Flintstones_(film)",
+            "Film: The Flintstones (1994 film)",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "1990s",
+            "Related TV programme: The Flintstones",
+            "Live-action adaptations",
+            "Character: Sharon Stone",
+            "Actor: Halle Berry",
+            "Secretaries"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Flintstones (1994 film)",
+                "The Flintstones franchise",
+                "1994",
+                "Cast",
+                "Film: The Flintstones (1994 film)",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "1990s",
+                "Live-action adaptations",
+                "Character: Sharon Stone",
+                "Secretaries"
+            ]
+        }
     },
     {
         "id": "film_15054",
@@ -344,15 +867,42 @@ module.exports = [
         "correctAnswer": "Elizabeth Taylor",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Flintstones",
+        "topic": "The Flintstones (1994 film)",
         "category": "Film",
         "tags": [
             "The Flintstones franchise",
-            "Film: The Flintstones",
             "1994",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Flintstones_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Flintstones_(film)",
+            "Film: The Flintstones (1994 film)",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "1990s",
+            "Related TV programme: The Flintstones",
+            "Live-action adaptations",
+            "Character: Pearl Slaghoople",
+            "Character: Wilma Flintstone",
+            "Actor: Elizabeth Taylor",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Flintstones (1994 film)",
+                "The Flintstones franchise",
+                "1994",
+                "Cast",
+                "Film: The Flintstones (1994 film)",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "1990s",
+                "Live-action adaptations",
+                "Character: Pearl Slaghoople",
+                "Character: Wilma Flintstone",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_15055",
@@ -366,15 +916,48 @@ module.exports = [
         "correctAnswer": "The B-52’s",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Flintstones",
+        "topic": "The Flintstones (1994 film)",
         "category": "Film",
         "tags": [
             "The Flintstones franchise",
-            "Film: The Flintstones",
             "1994",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/The_Flintstones_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Flintstones_(film)",
+            "Musical appearances",
+            "Film: The Flintstones (1994 film)",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "1990s",
+            "Related TV programme: The Flintstones",
+            "Live-action adaptations",
+            "Artist: The B-52’s",
+            "Band: B.C.-52s",
+            "Musicians in films",
+            "Musical performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Flintstones (1994 film)",
+                "The Flintstones franchise",
+                "1994",
+                "Music",
+                "Musical appearances",
+                "Film: The Flintstones (1994 film)",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "1990s",
+                "Live-action adaptations",
+                "Band: B.C.-52s",
+                "Musicians in films",
+                "Musical performances"
+            ],
+            "Music": [
+                "Musicians in films",
+                "1990s"
+            ]
+        }
     },
     {
         "id": "film_15056",
@@ -395,8 +978,59 @@ module.exports = [
             "Film: A Flintstones Christmas Carol",
             "1994",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/A_Flintstones_Christmas_Carol"
-        ]
+            "Source: https://en.wikipedia.org/wiki/A_Flintstones_Christmas_Carol",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "1990s",
+            "Related TV programme: The Flintstones",
+            "Animation",
+            "Animated films",
+            "Hanna-Barbera",
+            "Television films",
+            "Christmas",
+            "Christmas films",
+            "Literary adaptations",
+            "Character: Fred Flintstone",
+            "Character: Ebenezer Scrooge",
+            "Author: Charles Dickens",
+            "Book: A Christmas Carol",
+            "Location: Bedrock",
+            "Stage adaptations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "A Flintstones Christmas Carol",
+                "The Flintstones franchise",
+                "Film: A Flintstones Christmas Carol",
+                "1994",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "1990s",
+                "Animation",
+                "Animated films",
+                "Hanna-Barbera",
+                "Television films",
+                "Christmas",
+                "Christmas films",
+                "Literary adaptations",
+                "Character: Fred Flintstone",
+                "Character: Ebenezer Scrooge",
+                "Author: Charles Dickens",
+                "Book: A Christmas Carol",
+                "Location: Bedrock",
+                "Stage adaptations"
+            ],
+            "Television": [
+                "TV programme: A Flintstones Christmas Carol",
+                "Television films",
+                "Animation",
+                "TV programme: The Flintstones",
+                "1990s"
+            ]
+        }
     },
     {
         "id": "film_15057",
@@ -417,8 +1051,55 @@ module.exports = [
             "Film: A Flintstones Christmas Carol",
             "1994",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/A_Flintstones_Christmas_Carol"
-        ]
+            "Source: https://en.wikipedia.org/wiki/A_Flintstones_Christmas_Carol",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "1990s",
+            "Related TV programme: The Flintstones",
+            "Animation",
+            "Animated films",
+            "Hanna-Barbera",
+            "Television films",
+            "Christmas",
+            "Christmas films",
+            "Literary adaptations",
+            "Character: Wilma Flintstone",
+            "Stage management",
+            "Theatre",
+            "Book: A Christmas Carol"
+        ],
+        "quizSelection": {
+            "Film": [
+                "A Flintstones Christmas Carol",
+                "The Flintstones franchise",
+                "Film: A Flintstones Christmas Carol",
+                "1994",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "1990s",
+                "Animation",
+                "Animated films",
+                "Hanna-Barbera",
+                "Television films",
+                "Christmas",
+                "Christmas films",
+                "Literary adaptations",
+                "Character: Wilma Flintstone",
+                "Stage management",
+                "Theatre",
+                "Book: A Christmas Carol"
+            ],
+            "Television": [
+                "TV programme: A Flintstones Christmas Carol",
+                "Television films",
+                "Animation",
+                "TV programme: The Flintstones",
+                "1990s"
+            ]
+        }
     },
     {
         "id": "film_15058",
@@ -439,8 +1120,38 @@ module.exports = [
             "Film: The Flintstones in Viva Rock Vegas",
             "2000",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Flintstones_in_Viva_Rock_Vegas"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Flintstones_in_Viva_Rock_Vegas",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Related TV programme: The Flintstones",
+            "Live-action adaptations",
+            "Character: Great Gazoo",
+            "Character: Fred Flintstone",
+            "Character: Barney Rubble",
+            "Aliens",
+            "Friendship"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Flintstones in Viva Rock Vegas",
+                "The Flintstones franchise",
+                "Film: The Flintstones in Viva Rock Vegas",
+                "2000",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Live-action adaptations",
+                "Character: Great Gazoo",
+                "Character: Fred Flintstone",
+                "Character: Barney Rubble",
+                "Aliens",
+                "Friendship"
+            ]
+        }
     },
     {
         "id": "film_15059",
@@ -461,8 +1172,33 @@ module.exports = [
             "Film: The Flintstones in Viva Rock Vegas",
             "2000",
             "Storyline",
-            "Source: https://www.universalpicturesathome.com/movies/the-flintstones-in-viva-rock-vegas"
-        ]
+            "Source: https://www.universalpicturesathome.com/movies/the-flintstones-in-viva-rock-vegas",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Related TV programme: The Flintstones",
+            "Live-action adaptations",
+            "Character: Chip Rockefeller",
+            "Character: Wilma Flintstone",
+            "Romantic rivals"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Flintstones in Viva Rock Vegas",
+                "The Flintstones franchise",
+                "Film: The Flintstones in Viva Rock Vegas",
+                "2000",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Live-action adaptations",
+                "Character: Wilma Flintstone",
+                "Romantic rivals"
+            ]
+        }
     },
     {
         "id": "film_15060",
@@ -483,8 +1219,33 @@ module.exports = [
             "Film: The Flintstones in Viva Rock Vegas",
             "2000",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Flintstones_in_Viva_Rock_Vegas"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Flintstones_in_Viva_Rock_Vegas",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Related TV programme: The Flintstones",
+            "Live-action adaptations",
+            "Character: Fred Flintstone",
+            "Actor: Mark Addy",
+            "Younger characters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Flintstones in Viva Rock Vegas",
+                "The Flintstones franchise",
+                "Film: The Flintstones in Viva Rock Vegas",
+                "2000",
+                "Cast",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Live-action adaptations",
+                "Character: Fred Flintstone",
+                "Younger characters"
+            ]
+        }
     },
     {
         "id": "film_15061",
@@ -505,8 +1266,31 @@ module.exports = [
             "Film: The Flintstones in Viva Rock Vegas",
             "2000",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Flintstones_in_Viva_Rock_Vegas"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Flintstones_in_Viva_Rock_Vegas",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Related TV programme: The Flintstones",
+            "Live-action adaptations",
+            "Character: Wilma Flintstone",
+            "Actor: Kristen Johnston"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Flintstones in Viva Rock Vegas",
+                "The Flintstones franchise",
+                "Film: The Flintstones in Viva Rock Vegas",
+                "2000",
+                "Cast",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Live-action adaptations",
+                "Character: Wilma Flintstone"
+            ]
+        }
     },
     {
         "id": "film_15062",
@@ -527,8 +1311,37 @@ module.exports = [
             "Film: The Flintstones in Viva Rock Vegas",
             "2000",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Flintstones_in_Viva_Rock_Vegas"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Flintstones_in_Viva_Rock_Vegas",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Related TV programme: The Flintstones",
+            "Live-action adaptations",
+            "Character: Great Gazoo",
+            "Character: Mick Jagged",
+            "Actor: Alan Cumming",
+            "Dual roles",
+            "Fictional musicians"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Flintstones in Viva Rock Vegas",
+                "The Flintstones franchise",
+                "Film: The Flintstones in Viva Rock Vegas",
+                "2000",
+                "Cast",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Live-action adaptations",
+                "Character: Great Gazoo",
+                "Character: Mick Jagged",
+                "Dual roles",
+                "Fictional musicians"
+            ]
+        }
     },
     {
         "id": "film_15063",
@@ -549,8 +1362,49 @@ module.exports = [
             "Film: The Flintstones: On the Rocks",
             "2001",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Flintstones:_On_the_Rocks"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Flintstones:_On_the_Rocks",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Related TV programme: The Flintstones",
+            "Animation",
+            "Animated films",
+            "Hanna-Barbera",
+            "Television films",
+            "Character: Fred Flintstone",
+            "Character: Wilma Flintstone",
+            "Marriage counselling",
+            "Relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Flintstones: On the Rocks",
+                "The Flintstones franchise",
+                "Film: The Flintstones: On the Rocks",
+                "2001",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Hanna-Barbera",
+                "Television films",
+                "Character: Fred Flintstone",
+                "Character: Wilma Flintstone",
+                "Marriage counselling",
+                "Relationships"
+            ],
+            "Television": [
+                "TV programme: The Flintstones: On the Rocks",
+                "Television films",
+                "Animation",
+                "TV programme: The Flintstones",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_15064",
@@ -571,8 +1425,46 @@ module.exports = [
             "Film: The Flintstones: On the Rocks",
             "2001",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/The_Flintstones:_On_the_Rocks"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Flintstones:_On_the_Rocks",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Related TV programme: The Flintstones",
+            "Animation",
+            "Animated films",
+            "Hanna-Barbera",
+            "Television films",
+            "Television network: Cartoon Network",
+            "United States",
+            "Television premieres"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Flintstones: On the Rocks",
+                "The Flintstones franchise",
+                "Film: The Flintstones: On the Rocks",
+                "2001",
+                "Production",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Hanna-Barbera",
+                "Television films",
+                "United States",
+                "Television premieres"
+            ],
+            "Television": [
+                "TV programme: The Flintstones: On the Rocks",
+                "Television films",
+                "Animation",
+                "TV programme: The Flintstones",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_15065",
@@ -593,8 +1485,45 @@ module.exports = [
             "Film: The Flintstones & WWE: Stone Age SmackDown!",
             "2015",
             "Storyline",
-            "Source: https://www.youtube.com/watch?v=pt1A5CxMKv8"
-        ]
+            "Source: https://www.youtube.com/watch?v=pt1A5CxMKv8",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "2010s",
+            "Related TV programme: The Flintstones",
+            "Animation",
+            "Animated films",
+            "Hanna-Barbera",
+            "Crossovers",
+            "Wrestling films",
+            "Character: Fred Flintstone",
+            "Character: Barney Rubble",
+            "Wrestling",
+            "Wrestling rings",
+            "WWE"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Flintstones & WWE: Stone Age SmackDown!",
+                "The Flintstones franchise",
+                "Film: The Flintstones & WWE: Stone Age SmackDown!",
+                "2015",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "2010s",
+                "Animation",
+                "Animated films",
+                "Hanna-Barbera",
+                "Crossovers",
+                "Wrestling films",
+                "Character: Fred Flintstone",
+                "Wrestling",
+                "Wrestling rings",
+                "WWE"
+            ]
+        }
     },
     {
         "id": "film_15066",
@@ -615,8 +1544,43 @@ module.exports = [
             "Film: The Flintstones & WWE: Stone Age SmackDown!",
             "2015",
             "Cast",
-            "Source: https://www.youtube.com/watch?v=pt1A5CxMKv8"
-        ]
+            "Source: https://www.youtube.com/watch?v=pt1A5CxMKv8",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "2010s",
+            "Related TV programme: The Flintstones",
+            "Animation",
+            "Animated films",
+            "Hanna-Barbera",
+            "Crossovers",
+            "Wrestling films",
+            "Character: John Cenastone",
+            "Actor: John Cena",
+            "WWE",
+            "Wrestlers in films"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Flintstones & WWE: Stone Age SmackDown!",
+                "The Flintstones franchise",
+                "Film: The Flintstones & WWE: Stone Age SmackDown!",
+                "2015",
+                "Cast",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "2010s",
+                "Animation",
+                "Animated films",
+                "Hanna-Barbera",
+                "Crossovers",
+                "Wrestling films",
+                "Character: John Cenastone",
+                "WWE",
+                "Wrestlers in films"
+            ]
+        }
     },
     {
         "id": "film_15254",
@@ -637,8 +1601,39 @@ module.exports = [
             "Film: The Man Called Flintstone",
             "1966",
             "Voice cast",
-            "Source: https://www.bcdb.com/cartoon/3252-the-man-called-flintstone"
-        ]
+            "Source: https://www.bcdb.com/cartoon/3252-the-man-called-flintstone",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "1960s",
+            "Related TV programme: The Flintstones",
+            "Animation",
+            "Animated films",
+            "Hanna-Barbera",
+            "Character: Wilma Flintstone",
+            "Character: Pebbles Flintstone",
+            "Actor: Jean Vander Pyl",
+            "Dual voices"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Man Called Flintstone",
+                "The Flintstones franchise",
+                "Film: The Man Called Flintstone",
+                "1966",
+                "Voice cast",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "1960s",
+                "Animation",
+                "Animated films",
+                "Hanna-Barbera",
+                "Character: Wilma Flintstone",
+                "Character: Pebbles Flintstone",
+                "Dual voices"
+            ]
+        }
     },
     {
         "id": "film_15255",
@@ -659,8 +1654,50 @@ module.exports = [
             "Film: The Jetsons Meet the Flintstones",
             "1987",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/The_Jetsons_Meet_the_Flintstones"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Jetsons_Meet_the_Flintstones",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "1980s",
+            "Related TV programme: The Flintstones",
+            "Animation",
+            "Animated films",
+            "Hanna-Barbera",
+            "Television films",
+            "Crossovers",
+            "Related TV programme: The Jetsons",
+            "Character: George Jetson",
+            "Actor: George O’Hanlon",
+            "The Jetsons"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Jetsons Meet the Flintstones",
+                "The Flintstones franchise",
+                "Film: The Jetsons Meet the Flintstones",
+                "1987",
+                "Voice cast",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "1980s",
+                "Animation",
+                "Animated films",
+                "Hanna-Barbera",
+                "Television films",
+                "Crossovers",
+                "Character: George Jetson",
+                "The Jetsons"
+            ],
+            "Television": [
+                "TV programme: The Jetsons Meet the Flintstones",
+                "Television films",
+                "Animation",
+                "TV programme: The Flintstones",
+                "TV programme: The Jetsons",
+                "1980s"
+            ]
+        }
     },
     {
         "id": "film_15256",
@@ -681,7 +1718,48 @@ module.exports = [
             "Film: I Yabba-Dabba Do!",
             "1993",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/I_Yabba-Dabba_Do!"
+            "Source: https://en.wikipedia.org/wiki/I_Yabba-Dabba_Do!",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "1990s",
+            "Related TV programme: The Flintstones",
+            "Animation",
+            "Animated films",
+            "Hanna-Barbera",
+            "Television films",
+            "Character: Bamm-Bamm Rubble",
+            "Actor: Jerry Houser",
+            "Adult characters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I Yabba-Dabba Do!",
+                "The Flintstones franchise",
+                "Film: I Yabba-Dabba Do!",
+                "1993",
+                "Voice cast",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "1990s",
+                "Animation",
+                "Animated films",
+                "Hanna-Barbera",
+                "Television films",
+                "Character: Bamm-Bamm Rubble",
+                "Adult characters"
+            ],
+            "Television": [
+                "TV programme: I Yabba-Dabba Do!",
+                "Television films",
+                "Animation",
+                "TV programme: The Flintstones",
+                "1990s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15045"
         ]
     },
     {
@@ -703,8 +1781,44 @@ module.exports = [
             "Film: Hollyrock-a-Bye Baby",
             "1993",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Hollyrock-a-Bye_Baby"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hollyrock-a-Bye_Baby",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "1990s",
+            "Related TV programme: The Flintstones",
+            "Animation",
+            "Animated films",
+            "Hanna-Barbera",
+            "Television films",
+            "Character: Fred Flintstone",
+            "Actor: Henry Corden"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hollyrock-a-Bye Baby",
+                "The Flintstones franchise",
+                "Film: Hollyrock-a-Bye Baby",
+                "1993",
+                "Voice cast",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "1990s",
+                "Animation",
+                "Animated films",
+                "Hanna-Barbera",
+                "Television films",
+                "Character: Fred Flintstone"
+            ],
+            "Television": [
+                "TV programme: Hollyrock-a-Bye Baby",
+                "Television films",
+                "Animation",
+                "TV programme: The Flintstones",
+                "1990s"
+            ]
+        }
     },
     {
         "id": "film_15258",
@@ -718,15 +1832,38 @@ module.exports = [
         "correctAnswer": "Brian Levant",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Flintstones",
+        "topic": "The Flintstones (1994 film)",
         "category": "Film",
         "tags": [
             "The Flintstones franchise",
-            "Film: The Flintstones",
             "1994",
             "Production",
-            "Source: https://amblin.com/movie/the-flintstones/"
-        ]
+            "Source: https://amblin.com/movie/the-flintstones/",
+            "Film: The Flintstones (1994 film)",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "1990s",
+            "Related TV programme: The Flintstones",
+            "Live-action adaptations",
+            "Director: Brian Levant",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Flintstones (1994 film)",
+                "The Flintstones franchise",
+                "1994",
+                "Production",
+                "Film: The Flintstones (1994 film)",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "1990s",
+                "Live-action adaptations",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_15259",
@@ -740,15 +1877,45 @@ module.exports = [
         "correctAnswer": "David Newman",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Flintstones",
+        "topic": "The Flintstones (1994 film)",
         "category": "Film",
         "tags": [
             "The Flintstones franchise",
-            "Film: The Flintstones",
             "1994",
             "Music",
-            "Source: https://amblin.com/movie/the-flintstones/"
-        ]
+            "Source: https://amblin.com/movie/the-flintstones/",
+            "Film: The Flintstones (1994 film)",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "1990s",
+            "Related TV programme: The Flintstones",
+            "Live-action adaptations",
+            "Composer: David Newman",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Flintstones (1994 film)",
+                "The Flintstones franchise",
+                "1994",
+                "Music",
+                "Film: The Flintstones (1994 film)",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "1990s",
+                "Live-action adaptations",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1990s"
+            ]
+        }
     },
     {
         "id": "film_15260",
@@ -762,15 +1929,38 @@ module.exports = [
         "correctAnswer": "Rick Moranis",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Flintstones",
+        "topic": "The Flintstones (1994 film)",
         "category": "Film",
         "tags": [
             "The Flintstones franchise",
-            "Film: The Flintstones",
             "1994",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Flintstones_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Flintstones_(film)",
+            "Film: The Flintstones (1994 film)",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "1990s",
+            "Related TV programme: The Flintstones",
+            "Live-action adaptations",
+            "Character: Barney Rubble",
+            "Actor: Rick Moranis"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Flintstones (1994 film)",
+                "The Flintstones franchise",
+                "1994",
+                "Cast",
+                "Film: The Flintstones (1994 film)",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "1990s",
+                "Live-action adaptations",
+                "Character: Barney Rubble"
+            ]
+        }
     },
     {
         "id": "film_15261",
@@ -784,14 +1974,44 @@ module.exports = [
         "correctAnswer": "Kyle MacLachlan",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Flintstones",
+        "topic": "The Flintstones (1994 film)",
         "category": "Film",
         "tags": [
             "The Flintstones franchise",
-            "Film: The Flintstones",
             "1994",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Flintstones_(film)"
+            "Source: https://en.wikipedia.org/wiki/The_Flintstones_(film)",
+            "Film: The Flintstones (1994 film)",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "1990s",
+            "Related TV programme: The Flintstones",
+            "Live-action adaptations",
+            "Character: Cliff Vandercave",
+            "Actor: Kyle MacLachlan",
+            "Executives",
+            "Villains"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Flintstones (1994 film)",
+                "The Flintstones franchise",
+                "1994",
+                "Cast",
+                "Film: The Flintstones (1994 film)",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "1990s",
+                "Live-action adaptations",
+                "Character: Cliff Vandercave",
+                "Executives",
+                "Villains"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15050"
         ]
     },
     {
@@ -813,8 +2033,54 @@ module.exports = [
             "Film: A Flintstones Christmas Carol",
             "1994",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/A_Flintstones_Christmas_Carol"
-        ]
+            "Source: https://en.wikipedia.org/wiki/A_Flintstones_Christmas_Carol",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "1990s",
+            "Related TV programme: The Flintstones",
+            "Animation",
+            "Animated films",
+            "Hanna-Barbera",
+            "Television films",
+            "Christmas",
+            "Christmas films",
+            "Literary adaptations",
+            "Character: Mr Slate",
+            "Character: Jacob Marbley",
+            "Book: A Christmas Carol",
+            "Stage adaptations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "A Flintstones Christmas Carol",
+                "The Flintstones franchise",
+                "Film: A Flintstones Christmas Carol",
+                "1994",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "1990s",
+                "Animation",
+                "Animated films",
+                "Hanna-Barbera",
+                "Television films",
+                "Christmas",
+                "Christmas films",
+                "Literary adaptations",
+                "Character: Mr Slate",
+                "Book: A Christmas Carol",
+                "Stage adaptations"
+            ],
+            "Television": [
+                "TV programme: A Flintstones Christmas Carol",
+                "Television films",
+                "Animation",
+                "TV programme: The Flintstones",
+                "1990s"
+            ]
+        }
     },
     {
         "id": "film_15263",
@@ -835,8 +2101,57 @@ module.exports = [
             "Film: A Flintstones Christmas Carol",
             "1994",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/A_Flintstones_Christmas_Carol"
-        ]
+            "Source: https://en.wikipedia.org/wiki/A_Flintstones_Christmas_Carol",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "1990s",
+            "Related TV programme: The Flintstones",
+            "Animation",
+            "Animated films",
+            "Hanna-Barbera",
+            "Television films",
+            "Christmas",
+            "Christmas films",
+            "Literary adaptations",
+            "Character: Bamm-Bamm Rubble",
+            "Character: Tiny Tim",
+            "Book: A Christmas Carol",
+            "Location: Bedrock",
+            "Stage adaptations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "A Flintstones Christmas Carol",
+                "The Flintstones franchise",
+                "Film: A Flintstones Christmas Carol",
+                "1994",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "1990s",
+                "Animation",
+                "Animated films",
+                "Hanna-Barbera",
+                "Television films",
+                "Christmas",
+                "Christmas films",
+                "Literary adaptations",
+                "Character: Bamm-Bamm Rubble",
+                "Character: Tiny Tim",
+                "Book: A Christmas Carol",
+                "Location: Bedrock",
+                "Stage adaptations"
+            ],
+            "Television": [
+                "TV programme: A Flintstones Christmas Carol",
+                "Television films",
+                "Animation",
+                "TV programme: The Flintstones",
+                "1990s"
+            ]
+        }
     },
     {
         "id": "film_15264",
@@ -857,8 +2172,33 @@ module.exports = [
             "Film: The Flintstones in Viva Rock Vegas",
             "2000",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Flintstones_in_Viva_Rock_Vegas"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Flintstones_in_Viva_Rock_Vegas",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Related TV programme: The Flintstones",
+            "Live-action adaptations",
+            "Character: Barney Rubble",
+            "Actor: Stephen Baldwin",
+            "Younger characters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Flintstones in Viva Rock Vegas",
+                "The Flintstones franchise",
+                "Film: The Flintstones in Viva Rock Vegas",
+                "2000",
+                "Cast",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Live-action adaptations",
+                "Character: Barney Rubble",
+                "Younger characters"
+            ]
+        }
     },
     {
         "id": "film_15265",
@@ -879,8 +2219,33 @@ module.exports = [
             "Film: The Flintstones in Viva Rock Vegas",
             "2000",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Flintstones_in_Viva_Rock_Vegas"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Flintstones_in_Viva_Rock_Vegas",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Related TV programme: The Flintstones",
+            "Live-action adaptations",
+            "Character: Pearl Slaghoople",
+            "Actor: Joan Collins",
+            "Recasting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Flintstones in Viva Rock Vegas",
+                "The Flintstones franchise",
+                "Film: The Flintstones in Viva Rock Vegas",
+                "2000",
+                "Cast",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Live-action adaptations",
+                "Character: Pearl Slaghoople",
+                "Recasting"
+            ]
+        }
     },
     {
         "id": "film_15266",
@@ -901,8 +2266,44 @@ module.exports = [
             "Film: The Flintstones: On the Rocks",
             "2001",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/The_Flintstones:_On_the_Rocks"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Flintstones:_On_the_Rocks",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "2000s",
+            "Related TV programme: The Flintstones",
+            "Animation",
+            "Animated films",
+            "Hanna-Barbera",
+            "Television films",
+            "Character: Fred Flintstone",
+            "Actor: Jeff Bergman"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Flintstones: On the Rocks",
+                "The Flintstones franchise",
+                "Film: The Flintstones: On the Rocks",
+                "2001",
+                "Voice cast",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Hanna-Barbera",
+                "Television films",
+                "Character: Fred Flintstone"
+            ],
+            "Television": [
+                "TV programme: The Flintstones: On the Rocks",
+                "Television films",
+                "Animation",
+                "TV programme: The Flintstones",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_15267",
@@ -923,7 +2324,42 @@ module.exports = [
             "Film: The Flintstones & WWE: Stone Age SmackDown!",
             "2015",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/The_Flintstones_%26_WWE:_Stone_Age_SmackDown!"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Flintstones_%26_WWE:_Stone_Age_SmackDown!",
+            "Film",
+            "Family films",
+            "Comedy films",
+            "2010s",
+            "Related TV programme: The Flintstones",
+            "Animation",
+            "Animated films",
+            "Hanna-Barbera",
+            "Crossovers",
+            "Wrestling films",
+            "Character: CM Punkrock",
+            "Actor: CM Punk",
+            "WWE",
+            "Wrestlers in films"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Flintstones & WWE: Stone Age SmackDown!",
+                "The Flintstones franchise",
+                "Film: The Flintstones & WWE: Stone Age SmackDown!",
+                "2015",
+                "Voice cast",
+                "Film",
+                "Family films",
+                "Comedy films",
+                "2010s",
+                "Animation",
+                "Animated films",
+                "Hanna-Barbera",
+                "Crossovers",
+                "Wrestling films",
+                "Character: CM Punkrock",
+                "WWE",
+                "Wrestlers in films"
+            ]
+        }
     }
 ];
