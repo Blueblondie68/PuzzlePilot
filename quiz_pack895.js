@@ -21,8 +21,37 @@ module.exports = [
             "Film: The Croods",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Croods"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2010s",
+            "Prehistoric fantasy",
+            "Family: Croods",
+            "Earthquakes",
+            "Caves",
+            "Natural disasters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2010s",
+                "Prehistoric fantasy",
+                "Family: Croods",
+                "Earthquakes",
+                "Caves",
+                "Natural disasters"
+            ]
+        }
     },
     {
         "id": "film_14010",
@@ -43,8 +72,39 @@ module.exports = [
             "Film: The Croods",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Croods"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2010s",
+            "Prehistoric fantasy",
+            "Character: Eep",
+            "Character: Guy",
+            "Torches",
+            "Fire",
+            "First meetings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2010s",
+                "Prehistoric fantasy",
+                "Character: Eep",
+                "Character: Guy",
+                "Torches",
+                "Fire",
+                "First meetings"
+            ]
+        }
     },
     {
         "id": "film_14011",
@@ -65,8 +125,37 @@ module.exports = [
             "Film: The Croods",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Croods"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2010s",
+            "Prehistoric fantasy",
+            "Character: Guy",
+            "Animal character: Belt",
+            "Sloths",
+            "Companions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2010s",
+                "Prehistoric fantasy",
+                "Character: Guy",
+                "Animal character: Belt",
+                "Sloths",
+                "Companions"
+            ]
+        }
     },
     {
         "id": "film_14012",
@@ -87,8 +176,37 @@ module.exports = [
             "Film: The Croods",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Croods"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2010s",
+            "Prehistoric fantasy",
+            "Character: Guy",
+            "Character: Eep",
+            "Shell horns",
+            "Communication"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2010s",
+                "Prehistoric fantasy",
+                "Character: Guy",
+                "Character: Eep",
+                "Shell horns",
+                "Communication"
+            ]
+        }
     },
     {
         "id": "film_14013",
@@ -109,8 +227,37 @@ module.exports = [
             "Film: The Croods",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Croods"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2010s",
+            "Prehistoric fantasy",
+            "Character: Grug",
+            "Character: Guy",
+            "Hollow logs",
+            "Captivity"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2010s",
+                "Prehistoric fantasy",
+                "Character: Grug",
+                "Character: Guy",
+                "Hollow logs",
+                "Captivity"
+            ]
+        }
     },
     {
         "id": "film_14014",
@@ -131,8 +278,37 @@ module.exports = [
             "Film: The Croods",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Croods"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2010s",
+            "Prehistoric fantasy",
+            "Character: Gran",
+            "Animal character: Chunky",
+            "Macawnivores",
+            "Fictional creatures"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2010s",
+                "Prehistoric fantasy",
+                "Character: Gran",
+                "Animal character: Chunky",
+                "Macawnivores",
+                "Fictional creatures"
+            ]
+        }
     },
     {
         "id": "film_14015",
@@ -153,8 +329,37 @@ module.exports = [
             "Film: The Croods",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Croods"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2010s",
+            "Prehistoric fantasy",
+            "Character: Guy",
+            "Family loss",
+            "Tar flows",
+            "Backstories"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2010s",
+                "Prehistoric fantasy",
+                "Character: Guy",
+                "Family loss",
+                "Tar flows",
+                "Backstories"
+            ]
+        }
     },
     {
         "id": "film_14016",
@@ -175,8 +380,41 @@ module.exports = [
             "Film: The Croods",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Croods"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2010s",
+            "Prehistoric fantasy",
+            "Character: Guy",
+            "Character: Grug",
+            "Animal character: Chunky",
+            "Puppets",
+            "Tar",
+            "Rescues"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2010s",
+                "Prehistoric fantasy",
+                "Character: Guy",
+                "Character: Grug",
+                "Animal character: Chunky",
+                "Puppets",
+                "Tar",
+                "Rescues"
+            ]
+        }
     },
     {
         "id": "film_14017",
@@ -197,8 +435,39 @@ module.exports = [
             "Film: The Croods",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Croods"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2010s",
+            "Prehistoric fantasy",
+            "Character: Grug",
+            "Family: Croods",
+            "Chasms",
+            "Rescues",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2010s",
+                "Prehistoric fantasy",
+                "Character: Grug",
+                "Family: Croods",
+                "Chasms",
+                "Rescues",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_14018",
@@ -219,8 +488,38 @@ module.exports = [
             "Film: The Croods",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Croods"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2010s",
+            "Prehistoric fantasy",
+            "Character: Grug",
+            "Piranhakeets",
+            "Airships",
+            "Fictional creatures",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2010s",
+                "Prehistoric fantasy",
+                "Character: Grug",
+                "Airships",
+                "Fictional creatures",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_14019",
@@ -240,9 +539,33 @@ module.exports = [
             "The Croods franchise",
             "Film: The Croods",
             "2013",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Croods"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2010s",
+            "Prehistoric fantasy",
+            "Character: Grug",
+            "Actor: Nicolas Cage"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods",
+                "2013",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2010s",
+                "Prehistoric fantasy",
+                "Character: Grug"
+            ]
+        }
     },
     {
         "id": "film_14020",
@@ -262,9 +585,33 @@ module.exports = [
             "The Croods franchise",
             "Film: The Croods",
             "2013",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Croods"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2010s",
+            "Prehistoric fantasy",
+            "Character: Eep",
+            "Actor: Emma Stone"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods",
+                "2013",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2010s",
+                "Prehistoric fantasy",
+                "Character: Eep"
+            ]
+        }
     },
     {
         "id": "film_14021",
@@ -284,9 +631,33 @@ module.exports = [
             "The Croods franchise",
             "Film: The Croods",
             "2013",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Croods"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2010s",
+            "Prehistoric fantasy",
+            "Character: Gran",
+            "Actor: Cloris Leachman"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods",
+                "2013",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2010s",
+                "Prehistoric fantasy",
+                "Character: Gran"
+            ]
+        }
     },
     {
         "id": "film_14022",
@@ -307,8 +678,36 @@ module.exports = [
             "Film: The Croods",
             "2013",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/The_Croods"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2010s",
+            "Prehistoric fantasy",
+            "Director: Chris Sanders",
+            "Director: Kirk DeMicco",
+            "Co-directors",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods",
+                "2013",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2010s",
+                "Prehistoric fantasy",
+                "Director: Chris Sanders",
+                "Co-directors",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_14023",
@@ -329,8 +728,39 @@ module.exports = [
             "Film: The Croods",
             "2013",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/The_Croods"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2010s",
+            "Prehistoric fantasy",
+            "Composer: Alan Silvestri",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods",
+                "2013",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2010s",
+                "Prehistoric fantasy",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_14024",
@@ -351,8 +781,38 @@ module.exports = [
             "Film: The Croods",
             "2013",
             "Awards",
-            "Source: https://en.wikipedia.org/wiki/The_Croods"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2010s",
+            "Prehistoric fantasy",
+            "Academy Awards",
+            "Best Animated Feature",
+            "Nominations",
+            "Film: Frozen",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods",
+                "2013",
+                "Awards",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2010s",
+                "Prehistoric fantasy",
+                "Academy Awards",
+                "Best Animated Feature",
+                "Nominations",
+                "Award winners"
+            ]
+        }
     },
     {
         "id": "film_14025",
@@ -373,8 +833,36 @@ module.exports = [
             "Film: The Croods: A New Age",
             "2020",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2020s",
+            "Prehistoric fantasy",
+            "Family: Betterman",
+            "Family: Croods",
+            "Walls",
+            "Neighbours"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods: A New Age",
+                "2020",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2020s",
+                "Prehistoric fantasy",
+                "Family: Croods",
+                "Walls",
+                "Neighbours"
+            ]
+        }
     },
     {
         "id": "film_14026",
@@ -395,8 +883,37 @@ module.exports = [
             "Film: The Croods: A New Age",
             "2020",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2020s",
+            "Prehistoric fantasy",
+            "Character: Dawn Betterman",
+            "Character: Eep",
+            "Family: Betterman",
+            "Walls"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods: A New Age",
+                "2020",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2020s",
+                "Prehistoric fantasy",
+                "Character: Dawn Betterman",
+                "Character: Eep",
+                "Family: Betterman",
+                "Walls"
+            ]
+        }
     },
     {
         "id": "film_14027",
@@ -417,8 +934,36 @@ module.exports = [
             "Film: The Croods: A New Age",
             "2020",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2020s",
+            "Prehistoric fantasy",
+            "Character: Eep",
+            "Character: Dawn Betterman",
+            "Animal character: Chunky",
+            "Joyrides"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods: A New Age",
+                "2020",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2020s",
+                "Prehistoric fantasy",
+                "Character: Eep",
+                "Character: Dawn Betterman",
+                "Joyrides"
+            ]
+        }
     },
     {
         "id": "film_14028",
@@ -439,8 +984,36 @@ module.exports = [
             "Film: The Croods: A New Age",
             "2020",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2020s",
+            "Prehistoric fantasy",
+            "Character: Phil Betterman",
+            "Punch Monkeys",
+            "Bananas",
+            "Food supplies"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods: A New Age",
+                "2020",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2020s",
+                "Prehistoric fantasy",
+                "Character: Phil Betterman",
+                "Punch Monkeys",
+                "Food supplies"
+            ]
+        }
     },
     {
         "id": "film_14029",
@@ -461,8 +1034,37 @@ module.exports = [
             "Film: The Croods: A New Age",
             "2020",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2020s",
+            "Prehistoric fantasy",
+            "Character: Phil Betterman",
+            "Punch Monkeys",
+            "Irrigation",
+            "Water supplies"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods: A New Age",
+                "2020",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2020s",
+                "Prehistoric fantasy",
+                "Character: Phil Betterman",
+                "Punch Monkeys",
+                "Irrigation",
+                "Water supplies"
+            ]
+        }
     },
     {
         "id": "film_14030",
@@ -483,8 +1085,39 @@ module.exports = [
             "Film: The Croods: A New Age",
             "2020",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2020s",
+            "Prehistoric fantasy",
+            "Team: Thunder Sisters",
+            "Character: Grug",
+            "Character: Phil Betterman",
+            "Character: Guy",
+            "Rescues"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods: A New Age",
+                "2020",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2020s",
+                "Prehistoric fantasy",
+                "Team: Thunder Sisters",
+                "Character: Grug",
+                "Character: Phil Betterman",
+                "Character: Guy",
+                "Rescues"
+            ]
+        }
     },
     {
         "id": "film_14031",
@@ -505,8 +1138,41 @@ module.exports = [
             "Film: The Croods: A New Age",
             "2020",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2020s",
+            "Prehistoric fantasy",
+            "Character: Eep",
+            "Character: Guy",
+            "Spiny Mandrilla",
+            "Skull chandeliers",
+            "Chasms",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods: A New Age",
+                "2020",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2020s",
+                "Prehistoric fantasy",
+                "Character: Eep",
+                "Character: Guy",
+                "Spiny Mandrilla",
+                "Skull chandeliers",
+                "Chasms",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_14032",
@@ -526,9 +1192,33 @@ module.exports = [
             "The Croods franchise",
             "Film: The Croods: A New Age",
             "2020",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2020s",
+            "Prehistoric fantasy",
+            "Character: Phil Betterman",
+            "Actor: Peter Dinklage"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods: A New Age",
+                "2020",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2020s",
+                "Prehistoric fantasy",
+                "Character: Phil Betterman"
+            ]
+        }
     },
     {
         "id": "film_14033",
@@ -548,9 +1238,33 @@ module.exports = [
             "The Croods franchise",
             "Film: The Croods: A New Age",
             "2020",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2020s",
+            "Prehistoric fantasy",
+            "Character: Hope Betterman",
+            "Actor: Leslie Mann"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods: A New Age",
+                "2020",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2020s",
+                "Prehistoric fantasy",
+                "Character: Hope Betterman"
+            ]
+        }
     },
     {
         "id": "film_14034",
@@ -570,9 +1284,33 @@ module.exports = [
             "The Croods franchise",
             "Film: The Croods: A New Age",
             "2020",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2020s",
+            "Prehistoric fantasy",
+            "Character: Dawn Betterman",
+            "Actor: Kelly Marie Tran"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods: A New Age",
+                "2020",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2020s",
+                "Prehistoric fantasy",
+                "Character: Dawn Betterman"
+            ]
+        }
     },
     {
         "id": "film_14035",
@@ -593,8 +1331,32 @@ module.exports = [
             "Film: The Croods: A New Age",
             "2020",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2020s",
+            "Prehistoric fantasy",
+            "Director: Joel Crawford",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods: A New Age",
+                "2020",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2020s",
+                "Prehistoric fantasy",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_14036",
@@ -615,8 +1377,39 @@ module.exports = [
             "Film: The Croods: A New Age",
             "2020",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2020s",
+            "Prehistoric fantasy",
+            "Composer: Mark Mothersbaugh",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods: A New Age",
+                "2020",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2020s",
+                "Prehistoric fantasy",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2020s"
+            ]
+        }
     },
     {
         "id": "film_14037",
@@ -637,8 +1430,36 @@ module.exports = [
             "Film: The Croods: A New Age",
             "2020",
             "Awards",
-            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2020s",
+            "Prehistoric fantasy",
+            "Golden Globe Awards",
+            "2021",
+            "Best Motion Picture – Animated",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods: A New Age",
+                "2020",
+                "Awards",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2020s",
+                "Prehistoric fantasy",
+                "Golden Globe Awards",
+                "2021",
+                "Nominations"
+            ]
+        }
     },
     {
         "id": "film_14038",
@@ -659,7 +1480,41 @@ module.exports = [
             "Film: Dear Diary: World’s First Pranks",
             "2021",
             "Storyline",
-            "Source: https://dreamworks.fandom.com/wiki/Dear_Diary%3A_World%27s_First_Pranks"
+            "Source: https://dreamworks.fandom.com/wiki/Dear_Diary%3A_World%27s_First_Pranks",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2020s",
+            "Short films",
+            "Character: Eep",
+            "Character: Dawn Betterman",
+            "Pranks",
+            "Friendship",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: Dear Diary: World’s First Pranks",
+                "2021",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2020s",
+                "Short films",
+                "Character: Eep",
+                "Character: Dawn Betterman",
+                "Pranks",
+                "Friendship",
+                "Family"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14672"
         ]
     },
     {
@@ -681,8 +1536,36 @@ module.exports = [
             "Film: Family Movie Night: Little Red Bronana Bread",
             "2021",
             "Storyline",
-            "Source: https://www.imdb.com/title/tt13972128/"
-        ]
+            "Source: https://www.imdb.com/title/tt13972128/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2020s",
+            "Short films",
+            "Character: Gran",
+            "Punch Monkeys",
+            "Bronana bread",
+            "Fairy-tale adaptations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: Family Movie Night: Little Red Bronana Bread",
+                "2021",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2020s",
+                "Short films",
+                "Character: Gran",
+                "Bronana bread",
+                "Fairy-tale adaptations"
+            ]
+        }
     },
     {
         "id": "film_14659",
@@ -703,8 +1586,36 @@ module.exports = [
             "Film: The Croods",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Croods"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2010s",
+            "Prehistoric fantasy",
+            "Character: Guy",
+            "Location: Tomorrow",
+            "Sun",
+            "Journeys"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2010s",
+                "Prehistoric fantasy",
+                "Character: Guy",
+                "Sun",
+                "Journeys"
+            ]
+        }
     },
     {
         "id": "film_14660",
@@ -725,8 +1636,39 @@ module.exports = [
             "Film: The Croods",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Croods"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2010s",
+            "Prehistoric fantasy",
+            "Character: Thunk",
+            "Animal character: Douglas",
+            "Crocopups",
+            "Pets",
+            "Fictional creatures"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2010s",
+                "Prehistoric fantasy",
+                "Character: Thunk",
+                "Animal character: Douglas",
+                "Crocopups",
+                "Pets",
+                "Fictional creatures"
+            ]
+        }
     },
     {
         "id": "film_14661",
@@ -747,8 +1689,36 @@ module.exports = [
             "Film: The Croods",
             "2013",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Croods"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2010s",
+            "Prehistoric fantasy",
+            "Character: Ugga",
+            "Character: Grug",
+            "Actor: Catherine Keener",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods",
+                "2013",
+                "Cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2010s",
+                "Prehistoric fantasy",
+                "Character: Ugga",
+                "Character: Grug",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_14662",
@@ -769,8 +1739,36 @@ module.exports = [
             "Film: The Croods",
             "2013",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Croods"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2010s",
+            "Prehistoric fantasy",
+            "Character: Thunk",
+            "Character: Eep",
+            "Actor: Clark Duke",
+            "Siblings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods",
+                "2013",
+                "Cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2010s",
+                "Prehistoric fantasy",
+                "Character: Thunk",
+                "Character: Eep",
+                "Siblings"
+            ]
+        }
     },
     {
         "id": "film_14663",
@@ -791,8 +1789,39 @@ module.exports = [
             "Film: The Croods",
             "2013",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Croods"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2010s",
+            "Prehistoric fantasy",
+            "Director: Chris Sanders",
+            "Actor: Chris Sanders",
+            "Animal character: Belt",
+            "Character: Guy",
+            "Sloths",
+            "Voice cast"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods",
+                "2013",
+                "Cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2010s",
+                "Prehistoric fantasy",
+                "Animal character: Belt",
+                "Character: Guy",
+                "Sloths",
+                "Voice cast"
+            ]
+        }
     },
     {
         "id": "film_14664",
@@ -813,8 +1842,45 @@ module.exports = [
             "Film: The Croods",
             "2013",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/The_Croods"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2010s",
+            "Prehistoric fantasy",
+            "Artist: Yuna",
+            "Artist: Owl City",
+            "Song: Shine Your Way",
+            "Collaborations",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods",
+                "2013",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2010s",
+                "Prehistoric fantasy",
+                "Artist: Owl City",
+                "Song: Shine Your Way",
+                "Collaborations",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s",
+                "Artist: Owl City",
+                "Song: Shine Your Way"
+            ]
+        }
     },
     {
         "id": "film_14665",
@@ -835,8 +1901,36 @@ module.exports = [
             "Film: The Croods",
             "2013",
             "Awards",
-            "Source: https://assets.adg.org/media/perspective/pdf/Perspective_2014_Jan_Feb.pdf#page=54"
-        ]
+            "Source: https://assets.adg.org/media/perspective/pdf/Perspective_2014_Jan_Feb.pdf#page=54",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2010s",
+            "Prehistoric fantasy",
+            "Annie Awards",
+            "Production design",
+            "Prehistoric settings",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods",
+                "2013",
+                "Awards",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2010s",
+                "Prehistoric fantasy",
+                "Annie Awards",
+                "Prehistoric settings",
+                "Nominations"
+            ]
+        }
     },
     {
         "id": "film_14666",
@@ -857,8 +1951,37 @@ module.exports = [
             "Film: The Croods: A New Age",
             "2020",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2020s",
+            "Prehistoric fantasy",
+            "Character: Thunk",
+            "Family: Betterman",
+            "Tree houses",
+            "Windows"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods: A New Age",
+                "2020",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2020s",
+                "Prehistoric fantasy",
+                "Character: Thunk",
+                "Family: Betterman",
+                "Tree houses",
+                "Windows"
+            ]
+        }
     },
     {
         "id": "film_14667",
@@ -879,8 +2002,37 @@ module.exports = [
             "Film: The Croods: A New Age",
             "2020",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2020s",
+            "Prehistoric fantasy",
+            "Character: Grug",
+            "Character: Phil Betterman",
+            "Man caves",
+            "Friendship"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods: A New Age",
+                "2020",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2020s",
+                "Prehistoric fantasy",
+                "Character: Grug",
+                "Character: Phil Betterman",
+                "Man caves",
+                "Friendship"
+            ]
+        }
     },
     {
         "id": "film_14668",
@@ -901,8 +2053,39 @@ module.exports = [
             "Film: The Croods: A New Age",
             "2020",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2020s",
+            "Prehistoric fantasy",
+            "Character: Guy",
+            "Family: Betterman",
+            "Parents",
+            "Childhood",
+            "Backstories"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods: A New Age",
+                "2020",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2020s",
+                "Prehistoric fantasy",
+                "Character: Guy",
+                "Family: Betterman",
+                "Parents",
+                "Childhood",
+                "Backstories"
+            ]
+        }
     },
     {
         "id": "film_14669",
@@ -923,8 +2106,38 @@ module.exports = [
             "Film: The Croods: A New Age",
             "2020",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2020s",
+            "Prehistoric fantasy",
+            "Character: Dawn Betterman",
+            "Animal character: Sash",
+            "Actor: James Ryan",
+            "Sloths",
+            "Pets"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods: A New Age",
+                "2020",
+                "Cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2020s",
+                "Prehistoric fantasy",
+                "Character: Dawn Betterman",
+                "Animal character: Sash",
+                "Sloths",
+                "Pets"
+            ]
+        }
     },
     {
         "id": "film_14670",
@@ -945,8 +2158,42 @@ module.exports = [
             "Film: The Croods: A New Age",
             "2020",
             "Music",
-            "Source: https://www.imdb.com/title/tt2850386/soundtrack/"
-        ]
+            "Source: https://www.imdb.com/title/tt2850386/soundtrack/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2020s",
+            "Prehistoric fantasy",
+            "Artist: Tenacious D",
+            "Song: Feel the Thunder",
+            "Comedy rock",
+            "Film songs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods: A New Age",
+                "2020",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2020s",
+                "Prehistoric fantasy",
+                "Song: Feel the Thunder",
+                "Comedy rock",
+                "Film songs"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2020s",
+                "Song: Feel the Thunder"
+            ]
+        }
     },
     {
         "id": "film_14671",
@@ -967,8 +2214,45 @@ module.exports = [
             "Film: The Croods: A New Age",
             "2020",
             "Music",
-            "Source: https://www.imdb.com/title/tt2850386/soundtrack/"
-        ]
+            "Source: https://www.imdb.com/title/tt2850386/soundtrack/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2020s",
+            "Prehistoric fantasy",
+            "Artist: Tenacious D",
+            "Artist: The Partridge Family",
+            "Song: I Think I Love You",
+            "Cover versions",
+            "Film songs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: The Croods: A New Age",
+                "2020",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2020s",
+                "Prehistoric fantasy",
+                "Artist: Tenacious D",
+                "Artist: The Partridge Family",
+                "Cover versions",
+                "Film songs"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2020s",
+                "Artist: Tenacious D",
+                "Artist: The Partridge Family"
+            ]
+        }
     },
     {
         "id": "film_14672",
@@ -989,7 +2273,38 @@ module.exports = [
             "Film: Dear Diary: World’s First Pranks",
             "2021",
             "Storyline",
-            "Source: https://www.rogerebert.com/streaming/home-entertainment-guide-march-2021"
+            "Source: https://www.rogerebert.com/streaming/home-entertainment-guide-march-2021",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2020s",
+            "Short films",
+            "Character: Eep",
+            "Pranks",
+            "Narration",
+            "Origins"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: Dear Diary: World’s First Pranks",
+                "2021",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2020s",
+                "Short films",
+                "Pranks",
+                "Narration",
+                "Origins"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14038"
         ]
     },
     {
@@ -1011,7 +2326,36 @@ module.exports = [
             "Film: Family Movie Night: Little Red Bronana Bread",
             "2021",
             "Storyline",
-            "Source: https://www.rogerebert.com/streaming/home-entertainment-guide-march-2021"
-        ]
+            "Source: https://www.rogerebert.com/streaming/home-entertainment-guide-march-2021",
+            "Film",
+            "Animation",
+            "Animated films",
+            "DreamWorks Animation",
+            "2020s",
+            "Short films",
+            "Family: Croods",
+            "Film viewing",
+            "Framing stories",
+            "Family activities"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Croods",
+                "The Croods franchise",
+                "Film: Family Movie Night: Little Red Bronana Bread",
+                "2021",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "DreamWorks Animation",
+                "2020s",
+                "Short films",
+                "Family: Croods",
+                "Film viewing",
+                "Framing stories",
+                "Family activities"
+            ]
+        }
     }
 ];
