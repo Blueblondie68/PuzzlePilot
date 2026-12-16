@@ -21,8 +21,36 @@ module.exports = [
             "Film: Gremlins",
             "1984",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Gremlins"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Gremlins",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1980s",
+            "Christmas films",
+            "Character: Randall Peltzer",
+            "Character: Gizmo",
+            "Family: Peltzer",
+            "Christmas presents",
+            "Mogwai"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins",
+                "Gremlins franchise",
+                "Film: Gremlins",
+                "1984",
+                "Storyline",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1980s",
+                "Christmas films",
+                "Character: Gizmo",
+                "Family: Peltzer",
+                "Christmas presents",
+                "Mogwai"
+            ]
+        }
     },
     {
         "id": "film_15405",
@@ -43,8 +71,32 @@ module.exports = [
             "Film: Gremlins",
             "1984",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Gremlins"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Gremlins",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1980s",
+            "Christmas films",
+            "Location: Kingston Falls",
+            "Fictional towns",
+            "Geographical settings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins",
+                "Gremlins franchise",
+                "Film: Gremlins",
+                "1984",
+                "Storyline",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1980s",
+                "Christmas films",
+                "Fictional towns",
+                "Geographical settings"
+            ]
+        }
     },
     {
         "id": "film_15406",
@@ -65,8 +117,36 @@ module.exports = [
             "Film: Gremlins",
             "1984",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Gremlins"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Gremlins",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1980s",
+            "Christmas films",
+            "Character: Pete Fountaine",
+            "Character: Gizmo",
+            "Water",
+            "Mogwai",
+            "Creature reproduction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins",
+                "Gremlins franchise",
+                "Film: Gremlins",
+                "1984",
+                "Storyline",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1980s",
+                "Christmas films",
+                "Character: Gizmo",
+                "Water",
+                "Mogwai",
+                "Creature reproduction"
+            ]
+        }
     },
     {
         "id": "film_15407",
@@ -87,8 +167,34 @@ module.exports = [
             "Film: Gremlins",
             "1984",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Gremlins"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Gremlins",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1980s",
+            "Christmas films",
+            "Character: Stripe",
+            "Swimming pools",
+            "Creature reproduction",
+            "Water"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins",
+                "Gremlins franchise",
+                "Film: Gremlins",
+                "1984",
+                "Storyline",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1980s",
+                "Christmas films",
+                "Character: Stripe",
+                "Creature reproduction",
+                "Water"
+            ]
+        }
     },
     {
         "id": "film_15408",
@@ -109,8 +215,34 @@ module.exports = [
             "Film: Gremlins",
             "1984",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Gremlins"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Gremlins",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1980s",
+            "Christmas films",
+            "Related film: Snow White and the Seven Dwarfs",
+            "Disney",
+            "Film excerpts",
+            "Cinemas"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins",
+                "Gremlins franchise",
+                "Film: Gremlins",
+                "1984",
+                "Storyline",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1980s",
+                "Christmas films",
+                "Disney",
+                "Film excerpts",
+                "Cinemas"
+            ]
+        }
     },
     {
         "id": "film_15409",
@@ -131,7 +263,36 @@ module.exports = [
             "Film: Gremlins",
             "1984",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Gremlins"
+            "Source: https://en.wikipedia.org/wiki/Gremlins",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1980s",
+            "Christmas films",
+            "Character: Mrs Deagle",
+            "Stairlifts",
+            "Windows",
+            "Fictional deaths"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins",
+                "Gremlins franchise",
+                "Film: Gremlins",
+                "1984",
+                "Storyline",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1980s",
+                "Christmas films",
+                "Character: Mrs Deagle",
+                "Stairlifts",
+                "Fictional deaths"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15702"
         ]
     },
     {
@@ -153,8 +314,30 @@ module.exports = [
             "Film: Gremlins",
             "1984",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Gremlins"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Gremlins",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1980s",
+            "Christmas films",
+            "Character: Billy Peltzer",
+            "Actor: Zach Galligan"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins",
+                "Gremlins franchise",
+                "Film: Gremlins",
+                "1984",
+                "Cast",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1980s",
+                "Christmas films",
+                "Character: Billy Peltzer"
+            ]
+        }
     },
     {
         "id": "film_15411",
@@ -175,7 +358,32 @@ module.exports = [
             "Film: Gremlins",
             "1984",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Gremlins"
+            "Source: https://en.wikipedia.org/wiki/Gremlins",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1980s",
+            "Christmas films",
+            "Character: Kate Beringer",
+            "Actor: Phoebe Cates"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins",
+                "Gremlins franchise",
+                "Film: Gremlins",
+                "1984",
+                "Cast",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1980s",
+                "Christmas films",
+                "Character: Kate Beringer"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15700"
         ]
     },
     {
@@ -197,8 +405,30 @@ module.exports = [
             "Film: Gremlins",
             "1984",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Gremlins"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Gremlins",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1980s",
+            "Christmas films",
+            "Character: Murray Futterman",
+            "Actor: Dick Miller"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins",
+                "Gremlins franchise",
+                "Film: Gremlins",
+                "1984",
+                "Cast",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1980s",
+                "Christmas films",
+                "Character: Murray Futterman"
+            ]
+        }
     },
     {
         "id": "film_15413",
@@ -219,8 +449,34 @@ module.exports = [
             "Film: Gremlins",
             "1984",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Gremlins"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Gremlins",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1980s",
+            "Christmas films",
+            "Character: Gizmo",
+            "Actor: Howie Mandel",
+            "Mogwai",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins",
+                "Gremlins franchise",
+                "Film: Gremlins",
+                "1984",
+                "Voice cast",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1980s",
+                "Christmas films",
+                "Character: Gizmo",
+                "Mogwai",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15414",
@@ -241,8 +497,30 @@ module.exports = [
             "Film: Gremlins",
             "1984",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Gremlins"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Gremlins",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1980s",
+            "Christmas films",
+            "Screenwriter: Chris Columbus",
+            "Screenplays"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins",
+                "Gremlins franchise",
+                "Film: Gremlins",
+                "1984",
+                "Production",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1980s",
+                "Christmas films",
+                "Screenplays"
+            ]
+        }
     },
     {
         "id": "film_15415",
@@ -263,7 +541,34 @@ module.exports = [
             "Film: Gremlins",
             "1984",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Gremlins"
+            "Source: https://en.wikipedia.org/wiki/Gremlins",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1980s",
+            "Christmas films",
+            "Effects artist: Chris Walas",
+            "Creature design",
+            "Practical effects"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins",
+                "Gremlins franchise",
+                "Film: Gremlins",
+                "1984",
+                "Production",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1980s",
+                "Christmas films",
+                "Creature design",
+                "Practical effects"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16361"
         ]
     },
     {
@@ -285,7 +590,39 @@ module.exports = [
             "Film: Gremlins",
             "1984",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Gremlins"
+            "Source: https://en.wikipedia.org/wiki/Gremlins",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1980s",
+            "Christmas films",
+            "Composer: Jerry Goldsmith",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins",
+                "Gremlins franchise",
+                "Film: Gremlins",
+                "1984",
+                "Music",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1980s",
+                "Christmas films",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1980s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15708"
         ]
     },
     {
@@ -307,8 +644,33 @@ module.exports = [
             "Film: Gremlins",
             "1984",
             "Awards",
-            "Source: https://www.imdb.com/title/tt0087363/awards/"
-        ]
+            "Source: https://www.imdb.com/title/tt0087363/awards/",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1980s",
+            "Christmas films",
+            "Saturn Awards",
+            "1985",
+            "Best Horror Film",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins",
+                "Gremlins franchise",
+                "Film: Gremlins",
+                "1984",
+                "Awards",
+                "Film",
+                "Fantasy films",
+                "1980s",
+                "Christmas films",
+                "Saturn Awards",
+                "1985",
+                "Award winners"
+            ]
+        }
     },
     {
         "id": "film_15418",
@@ -329,8 +691,32 @@ module.exports = [
             "Film: Gremlins 2: The New Batch",
             "1990",
             "Storyline",
-            "Source: https://catalog.afi.com/Catalog/moviedetails/58529"
-        ]
+            "Source: https://catalog.afi.com/Catalog/moviedetails/58529",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1990s",
+            "Company: Clamp Enterprises",
+            "New York",
+            "Office buildings",
+            "Fictional corporations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins 2: The New Batch",
+                "Gremlins franchise",
+                "Film: Gremlins 2: The New Batch",
+                "1990",
+                "Storyline",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1990s",
+                "New York",
+                "Office buildings",
+                "Fictional corporations"
+            ]
+        }
     },
     {
         "id": "film_15419",
@@ -351,8 +737,32 @@ module.exports = [
             "Film: Gremlins 2: The New Batch",
             "1990",
             "Storyline",
-            "Source: https://catalog.afi.com/Catalog/moviedetails/58529"
-        ]
+            "Source: https://catalog.afi.com/Catalog/moviedetails/58529",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1990s",
+            "Character: Grandpa Fred",
+            "Television presenters",
+            "Fictional television programmes",
+            "Horror shows"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins 2: The New Batch",
+                "Gremlins franchise",
+                "Film: Gremlins 2: The New Batch",
+                "1990",
+                "Storyline",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1990s",
+                "Character: Grandpa Fred",
+                "Television presenters",
+                "Fictional television programmes"
+            ]
+        }
     },
     {
         "id": "film_15420",
@@ -373,8 +783,32 @@ module.exports = [
             "Film: Gremlins 2: The New Batch",
             "1990",
             "Storyline",
-            "Source: https://catalog.afi.com/Catalog/moviedetails/58529"
-        ]
+            "Source: https://catalog.afi.com/Catalog/moviedetails/58529",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1990s",
+            "Character: Billy Peltzer",
+            "Character: Electric Gremlin",
+            "Climax",
+            "Creature defeats"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins 2: The New Batch",
+                "Gremlins franchise",
+                "Film: Gremlins 2: The New Batch",
+                "1990",
+                "Storyline",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1990s",
+                "Character: Billy Peltzer",
+                "Climax",
+                "Creature defeats"
+            ]
+        }
     },
     {
         "id": "film_15421",
@@ -395,8 +829,30 @@ module.exports = [
             "Film: Gremlins 2: The New Batch",
             "1990",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1990s",
+            "Character: Daniel Clamp",
+            "Actor: John Glover",
+            "Businessmen"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins 2: The New Batch",
+                "Gremlins franchise",
+                "Film: Gremlins 2: The New Batch",
+                "1990",
+                "Cast",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1990s",
+                "Character: Daniel Clamp",
+                "Businessmen"
+            ]
+        }
     },
     {
         "id": "film_15422",
@@ -417,8 +873,30 @@ module.exports = [
             "Film: Gremlins 2: The New Batch",
             "1990",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1990s",
+            "Character: Dr Catheter",
+            "Actor: Christopher Lee",
+            "Geneticists"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins 2: The New Batch",
+                "Gremlins franchise",
+                "Film: Gremlins 2: The New Batch",
+                "1990",
+                "Cast",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1990s",
+                "Character: Dr Catheter",
+                "Geneticists"
+            ]
+        }
     },
     {
         "id": "film_15423",
@@ -439,8 +917,30 @@ module.exports = [
             "Film: Gremlins 2: The New Batch",
             "1990",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1990s",
+            "Character: Brain Gremlin",
+            "Actor: Tony Randall",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins 2: The New Batch",
+                "Gremlins franchise",
+                "Film: Gremlins 2: The New Batch",
+                "1990",
+                "Voice cast",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1990s",
+                "Character: Brain Gremlin",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15424",
@@ -461,8 +961,30 @@ module.exports = [
             "Film: Gremlins 2: The New Batch",
             "1990",
             "Cameos",
-            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1990s",
+            "Critic: Leonard Maltin",
+            "Film criticism",
+            "Self appearances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins 2: The New Batch",
+                "Gremlins franchise",
+                "Film: Gremlins 2: The New Batch",
+                "1990",
+                "Cameos",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1990s",
+                "Film criticism",
+                "Self appearances"
+            ]
+        }
     },
     {
         "id": "film_15425",
@@ -483,7 +1005,34 @@ module.exports = [
             "Film: Gremlins 2: The New Batch",
             "1990",
             "Cameos",
-            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
+            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1990s",
+            "Actor: Hulk Hogan",
+            "Wrestlers in films",
+            "Theatrical versions",
+            "Fourth wall"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins 2: The New Batch",
+                "Gremlins franchise",
+                "Film: Gremlins 2: The New Batch",
+                "1990",
+                "Cameos",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1990s",
+                "Wrestlers in films",
+                "Theatrical versions",
+                "Fourth wall"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16359"
         ]
     },
     {
@@ -505,7 +1054,32 @@ module.exports = [
             "Film: Gremlins 2: The New Batch",
             "1990",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
+            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1990s",
+            "Effects artist: Rick Baker",
+            "Creature design",
+            "Special make-up effects"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins 2: The New Batch",
+                "Gremlins franchise",
+                "Film: Gremlins 2: The New Batch",
+                "1990",
+                "Production",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1990s",
+                "Creature design",
+                "Special make-up effects"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16455"
         ]
     },
     {
@@ -527,8 +1101,37 @@ module.exports = [
             "Film: Gremlins 2: The New Batch",
             "1990",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1990s",
+            "Character: Brain Gremlin",
+            "Song: New York, New York",
+            "Musical performances",
+            "Film songs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins 2: The New Batch",
+                "Gremlins franchise",
+                "Film: Gremlins 2: The New Batch",
+                "1990",
+                "Music",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1990s",
+                "Character: Brain Gremlin",
+                "Musical performances",
+                "Film songs"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1990s"
+            ]
+        }
     },
     {
         "id": "film_15699",
@@ -549,8 +1152,34 @@ module.exports = [
             "Film: Gremlins",
             "1984",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Gremlins"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Gremlins",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1980s",
+            "Christmas films",
+            "Mogwai",
+            "Feeding rules",
+            "Midnight",
+            "Creature mythology"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins",
+                "Gremlins franchise",
+                "Film: Gremlins",
+                "1984",
+                "Storyline",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1980s",
+                "Christmas films",
+                "Mogwai",
+                "Feeding rules",
+                "Creature mythology"
+            ]
+        }
     },
     {
         "id": "film_15700",
@@ -571,7 +1200,38 @@ module.exports = [
             "Film: Gremlins",
             "1984",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Gremlins"
+            "Source: https://en.wikipedia.org/wiki/Gremlins",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1980s",
+            "Christmas films",
+            "Character: Kate Beringer",
+            "Family",
+            "Christmas",
+            "Chimneys",
+            "Backstories"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins",
+                "Gremlins franchise",
+                "Film: Gremlins",
+                "1984",
+                "Storyline",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1980s",
+                "Christmas films",
+                "Character: Kate Beringer",
+                "Family",
+                "Christmas",
+                "Backstories"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15411"
         ]
     },
     {
@@ -593,8 +1253,34 @@ module.exports = [
             "Film: Gremlins",
             "1984",
             "Cast",
-            "Source: https://catalog.afi.com/Film/68263-GREMLINS"
-        ]
+            "Source: https://catalog.afi.com/Film/68263-GREMLINS",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1980s",
+            "Christmas films",
+            "Character: Randall Peltzer",
+            "Actor: Hoyt Axton",
+            "Inventors",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins",
+                "Gremlins franchise",
+                "Film: Gremlins",
+                "1984",
+                "Cast",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1980s",
+                "Christmas films",
+                "Character: Randall Peltzer",
+                "Inventors",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_15702",
@@ -615,7 +1301,33 @@ module.exports = [
             "Film: Gremlins",
             "1984",
             "Cast",
-            "Source: https://catalog.afi.com/Film/68263-GREMLINS"
+            "Source: https://catalog.afi.com/Film/68263-GREMLINS",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1980s",
+            "Christmas films",
+            "Character: Mrs Deagle",
+            "Actor: Polly Holliday"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins",
+                "Gremlins franchise",
+                "Film: Gremlins",
+                "1984",
+                "Cast",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1980s",
+                "Christmas films",
+                "Character: Mrs Deagle"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15409",
+            "film_16362"
         ]
     },
     {
@@ -637,8 +1349,36 @@ module.exports = [
             "Film: Gremlins",
             "1984",
             "Filming locations",
-            "Source: https://catalog.afi.com/Film/68263-GREMLINS"
-        ]
+            "Source: https://catalog.afi.com/Film/68263-GREMLINS",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1980s",
+            "Christmas films",
+            "Universal Studios",
+            "Hollywood",
+            "California",
+            "United States",
+            "Studio backlots"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins",
+                "Gremlins franchise",
+                "Film: Gremlins",
+                "1984",
+                "Filming locations",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1980s",
+                "Christmas films",
+                "Hollywood",
+                "California",
+                "United States",
+                "Studio backlots"
+            ]
+        }
     },
     {
         "id": "film_15704",
@@ -659,8 +1399,32 @@ module.exports = [
             "Film: Gremlins 2: The New Batch",
             "1990",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1990s",
+            "Character: Gizmo",
+            "Related character: Rambo",
+            "Film references",
+            "Action hero parodies"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins 2: The New Batch",
+                "Gremlins franchise",
+                "Film: Gremlins 2: The New Batch",
+                "1990",
+                "Storyline",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1990s",
+                "Character: Gizmo",
+                "Film references",
+                "Action hero parodies"
+            ]
+        }
     },
     {
         "id": "film_15705",
@@ -681,8 +1445,30 @@ module.exports = [
             "Film: Gremlins 2: The New Batch",
             "1990",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1990s",
+            "Character: Marla Bloodstone",
+            "Actor: Haviland Morris",
+            "Workplace"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins 2: The New Batch",
+                "Gremlins franchise",
+                "Film: Gremlins 2: The New Batch",
+                "1990",
+                "Cast",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1990s",
+                "Character: Marla Bloodstone",
+                "Workplace"
+            ]
+        }
     },
     {
         "id": "film_15706",
@@ -703,8 +1489,30 @@ module.exports = [
             "Film: Gremlins 2: The New Batch",
             "1990",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1990s",
+            "Character: Forster",
+            "Actor: Robert Picardo",
+            "Security chiefs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins 2: The New Batch",
+                "Gremlins franchise",
+                "Film: Gremlins 2: The New Batch",
+                "1990",
+                "Cast",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1990s",
+                "Character: Forster",
+                "Security chiefs"
+            ]
+        }
     },
     {
         "id": "film_15707",
@@ -725,8 +1533,30 @@ module.exports = [
             "Film: Gremlins 2: The New Batch",
             "1990",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1990s",
+            "Character: Grandpa Fred",
+            "Actor: Robert Prosky",
+            "Television presenters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins 2: The New Batch",
+                "Gremlins franchise",
+                "Film: Gremlins 2: The New Batch",
+                "1990",
+                "Cast",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1990s",
+                "Character: Grandpa Fred",
+                "Television presenters"
+            ]
+        }
     },
     {
         "id": "film_15708",
@@ -747,7 +1577,299 @@ module.exports = [
             "Film: Gremlins 2: The New Batch",
             "1990",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
+            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1990s",
+            "Composer: Jerry Goldsmith",
+            "Film scores",
+            "Soundtracks",
+            "Returning crew"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins 2: The New Batch",
+                "Gremlins franchise",
+                "Film: Gremlins 2: The New Batch",
+                "1990",
+                "Music",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1990s",
+                "Film scores",
+                "Soundtracks",
+                "Returning crew"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1990s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15416"
+        ]
+    },
+    {
+        "id": "film_16359",
+        "question": "Which John Wayne western supplies the footage that replaces Hulk Hogan’s appearance in the VHS version of Gremlins 2: The New Batch?",
+        "answers": [
+            "Rio Lobo",
+            "Chisum",
+            "The Cowboys",
+            "Big Jake"
+        ],
+        "correctAnswer": "Chisum",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Gremlins 2: The New Batch",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins 2: The New Batch",
+            "1990",
+            "Home video",
+            "Source: https://www.gremlns.com/out-of-ammo-john-wayne-gremlin/",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1990s",
+            "Actor: John Wayne",
+            "Actor: Hulk Hogan",
+            "Related film: Chisum",
+            "Westerns",
+            "Film excerpts",
+            "VHS",
+            "Alternate versions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins 2: The New Batch",
+                "Gremlins franchise",
+                "Film: Gremlins 2: The New Batch",
+                "1990",
+                "Home video",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1990s",
+                "Actor: John Wayne",
+                "Actor: Hulk Hogan",
+                "Westerns",
+                "Film excerpts",
+                "VHS",
+                "Alternate versions"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15425"
+        ]
+    },
+    {
+        "id": "film_16360",
+        "question": "What piece of home-video equipment do the Gremlins appear to tamper with in the alternate VHS sequence in Gremlins 2: The New Batch?",
+        "answers": [
+            "A laserdisc player",
+            "A video cassette recorder",
+            "A satellite receiver",
+            "A DVD player"
+        ],
+        "correctAnswer": "A video cassette recorder",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Gremlins 2: The New Batch",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins 2: The New Batch",
+            "1990",
+            "Home video",
+            "Source: https://www.gremlns.com/out-of-ammo-john-wayne-gremlin/",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1990s",
+            "Video cassette recorders",
+            "VHS",
+            "Alternate versions",
+            "Fourth wall"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins 2: The New Batch",
+                "Gremlins franchise",
+                "Film: Gremlins 2: The New Batch",
+                "1990",
+                "Home video",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1990s",
+                "VHS",
+                "Alternate versions",
+                "Fourth wall"
+            ]
+        }
+    },
+    {
+        "id": "film_16361",
+        "question": "Which craft category did Chris Walas win for his work on Gremlins at the 1985 Saturn Awards?",
+        "answers": [
+            "Best Make-up",
+            "Best Special Effects",
+            "Best Costume Design",
+            "Best Music"
+        ],
+        "correctAnswer": "Best Special Effects",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Gremlins",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins",
+            "1984",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/Gremlins#Accolades",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1980s",
+            "Christmas films",
+            "Effects artist: Chris Walas",
+            "Saturn Awards",
+            "1985",
+            "Best Special Effects",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins",
+                "Gremlins franchise",
+                "Film: Gremlins",
+                "1984",
+                "Awards",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1980s",
+                "Christmas films",
+                "Effects artist: Chris Walas",
+                "Saturn Awards",
+                "1985",
+                "Award winners"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16455",
+            "film_15415"
+        ]
+    },
+    {
+        "id": "film_16362",
+        "question": "Which Saturn Award did Polly Holliday win for her performance in Gremlins?",
+        "answers": [
+            "Best Younger Actor",
+            "Best Supporting Actress",
+            "Best Actress",
+            "Best Make-up"
+        ],
+        "correctAnswer": "Best Supporting Actress",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Gremlins",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins",
+            "1984",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/Gremlins#Accolades",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1980s",
+            "Christmas films",
+            "Actor: Polly Holliday",
+            "Saturn Awards",
+            "Best Supporting Actress",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins",
+                "Gremlins franchise",
+                "Film: Gremlins",
+                "1984",
+                "Awards",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1980s",
+                "Christmas films",
+                "Actor: Polly Holliday",
+                "Saturn Awards",
+                "Award winners"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15702"
+        ]
+    },
+    {
+        "id": "film_16455",
+        "question": "In which Saturn Award category were Rick Baker, Ken Pepiot and Dennis Michelson nominated for Gremlins 2: The New Batch?",
+        "answers": [
+            "Best Music",
+            "Best Make-up",
+            "Best Production Design",
+            "Best Special Effects"
+        ],
+        "correctAnswer": "Best Special Effects",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Gremlins 2: The New Batch",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins 2: The New Batch",
+            "1990",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Special_Effects",
+            "Film",
+            "Horror comedy",
+            "Fantasy films",
+            "1990s",
+            "Effects artist: Rick Baker",
+            "Effects artist: Ken Pepiot",
+            "Effects artist: Dennis Michelson",
+            "Saturn Awards",
+            "Best Special Effects",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Gremlins 2: The New Batch",
+                "Gremlins franchise",
+                "Film: Gremlins 2: The New Batch",
+                "1990",
+                "Awards",
+                "Film",
+                "Horror comedy",
+                "Fantasy films",
+                "1990s",
+                "Effects artist: Rick Baker",
+                "Effects artist: Ken Pepiot",
+                "Effects artist: Dennis Michelson",
+                "Saturn Awards",
+                "Nominations"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15426",
+            "film_16361"
         ]
     }
 ];
