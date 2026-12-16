@@ -21,8 +21,38 @@ module.exports = [
             "Film: Downton Abbey (2019 film)",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2010s",
+            "Related TV programme: Downton Abbey",
+            "Family: Crawley",
+            "Character: King George V",
+            "Character: Queen Mary",
+            "Yorkshire",
+            "Royal visits",
+            "Fictionalised royalty"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey (2019 film)",
+                "2019",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2010s",
+                "Family: Crawley",
+                "Character: King George V",
+                "Character: Queen Mary",
+                "Yorkshire",
+                "Royal visits",
+                "Fictionalised royalty"
+            ]
+        }
     },
     {
         "id": "film_14261",
@@ -43,8 +73,34 @@ module.exports = [
             "Film: Downton Abbey (2019 film)",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2010s",
+            "Related TV programme: Downton Abbey",
+            "Character: Lady Mary",
+            "Character: Charles Carson",
+            "Butlers",
+            "Royal visits"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey (2019 film)",
+                "2019",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2010s",
+                "Character: Lady Mary",
+                "Character: Charles Carson",
+                "Butlers",
+                "Royal visits"
+            ]
+        }
     },
     {
         "id": "film_14262",
@@ -65,8 +121,36 @@ module.exports = [
             "Film: Downton Abbey (2019 film)",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2010s",
+            "Related TV programme: Downton Abbey",
+            "Character: Andy Parker",
+            "Character: Daisy",
+            "Jealousy",
+            "Relationships",
+            "Royal visits"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey (2019 film)",
+                "2019",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2010s",
+                "Character: Andy Parker",
+                "Character: Daisy",
+                "Jealousy",
+                "Relationships",
+                "Royal visits"
+            ]
+        }
     },
     {
         "id": "film_14263",
@@ -87,8 +171,33 @@ module.exports = [
             "Film: Downton Abbey (2019 film)",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2010s",
+            "Related TV programme: Downton Abbey",
+            "Character: Major Chetwode",
+            "Character: King George V",
+            "Royal parade",
+            "Fictional assassination plot"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey (2019 film)",
+                "2019",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2010s",
+                "Character: King George V",
+                "Royal parade",
+                "Fictional assassination plot"
+            ]
+        }
     },
     {
         "id": "film_14264",
@@ -109,8 +218,33 @@ module.exports = [
             "Film: Downton Abbey (2019 film)",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2010s",
+            "Related TV programme: Downton Abbey",
+            "Character: Tom Branson",
+            "Character: Princess Mary",
+            "Fictionalised royalty",
+            "Royal visits"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey (2019 film)",
+                "2019",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2010s",
+                "Character: Tom Branson",
+                "Fictionalised royalty",
+                "Royal visits"
+            ]
+        }
     },
     {
         "id": "film_14265",
@@ -131,8 +265,34 @@ module.exports = [
             "Film: Downton Abbey (2019 film)",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2010s",
+            "Related TV programme: Downton Abbey",
+            "Character: Maud Bagshaw",
+            "Character: Lucy Smith",
+            "Family revelations",
+            "Ladies’ maids"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey (2019 film)",
+                "2019",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2010s",
+                "Character: Maud Bagshaw",
+                "Character: Lucy Smith",
+                "Family revelations",
+                "Ladies’ maids"
+            ]
+        }
     },
     {
         "id": "film_14266",
@@ -153,8 +313,31 @@ module.exports = [
             "Film: Downton Abbey (2019 film)",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2010s",
+            "Related TV programme: Downton Abbey",
+            "Character: Miss Lawton",
+            "Royal household",
+            "Theft"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey (2019 film)",
+                "2019",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2010s",
+                "Royal household",
+                "Theft"
+            ]
+        }
     },
     {
         "id": "film_14267",
@@ -175,8 +358,34 @@ module.exports = [
             "Film: Downton Abbey (2019 film)",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2010s",
+            "Related TV programme: Downton Abbey",
+            "Character: Joseph Molesley",
+            "Royal protocol",
+            "Household staff",
+            "Royal dinners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey (2019 film)",
+                "2019",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2010s",
+                "Character: Joseph Molesley",
+                "Royal protocol",
+                "Household staff",
+                "Royal dinners"
+            ]
+        }
     },
     {
         "id": "film_14268",
@@ -197,8 +406,35 @@ module.exports = [
             "Film: Downton Abbey (2019 film)",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2010s",
+            "Related TV programme: Downton Abbey",
+            "Character: Richard Ellis",
+            "Character: Thomas Barrow",
+            "Royal household",
+            "Valets",
+            "Custody"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey (2019 film)",
+                "2019",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2010s",
+                "Character: Thomas Barrow",
+                "Royal household",
+                "Valets",
+                "Custody"
+            ]
+        }
     },
     {
         "id": "film_14269",
@@ -219,8 +455,33 @@ module.exports = [
             "Film: Downton Abbey (2019 film)",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2010s",
+            "Related TV programme: Downton Abbey",
+            "Harewood House",
+            "Yorkshire",
+            "Balls",
+            "Royal visits"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey (2019 film)",
+                "2019",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2010s",
+                "Yorkshire",
+                "Balls",
+                "Royal visits"
+            ]
+        }
     },
     {
         "id": "film_14270",
@@ -241,8 +502,36 @@ module.exports = [
             "Film: Downton Abbey (2019 film)",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2010s",
+            "Related TV programme: Downton Abbey",
+            "Character: Bertie Pelham",
+            "Character: Lady Edith",
+            "Prince of Wales",
+            "Pregnancy",
+            "Royal tours"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey (2019 film)",
+                "2019",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2010s",
+                "Character: Bertie Pelham",
+                "Character: Lady Edith",
+                "Prince of Wales",
+                "Pregnancy",
+                "Royal tours"
+            ]
+        }
     },
     {
         "id": "film_14271",
@@ -262,9 +551,32 @@ module.exports = [
             "Downton Abbey franchise",
             "Film: Downton Abbey (2019 film)",
             "2019",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)",
+            "Cast",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2010s",
+            "Related TV programme: Downton Abbey",
+            "Character: Maud Bagshaw",
+            "Actor: Imelda Staunton",
+            "Ladies-in-waiting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey (2019 film)",
+                "2019",
+                "Cast",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2010s",
+                "Character: Maud Bagshaw",
+                "Ladies-in-waiting"
+            ]
+        }
     },
     {
         "id": "film_14272",
@@ -284,9 +596,32 @@ module.exports = [
             "Downton Abbey franchise",
             "Film: Downton Abbey (2019 film)",
             "2019",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)",
+            "Cast",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2010s",
+            "Related TV programme: Downton Abbey",
+            "Character: King George V",
+            "Actor: Simon Jones",
+            "Fictionalised royalty"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey (2019 film)",
+                "2019",
+                "Cast",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2010s",
+                "Character: King George V",
+                "Fictionalised royalty"
+            ]
+        }
     },
     {
         "id": "film_14273",
@@ -307,8 +642,29 @@ module.exports = [
             "Film: Downton Abbey (2019 film)",
             "2019",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2010s",
+            "Related TV programme: Downton Abbey",
+            "Director: Michael Engler",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey (2019 film)",
+                "2019",
+                "Production",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2010s",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_14274",
@@ -329,7 +685,38 @@ module.exports = [
             "Film: Downton Abbey (2019 film)",
             "2019",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)"
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2010s",
+            "Related TV programme: Downton Abbey",
+            "Composer: John Lunn",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey (2019 film)",
+                "2019",
+                "Music",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2010s",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14827"
         ]
     },
     {
@@ -351,8 +738,34 @@ module.exports = [
             "Film: Downton Abbey: A New Era",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Character: Tom Branson",
+            "Character: Lucy Smith",
+            "Weddings",
+            "Opening scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: A New Era",
+                "2022",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Character: Tom Branson",
+                "Character: Lucy Smith",
+                "Weddings",
+                "Opening scenes"
+            ]
+        }
     },
     {
         "id": "film_14276",
@@ -373,8 +786,36 @@ module.exports = [
             "Film: Downton Abbey: A New Era",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Character: Violet Crawley",
+            "Character: Sybbie Branson",
+            "France",
+            "Villas",
+            "Inheritance"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: A New Era",
+                "2022",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Character: Violet Crawley",
+                "Character: Sybbie Branson",
+                "France",
+                "Villas",
+                "Inheritance"
+            ]
+        }
     },
     {
         "id": "film_14277",
@@ -395,8 +836,31 @@ module.exports = [
             "Film: Downton Abbey: A New Era",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Fictional film: The Gambler",
+            "Film production",
+            "Films within films"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: A New Era",
+                "2022",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Film production",
+                "Films within films"
+            ]
+        }
     },
     {
         "id": "film_14278",
@@ -417,8 +881,34 @@ module.exports = [
             "Film: Downton Abbey: A New Era",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Character: Lady Mary",
+            "Roof repairs",
+            "Estate finances",
+            "Film production"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: A New Era",
+                "2022",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Character: Lady Mary",
+                "Roof repairs",
+                "Estate finances",
+                "Film production"
+            ]
+        }
     },
     {
         "id": "film_14279",
@@ -439,8 +929,35 @@ module.exports = [
             "Film: Downton Abbey: A New Era",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Character: Lady Mary",
+            "Character: Myrna Dalgleish",
+            "Dubbing",
+            "Talking pictures",
+            "Film production"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: A New Era",
+                "2022",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Character: Myrna Dalgleish",
+                "Dubbing",
+                "Talking pictures",
+                "Film production"
+            ]
+        }
     },
     {
         "id": "film_14280",
@@ -461,8 +978,35 @@ module.exports = [
             "Film: Downton Abbey: A New Era",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Character: Joseph Molesley",
+            "Lip-reading",
+            "Silent films",
+            "Dialogue",
+            "Talking pictures"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: A New Era",
+                "2022",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Character: Joseph Molesley",
+                "Silent films",
+                "Dialogue",
+                "Talking pictures"
+            ]
+        }
     },
     {
         "id": "film_14281",
@@ -483,8 +1027,35 @@ module.exports = [
             "Film: Downton Abbey: A New Era",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Character: Guy Dexter",
+            "Character: Thomas Barrow",
+            "Hollywood",
+            "Employment",
+            "Relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: A New Era",
+                "2022",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Character: Thomas Barrow",
+                "Hollywood",
+                "Employment",
+                "Relationships"
+            ]
+        }
     },
     {
         "id": "film_14282",
@@ -505,8 +1076,31 @@ module.exports = [
             "Film: Downton Abbey: A New Era",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Character: Cora Crawley",
+            "Pernicious anaemia",
+            "Medical diagnoses"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: A New Era",
+                "2022",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Character: Cora Crawley",
+                "Medical diagnoses"
+            ]
+        }
     },
     {
         "id": "film_14283",
@@ -527,8 +1121,34 @@ module.exports = [
             "Film: Downton Abbey: A New Era",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Household staff",
+            "Film extras",
+            "Film production",
+            "Labour disputes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: A New Era",
+                "2022",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Household staff",
+                "Film extras",
+                "Film production",
+                "Labour disputes"
+            ]
+        }
     },
     {
         "id": "film_14284",
@@ -549,8 +1169,34 @@ module.exports = [
             "Film: Downton Abbey: A New Era",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Character: Joseph Molesley",
+            "Character: Phyllis Baxter",
+            "Engagements",
+            "Microphones"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: A New Era",
+                "2022",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Character: Joseph Molesley",
+                "Character: Phyllis Baxter",
+                "Engagements",
+                "Microphones"
+            ]
+        }
     },
     {
         "id": "film_14285",
@@ -570,9 +1216,32 @@ module.exports = [
             "Downton Abbey franchise",
             "Film: Downton Abbey: A New Era",
             "2022",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era",
+            "Cast",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Character: Myrna Dalgleish",
+            "Actor: Laura Haddock",
+            "Fictional film stars"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: A New Era",
+                "2022",
+                "Cast",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Character: Myrna Dalgleish",
+                "Fictional film stars"
+            ]
+        }
     },
     {
         "id": "film_14286",
@@ -592,9 +1261,32 @@ module.exports = [
             "Downton Abbey franchise",
             "Film: Downton Abbey: A New Era",
             "2022",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era",
+            "Cast",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Character: Jack Barber",
+            "Actor: Hugh Dancy",
+            "Fictional film directors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: A New Era",
+                "2022",
+                "Cast",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Character: Jack Barber",
+                "Fictional film directors"
+            ]
+        }
     },
     {
         "id": "film_14287",
@@ -615,8 +1307,29 @@ module.exports = [
             "Film: Downton Abbey: A New Era",
             "2022",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Director: Simon Curtis",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: A New Era",
+                "2022",
+                "Production",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_14288",
@@ -637,8 +1350,36 @@ module.exports = [
             "Film: Downton Abbey: The Grand Finale",
             "2025",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Character: Lady Mary",
+            "Character: Lady Petersfield",
+            "Divorce",
+            "Balls",
+            "Social conventions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: The Grand Finale",
+                "2025",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Character: Lady Mary",
+                "Character: Lady Petersfield",
+                "Divorce",
+                "Balls",
+                "Social conventions"
+            ]
+        }
     },
     {
         "id": "film_14289",
@@ -659,8 +1400,34 @@ module.exports = [
             "Film: Downton Abbey: The Grand Finale",
             "2025",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Character: Cora Crawley",
+            "Character: Harold Levinson",
+            "Family",
+            "United States"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: The Grand Finale",
+                "2025",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Character: Cora Crawley",
+                "Character: Harold Levinson",
+                "Family",
+                "United States"
+            ]
+        }
     },
     {
         "id": "film_14290",
@@ -681,8 +1448,33 @@ module.exports = [
             "Film: Downton Abbey: The Grand Finale",
             "2025",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Character: Lady Mary",
+            "Location: Grantham House",
+            "Estate finances",
+            "Property sales"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: The Grand Finale",
+                "2025",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Character: Lady Mary",
+                "Estate finances",
+                "Property sales"
+            ]
+        }
     },
     {
         "id": "film_14291",
@@ -703,8 +1495,33 @@ module.exports = [
             "Film: Downton Abbey: The Grand Finale",
             "2025",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Character: Tom Branson",
+            "Character: Gus Sambrook",
+            "Royal Ascot",
+            "Horse racing"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: The Grand Finale",
+                "2025",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Character: Tom Branson",
+                "Character: Gus Sambrook",
+                "Horse racing"
+            ]
+        }
     },
     {
         "id": "film_14292",
@@ -725,8 +1542,32 @@ module.exports = [
             "Film: Downton Abbey: The Grand Finale",
             "2025",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Character: Lady Edith",
+            "Character: Gus Sambrook",
+            "Confrontations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: The Grand Finale",
+                "2025",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Character: Lady Edith",
+                "Character: Gus Sambrook",
+                "Confrontations"
+            ]
+        }
     },
     {
         "id": "film_14293",
@@ -747,7 +1588,42 @@ module.exports = [
             "Film: Downton Abbey: The Grand Finale",
             "2025",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale"
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Character: Joseph Molesley",
+            "Character: Noël Coward",
+            "Play: Private Lives",
+            "Theatre",
+            "Fictionalised playwrights"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: The Grand Finale",
+                "2025",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Character: Joseph Molesley",
+                "Character: Noël Coward",
+                "Theatre",
+                "Fictionalised playwrights"
+            ],
+            "Literature": [
+                "Theatre",
+                "Plays",
+                "Playwrights"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14823"
         ]
     },
     {
@@ -769,8 +1645,35 @@ module.exports = [
             "Film: Downton Abbey: The Grand Finale",
             "2025",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Character: Daisy Parker",
+            "Character: Mrs Patmore",
+            "Cooks",
+            "Retirement",
+            "Household staff"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: The Grand Finale",
+                "2025",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Character: Mrs Patmore",
+                "Cooks",
+                "Retirement",
+                "Household staff"
+            ]
+        }
     },
     {
         "id": "film_14295",
@@ -791,8 +1694,33 @@ module.exports = [
             "Film: Downton Abbey: The Grand Finale",
             "2025",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Character: Lady Mary",
+            "Character: Mr Mason",
+            "County fairs",
+            "Prizes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: The Grand Finale",
+                "2025",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Character: Lady Mary",
+                "County fairs",
+                "Prizes"
+            ]
+        }
     },
     {
         "id": "film_14296",
@@ -813,8 +1741,36 @@ module.exports = [
             "Film: Downton Abbey: The Grand Finale",
             "2025",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Character: Robert Crawley",
+            "Character: Cora Crawley",
+            "Character: Lady Mary",
+            "Location: Dower House",
+            "Estate succession"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: The Grand Finale",
+                "2025",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Character: Robert Crawley",
+                "Character: Cora Crawley",
+                "Character: Lady Mary",
+                "Location: Dower House",
+                "Estate succession"
+            ]
+        }
     },
     {
         "id": "film_14297",
@@ -834,9 +1790,32 @@ module.exports = [
             "Downton Abbey franchise",
             "Film: Downton Abbey: The Grand Finale",
             "2025",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale",
+            "Cast",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Character: Gus Sambrook",
+            "Actor: Alessandro Nivola",
+            "Financial advisers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: The Grand Finale",
+                "2025",
+                "Cast",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Character: Gus Sambrook",
+                "Financial advisers"
+            ]
+        }
     },
     {
         "id": "film_14298",
@@ -856,9 +1835,32 @@ module.exports = [
             "Downton Abbey franchise",
             "Film: Downton Abbey: The Grand Finale",
             "2025",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale",
+            "Cast",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Character: Noël Coward",
+            "Actor: Arty Froushan",
+            "Fictionalised playwrights"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: The Grand Finale",
+                "2025",
+                "Cast",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Character: Noël Coward",
+                "Fictionalised playwrights"
+            ]
+        }
     },
     {
         "id": "film_14299",
@@ -879,8 +1881,29 @@ module.exports = [
             "Film: Downton Abbey: The Grand Finale",
             "2025",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Screenwriter: Julian Fellowes",
+            "Screenplays"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: The Grand Finale",
+                "2025",
+                "Production",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Screenplays"
+            ]
+        }
     },
     {
         "id": "film_14812",
@@ -901,8 +1924,34 @@ module.exports = [
             "Film: Downton Abbey (2019 film)",
             "2019",
             "Storyline",
-            "Source: https://www.cinemart.cz/wp-content/uploads/2019/08/DOWNTON-ABBEY-Press-Notes-UPI.pdf"
-        ]
+            "Source: https://www.cinemart.cz/wp-content/uploads/2019/08/DOWNTON-ABBEY-Press-Notes-UPI.pdf",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2010s",
+            "Related TV programme: Downton Abbey",
+            "Character: Andy Parker",
+            "Footmen",
+            "Royal correspondence",
+            "Opening scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey (2019 film)",
+                "2019",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2010s",
+                "Character: Andy Parker",
+                "Footmen",
+                "Royal correspondence",
+                "Opening scenes"
+            ]
+        }
     },
     {
         "id": "film_14813",
@@ -923,8 +1972,36 @@ module.exports = [
             "Film: Downton Abbey (2019 film)",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2010s",
+            "Related TV programme: Downton Abbey",
+            "Character: Violet Crawley",
+            "Character: Lady Mary",
+            "Illness",
+            "Balls",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey (2019 film)",
+                "2019",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2010s",
+                "Character: Violet Crawley",
+                "Character: Lady Mary",
+                "Illness",
+                "Balls",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_14814",
@@ -945,8 +2022,31 @@ module.exports = [
             "Film: Downton Abbey (2019 film)",
             "2019",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2010s",
+            "Related TV programme: Downton Abbey",
+            "Character: Queen Mary",
+            "Actor: Geraldine James",
+            "Fictionalised royalty"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey (2019 film)",
+                "2019",
+                "Cast",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2010s",
+                "Character: Queen Mary",
+                "Fictionalised royalty"
+            ]
+        }
     },
     {
         "id": "film_14815",
@@ -967,8 +2067,33 @@ module.exports = [
             "Film: Downton Abbey (2019 film)",
             "2019",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2010s",
+            "Related TV programme: Downton Abbey",
+            "Character: Lucy Smith",
+            "Character: Maud Bagshaw",
+            "Actor: Tuppence Middleton",
+            "Ladies’ maids"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey (2019 film)",
+                "2019",
+                "Cast",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2010s",
+                "Character: Lucy Smith",
+                "Character: Maud Bagshaw",
+                "Ladies’ maids"
+            ]
+        }
     },
     {
         "id": "film_14816",
@@ -989,8 +2114,31 @@ module.exports = [
             "Film: Downton Abbey (2019 film)",
             "2019",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2010s",
+            "Related TV programme: Downton Abbey",
+            "Character: Richard Ellis",
+            "Actor: Max Brown",
+            "Royal valets"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey (2019 film)",
+                "2019",
+                "Cast",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2010s",
+                "Character: Richard Ellis",
+                "Royal valets"
+            ]
+        }
     },
     {
         "id": "film_14817",
@@ -1011,8 +2159,33 @@ module.exports = [
             "Film: Downton Abbey (2019 film)",
             "2019",
             "Awards",
-            "Source: https://www.imdb.com/title/tt6398184/awards/"
-        ]
+            "Source: https://www.imdb.com/title/tt6398184/awards/",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2010s",
+            "Related TV programme: Downton Abbey",
+            "Costume designer: Anna Mary Scott Robbins",
+            "Critics Choice Awards",
+            "Costume design",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey (2019 film)",
+                "2019",
+                "Awards",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2010s",
+                "Costume designer: Anna Mary Scott Robbins",
+                "Critics Choice Awards",
+                "Nominations"
+            ]
+        }
     },
     {
         "id": "film_14818",
@@ -1033,8 +2206,34 @@ module.exports = [
             "Film: Downton Abbey: A New Era",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Character: Robert Crawley",
+            "Character: Marquis de Montmirail",
+            "Family",
+            "Paternity"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: A New Era",
+                "2022",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Character: Robert Crawley",
+                "Character: Marquis de Montmirail",
+                "Family",
+                "Paternity"
+            ]
+        }
     },
     {
         "id": "film_14819",
@@ -1055,8 +2254,31 @@ module.exports = [
             "Film: Downton Abbey: A New Era",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Character: Marquis de Montmirail",
+            "France",
+            "Villas"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: A New Era",
+                "2022",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Character: Marquis de Montmirail",
+                "Villas"
+            ]
+        }
     },
     {
         "id": "film_14820",
@@ -1077,8 +2299,31 @@ module.exports = [
             "Film: Downton Abbey: A New Era",
             "2022",
             "Cast",
-            "Source: https://www.rottentomatoes.com/m/downton_abbey_a_new_era/cast-and-crew"
-        ]
+            "Source: https://www.rottentomatoes.com/m/downton_abbey_a_new_era/cast-and-crew",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Character: Guy Dexter",
+            "Actor: Dominic West",
+            "Fictional film stars"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: A New Era",
+                "2022",
+                "Cast",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Character: Guy Dexter",
+                "Fictional film stars"
+            ]
+        }
     },
     {
         "id": "film_14821",
@@ -1099,8 +2344,29 @@ module.exports = [
             "Film: Downton Abbey: A New Era",
             "2022",
             "Cast",
-            "Source: https://www.rottentomatoes.com/m/downton_abbey_a_new_era/cast-and-crew"
-        ]
+            "Source: https://www.rottentomatoes.com/m/downton_abbey_a_new_era/cast-and-crew",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Character: Madame de Montmirail",
+            "Actor: Nathalie Baye"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: A New Era",
+                "2022",
+                "Cast",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Character: Madame de Montmirail"
+            ]
+        }
     },
     {
         "id": "film_14822",
@@ -1121,8 +2387,31 @@ module.exports = [
             "Film: Downton Abbey: A New Era",
             "2022",
             "Filming locations",
-            "Source: https://www.imdb.com/title/tt11703710/locations/"
-        ]
+            "Source: https://www.imdb.com/title/tt11703710/locations/",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Villa Rocabella",
+            "French Riviera",
+            "France"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: A New Era",
+                "2022",
+                "Filming locations",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "French Riviera",
+                "France"
+            ]
+        }
     },
     {
         "id": "film_14823",
@@ -1143,7 +2432,37 @@ module.exports = [
             "Film: Downton Abbey: The Grand Finale",
             "2025",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale"
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Character: Noël Coward",
+            "Character: Guy Dexter",
+            "London",
+            "Theatre",
+            "Opening scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: The Grand Finale",
+                "2025",
+                "Storyline",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Character: Guy Dexter",
+                "London",
+                "Theatre",
+                "Opening scenes"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14293"
         ]
     },
     {
@@ -1165,8 +2484,33 @@ module.exports = [
             "Film: Downton Abbey: The Grand Finale",
             "2025",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Character: Harold Levinson",
+            "Character: Cora Crawley",
+            "Actor: Paul Giamatti",
+            "Returning cast"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: The Grand Finale",
+                "2025",
+                "Cast",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Character: Harold Levinson",
+                "Character: Cora Crawley",
+                "Returning cast"
+            ]
+        }
     },
     {
         "id": "film_14825",
@@ -1187,8 +2531,29 @@ module.exports = [
             "Film: Downton Abbey: The Grand Finale",
             "2025",
             "Cast",
-            "Source: https://www.focusfeatures.com/downton-abbey-the-grand-finale"
-        ]
+            "Source: https://www.focusfeatures.com/downton-abbey-the-grand-finale",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Character: Lady Petersfield",
+            "Actor: Joely Richardson"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: The Grand Finale",
+                "2025",
+                "Cast",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Character: Lady Petersfield"
+            ]
+        }
     },
     {
         "id": "film_14826",
@@ -1209,8 +2574,35 @@ module.exports = [
             "Film: Downton Abbey: The Grand Finale",
             "2025",
             "Filming locations",
-            "Source: https://www.radiotimes.com/movies/downton-abbey-clip-royal-ascot-exclusive-newsupdate/"
-        ]
+            "Source: https://www.radiotimes.com/movies/downton-abbey-clip-royal-ascot-exclusive-newsupdate/",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Ripon Racecourse",
+            "North Yorkshire",
+            "England",
+            "United Kingdom",
+            "Royal Ascot"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: The Grand Finale",
+                "2025",
+                "Filming locations",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "North Yorkshire",
+                "England",
+                "United Kingdom",
+                "Royal Ascot"
+            ]
+        }
     },
     {
         "id": "film_14827",
@@ -1231,7 +2623,38 @@ module.exports = [
             "Film: Downton Abbey: The Grand Finale",
             "2025",
             "Music",
-            "Source: https://filmmusicreporter.com/2025/08/04/downton-abbey-the-grand-finale-soundtrack-album-details/"
+            "Source: https://filmmusicreporter.com/2025/08/04/downton-abbey-the-grand-finale-soundtrack-album-details/",
+            "Film",
+            "Period dramas",
+            "Historical drama films",
+            "2020s",
+            "Related TV programme: Downton Abbey",
+            "Composer: John Lunn",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Downton Abbey",
+                "Downton Abbey franchise",
+                "Film: Downton Abbey: The Grand Finale",
+                "2025",
+                "Music",
+                "Film",
+                "Period dramas",
+                "Historical drama films",
+                "2020s",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2020s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14274"
         ]
     }
 ];
