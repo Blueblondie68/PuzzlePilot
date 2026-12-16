@@ -21,8 +21,32 @@ module.exports = [
             "Film: Crocodile Dundee",
             "1986",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Character: Mick Dundee",
+            "Character: Sue Charlton",
+            "Location: Walkabout Creek",
+            "Australia",
+            "First meetings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee",
+                "1986",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Character: Mick Dundee",
+                "Character: Sue Charlton",
+                "Australia",
+                "First meetings"
+            ]
+        }
     },
     {
         "id": "film_13977",
@@ -43,8 +67,30 @@ module.exports = [
             "Film: Crocodile Dundee",
             "1986",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Character: Sue Charlton",
+            "Newspaper: Newsday",
+            "Journalism",
+            "New York"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee",
+                "1986",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Character: Sue Charlton",
+                "Journalism",
+                "New York"
+            ]
+        }
     },
     {
         "id": "film_13978",
@@ -65,8 +111,30 @@ module.exports = [
             "Film: Crocodile Dundee",
             "1986",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Character: Mick Dundee",
+            "Character: Wally Reilly",
+            "Australia",
+            "Business partners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee",
+                "1986",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Character: Mick Dundee",
+                "Australia",
+                "Business partners"
+            ]
+        }
     },
     {
         "id": "film_13979",
@@ -87,8 +155,31 @@ module.exports = [
             "Film: Crocodile Dundee",
             "1986",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Character: Mick Dundee",
+            "Character: Sue Charlton",
+            "Crocodiles",
+            "Scars"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee",
+                "1986",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Character: Mick Dundee",
+                "Character: Sue Charlton",
+                "Crocodiles",
+                "Scars"
+            ]
+        }
     },
     {
         "id": "film_13980",
@@ -109,8 +200,30 @@ module.exports = [
             "Film: Crocodile Dundee",
             "1986",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Character: Sue Charlton",
+            "Character: Richard Mason",
+            "Marriage proposals",
+            "Dinner parties"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee",
+                "1986",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Character: Sue Charlton",
+                "Marriage proposals",
+                "Dinner parties"
+            ]
+        }
     },
     {
         "id": "film_13981",
@@ -131,8 +244,35 @@ module.exports = [
             "Film: Crocodile Dundee",
             "1986",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Character: Sue Charlton",
+            "Character: Mick Dundee",
+            "New York",
+            "Subway",
+            "Messages",
+            "Endings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee",
+                "1986",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Character: Sue Charlton",
+                "Character: Mick Dundee",
+                "New York",
+                "Subway",
+                "Messages",
+                "Endings"
+            ]
+        }
     },
     {
         "id": "film_13982",
@@ -152,9 +292,29 @@ module.exports = [
             "Crocodile Dundee franchise",
             "Film: Crocodile Dundee",
             "1986",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee",
+            "Cast",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Character: Sue Charlton",
+            "Actor: Linda Kozlowski",
+            "Reporters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee",
+                "1986",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Character: Sue Charlton",
+                "Reporters"
+            ]
+        }
     },
     {
         "id": "film_13983",
@@ -174,9 +334,27 @@ module.exports = [
             "Crocodile Dundee franchise",
             "Film: Crocodile Dundee",
             "1986",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee",
+            "Cast",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Character: Neville Bell",
+            "Actor: David Gulpilil"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee",
+                "1986",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Character: Neville Bell"
+            ]
+        }
     },
     {
         "id": "film_13984",
@@ -197,8 +375,26 @@ module.exports = [
             "Film: Crocodile Dundee",
             "1986",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Director: Peter Faiman",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee",
+                "1986",
+                "Production",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_13985",
@@ -219,7 +415,35 @@ module.exports = [
             "Film: Crocodile Dundee",
             "1986",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee"
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Composer: Peter Best",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee",
+                "1986",
+                "Music",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1980s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14651"
         ]
     },
     {
@@ -241,8 +465,28 @@ module.exports = [
             "Film: Crocodile Dundee",
             "1986",
             "Awards",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Academy Awards",
+            "Original Screenplay",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee",
+                "1986",
+                "Awards",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Academy Awards",
+                "Nominations"
+            ]
+        }
     },
     {
         "id": "film_13987",
@@ -263,8 +507,33 @@ module.exports = [
             "Film: Crocodile Dundee II",
             "1988",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_II",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Character: Sue Charlton",
+            "Character: Bob Tanner",
+            "Colombia",
+            "Photographs",
+            "Evidence"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee II",
+                "1988",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Character: Sue Charlton",
+                "Character: Bob Tanner",
+                "Colombia",
+                "Photographs",
+                "Evidence"
+            ]
+        }
     },
     {
         "id": "film_13988",
@@ -285,8 +554,30 @@ module.exports = [
             "Film: Crocodile Dundee II",
             "1988",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_II",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Character: Luis Rico",
+            "Photographs",
+            "Crime bosses",
+            "Fictional crime"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee II",
+                "1988",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Photographs",
+                "Crime bosses",
+                "Fictional crime"
+            ]
+        }
     },
     {
         "id": "film_13989",
@@ -307,8 +598,30 @@ module.exports = [
             "Film: Crocodile Dundee II",
             "1988",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_II",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Character: Leroy Brown",
+            "Character: Mick Dundee",
+            "Character: Rat",
+            "Street gangs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee II",
+                "1988",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Character: Mick Dundee",
+                "Character: Rat",
+                "Street gangs"
+            ]
+        }
     },
     {
         "id": "film_13990",
@@ -329,8 +642,32 @@ module.exports = [
             "Film: Crocodile Dundee II",
             "1988",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_II",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Character: Mick Dundee",
+            "Character: Sue Charlton",
+            "Location: Belonga Mick",
+            "Australia",
+            "Refuges"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee II",
+                "1988",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Character: Mick Dundee",
+                "Character: Sue Charlton",
+                "Australia",
+                "Refuges"
+            ]
+        }
     },
     {
         "id": "film_13991",
@@ -351,8 +688,31 @@ module.exports = [
             "Film: Crocodile Dundee II",
             "1988",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_II",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Character: Mick Dundee",
+            "Bullroarers",
+            "Aboriginal Australian culture",
+            "Communication"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee II",
+                "1988",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Character: Mick Dundee",
+                "Bullroarers",
+                "Aboriginal Australian culture",
+                "Communication"
+            ]
+        }
     },
     {
         "id": "film_13992",
@@ -373,8 +733,33 @@ module.exports = [
             "Film: Crocodile Dundee II",
             "1988",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_II",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Character: Mick Dundee",
+            "Character: Luis Rico",
+            "Character: Wally Reilly",
+            "Disguises",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee II",
+                "1988",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Character: Mick Dundee",
+                "Character: Luis Rico",
+                "Character: Wally Reilly",
+                "Disguises",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_13993",
@@ -394,9 +779,27 @@ module.exports = [
             "Crocodile Dundee franchise",
             "Film: Crocodile Dundee II",
             "1988",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_II",
+            "Cast",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Character: Luis Rico",
+            "Actor: Hechter Ubarry"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee II",
+                "1988",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Character: Luis Rico"
+            ]
+        }
     },
     {
         "id": "film_13994",
@@ -417,8 +820,26 @@ module.exports = [
             "Film: Crocodile Dundee II",
             "1988",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_II",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Director: John Cornell",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee II",
+                "1988",
+                "Production",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_13995",
@@ -439,8 +860,31 @@ module.exports = [
             "Film: Crocodile Dundee in Los Angeles",
             "2001",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_in_Los_Angeles"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_in_Los_Angeles",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Character: Mick Dundee",
+            "Character: Sue Charlton",
+            "Character: Mikey Dundee",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee in Los Angeles",
+                "2001",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Character: Mick Dundee",
+                "Character: Sue Charlton",
+                "Character: Mikey Dundee",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_13996",
@@ -460,9 +904,31 @@ module.exports = [
             "Crocodile Dundee franchise",
             "Film: Crocodile Dundee in Los Angeles",
             "2001",
-            "Production",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_in_Los_Angeles"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_in_Los_Angeles",
+            "Storyline",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Character: Sue Charlton",
+            "Fictional film: Lethal Agent",
+            "Film studios",
+            "Investigations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee in Los Angeles",
+                "2001",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Character: Sue Charlton",
+                "Film studios",
+                "Investigations"
+            ]
+        }
     },
     {
         "id": "film_13997",
@@ -482,9 +948,36 @@ module.exports = [
             "Crocodile Dundee franchise",
             "Film: Crocodile Dundee in Los Angeles",
             "2001",
-            "Production",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_in_Los_Angeles"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_in_Los_Angeles",
+            "Storyline",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Film studios",
+            "Art smuggling",
+            "Paintings",
+            "Former Yugoslavia",
+            "United States",
+            "Fictional crime"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee in Los Angeles",
+                "2001",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Film studios",
+                "Art smuggling",
+                "Paintings",
+                "Former Yugoslavia",
+                "United States",
+                "Fictional crime"
+            ]
+        }
     },
     {
         "id": "film_13998",
@@ -505,8 +998,32 @@ module.exports = [
             "Film: Crocodile Dundee in Los Angeles",
             "2001",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_in_Los_Angeles"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_in_Los_Angeles",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Character: Mick Dundee",
+            "Character: Sue Charlton",
+            "Character: Jacko",
+            "Character: Mikey Dundee",
+            "Childcare"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee in Los Angeles",
+                "2001",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Character: Mick Dundee",
+                "Character: Sue Charlton",
+                "Character: Mikey Dundee",
+                "Childcare"
+            ]
+        }
     },
     {
         "id": "film_13999",
@@ -526,9 +1043,29 @@ module.exports = [
             "Crocodile Dundee franchise",
             "Film: Crocodile Dundee in Los Angeles",
             "2001",
-            "Production",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_in_Los_Angeles"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_in_Los_Angeles",
+            "Cast",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Character: Arnon Rothman",
+            "Actor: Jere Burns",
+            "Film studios"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee in Los Angeles",
+                "2001",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Character: Arnon Rothman",
+                "Film studios"
+            ]
+        }
     },
     {
         "id": "film_14000",
@@ -549,8 +1086,26 @@ module.exports = [
             "Film: Crocodile Dundee in Los Angeles",
             "2001",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_in_Los_Angeles"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_in_Los_Angeles",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Director: Simon Wincer",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee in Los Angeles",
+                "2001",
+                "Production",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_14001",
@@ -571,8 +1126,33 @@ module.exports = [
             "Film: Crocodile Dundee in Los Angeles",
             "2001",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_in_Los_Angeles"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_in_Los_Angeles",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Composer: Basil Poledouris",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee in Los Angeles",
+                "2001",
+                "Music",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_14002",
@@ -586,15 +1166,37 @@ module.exports = [
         "correctAnswer": "A knighthood",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Crocodile Dundee",
+        "topic": "The Very Excellent Mr. Dundee",
         "category": "Film",
         "tags": [
-            "Crocodile Dundee franchise",
             "Film: The Very Excellent Mr. Dundee",
             "2020",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Very_Excellent_Mr._Dundee"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Very_Excellent_Mr._Dundee",
+            "Related franchise: Crocodile Dundee",
+            "Film",
+            "Comedy films",
+            "2020s",
+            "Actor: Paul Hogan",
+            "Fictionalised Paul Hogan",
+            "Knighthoods",
+            "Honours"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Very Excellent Mr. Dundee",
+                "Film: The Very Excellent Mr. Dundee",
+                "2020",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2020s",
+                "Actor: Paul Hogan",
+                "Fictionalised Paul Hogan",
+                "Knighthoods",
+                "Honours"
+            ]
+        }
     },
     {
         "id": "film_14003",
@@ -608,15 +1210,36 @@ module.exports = [
         "correctAnswer": "Jacob Elordi",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Crocodile Dundee",
+        "topic": "The Very Excellent Mr. Dundee",
         "category": "Film",
         "tags": [
-            "Crocodile Dundee franchise",
             "Film: The Very Excellent Mr. Dundee",
             "2020",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Very_Excellent_Mr._Dundee"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Very_Excellent_Mr._Dundee",
+            "Cast",
+            "Related franchise: Crocodile Dundee",
+            "Film",
+            "Comedy films",
+            "2020s",
+            "Character: Chase",
+            "Actor: Jacob Elordi",
+            "Fictionalised Paul Hogan",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Very Excellent Mr. Dundee",
+                "Film: The Very Excellent Mr. Dundee",
+                "2020",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "2020s",
+                "Character: Chase",
+                "Fictionalised Paul Hogan",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_14004",
@@ -630,15 +1253,38 @@ module.exports = [
         "correctAnswer": "Grease",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Crocodile Dundee",
+        "topic": "The Very Excellent Mr. Dundee",
         "category": "Film",
         "tags": [
-            "Crocodile Dundee franchise",
             "Film: The Very Excellent Mr. Dundee",
             "2020",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Very_Excellent_Mr._Dundee"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Very_Excellent_Mr._Dundee",
+            "Related franchise: Crocodile Dundee",
+            "Film",
+            "Comedy films",
+            "2020s",
+            "Actor: Paul Hogan",
+            "Artist: Olivia Newton-John",
+            "Musical: Grease",
+            "Charity performances",
+            "Duets"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Very Excellent Mr. Dundee",
+                "Film: The Very Excellent Mr. Dundee",
+                "2020",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2020s",
+                "Actor: Paul Hogan",
+                "Artist: Olivia Newton-John",
+                "Charity performances",
+                "Duets"
+            ]
+        }
     },
     {
         "id": "film_14005",
@@ -652,15 +1298,34 @@ module.exports = [
         "correctAnswer": "John Cleese",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Crocodile Dundee",
+        "topic": "The Very Excellent Mr. Dundee",
         "category": "Film",
         "tags": [
-            "Crocodile Dundee franchise",
             "Film: The Very Excellent Mr. Dundee",
             "2020",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Very_Excellent_Mr._Dundee"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Very_Excellent_Mr._Dundee",
+            "Cameos",
+            "Related franchise: Crocodile Dundee",
+            "Film",
+            "Comedy films",
+            "2020s",
+            "Actor: John Cleese",
+            "Comedy",
+            "Uber"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Very Excellent Mr. Dundee",
+                "Film: The Very Excellent Mr. Dundee",
+                "2020",
+                "Cameos",
+                "Film",
+                "Comedy films",
+                "2020s",
+                "Comedy",
+                "Uber"
+            ]
+        }
     },
     {
         "id": "film_14006",
@@ -674,15 +1339,32 @@ module.exports = [
         "correctAnswer": "Dean Murphy",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Crocodile Dundee",
+        "topic": "The Very Excellent Mr. Dundee",
         "category": "Film",
         "tags": [
-            "Crocodile Dundee franchise",
             "Film: The Very Excellent Mr. Dundee",
             "2020",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/The_Very_Excellent_Mr._Dundee"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Very_Excellent_Mr._Dundee",
+            "Related franchise: Crocodile Dundee",
+            "Film",
+            "Comedy films",
+            "2020s",
+            "Director: Dean Murphy",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Very Excellent Mr. Dundee",
+                "Film: The Very Excellent Mr. Dundee",
+                "2020",
+                "Production",
+                "Film",
+                "Comedy films",
+                "2020s",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_14007",
@@ -696,15 +1378,36 @@ module.exports = [
         "correctAnswer": "Delvene Delaney",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Crocodile Dundee",
+        "topic": "Love of an Icon: The Legend of Crocodile Dundee",
         "category": "Film",
         "tags": [
-            "Crocodile Dundee franchise",
             "Film: Love of an Icon: The Legend of Crocodile Dundee",
             "2025",
             "Production",
-            "Source: https://www.screenaustralia.gov.au/screen-guide/love-of-an-icon-the-legend-of-crocodile-dundee-43152/"
-        ]
+            "Source: https://www.screenaustralia.gov.au/screen-guide/love-of-an-icon-the-legend-of-crocodile-dundee-43152/",
+            "Related franchise: Crocodile Dundee",
+            "Film",
+            "Documentaries",
+            "Film history",
+            "2020s",
+            "Director: Delvene Delaney",
+            "Director: Victoria Baldock",
+            "Co-directors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Love of an Icon: The Legend of Crocodile Dundee",
+                "Film: Love of an Icon: The Legend of Crocodile Dundee",
+                "2025",
+                "Production",
+                "Film",
+                "Documentaries",
+                "Film history",
+                "2020s",
+                "Director: Victoria Baldock",
+                "Co-directors"
+            ]
+        }
     },
     {
         "id": "film_14008",
@@ -718,15 +1421,41 @@ module.exports = [
         "correctAnswer": "Damien Lane",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Crocodile Dundee",
+        "topic": "Love of an Icon: The Legend of Crocodile Dundee",
         "category": "Film",
         "tags": [
-            "Crocodile Dundee franchise",
             "Film: Love of an Icon: The Legend of Crocodile Dundee",
             "2025",
             "Music",
-            "Source: https://www.screenaustralia.gov.au/screen-guide/love-of-an-icon-the-legend-of-crocodile-dundee-43152/"
-        ]
+            "Source: https://www.screenaustralia.gov.au/screen-guide/love-of-an-icon-the-legend-of-crocodile-dundee-43152/",
+            "Related franchise: Crocodile Dundee",
+            "Film",
+            "Documentaries",
+            "Film history",
+            "2020s",
+            "Composer: Damien Lane",
+            "Documentary scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Love of an Icon: The Legend of Crocodile Dundee",
+                "Film: Love of an Icon: The Legend of Crocodile Dundee",
+                "2025",
+                "Music",
+                "Film",
+                "Documentaries",
+                "Film history",
+                "2020s",
+                "Documentary scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2020s"
+            ]
+        }
     },
     {
         "id": "film_14640",
@@ -747,8 +1476,31 @@ module.exports = [
             "Film: Crocodile Dundee",
             "1986",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Character: Sue Charlton",
+            "Crocodiles",
+            "Billabongs",
+            "Australia"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee",
+                "1986",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Character: Sue Charlton",
+                "Crocodiles",
+                "Billabongs",
+                "Australia"
+            ]
+        }
     },
     {
         "id": "film_14641",
@@ -769,8 +1521,33 @@ module.exports = [
             "Film: Crocodile Dundee",
             "1986",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Character: Mick Dundee",
+            "Character: Sue Charlton",
+            "New York",
+            "Mugging scene",
+            "Fictional crime"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee",
+                "1986",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Character: Mick Dundee",
+                "Character: Sue Charlton",
+                "New York",
+                "Mugging scene",
+                "Fictional crime"
+            ]
+        }
     },
     {
         "id": "film_14642",
@@ -791,8 +1568,26 @@ module.exports = [
             "Film: Crocodile Dundee",
             "1986",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Character: Wally Reilly",
+            "Actor: John Meillon"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee",
+                "1986",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Character: Wally Reilly"
+            ]
+        }
     },
     {
         "id": "film_14643",
@@ -813,8 +1608,28 @@ module.exports = [
             "Film: Crocodile Dundee",
             "1986",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Character: Richard Mason",
+            "Actor: Mark Blum",
+            "Character: Sue Charlton"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee",
+                "1986",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Character: Richard Mason",
+                "Character: Sue Charlton"
+            ]
+        }
     },
     {
         "id": "film_14644",
@@ -835,8 +1650,30 @@ module.exports = [
             "Film: Crocodile Dundee",
             "1986",
             "Filming locations",
-            "Source: https://aso.gov.au/titles/features/crocodile-dundee/map/"
-        ]
+            "Source: https://aso.gov.au/titles/features/crocodile-dundee/map/",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Kakadu National Park",
+            "Gunlom Falls",
+            "Northern Territory",
+            "Australia"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee",
+                "1986",
+                "Filming locations",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Gunlom Falls",
+                "Northern Territory",
+                "Australia"
+            ]
+        }
     },
     {
         "id": "film_14645",
@@ -857,8 +1694,28 @@ module.exports = [
             "Film: Crocodile Dundee",
             "1986",
             "Filming locations",
-            "Source: https://aso.gov.au/titles/features/crocodile-dundee/map/"
-        ]
+            "Source: https://aso.gov.au/titles/features/crocodile-dundee/map/",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Hotel: The Plaza",
+            "New York",
+            "United States"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee",
+                "1986",
+                "Filming locations",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "New York",
+                "United States"
+            ]
+        }
     },
     {
         "id": "film_14646",
@@ -879,8 +1736,31 @@ module.exports = [
             "Film: Crocodile Dundee",
             "1986",
             "Awards",
-            "Source: https://goldenglobes.com/film/crocodile-dundee/"
-        ]
+            "Source: https://goldenglobes.com/film/crocodile-dundee/",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Actor: Paul Hogan",
+            "Golden Globe Awards",
+            "Best Actor Musical or Comedy",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee",
+                "1986",
+                "Awards",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Actor: Paul Hogan",
+                "Golden Globe Awards",
+                "Best Actor Musical or Comedy",
+                "Award winners"
+            ]
+        }
     },
     {
         "id": "film_14647",
@@ -901,8 +1781,28 @@ module.exports = [
             "Film: Crocodile Dundee II",
             "1988",
             "Cast",
-            "Source: https://catalog.afi.com/Film/58635-CROCODILE-DUNDEEII"
-        ]
+            "Source: https://catalog.afi.com/Film/58635-CROCODILE-DUNDEEII",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Character: Leroy Brown",
+            "Actor: Charles S. Dutton",
+            "New York"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee II",
+                "1988",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Character: Leroy Brown",
+                "New York"
+            ]
+        }
     },
     {
         "id": "film_14648",
@@ -923,8 +1823,28 @@ module.exports = [
             "Film: Crocodile Dundee II",
             "1988",
             "Cast",
-            "Source: https://catalog.afi.com/Film/58635-CROCODILE-DUNDEEII"
-        ]
+            "Source: https://catalog.afi.com/Film/58635-CROCODILE-DUNDEEII",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Character: Miguel",
+            "Character: Luis Rico",
+            "Actor: Juan Fernández"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee II",
+                "1988",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Character: Miguel",
+                "Character: Luis Rico"
+            ]
+        }
     },
     {
         "id": "film_14649",
@@ -945,8 +1865,26 @@ module.exports = [
             "Film: Crocodile Dundee II",
             "1988",
             "Cast",
-            "Source: https://catalog.afi.com/Film/58635-CROCODILE-DUNDEEII"
-        ]
+            "Source: https://catalog.afi.com/Film/58635-CROCODILE-DUNDEEII",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Character: Inspector Brannigan",
+            "Actor: Kenneth Welsh"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee II",
+                "1988",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Character: Inspector Brannigan"
+            ]
+        }
     },
     {
         "id": "film_14650",
@@ -967,8 +1905,28 @@ module.exports = [
             "Film: Crocodile Dundee II",
             "1988",
             "Filming locations",
-            "Source: https://catalog.afi.com/Film/58635-CROCODILE-DUNDEEII"
-        ]
+            "Source: https://catalog.afi.com/Film/58635-CROCODILE-DUNDEEII",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Arnhem Land",
+            "Northern Territory",
+            "Australia"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee II",
+                "1988",
+                "Filming locations",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Northern Territory",
+                "Australia"
+            ]
+        }
     },
     {
         "id": "film_14651",
@@ -989,7 +1947,37 @@ module.exports = [
             "Film: Crocodile Dundee II",
             "1988",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_II"
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_II",
+            "Film",
+            "Comedy films",
+            "1980s",
+            "Composer: Peter Best",
+            "Film scores",
+            "Soundtracks",
+            "Returning composers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee II",
+                "1988",
+                "Music",
+                "Film",
+                "Comedy films",
+                "1980s",
+                "Film scores",
+                "Soundtracks",
+                "Returning composers"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1980s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_13985"
         ]
     },
     {
@@ -1011,8 +1999,26 @@ module.exports = [
             "Film: Crocodile Dundee in Los Angeles",
             "2001",
             "Cast",
-            "Source: https://www.rottentomatoes.com/m/crocodile_dundee_in_los_angeles/cast-and-crew"
-        ]
+            "Source: https://www.rottentomatoes.com/m/crocodile_dundee_in_los_angeles/cast-and-crew",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Character: Jacko",
+            "Actor: Alec Wilson"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee in Los Angeles",
+                "2001",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Character: Jacko"
+            ]
+        }
     },
     {
         "id": "film_14653",
@@ -1033,8 +2039,26 @@ module.exports = [
             "Film: Crocodile Dundee in Los Angeles",
             "2001",
             "Cast",
-            "Source: https://www.rottentomatoes.com/m/crocodile_dundee_in_los_angeles/cast-and-crew"
-        ]
+            "Source: https://www.rottentomatoes.com/m/crocodile_dundee_in_los_angeles/cast-and-crew",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Character: Milos Drubnik",
+            "Actor: Jonathan Banks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee in Los Angeles",
+                "2001",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Character: Milos Drubnik"
+            ]
+        }
     },
     {
         "id": "film_14654",
@@ -1055,8 +2079,30 @@ module.exports = [
             "Film: Crocodile Dundee in Los Angeles",
             "2001",
             "Cameos",
-            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_in_Los_Angeles"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_in_Los_Angeles",
+            "Film",
+            "Comedy films",
+            "2000s",
+            "Person: Mike Tyson",
+            "Boxing",
+            "Heavyweight champions",
+            "Athlete acting appearances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Crocodile Dundee",
+                "Crocodile Dundee franchise",
+                "Film: Crocodile Dundee in Los Angeles",
+                "2001",
+                "Cameos",
+                "Film",
+                "Comedy films",
+                "2000s",
+                "Boxing",
+                "Heavyweight champions",
+                "Athlete acting appearances"
+            ]
+        }
     },
     {
         "id": "film_14655",
@@ -1070,15 +2116,40 @@ module.exports = [
         "correctAnswer": "Los Angeles",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Crocodile Dundee",
+        "topic": "The Very Excellent Mr. Dundee",
         "category": "Film",
         "tags": [
-            "Crocodile Dundee franchise",
             "Film: The Very Excellent Mr. Dundee",
             "2020",
             "Storyline",
-            "Source: https://www.lionsgate.com/movies/the-very-excellent-mr-dundee"
-        ]
+            "Source: https://www.lionsgate.com/movies/the-very-excellent-mr-dundee",
+            "Related franchise: Crocodile Dundee",
+            "Film",
+            "Comedy films",
+            "2020s",
+            "Actor: Paul Hogan",
+            "Fictionalised Paul Hogan",
+            "Los Angeles",
+            "California",
+            "United States",
+            "Honours"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Very Excellent Mr. Dundee",
+                "Film: The Very Excellent Mr. Dundee",
+                "2020",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "2020s",
+                "Actor: Paul Hogan",
+                "Fictionalised Paul Hogan",
+                "California",
+                "United States",
+                "Honours"
+            ]
+        }
     },
     {
         "id": "film_14656",
@@ -1092,15 +2163,33 @@ module.exports = [
         "correctAnswer": "Wayne Knight",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Crocodile Dundee",
+        "topic": "The Very Excellent Mr. Dundee",
         "category": "Film",
         "tags": [
-            "Crocodile Dundee franchise",
             "Film: The Very Excellent Mr. Dundee",
             "2020",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Very_Excellent_Mr._Dundee"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Very_Excellent_Mr._Dundee",
+            "Related franchise: Crocodile Dundee",
+            "Film",
+            "Comedy films",
+            "2020s",
+            "Actor: Wayne Knight",
+            "Related TV programme: Seinfeld",
+            "Cameos"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Very Excellent Mr. Dundee",
+                "Film: The Very Excellent Mr. Dundee",
+                "2020",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "2020s",
+                "Cameos"
+            ]
+        }
     },
     {
         "id": "film_14657",
@@ -1114,15 +2203,34 @@ module.exports = [
         "correctAnswer": "Paula Grusovin",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Crocodile Dundee",
+        "topic": "Love of an Icon: The Legend of Crocodile Dundee",
         "category": "Film",
         "tags": [
-            "Crocodile Dundee franchise",
             "Film: Love of an Icon: The Legend of Crocodile Dundee",
             "2025",
             "Production",
-            "Source: https://www.screenaustralia.gov.au/screen-guide/love-of-an-icon-the-legend-of-crocodile-dundee-43152/"
-        ]
+            "Source: https://www.screenaustralia.gov.au/screen-guide/love-of-an-icon-the-legend-of-crocodile-dundee-43152/",
+            "Related franchise: Crocodile Dundee",
+            "Film",
+            "Documentaries",
+            "Film history",
+            "2020s",
+            "Editor: Paula Grusovin",
+            "Film editing"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Love of an Icon: The Legend of Crocodile Dundee",
+                "Film: Love of an Icon: The Legend of Crocodile Dundee",
+                "2025",
+                "Production",
+                "Film",
+                "Documentaries",
+                "Film history",
+                "2020s",
+                "Film editing"
+            ]
+        }
     },
     {
         "id": "film_14658",
@@ -1136,14 +2244,33 @@ module.exports = [
         "correctAnswer": "Hugh Miller",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Crocodile Dundee",
+        "topic": "Love of an Icon: The Legend of Crocodile Dundee",
         "category": "Film",
         "tags": [
-            "Crocodile Dundee franchise",
             "Film: Love of an Icon: The Legend of Crocodile Dundee",
             "2025",
             "Production",
-            "Source: https://www.screenaustralia.gov.au/screen-guide/love-of-an-icon-the-legend-of-crocodile-dundee-43152/"
-        ]
+            "Source: https://www.screenaustralia.gov.au/screen-guide/love-of-an-icon-the-legend-of-crocodile-dundee-43152/",
+            "Related franchise: Crocodile Dundee",
+            "Film",
+            "Documentaries",
+            "Film history",
+            "2020s",
+            "Cinematographer: Hugh Miller",
+            "Cinematography"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Love of an Icon: The Legend of Crocodile Dundee",
+                "Film: Love of an Icon: The Legend of Crocodile Dundee",
+                "2025",
+                "Production",
+                "Film",
+                "Documentaries",
+                "Film history",
+                "2020s",
+                "Cinematography"
+            ]
+        }
     }
 ];
