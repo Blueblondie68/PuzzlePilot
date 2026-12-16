@@ -21,8 +21,37 @@ module.exports = [
             "Film: Escape Plan",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Ray Breslin",
+            "Prisons",
+            "Security consultants",
+            "Occupations",
+            "Opening scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan",
+                "Escape Plan franchise",
+                "Film: Escape Plan",
+                "2013",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Ray Breslin",
+                "Prisons",
+                "Security consultants",
+                "Occupations",
+                "Opening scenes"
+            ]
+        }
     },
     {
         "id": "film_14845",
@@ -43,8 +72,34 @@ module.exports = [
             "Film: Escape Plan",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Ray Breslin",
+            "Location: The Tomb",
+            "Secret prisons",
+            "Codenames"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan",
+                "Escape Plan franchise",
+                "Film: Escape Plan",
+                "2013",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Ray Breslin",
+                "Secret prisons",
+                "Codenames"
+            ]
+        }
     },
     {
         "id": "film_14846",
@@ -65,8 +120,35 @@ module.exports = [
             "Film: Escape Plan",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Location: The Tomb",
+            "Prison ships",
+            "Oil tankers",
+            "Disguises"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan",
+                "Escape Plan franchise",
+                "Film: Escape Plan",
+                "2013",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Location: The Tomb",
+                "Prison ships",
+                "Oil tankers",
+                "Disguises"
+            ]
+        }
     },
     {
         "id": "film_14847",
@@ -87,8 +169,36 @@ module.exports = [
             "Film: Escape Plan",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Ray Breslin",
+            "Character: Javed",
+            "Morocco",
+            "Prison ships",
+            "Geographical setting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan",
+                "Escape Plan franchise",
+                "Film: Escape Plan",
+                "2013",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Ray Breslin",
+                "Character: Javed",
+                "Prison ships",
+                "Geographical setting"
+            ]
+        }
     },
     {
         "id": "film_14848",
@@ -109,7 +219,37 @@ module.exports = [
             "Film: Escape Plan",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)"
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Dr Kyrie",
+            "Prison physicians",
+            "Prison ships",
+            "Occupations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan",
+                "Escape Plan franchise",
+                "Film: Escape Plan",
+                "2013",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Dr Kyrie",
+                "Prison physicians",
+                "Prison ships",
+                "Occupations"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15159"
         ]
     },
     {
@@ -131,7 +271,34 @@ module.exports = [
             "Film: Escape Plan",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)"
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Emil Rottmayer",
+            "Alias: Victor Mannheim",
+            "Secret identities"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan",
+                "Escape Plan franchise",
+                "Film: Escape Plan",
+                "2013",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Emil Rottmayer",
+                "Secret identities"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15157"
         ]
     },
     {
@@ -153,8 +320,33 @@ module.exports = [
             "Film: Escape Plan",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Lester Clark",
+            "Shipping containers",
+            "Endings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan",
+                "Escape Plan franchise",
+                "Film: Escape Plan",
+                "2013",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Lester Clark",
+                "Shipping containers",
+                "Endings"
+            ]
+        }
     },
     {
         "id": "film_14851",
@@ -175,8 +367,32 @@ module.exports = [
             "Film: Escape Plan",
             "2013",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Warden Hobbes",
+            "Actor: Jim Caviezel",
+            "Prison wardens"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan",
+                "Escape Plan franchise",
+                "Film: Escape Plan",
+                "2013",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Warden Hobbes",
+                "Prison wardens"
+            ]
+        }
     },
     {
         "id": "film_14852",
@@ -197,8 +413,30 @@ module.exports = [
             "Film: Escape Plan",
             "2013",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Javed",
+            "Actor: Faran Tahir"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan",
+                "Escape Plan franchise",
+                "Film: Escape Plan",
+                "2013",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Javed"
+            ]
+        }
     },
     {
         "id": "film_14853",
@@ -219,8 +457,32 @@ module.exports = [
             "Film: Escape Plan",
             "2013",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Hush",
+            "Actor: 50 Cent",
+            "Musicians in films"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan",
+                "Escape Plan franchise",
+                "Film: Escape Plan",
+                "2013",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Hush",
+                "Musicians in films"
+            ]
+        }
     },
     {
         "id": "film_14854",
@@ -241,8 +503,30 @@ module.exports = [
             "Film: Escape Plan",
             "2013",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Director: Mikael Håfström",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan",
+                "Escape Plan franchise",
+                "Film: Escape Plan",
+                "2013",
+                "Production",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_14855",
@@ -263,8 +547,37 @@ module.exports = [
             "Film: Escape Plan",
             "2013",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Composer: Alex Heffes",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan",
+                "Escape Plan franchise",
+                "Film: Escape Plan",
+                "2013",
+                "Music",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_14856",
@@ -285,8 +598,34 @@ module.exports = [
             "Film: Escape Plan",
             "2013",
             "Filming locations",
-            "Source: https://www.imdb.com/title/tt1211956/locations/"
-        ]
+            "Source: https://www.imdb.com/title/tt1211956/locations/",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Bourbon Street",
+            "New Orleans",
+            "Louisiana",
+            "United States"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan",
+                "Escape Plan franchise",
+                "Film: Escape Plan",
+                "2013",
+                "Filming locations",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Bourbon Street",
+                "Louisiana",
+                "United States"
+            ]
+        }
     },
     {
         "id": "film_14857",
@@ -307,8 +646,34 @@ module.exports = [
             "Film: Escape Plan 2: Hades",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan_2:_Hades"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_2:_Hades",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Shu Ren",
+            "Character: Ray Breslin",
+            "Family",
+            "Imprisonment"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan 2: Hades",
+                "Escape Plan franchise",
+                "Film: Escape Plan 2: Hades",
+                "2018",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Ray Breslin",
+                "Family",
+                "Imprisonment"
+            ]
+        }
     },
     {
         "id": "film_14858",
@@ -329,8 +694,34 @@ module.exports = [
             "Film: Escape Plan 2: Hades",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan_2:_Hades"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_2:_Hades",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Location: HADES",
+            "Computer systems",
+            "Galileo",
+            "Fictional technology"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan 2: Hades",
+                "Escape Plan franchise",
+                "Film: Escape Plan 2: Hades",
+                "2018",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Location: HADES",
+                "Computer systems",
+                "Fictional technology"
+            ]
+        }
     },
     {
         "id": "film_14859",
@@ -351,8 +742,34 @@ module.exports = [
             "Film: Escape Plan 2: Hades",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan_2:_Hades"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_2:_Hades",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Jasper Kimbral",
+            "Character: Ray Breslin",
+            "Prisons",
+            "Betrayal"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan 2: Hades",
+                "Escape Plan franchise",
+                "Film: Escape Plan 2: Hades",
+                "2018",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Ray Breslin",
+                "Prisons",
+                "Betrayal"
+            ]
+        }
     },
     {
         "id": "film_14860",
@@ -373,8 +790,30 @@ module.exports = [
             "Film: Escape Plan 2: Hades",
             "2018",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan_2:_Hades"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_2:_Hades",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Shu Ren",
+            "Actor: Huang Xiaoming"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan 2: Hades",
+                "Escape Plan franchise",
+                "Film: Escape Plan 2: Hades",
+                "2018",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Shu Ren"
+            ]
+        }
     },
     {
         "id": "film_14861",
@@ -395,8 +834,30 @@ module.exports = [
             "Film: Escape Plan 2: Hades",
             "2018",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan_2:_Hades"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_2:_Hades",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Trent DeRosa",
+            "Actor: Dave Bautista"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan 2: Hades",
+                "Escape Plan franchise",
+                "Film: Escape Plan 2: Hades",
+                "2018",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Trent DeRosa"
+            ]
+        }
     },
     {
         "id": "film_14862",
@@ -417,8 +878,30 @@ module.exports = [
             "Film: Escape Plan 2: Hades",
             "2018",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan_2:_Hades"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_2:_Hades",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Director: Steven C. Miller",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan 2: Hades",
+                "Escape Plan franchise",
+                "Film: Escape Plan 2: Hades",
+                "2018",
+                "Production",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_14863",
@@ -439,8 +922,39 @@ module.exports = [
             "Film: Escape Plan 2: Hades",
             "2018",
             "Music",
-            "Source: https://filmmusicreporter.com/2018/08/27/escape-plan-2-hades-soundtrack-released/"
-        ]
+            "Source: https://filmmusicreporter.com/2018/08/27/escape-plan-2-hades-soundtrack-released/",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Composer: The Newton Brothers",
+            "Composing duos",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan 2: Hades",
+                "Escape Plan franchise",
+                "Film: Escape Plan 2: Hades",
+                "2018",
+                "Music",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Composing duos",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_14864",
@@ -461,8 +975,36 @@ module.exports = [
             "Film: Escape Plan: The Extractors",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Daya Zhang",
+            "Character: Wu Zhang",
+            "Company: Zhang Innovations",
+            "Family",
+            "Businesses"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan: The Extractors",
+                "Escape Plan franchise",
+                "Film: Escape Plan: The Extractors",
+                "2019",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Daya Zhang",
+                "Character: Wu Zhang",
+                "Family",
+                "Businesses"
+            ]
+        }
     },
     {
         "id": "film_14865",
@@ -483,7 +1025,39 @@ module.exports = [
             "Film: Escape Plan: The Extractors",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors"
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Lester Clark Jr",
+            "Character: Lester Clark",
+            "Character: Ray Breslin",
+            "Family",
+            "Kidnapping"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan: The Extractors",
+                "Escape Plan franchise",
+                "Film: Escape Plan: The Extractors",
+                "2019",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Lester Clark Jr",
+                "Character: Lester Clark",
+                "Character: Ray Breslin",
+                "Family",
+                "Kidnapping"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14868"
         ]
     },
     {
@@ -505,7 +1079,36 @@ module.exports = [
             "Film: Escape Plan: The Extractors",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors"
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Abigail Ross",
+            "Character: Daya Zhang",
+            "Character: Ray Breslin",
+            "Kidnapping"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan: The Extractors",
+                "Escape Plan franchise",
+                "Film: Escape Plan: The Extractors",
+                "2019",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Daya Zhang",
+                "Character: Ray Breslin",
+                "Kidnapping"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15169"
         ]
     },
     {
@@ -527,7 +1130,36 @@ module.exports = [
             "Film: Escape Plan: The Extractors",
             "2019",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors"
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Bao Yung",
+            "Character: Daya Zhang",
+            "Actor: Harry Shum Jr.",
+            "Security chiefs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan: The Extractors",
+                "Escape Plan franchise",
+                "Film: Escape Plan: The Extractors",
+                "2019",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Bao Yung",
+                "Character: Daya Zhang",
+                "Security chiefs"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15170"
         ]
     },
     {
@@ -549,7 +1181,32 @@ module.exports = [
             "Film: Escape Plan: The Extractors",
             "2019",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors"
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Lester Clark Jr",
+            "Actor: Devon Sawa"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan: The Extractors",
+                "Escape Plan franchise",
+                "Film: Escape Plan: The Extractors",
+                "2019",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Lester Clark Jr"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14865"
         ]
     },
     {
@@ -571,8 +1228,30 @@ module.exports = [
             "Film: Escape Plan: The Extractors",
             "2019",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Director: John Herzfeld",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan: The Extractors",
+                "Escape Plan franchise",
+                "Film: Escape Plan: The Extractors",
+                "2019",
+                "Production",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_14870",
@@ -593,8 +1272,36 @@ module.exports = [
             "Film: Escape Plan: The Extractors",
             "2019",
             "Filming locations",
-            "Source: https://www.discdish.com/2019/07/01/interview-john-herzfeld-director-of-escape-plan-the-extractors/"
-        ]
+            "Source: https://www.discdish.com/2019/07/01/interview-john-herzfeld-director-of-escape-plan-the-extractors/",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Ohio State Reformatory",
+            "Mansfield",
+            "Ohio",
+            "United States",
+            "Location: Devil’s Station"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan: The Extractors",
+                "Escape Plan franchise",
+                "Film: Escape Plan: The Extractors",
+                "2019",
+                "Filming locations",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Mansfield",
+                "Ohio",
+                "United States",
+                "Location: Devil’s Station"
+            ]
+        }
     },
     {
         "id": "film_14871",
@@ -615,8 +1322,37 @@ module.exports = [
             "Film: Escape Plan: The Extractors",
             "2019",
             "Music",
-            "Source: https://filmmusicreporter.com/2019/05/28/victor-reyes-scoring-john-herzfelds-escape-plan-the-extractors/"
-        ]
+            "Source: https://filmmusicreporter.com/2019/05/28/victor-reyes-scoring-john-herzfelds-escape-plan-the-extractors/",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Composer: Víctor Reyes",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan: The Extractors",
+                "Escape Plan franchise",
+                "Film: Escape Plan: The Extractors",
+                "2019",
+                "Music",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_15157",
@@ -637,7 +1373,35 @@ module.exports = [
             "Film: Escape Plan",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)"
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Jessica Miller",
+            "Character: Victor Mannheim",
+            "Family revelations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan",
+                "Escape Plan franchise",
+                "Film: Escape Plan",
+                "2013",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Jessica Miller",
+                "Character: Victor Mannheim",
+                "Family revelations"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14849"
         ]
     },
     {
@@ -659,8 +1423,37 @@ module.exports = [
             "Film: Escape Plan",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Ray Breslin",
+            "Character: Emil Rottmayer",
+            "Prison ships",
+            "Helicopters",
+            "Escapes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan",
+                "Escape Plan franchise",
+                "Film: Escape Plan",
+                "2013",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Ray Breslin",
+                "Character: Emil Rottmayer",
+                "Prison ships",
+                "Helicopters",
+                "Escapes"
+            ]
+        }
     },
     {
         "id": "film_15159",
@@ -681,7 +1474,34 @@ module.exports = [
             "Film: Escape Plan",
             "2013",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)"
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Dr Kyrie",
+            "Actor: Sam Neill",
+            "Prison physicians"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan",
+                "Escape Plan franchise",
+                "Film: Escape Plan",
+                "2013",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Dr Kyrie",
+                "Prison physicians"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14848"
         ]
     },
     {
@@ -703,8 +1523,34 @@ module.exports = [
             "Film: Escape Plan",
             "2013",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Drake",
+            "Character: Warden Hobbes",
+            "Actor: Vinnie Jones",
+            "Prison guards"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan",
+                "Escape Plan franchise",
+                "Film: Escape Plan",
+                "2013",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Drake",
+                "Character: Warden Hobbes",
+                "Prison guards"
+            ]
+        }
     },
     {
         "id": "film_15161",
@@ -725,8 +1571,32 @@ module.exports = [
             "Film: Escape Plan",
             "2013",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Jessica Miller",
+            "Actor: Caitríona Balfe",
+            "CIA"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan",
+                "Escape Plan franchise",
+                "Film: Escape Plan",
+                "2013",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Jessica Miller",
+                "CIA"
+            ]
+        }
     },
     {
         "id": "film_15162",
@@ -747,8 +1617,30 @@ module.exports = [
             "Film: Escape Plan",
             "2013",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Abigail Ross",
+            "Actor: Amy Ryan"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan",
+                "Escape Plan franchise",
+                "Film: Escape Plan",
+                "2013",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Abigail Ross"
+            ]
+        }
     },
     {
         "id": "film_15163",
@@ -769,8 +1661,35 @@ module.exports = [
             "Film: Escape Plan 2: Hades",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan_2:_Hades"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_2:_Hades",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Gregor Faust",
+            "Character: Yusheng",
+            "Communications patents",
+            "Fictional technology"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan 2: Hades",
+                "Escape Plan franchise",
+                "Film: Escape Plan 2: Hades",
+                "2018",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Gregor Faust",
+                "Character: Yusheng",
+                "Communications patents",
+                "Fictional technology"
+            ]
+        }
     },
     {
         "id": "film_15164",
@@ -791,8 +1710,32 @@ module.exports = [
             "Film: Escape Plan 2: Hades",
             "2018",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan_2:_Hades"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_2:_Hades",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Gregor Faust",
+            "Alias: Zookeeper",
+            "Actor: Titus Welliver"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan 2: Hades",
+                "Escape Plan franchise",
+                "Film: Escape Plan 2: Hades",
+                "2018",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Gregor Faust",
+                "Alias: Zookeeper"
+            ]
+        }
     },
     {
         "id": "film_15165",
@@ -813,8 +1756,37 @@ module.exports = [
             "Film: Escape Plan 2: Hades",
             "2018",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan_2:_Hades"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_2:_Hades",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Bug",
+            "Actor: Pete Wentz",
+            "Artist: Fall Out Boy",
+            "Musicians in films"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan 2: Hades",
+                "Escape Plan franchise",
+                "Film: Escape Plan 2: Hades",
+                "2018",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Bug",
+                "Musicians in films"
+            ],
+            "Music": [
+                "Artist: Fall Out Boy",
+                "Musicians in films"
+            ]
+        }
     },
     {
         "id": "film_15166",
@@ -835,8 +1807,34 @@ module.exports = [
             "Film: Escape Plan 2: Hades",
             "2018",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan_2:_Hades"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_2:_Hades",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Akala",
+            "Actor: Tyron Woodley",
+            "Mixed martial arts",
+            "Athlete acting appearances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan 2: Hades",
+                "Escape Plan franchise",
+                "Film: Escape Plan 2: Hades",
+                "2018",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Akala",
+                "Mixed martial arts",
+                "Athlete acting appearances"
+            ]
+        }
     },
     {
         "id": "film_15167",
@@ -857,8 +1855,32 @@ module.exports = [
             "Film: Escape Plan 2: Hades",
             "2018",
             "Filming locations",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan_2:_Hades"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_2:_Hades",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Atlanta",
+            "Georgia",
+            "United States"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan 2: Hades",
+                "Escape Plan franchise",
+                "Film: Escape Plan 2: Hades",
+                "2018",
+                "Filming locations",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Georgia",
+                "United States"
+            ]
+        }
     },
     {
         "id": "film_15168",
@@ -879,8 +1901,34 @@ module.exports = [
             "Film: Escape Plan: The Extractors",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Location: Devil’s Station",
+            "Latvia",
+            "Baltic states",
+            "Fictional prisons"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan: The Extractors",
+                "Escape Plan franchise",
+                "Film: Escape Plan: The Extractors",
+                "2019",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Location: Devil’s Station",
+                "Baltic states",
+                "Fictional prisons"
+            ]
+        }
     },
     {
         "id": "film_15169",
@@ -901,7 +1949,39 @@ module.exports = [
             "Film: Escape Plan: The Extractors",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors"
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Lester Clark Jr",
+            "Character: Abigail Ross",
+            "USB drives",
+            "Tracking",
+            "Fictional technology"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan: The Extractors",
+                "Escape Plan franchise",
+                "Film: Escape Plan: The Extractors",
+                "2019",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Lester Clark Jr",
+                "Character: Abigail Ross",
+                "USB drives",
+                "Tracking",
+                "Fictional technology"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14866"
         ]
     },
     {
@@ -923,7 +2003,36 @@ module.exports = [
             "Film: Escape Plan: The Extractors",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors"
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Bao Yung",
+            "Sewers",
+            "Credits scenes",
+            "Survival"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan: The Extractors",
+                "Escape Plan franchise",
+                "Film: Escape Plan: The Extractors",
+                "2019",
+                "Storyline",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Sewers",
+                "Credits scenes",
+                "Survival"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14867"
         ]
     },
     {
@@ -945,8 +2054,30 @@ module.exports = [
             "Film: Escape Plan: The Extractors",
             "2019",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Daya Zhang",
+            "Actor: Malese Jow"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan: The Extractors",
+                "Escape Plan franchise",
+                "Film: Escape Plan: The Extractors",
+                "2019",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Daya Zhang"
+            ]
+        }
     },
     {
         "id": "film_15172",
@@ -967,8 +2098,30 @@ module.exports = [
             "Film: Escape Plan: The Extractors",
             "2019",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Shen Lo",
+            "Actor: Max Zhang"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan: The Extractors",
+                "Escape Plan franchise",
+                "Film: Escape Plan: The Extractors",
+                "2019",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Shen Lo"
+            ]
+        }
     },
     {
         "id": "film_15173",
@@ -989,8 +2142,30 @@ module.exports = [
             "Film: Escape Plan: The Extractors",
             "2019",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Character: Wu Zhang",
+            "Actor: Russell Wong"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan: The Extractors",
+                "Escape Plan franchise",
+                "Film: Escape Plan: The Extractors",
+                "2019",
+                "Cast",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Character: Wu Zhang"
+            ]
+        }
     },
     {
         "id": "film_15174",
@@ -1011,7 +2186,37 @@ module.exports = [
             "Film: Escape Plan",
             "2013",
             "Awards",
-            "Source: https://www.imdb.com/title/tt1211956/awards/"
-        ]
+            "Source: https://www.imdb.com/title/tt1211956/awards/",
+            "Film",
+            "Action films",
+            "Thriller films",
+            "Prison films",
+            "2010s",
+            "Actor: Sylvester Stallone",
+            "Golden Raspberry Awards",
+            "2014",
+            "Worst Actor",
+            "Nominations",
+            "Related film: Bullet to the Head",
+            "Related film: Grudge Match"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Escape Plan",
+                "Escape Plan franchise",
+                "Film: Escape Plan",
+                "2013",
+                "Awards",
+                "Film",
+                "Action films",
+                "Thriller films",
+                "Prison films",
+                "2010s",
+                "Actor: Sylvester Stallone",
+                "Golden Raspberry Awards",
+                "2014",
+                "Nominations"
+            ]
+        }
     }
 ];
