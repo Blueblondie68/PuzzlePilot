@@ -21,8 +21,36 @@ module.exports = [
             "Film: Cars",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2000s",
+            "Location: Radiator Springs",
+            "Route 66",
+            "United States",
+            "Roads"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2000s",
+                "Location: Radiator Springs",
+                "United States",
+                "Roads"
+            ]
+        }
     },
     {
         "id": "film_13720",
@@ -43,8 +71,37 @@ module.exports = [
             "Film: Cars",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2000s",
+            "Character: Doc Hudson",
+            "Character: Lightning McQueen",
+            "Community service",
+            "Road repairs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2000s",
+                "Character: Doc Hudson",
+                "Character: Lightning McQueen",
+                "Community service",
+                "Road repairs"
+            ]
+        }
     },
     {
         "id": "film_13721",
@@ -65,8 +122,34 @@ module.exports = [
             "Film: Cars",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2000s",
+            "Character: Lightning McQueen",
+            "Sponsor: Dinoco",
+            "Racing sponsorship"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2000s",
+                "Character: Lightning McQueen",
+                "Racing sponsorship"
+            ]
+        }
     },
     {
         "id": "film_13722",
@@ -87,8 +170,36 @@ module.exports = [
             "Film: Cars",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2000s",
+            "Character: Doc Hudson",
+            "Hudson Hornet",
+            "Car models",
+            "Racing history"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2000s",
+                "Character: Doc Hudson",
+                "Car models",
+                "Racing history"
+            ]
+        }
     },
     {
         "id": "film_13723",
@@ -109,8 +220,37 @@ module.exports = [
             "Film: Cars",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2000s",
+            "Character: Mater",
+            "Character: Lightning McQueen",
+            "Tractors",
+            "Pranks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2000s",
+                "Character: Mater",
+                "Character: Lightning McQueen",
+                "Tractors",
+                "Pranks"
+            ]
+        }
     },
     {
         "id": "film_13724",
@@ -131,8 +271,36 @@ module.exports = [
             "Film: Cars",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2000s",
+            "Character: Chick Hicks",
+            "Character: The King",
+            "Racing crashes",
+            "Final races"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2000s",
+                "Character: The King",
+                "Racing crashes",
+                "Final races"
+            ]
+        }
     },
     {
         "id": "film_13725",
@@ -153,8 +321,39 @@ module.exports = [
             "Film: Cars",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2000s",
+            "Character: Lightning McQueen",
+            "Character: The King",
+            "California",
+            "Sportsmanship",
+            "Final races"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2000s",
+                "Character: Lightning McQueen",
+                "Character: The King",
+                "California",
+                "Sportsmanship",
+                "Final races"
+            ]
+        }
     },
     {
         "id": "film_13726",
@@ -174,9 +373,33 @@ module.exports = [
             "Cars franchise",
             "Film: Cars",
             "2006",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_(film)",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2000s",
+            "Character: Doc Hudson",
+            "Actor: Paul Newman"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars",
+                "2006",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2000s",
+                "Character: Doc Hudson"
+            ]
+        }
     },
     {
         "id": "film_13727",
@@ -196,9 +419,33 @@ module.exports = [
             "Cars franchise",
             "Film: Cars",
             "2006",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_(film)",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2000s",
+            "Character: Sally Carrera",
+            "Actor: Bonnie Hunt"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars",
+                "2006",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2000s",
+                "Character: Sally Carrera"
+            ]
+        }
     },
     {
         "id": "film_13728",
@@ -218,9 +465,33 @@ module.exports = [
             "Cars franchise",
             "Film: Cars",
             "2006",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_(film)",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2000s",
+            "Character: Chick Hicks",
+            "Actor: Michael Keaton"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars",
+                "2006",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2000s",
+                "Character: Chick Hicks"
+            ]
+        }
     },
     {
         "id": "film_13729",
@@ -241,8 +512,39 @@ module.exports = [
             "Film: Cars",
             "2006",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Cars_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2000s",
+            "Composer: Randy Newman",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars",
+                "2006",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2000s",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_13730",
@@ -263,8 +565,44 @@ module.exports = [
             "Film: Cars",
             "2006",
             "Awards",
-            "Source: https://en.wikipedia.org/wiki/Cars_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2000s",
+            "Composer: Randy Newman",
+            "Song: Our Town",
+            "Academy Awards",
+            "Best Original Song",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars",
+                "2006",
+                "Awards",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2000s",
+                "Composer: Randy Newman",
+                "Academy Awards",
+                "Best Original Song",
+                "Nominations"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s",
+                "Artist: Randy Newman"
+            ]
+        }
     },
     {
         "id": "film_13731",
@@ -284,9 +622,35 @@ module.exports = [
             "Cars franchise",
             "Film: Cars",
             "2006",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_(film)",
+            "Production",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2000s",
+            "Person: Joe Ranft",
+            "Dedications",
+            "Story team"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars",
+                "2006",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2000s",
+                "Dedications",
+                "Story team"
+            ]
+        }
     },
     {
         "id": "film_13732",
@@ -307,8 +671,34 @@ module.exports = [
             "Film: Cars 2",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Character: Miles Axlerod",
+            "Allinol",
+            "Alternative fuels"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 2",
+                "2011",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Character: Miles Axlerod",
+                "Alternative fuels"
+            ]
+        }
     },
     {
         "id": "film_13733",
@@ -329,8 +719,36 @@ module.exports = [
             "Film: Cars 2",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Character: Francesco Bernoulli",
+            "Character: Lightning McQueen",
+            "World Grand Prix",
+            "Italian racing cars"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 2",
+                "2011",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Character: Lightning McQueen",
+                "World Grand Prix",
+                "Italian racing cars"
+            ]
+        }
     },
     {
         "id": "film_13734",
@@ -351,8 +769,38 @@ module.exports = [
             "Film: Cars 2",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Character: Mater",
+            "Tokyo",
+            "Japan",
+            "Wasabi",
+            "Food mix-ups"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 2",
+                "2011",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Character: Mater",
+                "Tokyo",
+                "Japan",
+                "Food mix-ups"
+            ]
+        }
     },
     {
         "id": "film_13735",
@@ -373,8 +821,38 @@ module.exports = [
             "Film: Cars 2",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "World Grand Prix",
+            "London",
+            "England",
+            "United Kingdom",
+            "Final races"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 2",
+                "2011",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "World Grand Prix",
+                "England",
+                "United Kingdom",
+                "Final races"
+            ]
+        }
     },
     {
         "id": "film_13736",
@@ -395,8 +873,35 @@ module.exports = [
             "Film: Cars 2",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Character: Mater",
+            "Fictional threats",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 2",
+                "2011",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Character: Mater",
+                "Fictional threats",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_13737",
@@ -417,8 +922,34 @@ module.exports = [
             "Film: Cars 2",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Character: Miles Axlerod",
+            "Character: Mater",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 2",
+                "2011",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Character: Mater",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_13738",
@@ -438,9 +969,35 @@ module.exports = [
             "Cars franchise",
             "Film: Cars 2",
             "2011",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_2",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Character: Finn McMissile",
+            "Actor: Michael Caine",
+            "Spies"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 2",
+                "2011",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Character: Finn McMissile",
+                "Spies"
+            ]
+        }
     },
     {
         "id": "film_13739",
@@ -460,9 +1017,33 @@ module.exports = [
             "Cars franchise",
             "Film: Cars 2",
             "2011",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_2",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Character: Holley Shiftwell",
+            "Actor: Emily Mortimer"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 2",
+                "2011",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Character: Holley Shiftwell"
+            ]
+        }
     },
     {
         "id": "film_13740",
@@ -483,8 +1064,39 @@ module.exports = [
             "Film: Cars 2",
             "2011",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Cars_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Composer: Michael Giacchino",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 2",
+                "2011",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_13741",
@@ -505,8 +1117,36 @@ module.exports = [
             "Film: Cars 3",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_3",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Character: Jackson Storm",
+            "Character: Lightning McQueen",
+            "Next-generation racers",
+            "Racing crashes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 3",
+                "2017",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Character: Lightning McQueen",
+                "Next-generation racers",
+                "Racing crashes"
+            ]
+        }
     },
     {
         "id": "film_13742",
@@ -527,8 +1167,38 @@ module.exports = [
             "Film: Cars 3",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_3",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Character: Sterling",
+            "Character: Rusty",
+            "Character: Dusty",
+            "Rust-eze",
+            "Business ownership"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 3",
+                "2017",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Character: Rusty",
+                "Character: Dusty",
+                "Rust-eze",
+                "Business ownership"
+            ]
+        }
     },
     {
         "id": "film_13743",
@@ -549,8 +1219,37 @@ module.exports = [
             "Film: Cars 3",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_3",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Character: Lightning McQueen",
+            "Character: Cruz Ramirez",
+            "Location: Thunder Hollow",
+            "Demolition derbies"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 3",
+                "2017",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Character: Lightning McQueen",
+                "Character: Cruz Ramirez",
+                "Location: Thunder Hollow",
+                "Demolition derbies"
+            ]
+        }
     },
     {
         "id": "film_13744",
@@ -571,8 +1270,35 @@ module.exports = [
             "Film: Cars 3",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_3",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Character: Miss Fritter",
+            "School buses",
+            "Vehicle types"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 3",
+                "2017",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Character: Miss Fritter",
+                "School buses",
+                "Vehicle types"
+            ]
+        }
     },
     {
         "id": "film_13745",
@@ -593,8 +1319,40 @@ module.exports = [
             "Film: Cars 3",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_3",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Character: Lightning McQueen",
+            "Character: Cruz Ramirez",
+            "Character: Doc Hudson",
+            "Character: Smokey",
+            "Location: Thomasville",
+            "Crew chiefs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 3",
+                "2017",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Character: Lightning McQueen",
+                "Character: Cruz Ramirez",
+                "Character: Doc Hudson",
+                "Character: Smokey",
+                "Crew chiefs"
+            ]
+        }
     },
     {
         "id": "film_13746",
@@ -615,8 +1373,37 @@ module.exports = [
             "Film: Cars 3",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_3",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Character: Cruz Ramirez",
+            "Character: Lightning McQueen",
+            "Florida 500",
+            "Race victories"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 3",
+                "2017",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Character: Cruz Ramirez",
+                "Character: Lightning McQueen",
+                "Florida 500",
+                "Race victories"
+            ]
+        }
     },
     {
         "id": "film_13747",
@@ -637,8 +1424,34 @@ module.exports = [
             "Film: Cars 3",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_3",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Character: Cruz Ramirez",
+            "Sponsor: Dinoco",
+            "Racing sponsorship"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 3",
+                "2017",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Character: Cruz Ramirez",
+                "Racing sponsorship"
+            ]
+        }
     },
     {
         "id": "film_13748",
@@ -658,9 +1471,33 @@ module.exports = [
             "Cars franchise",
             "Film: Cars 3",
             "2017",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_3",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Character: Cruz Ramirez",
+            "Actor: Cristela Alonzo"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 3",
+                "2017",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Character: Cruz Ramirez"
+            ]
+        }
     },
     {
         "id": "film_13749",
@@ -681,8 +1518,32 @@ module.exports = [
             "Film: Cars 3",
             "2017",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Cars_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_3",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Director: Brian Fee",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 3",
+                "2017",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_13750",
@@ -703,8 +1564,36 @@ module.exports = [
             "Film: Planes",
             "2013",
             "Storyline",
-            "Source: https://d23.com/a-to-z/planes-film/"
-        ]
+            "Source: https://d23.com/a-to-z/planes-film/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Planes films",
+            "Character: Dusty Crophopper",
+            "Crop dusting",
+            "Agricultural aircraft"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Planes",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Planes films",
+                "Character: Dusty Crophopper",
+                "Agricultural aircraft"
+            ]
+        }
     },
     {
         "id": "film_13751",
@@ -725,8 +1614,37 @@ module.exports = [
             "Film: Planes",
             "2013",
             "Storyline",
-            "Source: https://d23.com/a-to-z/planes-film/"
-        ]
+            "Source: https://d23.com/a-to-z/planes-film/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Planes films",
+            "Character: Dusty Crophopper",
+            "Fear of heights",
+            "Air racing"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Planes",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Planes films",
+                "Character: Dusty Crophopper",
+                "Fear of heights",
+                "Air racing"
+            ]
+        }
     },
     {
         "id": "film_13752",
@@ -747,8 +1665,38 @@ module.exports = [
             "Film: Planes",
             "2013",
             "Storyline",
-            "Source: https://d23.com/a-to-z/planes-film/"
-        ]
+            "Source: https://d23.com/a-to-z/planes-film/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Planes films",
+            "Character: Dusty Crophopper",
+            "Character: Skipper Riley",
+            "Coaching",
+            "Air racing"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Planes",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Planes films",
+                "Character: Dusty Crophopper",
+                "Coaching",
+                "Air racing"
+            ]
+        }
     },
     {
         "id": "film_13753",
@@ -769,8 +1717,38 @@ module.exports = [
             "Film: Planes",
             "2013",
             "Storyline",
-            "Source: https://d23.com/a-to-z/planes-film/"
-        ]
+            "Source: https://d23.com/a-to-z/planes-film/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Planes films",
+            "Character: Ripslinger",
+            "Character: Dusty Crophopper",
+            "Defending champions",
+            "Air racing"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Planes",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Planes films",
+                "Character: Dusty Crophopper",
+                "Defending champions",
+                "Air racing"
+            ]
+        }
     },
     {
         "id": "film_13754",
@@ -790,9 +1768,39 @@ module.exports = [
             "Cars franchise",
             "Film: Planes",
             "2013",
-            "Storyline",
-            "Source: https://d23.com/a-to-z/planes-film/"
-        ]
+            "Source: https://d23.com/a-to-z/planes-film/",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Planes films",
+            "Character: Rochelle",
+            "Actor: Julia Louis-Dreyfus",
+            "French-Canadian characters",
+            "Air racing"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Planes",
+                "2013",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Planes films",
+                "Character: Rochelle",
+                "French-Canadian characters",
+                "Air racing"
+            ]
+        }
     },
     {
         "id": "film_13755",
@@ -812,9 +1820,35 @@ module.exports = [
             "Cars franchise",
             "Film: Planes",
             "2013",
-            "Storyline",
-            "Source: https://d23.com/a-to-z/planes-film/"
-        ]
+            "Source: https://d23.com/a-to-z/planes-film/",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Planes films",
+            "Character: Dusty Crophopper",
+            "Actor: Dane Cook"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Planes",
+                "2013",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Planes films",
+                "Character: Dusty Crophopper"
+            ]
+        }
     },
     {
         "id": "film_13756",
@@ -835,8 +1869,34 @@ module.exports = [
             "Film: Planes",
             "2013",
             "Production",
-            "Source: https://d23.com/a-to-z/planes-film/"
-        ]
+            "Source: https://d23.com/a-to-z/planes-film/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Planes films",
+            "Director: Klay Hall",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Planes",
+                "2013",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Planes films",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_13757",
@@ -857,8 +1917,39 @@ module.exports = [
             "Film: Planes: Fire & Rescue",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Planes films",
+            "Character: Dusty Crophopper",
+            "Gearboxes",
+            "Mechanical failure",
+            "Air racing"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Planes: Fire & Rescue",
+                "2014",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Planes films",
+                "Character: Dusty Crophopper",
+                "Gearboxes",
+                "Mechanical failure",
+                "Air racing"
+            ]
+        }
     },
     {
         "id": "film_13758",
@@ -879,8 +1970,38 @@ module.exports = [
             "Film: Planes: Fire & Rescue",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Planes films",
+            "Character: Dusty Crophopper",
+            "Location: Piston Peak",
+            "National parks",
+            "Training"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Planes: Fire & Rescue",
+                "2014",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Planes films",
+                "Character: Dusty Crophopper",
+                "National parks",
+                "Training"
+            ]
+        }
     },
     {
         "id": "film_13759",
@@ -901,8 +2022,38 @@ module.exports = [
             "Film: Planes: Fire & Rescue",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Planes films",
+            "Character: Dusty Crophopper",
+            "Character: Blade Ranger",
+            "Firefighting aircraft",
+            "Training"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Planes: Fire & Rescue",
+                "2014",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Planes films",
+                "Character: Dusty Crophopper",
+                "Firefighting aircraft",
+                "Training"
+            ]
+        }
     },
     {
         "id": "film_13760",
@@ -923,8 +2074,39 @@ module.exports = [
             "Film: Planes: Fire & Rescue",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Planes films",
+            "Character: Cad Spinner",
+            "Water supplies",
+            "Fire protection",
+            "Lodges"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Planes: Fire & Rescue",
+                "2014",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Planes films",
+                "Character: Cad Spinner",
+                "Water supplies",
+                "Fire protection",
+                "Lodges"
+            ]
+        }
     },
     {
         "id": "film_13761",
@@ -945,8 +2127,38 @@ module.exports = [
             "Film: Planes: Fire & Rescue",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Planes films",
+            "Character: Dusty Crophopper",
+            "Character: Maru",
+            "Gearboxes",
+            "Repairs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Planes: Fire & Rescue",
+                "2014",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Planes films",
+                "Character: Dusty Crophopper",
+                "Gearboxes",
+                "Repairs"
+            ]
+        }
     },
     {
         "id": "film_13762",
@@ -966,9 +2178,35 @@ module.exports = [
             "Cars franchise",
             "Film: Planes: Fire & Rescue",
             "2014",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue",
+            "Voice cast",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Planes films",
+            "Character: Blade Ranger",
+            "Actor: Ed Harris"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Planes: Fire & Rescue",
+                "2014",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Planes films",
+                "Character: Blade Ranger"
+            ]
+        }
     },
     {
         "id": "film_13763",
@@ -989,8 +2227,34 @@ module.exports = [
             "Film: Planes: Fire & Rescue",
             "2014",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Planes films",
+            "Director: Bobs Gannaway",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Planes: Fire & Rescue",
+                "2014",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Planes films",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_13764",
@@ -1010,9 +2274,45 @@ module.exports = [
             "Cars franchise",
             "Film: Planes: Fire & Rescue",
             "2014",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue",
+            "Music",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Planes films",
+            "Artist: Brad Paisley",
+            "Song: All In",
+            "Songwriting",
+            "Film songs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Planes: Fire & Rescue",
+                "2014",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Planes films",
+                "Song: All In",
+                "Songwriting",
+                "Film songs"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s",
+                "Song: All In"
+            ]
+        }
     },
     {
         "id": "film_13765",
@@ -1033,8 +2333,38 @@ module.exports = [
             "Film: Mater and the Ghostlight",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Mater_and_the_Ghostlight"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Mater_and_the_Ghostlight",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2000s",
+            "Short films",
+            "Character: Mater",
+            "Ghostlight",
+            "Pranks",
+            "Ghost stories"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Mater and the Ghostlight",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2000s",
+                "Short films",
+                "Ghostlight",
+                "Pranks",
+                "Ghost stories"
+            ]
+        }
     },
     {
         "id": "film_13766",
@@ -1055,8 +2385,40 @@ module.exports = [
             "Film: Tokyo Mater",
             "2008",
             "Storyline",
-            "Source: https://www.youtube.com/watch?v=I4NA3yqHDNs"
-        ]
+            "Source: https://www.youtube.com/watch?v=I4NA3yqHDNs",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2000s",
+            "Short films",
+            "Character: Mater",
+            "Japan",
+            "Towing",
+            "Drifting",
+            "Motor racing"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Tokyo Mater",
+                "2008",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2000s",
+                "Short films",
+                "Character: Mater",
+                "Japan",
+                "Towing",
+                "Motor racing"
+            ]
+        }
     },
     {
         "id": "film_13767",
@@ -1076,9 +2438,35 @@ module.exports = [
             "Cars franchise",
             "Film: Tokyo Mater",
             "2008",
-            "Storyline",
-            "Source: https://www.youtube.com/watch?v=I4NA3yqHDNs"
-        ]
+            "Source: https://www.youtube.com/watch?v=I4NA3yqHDNs",
+            "Production",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2000s",
+            "Short films",
+            "Related film: Bolt",
+            "Theatrical screenings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Tokyo Mater",
+                "2008",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2000s",
+                "Short films",
+                "Theatrical screenings"
+            ]
+        }
     },
     {
         "id": "film_13768",
@@ -1099,8 +2487,36 @@ module.exports = [
             "Film: Air Mater",
             "2011",
             "Storyline",
-            "Source: https://www.youtube.com/watch?v=I4NA3yqHDNs"
-        ]
+            "Source: https://www.youtube.com/watch?v=I4NA3yqHDNs",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Short films",
+            "Character: Mater",
+            "Flying schools",
+            "Flight"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Air Mater",
+                "2011",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Short films",
+                "Character: Mater",
+                "Flying schools"
+            ]
+        }
     },
     {
         "id": "film_13769",
@@ -1121,8 +2537,38 @@ module.exports = [
             "Film: Vitaminamulch: Air Spectacular",
             "2014",
             "Storyline",
-            "Source: https://www.imdb.com/list/ls4179593082/"
-        ]
+            "Source: https://www.imdb.com/list/ls4179593082/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Short films",
+            "Planes films",
+            "Character: Leadbottom",
+            "Air shows",
+            "Promotions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Vitaminamulch: Air Spectacular",
+                "2014",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Short films",
+                "Planes films",
+                "Air shows",
+                "Promotions"
+            ]
+        }
     },
     {
         "id": "film_13770",
@@ -1143,8 +2589,40 @@ module.exports = [
             "Film: Vitaminamulch: Air Spectacular",
             "2014",
             "Storyline",
-            "Source: https://www.imdb.com/list/ls4179593082/"
-        ]
+            "Source: https://www.imdb.com/list/ls4179593082/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Short films",
+            "Planes films",
+            "Character: Dusty Crophopper",
+            "Character: Chug",
+            "Air shows",
+            "Replacement performers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Vitaminamulch: Air Spectacular",
+                "2014",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Short films",
+                "Planes films",
+                "Character: Dusty Crophopper",
+                "Air shows",
+                "Replacement performers"
+            ]
+        }
     },
     {
         "id": "film_13771",
@@ -1165,8 +2643,37 @@ module.exports = [
             "Film: Miss Fritter’s Racing Skoool",
             "2017",
             "Production",
-            "Source: https://www.imdb.com/list/ls4179593082/"
-        ]
+            "Source: https://www.imdb.com/list/ls4179593082/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Short films",
+            "Character: Miss Fritter",
+            "Fictional commercials",
+            "Testimonials"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Miss Fritter’s Racing Skoool",
+                "2017",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Short films",
+                "Character: Miss Fritter",
+                "Fictional commercials",
+                "Testimonials"
+            ]
+        }
     },
     {
         "id": "film_13772",
@@ -1187,8 +2694,34 @@ module.exports = [
             "Film: Miss Fritter’s Racing Skoool",
             "2017",
             "Production",
-            "Source: https://www.imdb.com/list/ls4179593082/"
-        ]
+            "Source: https://www.imdb.com/list/ls4179593082/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Short films",
+            "Director: James Ford Murphy",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Miss Fritter’s Racing Skoool",
+                "2017",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Short films",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_13773",
@@ -1209,8 +2742,36 @@ module.exports = [
             "Film: Moon Mater",
             "2010",
             "Storyline",
-            "Source: https://www.youtube.com/watch?v=I4NA3yqHDNs"
-        ]
+            "Source: https://www.youtube.com/watch?v=I4NA3yqHDNs",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Short films",
+            "Character: Mater",
+            "Spacecraft: Impala XIII",
+            "Space rescues"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Moon Mater",
+                "2010",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Short films",
+                "Character: Mater",
+                "Space rescues"
+            ]
+        }
     },
     {
         "id": "film_13774",
@@ -1231,8 +2792,40 @@ module.exports = [
             "Film: Mater Private Eye",
             "2010",
             "Storyline",
-            "Source: https://www.youtube.com/watch?v=I4NA3yqHDNs"
-        ]
+            "Source: https://www.youtube.com/watch?v=I4NA3yqHDNs",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Short films",
+            "Character: Mater",
+            "Character: Tia",
+            "Character: Mia",
+            "Detectives",
+            "Missing persons"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Mater Private Eye",
+                "2010",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Short films",
+                "Character: Mater",
+                "Character: Mia",
+                "Detectives",
+                "Missing persons"
+            ]
+        }
     },
     {
         "id": "film_14466",
@@ -1253,8 +2846,37 @@ module.exports = [
             "Film: Cars",
             "2006",
             "Storyline",
-            "Source: https://www.pixar.com/cars"
-        ]
+            "Source: https://www.pixar.com/cars",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2000s",
+            "Character: Sally Carrera",
+            "Location: Radiator Springs",
+            "Attorneys",
+            "Legal professions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2000s",
+                "Character: Sally Carrera",
+                "Location: Radiator Springs",
+                "Attorneys",
+                "Legal professions"
+            ]
+        }
     },
     {
         "id": "film_14467",
@@ -1275,8 +2897,37 @@ module.exports = [
             "Film: Cars",
             "2006",
             "Storyline",
-            "Source: https://www.pixar.com/cars"
-        ]
+            "Source: https://www.pixar.com/cars",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2000s",
+            "Character: Luigi",
+            "Character: Guido",
+            "Location: Radiator Springs",
+            "Tyre shops"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2000s",
+                "Character: Luigi",
+                "Character: Guido",
+                "Location: Radiator Springs",
+                "Tyre shops"
+            ]
+        }
     },
     {
         "id": "film_14468",
@@ -1297,8 +2948,38 @@ module.exports = [
             "Film: Cars",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2000s",
+            "Character: Frank",
+            "Character: Mater",
+            "Character: Lightning McQueen",
+            "Combine harvesters",
+            "Chase scenes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2000s",
+                "Character: Mater",
+                "Character: Lightning McQueen",
+                "Combine harvesters",
+                "Chase scenes"
+            ]
+        }
     },
     {
         "id": "film_14469",
@@ -1319,8 +3000,34 @@ module.exports = [
             "Film: Cars",
             "2006",
             "Storyline",
-            "Source: https://www.pixar.com/cars"
-        ]
+            "Source: https://www.pixar.com/cars",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2000s",
+            "Character: Sally Carrera",
+            "Location: Cozy Cone Motel",
+            "Motels"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2000s",
+                "Character: Sally Carrera",
+                "Motels"
+            ]
+        }
     },
     {
         "id": "film_14470",
@@ -1341,8 +3048,39 @@ module.exports = [
             "Film: Cars",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2000s",
+            "Character: Lightning McQueen",
+            "Character: Tex Dinoco",
+            "Character: Mater",
+            "Helicopter rides",
+            "Final races"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2000s",
+                "Character: Lightning McQueen",
+                "Character: Tex Dinoco",
+                "Character: Mater",
+                "Helicopter rides",
+                "Final races"
+            ]
+        }
     },
     {
         "id": "film_14471",
@@ -1363,8 +3101,38 @@ module.exports = [
             "Film: Cars",
             "2006",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Cars_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2000s",
+            "Character: Strip Weathers",
+            "Character: The King",
+            "Actor: Richard Petty",
+            "NASCAR",
+            "Racing champions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars",
+                "2006",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2000s",
+                "Character: Strip Weathers",
+                "Character: The King",
+                "NASCAR",
+                "Racing champions"
+            ]
+        }
     },
     {
         "id": "film_14472",
@@ -1385,8 +3153,36 @@ module.exports = [
             "Film: Cars",
             "2006",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Cars_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2000s",
+            "Character: Mack",
+            "Character: Lightning McQueen",
+            "Actor: John Ratzenberger",
+            "Transporters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars",
+                "2006",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2000s",
+                "Character: Mack",
+                "Character: Lightning McQueen",
+                "Transporters"
+            ]
+        }
     },
     {
         "id": "film_14473",
@@ -1407,8 +3203,34 @@ module.exports = [
             "Film: Cars",
             "2006",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Cars_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2000s",
+            "Character: Ramone",
+            "Actor: Cheech Marin",
+            "Custom paint shops"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars",
+                "2006",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2000s",
+                "Character: Ramone",
+                "Custom paint shops"
+            ]
+        }
     },
     {
         "id": "film_14474",
@@ -1429,8 +3251,44 @@ module.exports = [
             "Film: Cars",
             "2006",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Cars_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2000s",
+            "Artist: Rascal Flatts",
+            "Song: Life Is a Highway",
+            "Country music",
+            "Cover versions",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars",
+                "2006",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2000s",
+                "Song: Life Is a Highway",
+                "Country music",
+                "Cover versions",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s",
+                "Song: Life Is a Highway"
+            ]
+        }
     },
     {
         "id": "film_14475",
@@ -1451,8 +3309,34 @@ module.exports = [
             "Film: Cars",
             "2006",
             "Awards",
-            "Source: https://goldenglobes.com/film/cars/"
-        ]
+            "Source: https://goldenglobes.com/film/cars/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2000s",
+            "Golden Globe Awards",
+            "2007",
+            "Best Animated Motion Picture",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "2006",
+                "Awards",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2000s",
+                "Golden Globe Awards",
+                "2007",
+                "Best Animated Motion Picture",
+                "Award winners"
+            ]
+        }
     },
     {
         "id": "film_14476",
@@ -1473,8 +3357,39 @@ module.exports = [
             "Film: Cars 2",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Character: Rod Torque Redline",
+            "Character: Mater",
+            "Tokyo",
+            "Tracking devices",
+            "Espionage"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 2",
+                "2011",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Character: Rod Torque Redline",
+                "Character: Mater",
+                "Tokyo",
+                "Tracking devices",
+                "Espionage"
+            ]
+        }
     },
     {
         "id": "film_14477",
@@ -1495,8 +3410,34 @@ module.exports = [
             "Film: Cars 2",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Location: Porto Corsa",
+            "Italy",
+            "World Grand Prix"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 2",
+                "2011",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Italy",
+                "World Grand Prix"
+            ]
+        }
     },
     {
         "id": "film_14478",
@@ -1517,8 +3458,35 @@ module.exports = [
             "Film: Cars 2",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Espionage",
+            "Fictional weapons",
+            "Disguises"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 2",
+                "2011",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Espionage",
+                "Fictional weapons",
+                "Disguises"
+            ]
+        }
     },
     {
         "id": "film_14479",
@@ -1539,8 +3507,37 @@ module.exports = [
             "Film: Cars 2",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Alternative fuels",
+            "World Grand Prix",
+            "Engine failures",
+            "Sabotage"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 2",
+                "2011",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Alternative fuels",
+                "World Grand Prix",
+                "Engine failures",
+                "Sabotage"
+            ]
+        }
     },
     {
         "id": "film_14480",
@@ -1561,8 +3558,34 @@ module.exports = [
             "Film: Cars 2",
             "2011",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Cars_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Character: Rod Torque Redline",
+            "Actor: Bruce Campbell",
+            "Spies"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 2",
+                "2011",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Character: Rod Torque Redline",
+                "Spies"
+            ]
+        }
     },
     {
         "id": "film_14481",
@@ -1583,8 +3606,32 @@ module.exports = [
             "Film: Cars 2",
             "2011",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Cars_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Character: Francesco Bernoulli",
+            "Actor: John Turturro"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 2",
+                "2011",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Character: Francesco Bernoulli"
+            ]
+        }
     },
     {
         "id": "film_14482",
@@ -1605,8 +3652,32 @@ module.exports = [
             "Film: Cars 2",
             "2011",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Cars_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_2",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Character: Miles Axlerod",
+            "Actor: Eddie Izzard"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 2",
+                "2011",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Character: Miles Axlerod"
+            ]
+        }
     },
     {
         "id": "film_14483",
@@ -1627,8 +3698,45 @@ module.exports = [
             "Film: Cars 2",
             "2011",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Cars_2_(soundtrack)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_2_(soundtrack)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Artist: The Cars",
+            "Artist: Weezer",
+            "Song: You Might Think",
+            "Cover versions",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 2",
+                "2011",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Artist: The Cars",
+                "Song: You Might Think",
+                "Cover versions",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s",
+                "Artist: The Cars",
+                "Song: You Might Think"
+            ]
+        }
     },
     {
         "id": "film_14484",
@@ -1649,8 +3757,45 @@ module.exports = [
             "Film: Cars 2",
             "2011",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Cars_2_(soundtrack)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_2_(soundtrack)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Artist: Brad Paisley",
+            "Artist: Robbie Williams",
+            "Song: Collision of Worlds",
+            "Duets",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 2",
+                "2011",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Artist: Brad Paisley",
+                "Song: Collision of Worlds",
+                "Duets",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s",
+                "Artist: Brad Paisley",
+                "Song: Collision of Worlds"
+            ]
+        }
     },
     {
         "id": "film_14485",
@@ -1671,8 +3816,35 @@ module.exports = [
             "Film: Cars 3",
             "2017",
             "Storyline",
-            "Source: https://www.pixar.com/cars-3"
-        ]
+            "Source: https://www.pixar.com/cars-3",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Character: Natalie Certain",
+            "Statistics",
+            "Racing pundits"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 3",
+                "2017",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Character: Natalie Certain",
+                "Statistics",
+                "Racing pundits"
+            ]
+        }
     },
     {
         "id": "film_14486",
@@ -1693,8 +3865,35 @@ module.exports = [
             "Film: Cars 3",
             "2017",
             "Storyline",
-            "Source: https://www.pixar.com/cars-3"
-        ]
+            "Source: https://www.pixar.com/cars-3",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Character: Junior Midnight Moon",
+            "Moonshine",
+            "Racing history"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 3",
+                "2017",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Character: Junior Midnight Moon",
+                "Moonshine",
+                "Racing history"
+            ]
+        }
     },
     {
         "id": "film_14487",
@@ -1715,8 +3914,38 @@ module.exports = [
             "Film: Cars 3",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cars_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_3",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Character: Lightning McQueen",
+            "Character: Doc Hudson",
+            "Blue",
+            "Tributes",
+            "Endings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 3",
+                "2017",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Character: Lightning McQueen",
+                "Character: Doc Hudson",
+                "Tributes",
+                "Endings"
+            ]
+        }
     },
     {
         "id": "film_14488",
@@ -1737,8 +3966,34 @@ module.exports = [
             "Film: Cars 3",
             "2017",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Cars_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_3",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Character: Natalie Certain",
+            "Actor: Kerry Washington",
+            "Statistics"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 3",
+                "2017",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Character: Natalie Certain",
+                "Statistics"
+            ]
+        }
     },
     {
         "id": "film_14489",
@@ -1759,8 +4014,34 @@ module.exports = [
             "Film: Cars 3",
             "2017",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Cars_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_3",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Character: Louise Nash",
+            "Actor: Margo Martindale",
+            "Racing pioneers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 3",
+                "2017",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Character: Louise Nash",
+                "Racing pioneers"
+            ]
+        }
     },
     {
         "id": "film_14490",
@@ -1781,8 +4062,36 @@ module.exports = [
             "Film: Cars 3",
             "2017",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Cars_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_3",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Character: Smokey",
+            "Character: Doc Hudson",
+            "Actor: Chris Cooper",
+            "Crew chiefs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 3",
+                "2017",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Character: Smokey",
+                "Character: Doc Hudson",
+                "Crew chiefs"
+            ]
+        }
     },
     {
         "id": "film_14491",
@@ -1803,8 +4112,34 @@ module.exports = [
             "Film: Cars 3",
             "2017",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Cars_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_3",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Character: Chase Racelott",
+            "Actor: Chase Elliott",
+            "NASCAR"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 3",
+                "2017",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Character: Chase Racelott",
+                "NASCAR"
+            ]
+        }
     },
     {
         "id": "film_14492",
@@ -1825,8 +4160,39 @@ module.exports = [
             "Film: Cars 3",
             "2017",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Cars_3"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cars_3",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Composer: Randy Newman",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 3",
+                "2017",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_14493",
@@ -1847,8 +4213,36 @@ module.exports = [
             "Film: Cars 3",
             "2017",
             "Awards",
-            "Source: https://www.imdb.com/title/tt3606752/awards/"
-        ]
+            "Source: https://www.imdb.com/title/tt3606752/awards/",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Actor: Cristela Alonzo",
+            "NAACP Image Awards",
+            "Character voice-over performance",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Cars 3",
+                "2017",
+                "Awards",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Actor: Cristela Alonzo",
+                "Character voice-over performance",
+                "Nominations"
+            ]
+        }
     },
     {
         "id": "film_14494",
@@ -1869,8 +4263,37 @@ module.exports = [
             "Film: Planes",
             "2013",
             "Storyline",
-            "Source: https://movies.disney.com/planes"
-        ]
+            "Source: https://movies.disney.com/planes",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Planes films",
+            "Character: Dusty Crophopper",
+            "Character: Chug",
+            "Fuel trucks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Planes",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Planes films",
+                "Character: Dusty Crophopper",
+                "Character: Chug",
+                "Fuel trucks"
+            ]
+        }
     },
     {
         "id": "film_14495",
@@ -1891,8 +4314,40 @@ module.exports = [
             "Film: Planes",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Planes_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Planes_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Planes films",
+            "Character: Ishani",
+            "Character: Dusty Crophopper",
+            "Himalayas",
+            "Tunnels",
+            "Air racing"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Planes",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Planes films",
+                "Character: Dusty Crophopper",
+                "Himalayas",
+                "Tunnels",
+                "Air racing"
+            ]
+        }
     },
     {
         "id": "film_14496",
@@ -1913,8 +4368,38 @@ module.exports = [
             "Film: Planes",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Planes_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Planes_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Planes films",
+            "Character: El Chupacabra",
+            "Character: Rochelle",
+            "Serenades",
+            "Romantic relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Planes",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Planes films",
+                "Character: El Chupacabra",
+                "Serenades",
+                "Romantic relationships"
+            ]
+        }
     },
     {
         "id": "film_14497",
@@ -1935,8 +4420,34 @@ module.exports = [
             "Film: Planes",
             "2013",
             "Voice cast",
-            "Source: https://movies.disney.com/planes"
-        ]
+            "Source: https://movies.disney.com/planes",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Planes films",
+            "Character: El Chupacabra",
+            "Actor: Carlos Alazraqui"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Planes",
+                "2013",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Planes films",
+                "Character: El Chupacabra"
+            ]
+        }
     },
     {
         "id": "film_14498",
@@ -1957,8 +4468,38 @@ module.exports = [
             "Film: Planes",
             "2013",
             "Voice cast",
-            "Source: https://movies.disney.com/planes"
-        ]
+            "Source: https://movies.disney.com/planes",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Planes films",
+            "Character: Dottie",
+            "Character: Dusty Crophopper",
+            "Actor: Teri Hatcher",
+            "Mechanics"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Planes",
+                "2013",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Planes films",
+                "Character: Dottie",
+                "Character: Dusty Crophopper",
+                "Mechanics"
+            ]
+        }
     },
     {
         "id": "film_14499",
@@ -1979,8 +4520,42 @@ module.exports = [
             "Film: Planes",
             "2013",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Planes_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Planes_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Planes films",
+            "Character: Bravo",
+            "Character: Echo",
+            "Actor: Val Kilmer",
+            "Actor: Anthony Edwards",
+            "Related film: Top Gun",
+            "Fighter aircraft"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Planes",
+                "2013",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Planes films",
+                "Character: Bravo",
+                "Character: Echo",
+                "Actor: Val Kilmer",
+                "Actor: Anthony Edwards",
+                "Fighter aircraft"
+            ]
+        }
     },
     {
         "id": "film_14500",
@@ -2001,8 +4576,41 @@ module.exports = [
             "Film: Planes",
             "2013",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Planes_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Planes_(film)",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Planes films",
+            "Composer: Mark Mancina",
+            "Orchestral scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Planes",
+                "2013",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Planes films",
+                "Orchestral scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_14501",
@@ -2023,8 +4631,39 @@ module.exports = [
             "Film: Planes: Fire & Rescue",
             "2014",
             "Storyline",
-            "Source: https://www.disneyplus.com/browse/entity-209dfd53-333f-4827-bef2-142a00bdd534"
-        ]
+            "Source: https://www.disneyplus.com/browse/entity-209dfd53-333f-4827-bef2-142a00bdd534",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Planes films",
+            "Character: Cabbie",
+            "Team: Smokejumpers",
+            "All-terrain vehicles",
+            "Firefighting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Planes: Fire & Rescue",
+                "2014",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Planes films",
+                "Character: Cabbie",
+                "Team: Smokejumpers",
+                "All-terrain vehicles",
+                "Firefighting"
+            ]
+        }
     },
     {
         "id": "film_14502",
@@ -2045,8 +4684,39 @@ module.exports = [
             "Film: Planes: Fire & Rescue",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Planes films",
+            "Character: Blade Ranger",
+            "Fictional television programmes",
+            "Police series",
+            "Firefighting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Planes: Fire & Rescue",
+                "2014",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Planes films",
+                "Character: Blade Ranger",
+                "Fictional television programmes",
+                "Police series",
+                "Firefighting"
+            ]
+        }
     },
     {
         "id": "film_14503",
@@ -2067,8 +4737,40 @@ module.exports = [
             "Film: Planes: Fire & Rescue",
             "2014",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Planes films",
+            "Character: Harvey",
+            "Character: Winnie",
+            "Camper vans",
+            "Rescues",
+            "Wildfires"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Planes: Fire & Rescue",
+                "2014",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Planes films",
+                "Character: Harvey",
+                "Character: Winnie",
+                "Rescues",
+                "Wildfires"
+            ]
+        }
     },
     {
         "id": "film_14504",
@@ -2089,8 +4791,36 @@ module.exports = [
             "Film: Planes: Fire & Rescue",
             "2014",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Planes films",
+            "Character: Lil’ Dipper",
+            "Actor: Julie Bowen",
+            "Firefighting aircraft"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Planes: Fire & Rescue",
+                "2014",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Planes films",
+                "Character: Lil’ Dipper",
+                "Firefighting aircraft"
+            ]
+        }
     },
     {
         "id": "film_14505",
@@ -2111,8 +4841,36 @@ module.exports = [
             "Film: Planes: Fire & Rescue",
             "2014",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Planes films",
+            "Character: Windlifter",
+            "Actor: Wes Studi",
+            "Heavy-lift helicopters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Planes: Fire & Rescue",
+                "2014",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Planes films",
+                "Character: Windlifter",
+                "Heavy-lift helicopters"
+            ]
+        }
     },
     {
         "id": "film_14506",
@@ -2133,8 +4891,36 @@ module.exports = [
             "Film: Planes: Fire & Rescue",
             "2014",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Planes films",
+            "Character: Cad Spinner",
+            "Actor: John Michael Higgins",
+            "Park superintendents"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Planes: Fire & Rescue",
+                "2014",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Planes films",
+                "Character: Cad Spinner",
+                "Park superintendents"
+            ]
+        }
     },
     {
         "id": "film_14507",
@@ -2155,8 +4941,44 @@ module.exports = [
             "Film: Planes: Fire & Rescue",
             "2014",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Planes films",
+            "Artist: Spencer Lee",
+            "Song: Still I Fly",
+            "Film songs",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Planes: Fire & Rescue",
+                "2014",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Planes films",
+                "Song: Still I Fly",
+                "Film songs",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s",
+                "Song: Still I Fly"
+            ]
+        }
     },
     {
         "id": "film_14508",
@@ -2177,8 +4999,38 @@ module.exports = [
             "Film: Mater and the Ghostlight",
             "2006",
             "Storyline",
-            "Source: https://www.springfieldspringfield.co.uk/movie_script.php?movie=mater-and-the-ghostlight"
-        ]
+            "Source: https://www.springfieldspringfield.co.uk/movie_script.php?movie=mater-and-the-ghostlight",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2000s",
+            "Short films",
+            "Character: Sheriff",
+            "Ghostlight",
+            "Blue",
+            "Ghost stories"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Mater and the Ghostlight",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2000s",
+                "Short films",
+                "Character: Sheriff",
+                "Ghostlight",
+                "Ghost stories"
+            ]
+        }
     },
     {
         "id": "film_14509",
@@ -2199,8 +5051,39 @@ module.exports = [
             "Film: Mater and the Ghostlight",
             "2006",
             "Storyline",
-            "Source: https://www.springfieldspringfield.co.uk/movie_script.php?movie=mater-and-the-ghostlight"
-        ]
+            "Source: https://www.springfieldspringfield.co.uk/movie_script.php?movie=mater-and-the-ghostlight",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2000s",
+            "Short films",
+            "Character: Sheriff",
+            "Character: Mater",
+            "Character: Screamin’ Banshee",
+            "Endings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Mater and the Ghostlight",
+                "2006",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2000s",
+                "Short films",
+                "Character: Sheriff",
+                "Character: Mater",
+                "Character: Screamin’ Banshee",
+                "Endings"
+            ]
+        }
     },
     {
         "id": "film_14510",
@@ -2221,8 +5104,38 @@ module.exports = [
             "Film: Tokyo Mater",
             "2008",
             "Storyline",
-            "Source: https://www.pixar.com/cars-toons"
-        ]
+            "Source: https://www.pixar.com/cars-toons",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2000s",
+            "Short films",
+            "Character: Lightning McQueen",
+            "Character: Mater",
+            "Alias: Lightning Dragon McQueen",
+            "Japan"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Tokyo Mater",
+                "2008",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2000s",
+                "Short films",
+                "Character: Lightning McQueen",
+                "Character: Mater",
+                "Japan"
+            ]
+        }
     },
     {
         "id": "film_14511",
@@ -2243,8 +5156,34 @@ module.exports = [
             "Film: Moon Mater",
             "2010",
             "Storyline",
-            "Source: https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s02e05&tv-show=cars-toon-2008"
-        ]
+            "Source: https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s02e05&tv-show=cars-toon-2008",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Short films",
+            "Spacecraft: Roger Shuttle",
+            "Space rescues"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Moon Mater",
+                "2010",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Short films",
+                "Space rescues"
+            ]
+        }
     },
     {
         "id": "film_14512",
@@ -2265,8 +5204,37 @@ module.exports = [
             "Film: Mater Private Eye",
             "2010",
             "Storyline",
-            "Source: https://transcripts.foreverdreaming.org/viewtopic.php?t=120662"
-        ]
+            "Source: https://transcripts.foreverdreaming.org/viewtopic.php?t=120662",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Short films",
+            "Character: Mater",
+            "Counterfeit tyres",
+            "Detectives"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Mater Private Eye",
+                "2010",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Short films",
+                "Character: Mater",
+                "Counterfeit tyres",
+                "Detectives"
+            ]
+        }
     },
     {
         "id": "film_14513",
@@ -2287,8 +5255,36 @@ module.exports = [
             "Film: Air Mater",
             "2011",
             "Storyline",
-            "Source: https://transcripts.foreverdreaming.org/viewtopic.php?t=120663"
-        ]
+            "Source: https://transcripts.foreverdreaming.org/viewtopic.php?t=120663",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Short films",
+            "Character: Mater",
+            "Location: Propwash Junction",
+            "Aircraft towns"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Air Mater",
+                "2011",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Short films",
+                "Character: Mater",
+                "Aircraft towns"
+            ]
+        }
     },
     {
         "id": "film_14514",
@@ -2309,8 +5305,39 @@ module.exports = [
             "Film: Air Mater",
             "2011",
             "Storyline",
-            "Source: https://transcripts.foreverdreaming.org/viewtopic.php?t=120663"
-        ]
+            "Source: https://transcripts.foreverdreaming.org/viewtopic.php?t=120663",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Short films",
+            "Character: Mater",
+            "Team: Falcon Hawks",
+            "Aerobatics",
+            "Stunt formations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Air Mater",
+                "2011",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Short films",
+                "Character: Mater",
+                "Team: Falcon Hawks",
+                "Aerobatics",
+                "Stunt formations"
+            ]
+        }
     },
     {
         "id": "film_14515",
@@ -2331,8 +5358,38 @@ module.exports = [
             "Film: Vitaminamulch: Air Spectacular",
             "2014",
             "Voice cast",
-            "Source: https://watch.plex.tv/en-GB/movie/vitaminamulch-air-spectacular"
-        ]
+            "Source: https://watch.plex.tv/en-GB/movie/vitaminamulch-air-spectacular",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "DisneyToon Studios",
+            "2010s",
+            "Short films",
+            "Planes films",
+            "Character: Leadbottom",
+            "Actor: Cedric the Entertainer",
+            "Air shows"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Vitaminamulch: Air Spectacular",
+                "2014",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "DisneyToon Studios",
+                "2010s",
+                "Short films",
+                "Planes films",
+                "Character: Leadbottom",
+                "Air shows"
+            ]
+        }
     },
     {
         "id": "film_14516",
@@ -2353,8 +5410,37 @@ module.exports = [
             "Film: Miss Fritter’s Racing Skoool",
             "2017",
             "Storyline",
-            "Source: https://watch.plex.tv/en-GB/movie/miss-fritters-racing-skoool"
-        ]
+            "Source: https://watch.plex.tv/en-GB/movie/miss-fritters-racing-skoool",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Short films",
+            "Character: Miss Fritter",
+            "Team: Crazy 8’s",
+            "Testimonials"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Miss Fritter’s Racing Skoool",
+                "2017",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Short films",
+                "Character: Miss Fritter",
+                "Team: Crazy 8’s",
+                "Testimonials"
+            ]
+        }
     },
     {
         "id": "film_14517",
@@ -2375,7 +5461,33 @@ module.exports = [
             "Film: Miss Fritter’s Racing Skoool",
             "2017",
             "Voice cast",
-            "Source: https://watch.plex.tv/en-GB/movie/miss-fritters-racing-skoool"
-        ]
+            "Source: https://watch.plex.tv/en-GB/movie/miss-fritters-racing-skoool",
+            "Film",
+            "Animation",
+            "Animated films",
+            "Disney",
+            "Pixar",
+            "2010s",
+            "Short films",
+            "Character: Miss Fritter",
+            "Actor: Lea DeLaria"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cars",
+                "Cars franchise",
+                "Film: Miss Fritter’s Racing Skoool",
+                "2017",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated films",
+                "Disney",
+                "Pixar",
+                "2010s",
+                "Short films",
+                "Character: Miss Fritter"
+            ]
+        }
     }
 ];
