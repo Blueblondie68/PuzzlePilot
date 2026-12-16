@@ -14,15 +14,40 @@ module.exports = [
         "correctAnswer": "Kay",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Father of the Bride",
+        "topic": "Father of the Bride (1950 film)",
         "category": "Film",
         "tags": [
             "Father of the Bride franchise",
-            "Film: Father of the Bride",
             "1950",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/26312-FATHER-OF-THE-BRIDE"
-        ]
+            "Source: https://catalog.afi.com/Film/26312-FATHER-OF-THE-BRIDE",
+            "Film: Father of the Bride (1950 film)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "1950s",
+            "Character: Stanley Banks",
+            "Character: Kay Banks",
+            "Family: Banks",
+            "Family relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride (1950 film)",
+                "Father of the Bride franchise",
+                "1950",
+                "Storyline",
+                "Film: Father of the Bride (1950 film)",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "1950s",
+                "Character: Stanley Banks",
+                "Character: Kay Banks",
+                "Family: Banks",
+                "Family relationships"
+            ]
+        }
     },
     {
         "id": "film_14980",
@@ -36,14 +61,41 @@ module.exports = [
         "correctAnswer": "Buckley Dunstan",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Father of the Bride",
+        "topic": "Father of the Bride (1950 film)",
         "category": "Film",
         "tags": [
             "Father of the Bride franchise",
-            "Film: Father of the Bride",
             "1950",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/26312-FATHER-OF-THE-BRIDE"
+            "Source: https://catalog.afi.com/Film/26312-FATHER-OF-THE-BRIDE",
+            "Film: Father of the Bride (1950 film)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "1950s",
+            "Character: Kay Banks",
+            "Character: Buckley Dunstan",
+            "Engagements",
+            "Relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride (1950 film)",
+                "Father of the Bride franchise",
+                "1950",
+                "Storyline",
+                "Film: Father of the Bride (1950 film)",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "1950s",
+                "Character: Kay Banks",
+                "Engagements",
+                "Relationships"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15225"
         ]
     },
     {
@@ -58,15 +110,35 @@ module.exports = [
         "correctAnswer": "Spencer Tracy",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Father of the Bride",
+        "topic": "Father of the Bride (1950 film)",
         "category": "Film",
         "tags": [
             "Father of the Bride franchise",
-            "Film: Father of the Bride",
             "1950",
             "Cast",
-            "Source: https://catalog.afi.com/Film/26312-FATHER-OF-THE-BRIDE"
-        ]
+            "Source: https://catalog.afi.com/Film/26312-FATHER-OF-THE-BRIDE",
+            "Film: Father of the Bride (1950 film)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "1950s",
+            "Character: Stanley Banks",
+            "Actor: Spencer Tracy"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride (1950 film)",
+                "Father of the Bride franchise",
+                "1950",
+                "Cast",
+                "Film: Father of the Bride (1950 film)",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "1950s",
+                "Character: Stanley Banks"
+            ]
+        }
     },
     {
         "id": "film_14982",
@@ -80,14 +152,41 @@ module.exports = [
         "correctAnswer": "Joan Bennett",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Father of the Bride",
+        "topic": "Father of the Bride (1950 film)",
         "category": "Film",
         "tags": [
             "Father of the Bride franchise",
-            "Film: Father of the Bride",
             "1950",
             "Cast",
-            "Source: https://catalog.afi.com/Film/26312-FATHER-OF-THE-BRIDE"
+            "Source: https://catalog.afi.com/Film/26312-FATHER-OF-THE-BRIDE",
+            "Film: Father of the Bride (1950 film)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "1950s",
+            "Character: Ellie Banks",
+            "Character: Kay Banks",
+            "Actor: Joan Bennett",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride (1950 film)",
+                "Father of the Bride franchise",
+                "1950",
+                "Cast",
+                "Film: Father of the Bride (1950 film)",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "1950s",
+                "Character: Ellie Banks",
+                "Character: Kay Banks",
+                "Family"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15228"
         ]
     },
     {
@@ -102,15 +201,35 @@ module.exports = [
         "correctAnswer": "Vincente Minnelli",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Father of the Bride",
+        "topic": "Father of the Bride (1950 film)",
         "category": "Film",
         "tags": [
             "Father of the Bride franchise",
-            "Film: Father of the Bride",
             "1950",
             "Production",
-            "Source: https://catalog.afi.com/Film/26312-FATHER-OF-THE-BRIDE"
-        ]
+            "Source: https://catalog.afi.com/Film/26312-FATHER-OF-THE-BRIDE",
+            "Film: Father of the Bride (1950 film)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "1950s",
+            "Director: Vincente Minnelli",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride (1950 film)",
+                "Father of the Bride franchise",
+                "1950",
+                "Production",
+                "Film: Father of the Bride (1950 film)",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "1950s",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_14984",
@@ -124,15 +243,39 @@ module.exports = [
         "correctAnswer": "Actor in a Leading Role",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Father of the Bride",
+        "topic": "Father of the Bride (1950 film)",
         "category": "Film",
         "tags": [
             "Father of the Bride franchise",
-            "Film: Father of the Bride",
             "1950",
             "Awards",
-            "Source: https://www.oscars.org/oscars/ceremonies/1951"
-        ]
+            "Source: https://www.oscars.org/oscars/ceremonies/1951",
+            "Film: Father of the Bride (1950 film)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "1950s",
+            "Actor: Spencer Tracy",
+            "Academy Awards",
+            "Actor in a Leading Role",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride (1950 film)",
+                "Father of the Bride franchise",
+                "1950",
+                "Awards",
+                "Film: Father of the Bride (1950 film)",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "1950s",
+                "Actor: Spencer Tracy",
+                "Academy Awards",
+                "Nominations"
+            ]
+        }
     },
     {
         "id": "film_14985",
@@ -153,8 +296,33 @@ module.exports = [
             "Film: Father’s Little Dividend",
             "1951",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/50090-FATHER%27S-LITTLE-DIVIDEND"
-        ]
+            "Source: https://catalog.afi.com/Film/50090-FATHER%27S-LITTLE-DIVIDEND",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "1950s",
+            "Character: Kay Banks",
+            "Family: Banks",
+            "Pregnancy",
+            "Opening storylines"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father’s Little Dividend",
+                "Father of the Bride franchise",
+                "Film: Father’s Little Dividend",
+                "1951",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "1950s",
+                "Character: Kay Banks",
+                "Family: Banks",
+                "Pregnancy",
+                "Opening storylines"
+            ]
+        }
     },
     {
         "id": "film_14986",
@@ -175,8 +343,33 @@ module.exports = [
             "Film: Father’s Little Dividend",
             "1951",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/50090-FATHER%27S-LITTLE-DIVIDEND"
-        ]
+            "Source: https://catalog.afi.com/Film/50090-FATHER%27S-LITTLE-DIVIDEND",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "1950s",
+            "Character: Stanley Banks",
+            "Prams",
+            "Parks",
+            "Grandparenthood"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father’s Little Dividend",
+                "Father of the Bride franchise",
+                "Film: Father’s Little Dividend",
+                "1951",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "1950s",
+                "Character: Stanley Banks",
+                "Prams",
+                "Parks",
+                "Grandparenthood"
+            ]
+        }
     },
     {
         "id": "film_14987",
@@ -197,8 +390,30 @@ module.exports = [
             "Film: Father’s Little Dividend",
             "1951",
             "Cast",
-            "Source: https://catalog.afi.com/Film/50090-FATHER%27S-LITTLE-DIVIDEND"
-        ]
+            "Source: https://catalog.afi.com/Film/50090-FATHER%27S-LITTLE-DIVIDEND",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "1950s",
+            "Character: Kay Banks",
+            "Actor: Elizabeth Taylor",
+            "Returning cast"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father’s Little Dividend",
+                "Father of the Bride franchise",
+                "Film: Father’s Little Dividend",
+                "1951",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "1950s",
+                "Character: Kay Banks",
+                "Returning cast"
+            ]
+        }
     },
     {
         "id": "film_14988",
@@ -219,7 +434,34 @@ module.exports = [
             "Film: Father’s Little Dividend",
             "1951",
             "Cast",
-            "Source: https://catalog.afi.com/Film/50090-FATHER%27S-LITTLE-DIVIDEND"
+            "Source: https://catalog.afi.com/Film/50090-FATHER%27S-LITTLE-DIVIDEND",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "1950s",
+            "Character: Buckley Dunstan",
+            "Character: Kay Banks",
+            "Actor: Don Taylor",
+            "Marriage"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father’s Little Dividend",
+                "Father of the Bride franchise",
+                "Film: Father’s Little Dividend",
+                "1951",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "1950s",
+                "Character: Buckley Dunstan",
+                "Character: Kay Banks",
+                "Marriage"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15225"
         ]
     },
     {
@@ -234,15 +476,39 @@ module.exports = [
         "correctAnswer": "Italy",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Father of the Bride",
+        "topic": "Father of the Bride (1991 film)",
         "category": "Film",
         "tags": [
             "Father of the Bride franchise",
-            "Film: Father of the Bride",
             "1991",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(1991_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(1991_film)",
+            "Film: Father of the Bride (1991 film)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "1990s",
+            "Character: Annie Banks",
+            "Character: Bryan MacKenzie",
+            "Italy",
+            "Engagements"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride (1991 film)",
+                "Father of the Bride franchise",
+                "1991",
+                "Storyline",
+                "Film: Father of the Bride (1991 film)",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "1990s",
+                "Character: Annie Banks",
+                "Character: Bryan MacKenzie",
+                "Engagements"
+            ]
+        }
     },
     {
         "id": "film_14990",
@@ -256,15 +522,40 @@ module.exports = [
         "correctAnswer": "Extra hot dog buns",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Father of the Bride",
+        "topic": "Father of the Bride (1991 film)",
         "category": "Film",
         "tags": [
             "Father of the Bride franchise",
-            "Film: Father of the Bride",
             "1991",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(1991_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(1991_film)",
+            "Film: Father of the Bride (1991 film)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "1990s",
+            "Character: George Banks",
+            "Supermarkets",
+            "Hot dog buns",
+            "Arrests"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride (1991 film)",
+                "Father of the Bride franchise",
+                "1991",
+                "Storyline",
+                "Film: Father of the Bride (1991 film)",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "1990s",
+                "Character: George Banks",
+                "Supermarkets",
+                "Hot dog buns",
+                "Arrests"
+            ]
+        }
     },
     {
         "id": "film_14991",
@@ -278,15 +569,37 @@ module.exports = [
         "correctAnswer": "Martin Short",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Father of the Bride",
+        "topic": "Father of the Bride (1991 film)",
         "category": "Film",
         "tags": [
             "Father of the Bride franchise",
-            "Film: Father of the Bride",
             "1991",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(1991_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(1991_film)",
+            "Film: Father of the Bride (1991 film)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "1990s",
+            "Character: Franck Eggelhoffer",
+            "Actor: Martin Short",
+            "Wedding planners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride (1991 film)",
+                "Father of the Bride franchise",
+                "1991",
+                "Cast",
+                "Film: Father of the Bride (1991 film)",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "1990s",
+                "Character: Franck Eggelhoffer",
+                "Wedding planners"
+            ]
+        }
     },
     {
         "id": "film_14992",
@@ -300,15 +613,39 @@ module.exports = [
         "correctAnswer": "B. D. Wong",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Father of the Bride",
+        "topic": "Father of the Bride (1991 film)",
         "category": "Film",
         "tags": [
             "Father of the Bride franchise",
-            "Film: Father of the Bride",
             "1991",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(1991_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(1991_film)",
+            "Film: Father of the Bride (1991 film)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "1990s",
+            "Character: Howard Weinstein",
+            "Character: Franck Eggelhoffer",
+            "Actor: B. D. Wong",
+            "Wedding planning"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride (1991 film)",
+                "Father of the Bride franchise",
+                "1991",
+                "Cast",
+                "Film: Father of the Bride (1991 film)",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "1990s",
+                "Character: Howard Weinstein",
+                "Character: Franck Eggelhoffer",
+                "Wedding planning"
+            ]
+        }
     },
     {
         "id": "film_14993",
@@ -322,15 +659,37 @@ module.exports = [
         "correctAnswer": "Kimberly Williams",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Father of the Bride",
+        "topic": "Father of the Bride (1991 film)",
         "category": "Film",
         "tags": [
             "Father of the Bride franchise",
-            "Film: Father of the Bride",
             "1991",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(1991_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(1991_film)",
+            "Film: Father of the Bride (1991 film)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "1990s",
+            "Character: Annie Banks",
+            "Actor: Kimberly Williams",
+            "Family: Banks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride (1991 film)",
+                "Father of the Bride franchise",
+                "1991",
+                "Cast",
+                "Film: Father of the Bride (1991 film)",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "1990s",
+                "Character: Annie Banks",
+                "Family: Banks"
+            ]
+        }
     },
     {
         "id": "film_14994",
@@ -344,15 +703,42 @@ module.exports = [
         "correctAnswer": "Alan Silvestri",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Father of the Bride",
+        "topic": "Father of the Bride (1991 film)",
         "category": "Film",
         "tags": [
             "Father of the Bride franchise",
-            "Film: Father of the Bride",
             "1991",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(1991_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(1991_film)",
+            "Film: Father of the Bride (1991 film)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "1990s",
+            "Composer: Alan Silvestri",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride (1991 film)",
+                "Father of the Bride franchise",
+                "1991",
+                "Music",
+                "Film: Father of the Bride (1991 film)",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "1990s",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1990s"
+            ]
+        }
     },
     {
         "id": "film_14995",
@@ -373,8 +759,33 @@ module.exports = [
             "Film: Father of the Bride Part II",
             "1995",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_II",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "1990s",
+            "Character: Nina Banks",
+            "Character: Annie Banks",
+            "Family: Banks",
+            "Pregnancy"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride Part II",
+                "Father of the Bride franchise",
+                "Film: Father of the Bride Part II",
+                "1995",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "1990s",
+                "Character: Nina Banks",
+                "Character: Annie Banks",
+                "Family: Banks",
+                "Pregnancy"
+            ]
+        }
     },
     {
         "id": "film_14996",
@@ -395,7 +806,37 @@ module.exports = [
             "Film: Father of the Bride Part II",
             "1995",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_II"
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_II",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "1990s",
+            "Character: George Banks",
+            "Character: Nina Banks",
+            "Character: Megan Banks",
+            "Births",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride Part II",
+                "Father of the Bride franchise",
+                "Film: Father of the Bride Part II",
+                "1995",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "1990s",
+                "Character: George Banks",
+                "Character: Nina Banks",
+                "Character: Megan Banks",
+                "Births",
+                "Family"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15232"
         ]
     },
     {
@@ -417,7 +858,37 @@ module.exports = [
             "Film: Father of the Bride Part II",
             "1995",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_II"
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_II",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "1990s",
+            "Character: Annie Banks",
+            "Character: Bryan MacKenzie",
+            "Character: Georgie MacKenzie",
+            "Births",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride Part II",
+                "Father of the Bride franchise",
+                "Film: Father of the Bride Part II",
+                "1995",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "1990s",
+                "Character: Annie Banks",
+                "Character: Bryan MacKenzie",
+                "Character: Georgie MacKenzie",
+                "Births",
+                "Family"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15233"
         ]
     },
     {
@@ -439,8 +910,32 @@ module.exports = [
             "Film: Father of the Bride Part II",
             "1995",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_II",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "1990s",
+            "Character: Mr Habib",
+            "Actor: Eugene Levy",
+            "Property sales",
+            "Family: Banks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride Part II",
+                "Father of the Bride franchise",
+                "Film: Father of the Bride Part II",
+                "1995",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "1990s",
+                "Character: Mr Habib",
+                "Property sales",
+                "Family: Banks"
+            ]
+        }
     },
     {
         "id": "film_14999",
@@ -461,8 +956,28 @@ module.exports = [
             "Film: Father of the Bride Part II",
             "1995",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_II",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "1990s",
+            "Director: Charles Shyer",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride Part II",
+                "Father of the Bride franchise",
+                "Film: Father of the Bride Part II",
+                "1995",
+                "Production",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "1990s",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_15000",
@@ -483,8 +998,37 @@ module.exports = [
             "Film: Father of the Bride Part 3(ish)",
             "2020",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_3(ish)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_3(ish)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "2020s",
+            "Short films",
+            "Reunion specials",
+            "Character: Matty Banks",
+            "Character: Rachel",
+            "Weddings",
+            "Video calls"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride Part 3(ish)",
+                "Father of the Bride franchise",
+                "Film: Father of the Bride Part 3(ish)",
+                "2020",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "2020s",
+                "Short films",
+                "Reunion specials",
+                "Character: Matty Banks",
+                "Character: Rachel",
+                "Weddings",
+                "Video calls"
+            ]
+        }
     },
     {
         "id": "film_15001",
@@ -505,8 +1049,34 @@ module.exports = [
             "Film: Father of the Bride Part 3(ish)",
             "2020",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_3(ish)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_3(ish)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "2020s",
+            "Short films",
+            "Reunion specials",
+            "Character: Rachel",
+            "Actor: Robert De Niro",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride Part 3(ish)",
+                "Father of the Bride franchise",
+                "Film: Father of the Bride Part 3(ish)",
+                "2020",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "2020s",
+                "Short films",
+                "Reunion specials",
+                "Character: Rachel",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_15002",
@@ -527,8 +1097,32 @@ module.exports = [
             "Film: Father of the Bride Part 3(ish)",
             "2020",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_3(ish)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_3(ish)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "2020s",
+            "Short films",
+            "Reunion specials",
+            "Organisation: World Central Kitchen",
+            "Charity fundraising"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride Part 3(ish)",
+                "Father of the Bride franchise",
+                "Film: Father of the Bride Part 3(ish)",
+                "2020",
+                "Production",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "2020s",
+                "Short films",
+                "Reunion specials",
+                "Charity fundraising"
+            ]
+        }
     },
     {
         "id": "film_15003",
@@ -542,15 +1136,42 @@ module.exports = [
         "correctAnswer": "They plan to divorce",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Father of the Bride",
+        "topic": "Father of the Bride (2022 film)",
         "category": "Film",
         "tags": [
             "Father of the Bride franchise",
-            "Film: Father of the Bride",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(2022_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(2022_film)",
+            "Film: Father of the Bride (2022 film)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "2020s",
+            "Character: Billy Herrera",
+            "Character: Ingrid Herrera",
+            "Character: Sofia Herrera",
+            "Divorce",
+            "Engagements"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride (2022 film)",
+                "Father of the Bride franchise",
+                "2022",
+                "Storyline",
+                "Film: Father of the Bride (2022 film)",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "2020s",
+                "Character: Billy Herrera",
+                "Character: Ingrid Herrera",
+                "Character: Sofia Herrera",
+                "Divorce",
+                "Engagements"
+            ]
+        }
     },
     {
         "id": "film_15004",
@@ -564,15 +1185,40 @@ module.exports = [
         "correctAnswer": "A storm renders the venue unusable",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Father of the Bride",
+        "topic": "Father of the Bride (2022 film)",
         "category": "Film",
         "tags": [
             "Father of the Bride franchise",
-            "Film: Father of the Bride",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(2022_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(2022_film)",
+            "Film: Father of the Bride (2022 film)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "2020s",
+            "Family: Herrera",
+            "Storms",
+            "Wedding venues",
+            "Wedding planning"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride (2022 film)",
+                "Father of the Bride franchise",
+                "2022",
+                "Storyline",
+                "Film: Father of the Bride (2022 film)",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "2020s",
+                "Family: Herrera",
+                "Storms",
+                "Wedding venues",
+                "Wedding planning"
+            ]
+        }
     },
     {
         "id": "film_15005",
@@ -586,14 +1232,37 @@ module.exports = [
         "correctAnswer": "Andy García",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Father of the Bride",
+        "topic": "Father of the Bride (2022 film)",
         "category": "Film",
         "tags": [
             "Father of the Bride franchise",
-            "Film: Father of the Bride",
             "2022",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(2022_film)"
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(2022_film)",
+            "Film: Father of the Bride (2022 film)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "2020s",
+            "Character: Billy Herrera",
+            "Actor: Andy García"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride (2022 film)",
+                "Father of the Bride franchise",
+                "2022",
+                "Cast",
+                "Film: Father of the Bride (2022 film)",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "2020s",
+                "Character: Billy Herrera"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15237"
         ]
     },
     {
@@ -608,15 +1277,35 @@ module.exports = [
         "correctAnswer": "Gloria Estefan",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Father of the Bride",
+        "topic": "Father of the Bride (2022 film)",
         "category": "Film",
         "tags": [
             "Father of the Bride franchise",
-            "Film: Father of the Bride",
             "2022",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(2022_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(2022_film)",
+            "Film: Father of the Bride (2022 film)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "2020s",
+            "Character: Ingrid Herrera",
+            "Actor: Gloria Estefan"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride (2022 film)",
+                "Father of the Bride franchise",
+                "2022",
+                "Cast",
+                "Film: Father of the Bride (2022 film)",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "2020s",
+                "Character: Ingrid Herrera"
+            ]
+        }
     },
     {
         "id": "film_15007",
@@ -630,15 +1319,39 @@ module.exports = [
         "correctAnswer": "Diego Boneta",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Father of the Bride",
+        "topic": "Father of the Bride (2022 film)",
         "category": "Film",
         "tags": [
             "Father of the Bride franchise",
-            "Film: Father of the Bride",
             "2022",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(2022_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(2022_film)",
+            "Film: Father of the Bride (2022 film)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "2020s",
+            "Character: Adan",
+            "Character: Sofia Herrera",
+            "Actor: Diego Boneta",
+            "Engagements"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride (2022 film)",
+                "Father of the Bride franchise",
+                "2022",
+                "Cast",
+                "Film: Father of the Bride (2022 film)",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "2020s",
+                "Character: Adan",
+                "Character: Sofia Herrera",
+                "Engagements"
+            ]
+        }
     },
     {
         "id": "film_15008",
@@ -652,15 +1365,35 @@ module.exports = [
         "correctAnswer": "Gary Alazraki",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Father of the Bride",
+        "topic": "Father of the Bride (2022 film)",
         "category": "Film",
         "tags": [
             "Father of the Bride franchise",
-            "Film: Father of the Bride",
             "2022",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(2022_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(2022_film)",
+            "Film: Father of the Bride (2022 film)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "2020s",
+            "Director: Gary Alazraki",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride (2022 film)",
+                "Father of the Bride franchise",
+                "2022",
+                "Production",
+                "Film: Father of the Bride (2022 film)",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "2020s",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_15009",
@@ -674,15 +1407,42 @@ module.exports = [
         "correctAnswer": "Terence Blanchard",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Father of the Bride",
+        "topic": "Father of the Bride (2022 film)",
         "category": "Film",
         "tags": [
             "Father of the Bride franchise",
-            "Film: Father of the Bride",
             "2022",
             "Music",
-            "Source: https://www.terenceblanchard.com/film-tv/father-of-the-bride/"
-        ]
+            "Source: https://www.terenceblanchard.com/film-tv/father-of-the-bride/",
+            "Film: Father of the Bride (2022 film)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "2020s",
+            "Composer: Terence Blanchard",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride (2022 film)",
+                "Father of the Bride franchise",
+                "2022",
+                "Music",
+                "Film: Father of the Bride (2022 film)",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "2020s",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2020s"
+            ]
+        }
     },
     {
         "id": "film_15225",
@@ -696,14 +1456,40 @@ module.exports = [
         "correctAnswer": "Don Taylor",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Father of the Bride",
+        "topic": "Father of the Bride (1950 film)",
         "category": "Film",
         "tags": [
             "Father of the Bride franchise",
-            "Film: Father of the Bride",
             "1950",
             "Cast",
-            "Source: https://catalog.afi.com/Film/26312-FATHER-OF-THE-BRIDE"
+            "Source: https://catalog.afi.com/Film/26312-FATHER-OF-THE-BRIDE",
+            "Film: Father of the Bride (1950 film)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "1950s",
+            "Character: Buckley Dunstan",
+            "Actor: Don Taylor",
+            "Weddings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride (1950 film)",
+                "Father of the Bride franchise",
+                "1950",
+                "Cast",
+                "Film: Father of the Bride (1950 film)",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "1950s",
+                "Character: Buckley Dunstan",
+                "Weddings"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14980",
+            "film_14988"
         ]
     },
     {
@@ -718,15 +1504,37 @@ module.exports = [
         "correctAnswer": "Leo G. Carroll",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Father of the Bride",
+        "topic": "Father of the Bride (1950 film)",
         "category": "Film",
         "tags": [
             "Father of the Bride franchise",
-            "Film: Father of the Bride",
             "1950",
             "Cast",
-            "Source: https://catalog.afi.com/Film/26312-FATHER-OF-THE-BRIDE"
-        ]
+            "Source: https://catalog.afi.com/Film/26312-FATHER-OF-THE-BRIDE",
+            "Film: Father of the Bride (1950 film)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "1950s",
+            "Character: Mr Massoula",
+            "Actor: Leo G. Carroll",
+            "Wedding catering"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride (1950 film)",
+                "Father of the Bride franchise",
+                "1950",
+                "Cast",
+                "Film: Father of the Bride (1950 film)",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "1950s",
+                "Character: Mr Massoula",
+                "Wedding catering"
+            ]
+        }
     },
     {
         "id": "film_15227",
@@ -740,15 +1548,44 @@ module.exports = [
         "correctAnswer": "Edward Streeter",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Father of the Bride",
+        "topic": "Father of the Bride (1950 film)",
         "category": "Film",
         "tags": [
             "Father of the Bride franchise",
-            "Film: Father of the Bride",
             "1950",
             "Production",
-            "Source: https://catalog.afi.com/Film/26312-FATHER-OF-THE-BRIDE"
-        ]
+            "Source: https://catalog.afi.com/Film/26312-FATHER-OF-THE-BRIDE",
+            "Film: Father of the Bride (1950 film)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "1950s",
+            "Author: Edward Streeter",
+            "Book: Father of the Bride",
+            "Novels",
+            "Literary adaptations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride (1950 film)",
+                "Father of the Bride franchise",
+                "1950",
+                "Production",
+                "Film: Father of the Bride (1950 film)",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "1950s",
+                "Book: Father of the Bride",
+                "Novels",
+                "Literary adaptations"
+            ],
+            "Literature": [
+                "Novels",
+                "Literary adaptations",
+                "Book: Father of the Bride"
+            ]
+        }
     },
     {
         "id": "film_15228",
@@ -769,7 +1606,34 @@ module.exports = [
             "Film: Father’s Little Dividend",
             "1951",
             "Cast",
-            "Source: https://catalog.afi.com/Film/50090-FATHER%27S-LITTLE-DIVIDEND"
+            "Source: https://catalog.afi.com/Film/50090-FATHER%27S-LITTLE-DIVIDEND",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "1950s",
+            "Character: Ellie Banks",
+            "Character: Stanley Banks",
+            "Actor: Joan Bennett",
+            "Returning cast"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father’s Little Dividend",
+                "Father of the Bride franchise",
+                "Film: Father’s Little Dividend",
+                "1951",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "1950s",
+                "Character: Ellie Banks",
+                "Character: Stanley Banks",
+                "Returning cast"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14982"
         ]
     },
     {
@@ -784,15 +1648,39 @@ module.exports = [
         "correctAnswer": "George Newbern",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Father of the Bride",
+        "topic": "Father of the Bride (1991 film)",
         "category": "Film",
         "tags": [
             "Father of the Bride franchise",
-            "Film: Father of the Bride",
             "1991",
             "Cast",
-            "Source: https://d23.com/a-to-z/father-of-the-bride-film/"
-        ]
+            "Source: https://d23.com/a-to-z/father-of-the-bride-film/",
+            "Film: Father of the Bride (1991 film)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "1990s",
+            "Character: Bryan MacKenzie",
+            "Character: Annie Banks",
+            "Actor: George Newbern",
+            "Engagements"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride (1991 film)",
+                "Father of the Bride franchise",
+                "1991",
+                "Cast",
+                "Film: Father of the Bride (1991 film)",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "1990s",
+                "Character: Bryan MacKenzie",
+                "Character: Annie Banks",
+                "Engagements"
+            ]
+        }
     },
     {
         "id": "film_15230",
@@ -806,15 +1694,39 @@ module.exports = [
         "correctAnswer": "Kieran Culkin",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Father of the Bride",
+        "topic": "Father of the Bride (1991 film)",
         "category": "Film",
         "tags": [
             "Father of the Bride franchise",
-            "Film: Father of the Bride",
             "1991",
             "Cast",
-            "Source: https://d23.com/a-to-z/father-of-the-bride-film/"
-        ]
+            "Source: https://d23.com/a-to-z/father-of-the-bride-film/",
+            "Film: Father of the Bride (1991 film)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "1990s",
+            "Character: Matty Banks",
+            "Character: Annie Banks",
+            "Actor: Kieran Culkin",
+            "Siblings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride (1991 film)",
+                "Father of the Bride franchise",
+                "1991",
+                "Cast",
+                "Film: Father of the Bride (1991 film)",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "1990s",
+                "Character: Matty Banks",
+                "Character: Annie Banks",
+                "Siblings"
+            ]
+        }
     },
     {
         "id": "film_15231",
@@ -835,8 +1747,30 @@ module.exports = [
             "Film: Father of the Bride Part II",
             "1995",
             "Awards",
-            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_II"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_II",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "1990s",
+            "Actor: Steve Martin",
+            "Golden Globe Awards",
+            "Acting nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride Part II",
+                "Father of the Bride franchise",
+                "Film: Father of the Bride Part II",
+                "1995",
+                "Awards",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "1990s",
+                "Golden Globe Awards",
+                "Acting nominations"
+            ]
+        }
     },
     {
         "id": "film_15232",
@@ -857,7 +1791,36 @@ module.exports = [
             "Film: Father of the Bride Part 3(ish)",
             "2020",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_3(ish)"
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_3(ish)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "2020s",
+            "Short films",
+            "Reunion specials",
+            "Character: Megan Banks",
+            "Actor: Florence Pugh",
+            "Adult characters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride Part 3(ish)",
+                "Father of the Bride franchise",
+                "Film: Father of the Bride Part 3(ish)",
+                "2020",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "2020s",
+                "Short films",
+                "Reunion specials",
+                "Character: Megan Banks",
+                "Adult characters"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14996"
         ]
     },
     {
@@ -879,7 +1842,36 @@ module.exports = [
             "Film: Father of the Bride Part 3(ish)",
             "2020",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_3(ish)"
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_3(ish)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "2020s",
+            "Short films",
+            "Reunion specials",
+            "Character: Georgie MacKenzie",
+            "Actor: Ben Platt",
+            "Adult characters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride Part 3(ish)",
+                "Father of the Bride franchise",
+                "Film: Father of the Bride Part 3(ish)",
+                "2020",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "2020s",
+                "Short films",
+                "Reunion specials",
+                "Character: Georgie MacKenzie",
+                "Adult characters"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_14997"
         ]
     },
     {
@@ -901,8 +1893,35 @@ module.exports = [
             "Film: Father of the Bride Part 3(ish)",
             "2020",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_3(ish)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_3(ish)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "2020s",
+            "Short films",
+            "Reunion specials",
+            "Director: Nancy Meyers",
+            "Screenwriter: Nancy Meyers",
+            "Direction",
+            "Screenplays"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride Part 3(ish)",
+                "Father of the Bride franchise",
+                "Film: Father of the Bride Part 3(ish)",
+                "2020",
+                "Production",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "2020s",
+                "Short films",
+                "Reunion specials",
+                "Direction",
+                "Screenplays"
+            ]
+        }
     },
     {
         "id": "film_15235",
@@ -916,15 +1935,37 @@ module.exports = [
         "correctAnswer": "Chloe Fineman",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Father of the Bride",
+        "topic": "Father of the Bride (2022 film)",
         "category": "Film",
         "tags": [
             "Father of the Bride franchise",
-            "Film: Father of the Bride",
             "2022",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(2022_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(2022_film)",
+            "Film: Father of the Bride (2022 film)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "2020s",
+            "Character: Natalie Vance",
+            "Actor: Chloe Fineman",
+            "Wedding planners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride (2022 film)",
+                "Father of the Bride franchise",
+                "2022",
+                "Cast",
+                "Film: Father of the Bride (2022 film)",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "2020s",
+                "Character: Natalie Vance",
+                "Wedding planners"
+            ]
+        }
     },
     {
         "id": "film_15236",
@@ -938,15 +1979,39 @@ module.exports = [
         "correctAnswer": "Isabela Merced",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Father of the Bride",
+        "topic": "Father of the Bride (2022 film)",
         "category": "Film",
         "tags": [
             "Father of the Bride franchise",
-            "Film: Father of the Bride",
             "2022",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(2022_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(2022_film)",
+            "Film: Father of the Bride (2022 film)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "2020s",
+            "Character: Cora Herrera",
+            "Character: Sofia Herrera",
+            "Actor: Isabela Merced",
+            "Siblings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride (2022 film)",
+                "Father of the Bride franchise",
+                "2022",
+                "Cast",
+                "Film: Father of the Bride (2022 film)",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "2020s",
+                "Character: Cora Herrera",
+                "Character: Sofia Herrera",
+                "Siblings"
+            ]
+        }
     },
     {
         "id": "film_15237",
@@ -960,14 +2025,40 @@ module.exports = [
         "correctAnswer": "Architect",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Father of the Bride",
+        "topic": "Father of the Bride (2022 film)",
         "category": "Film",
         "tags": [
             "Father of the Bride franchise",
-            "Film: Father of the Bride",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(2022_film)"
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(2022_film)",
+            "Film: Father of the Bride (2022 film)",
+            "Film",
+            "Comedy films",
+            "Family comedies",
+            "2020s",
+            "Character: Billy Herrera",
+            "Architecture",
+            "Occupations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Father of the Bride (2022 film)",
+                "Father of the Bride franchise",
+                "2022",
+                "Storyline",
+                "Film: Father of the Bride (2022 film)",
+                "Film",
+                "Comedy films",
+                "Family comedies",
+                "2020s",
+                "Character: Billy Herrera",
+                "Architecture",
+                "Occupations"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15005"
         ]
     }
 ];
