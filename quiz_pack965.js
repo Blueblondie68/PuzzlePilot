@@ -21,7 +21,45 @@ module.exports = [
             "Film: Hotel Transylvania",
             "2012",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)"
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated feature films",
+            "Character: Johnny",
+            "Character: Count Dracula",
+            "Hotels",
+            "Humans",
+            "Monster encounters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania",
+                "2012",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated feature films",
+                "Character: Count Dracula",
+                "Hotels",
+                "Humans",
+                "Monster encounters"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15833",
+            "film_15838"
         ]
     },
     {
@@ -43,8 +81,43 @@ module.exports = [
             "Film: Hotel Transylvania",
             "2012",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated feature films",
+            "Character: Mavis",
+            "Birthdays",
+            "Birthday parties",
+            "Vampires",
+            "Age"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania",
+                "2012",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated feature films",
+                "Character: Mavis",
+                "Birthdays",
+                "Birthday parties",
+                "Vampires",
+                "Age"
+            ]
+        }
     },
     {
         "id": "film_15833",
@@ -65,7 +138,46 @@ module.exports = [
             "Film: Hotel Transylvania",
             "2012",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)"
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated feature films",
+            "Zing",
+            "Love at first sight",
+            "Romance",
+            "Monsters",
+            "Character: Mavis",
+            "Character: Johnny"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania",
+                "2012",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated feature films",
+                "Love at first sight",
+                "Romance",
+                "Monsters",
+                "Character: Mavis",
+                "Character: Johnny"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15831"
         ]
     },
     {
@@ -87,8 +199,40 @@ module.exports = [
             "Film: Hotel Transylvania",
             "2012",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated feature films",
+            "Character: Count Dracula",
+            "Actor: Adam Sandler",
+            "Vampires",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania",
+                "2012",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated feature films",
+                "Character: Count Dracula",
+                "Vampires",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15835",
@@ -109,8 +253,40 @@ module.exports = [
             "Film: Hotel Transylvania",
             "2012",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated feature films",
+            "Character: Wayne",
+            "Actor: Steve Buscemi",
+            "Werewolves",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania",
+                "2012",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated feature films",
+                "Character: Wayne",
+                "Werewolves",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15836",
@@ -131,7 +307,40 @@ module.exports = [
             "Film: Hotel Transylvania",
             "2012",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)"
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated feature films",
+            "Director: Genndy Tartakovsky",
+            "Film direction",
+            "Animation direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania",
+                "2012",
+                "Production",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated feature films",
+                "Film direction",
+                "Animation direction"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15984"
         ]
     },
     {
@@ -153,8 +362,47 @@ module.exports = [
             "Film: Hotel Transylvania",
             "2012",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated feature films",
+            "Composer: Mark Mothersbaugh",
+            "Film music",
+            "Film scores",
+            "Soundtracks",
+            "Artist: Devo",
+            "Source: https://sony.mediaroom.com/2012-12-04-Sony-Pictures-Animation-Sony-Pictures-Imageworks-Score-Studio-Record-16-Annie-Award-Nominations-On-Anniversary-Year"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania",
+                "2012",
+                "Music",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated feature films",
+                "Film music",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_15838",
@@ -175,7 +423,49 @@ module.exports = [
             "Film: Hotel Transylvania 2",
             "2015",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_2"
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_2",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Dennis",
+            "Character: Mavis",
+            "Character: Johnny",
+            "Parent–child relationships",
+            "Vampire families"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania 2",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania 2",
+                "2015",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Mavis",
+                "Character: Johnny",
+                "Parent–child relationships",
+                "Vampire families"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15831",
+            "film_15839",
+            "film_15841",
+            "film_15978"
         ]
     },
     {
@@ -197,7 +487,49 @@ module.exports = [
             "Film: Hotel Transylvania 2",
             "2015",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_2"
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_2",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Vlad",
+            "Character: Count Dracula",
+            "Character: Dennis",
+            "Grandparents",
+            "Father–son relationships",
+            "Birthday parties",
+            "Vampires"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania 2",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania 2",
+                "2015",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Count Dracula",
+                "Character: Dennis",
+                "Birthday parties",
+                "Vampires"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15838",
+            "film_15840"
         ]
     },
     {
@@ -219,7 +551,48 @@ module.exports = [
             "Film: Hotel Transylvania 2",
             "2015",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_2"
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_2",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Vlad",
+            "Character: Count Dracula",
+            "Actor: Mel Brooks",
+            "Vampires",
+            "Father–son relationships",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania 2",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania 2",
+                "2015",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Vlad",
+                "Character: Count Dracula",
+                "Vampires",
+                "Father–son relationships",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15839"
         ]
     },
     {
@@ -241,7 +614,44 @@ module.exports = [
             "Film: Hotel Transylvania 2",
             "2015",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_2"
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_2",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Dennis",
+            "Actor: Asher Blinkoff",
+            "Voice performances",
+            "Vampire families"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania 2",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania 2",
+                "2015",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Dennis",
+                "Voice performances",
+                "Vampire families"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15838"
         ]
     },
     {
@@ -263,7 +673,51 @@ module.exports = [
             "Film: Hotel Transylvania 3: Summer Vacation",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_3:_Summer_Vacation"
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_3:_Summer_Vacation",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated feature films",
+            "Film sequels",
+            "UK title: Hotel Transylvania 3: A Monster Vacation",
+            "Source: https://www.itv.com/watch/hotel-transylvania-3-a-monster-vacation/7a0093",
+            "Character: Ericka Van Helsing",
+            "Character: Count Dracula",
+            "Cruise ships",
+            "Ship captains",
+            "Romance"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania 3: Summer Vacation",
+                "Hotel Transylvania 3: A Monster Vacation",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania 3: Summer Vacation",
+                "2018",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated feature films",
+                "Film sequels",
+                "UK title: Hotel Transylvania 3: A Monster Vacation",
+                "Character: Count Dracula",
+                "Cruise ships",
+                "Ship captains",
+                "Romance"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15845",
+            "film_15980"
         ]
     },
     {
@@ -285,7 +739,55 @@ module.exports = [
             "Film: Hotel Transylvania 3: Summer Vacation",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_3:_Summer_Vacation"
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_3:_Summer_Vacation",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated feature films",
+            "Film sequels",
+            "UK title: Hotel Transylvania 3: A Monster Vacation",
+            "Source: https://www.itv.com/watch/hotel-transylvania-3-a-monster-vacation/7a0093",
+            "Atlantis",
+            "Character: Kraken",
+            "Mythical places",
+            "Sea monsters",
+            "Cruise ships",
+            "Mythology",
+            "Film settings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania 3: Summer Vacation",
+                "Hotel Transylvania 3: A Monster Vacation",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania 3: Summer Vacation",
+                "2018",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated feature films",
+                "Film sequels",
+                "UK title: Hotel Transylvania 3: A Monster Vacation",
+                "Character: Kraken",
+                "Mythical places",
+                "Sea monsters",
+                "Cruise ships",
+                "Mythology",
+                "Film settings"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15844",
+            "film_15981"
         ]
     },
     {
@@ -307,7 +809,68 @@ module.exports = [
             "Film: Hotel Transylvania 3: Summer Vacation",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_3:_Summer_Vacation"
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_3:_Summer_Vacation",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated feature films",
+            "Film sequels",
+            "UK title: Hotel Transylvania 3: A Monster Vacation",
+            "Source: https://www.itv.com/watch/hotel-transylvania-3-a-monster-vacation/7a0093",
+            "Song: Macarena",
+            "Artist: Los del Río",
+            "Character: Johnny",
+            "Character: Kraken",
+            "Novelty songs",
+            "Dance music",
+            "Pop music",
+            "Film music",
+            "Soundtracks",
+            "Source: https://filmmusic.com/movie/hotel-transylvania-3-summer-vacation/"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania 3: Summer Vacation",
+                "Hotel Transylvania 3: A Monster Vacation",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania 3: Summer Vacation",
+                "2018",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated feature films",
+                "Film sequels",
+                "UK title: Hotel Transylvania 3: A Monster Vacation",
+                "Artist: Los del Río",
+                "Character: Johnny",
+                "Character: Kraken",
+                "Novelty songs",
+                "Dance music",
+                "Pop music",
+                "Film music",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "Artist: Los del Río",
+                "Novelty songs",
+                "Dance music",
+                "Pop music",
+                "1990s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15843"
         ]
     },
     {
@@ -329,7 +892,48 @@ module.exports = [
             "Film: Hotel Transylvania 3: Summer Vacation",
             "2018",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_3:_Summer_Vacation"
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_3:_Summer_Vacation",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated feature films",
+            "Film sequels",
+            "UK title: Hotel Transylvania 3: A Monster Vacation",
+            "Source: https://www.itv.com/watch/hotel-transylvania-3-a-monster-vacation/7a0093",
+            "Character: Ericka Van Helsing",
+            "Actor: Kathryn Hahn",
+            "Ship captains",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania 3: Summer Vacation",
+                "Hotel Transylvania 3: A Monster Vacation",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania 3: Summer Vacation",
+                "2018",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated feature films",
+                "Film sequels",
+                "UK title: Hotel Transylvania 3: A Monster Vacation",
+                "Character: Ericka Van Helsing",
+                "Ship captains",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15842"
         ]
     },
     {
@@ -351,8 +955,45 @@ module.exports = [
             "Film: Hotel Transylvania: Transformania",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania:_Transformania"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania:_Transformania",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2020s",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Johnny",
+            "Character: Abraham Van Helsing",
+            "Monsterfication Ray",
+            "Transformations",
+            "Inventions",
+            "Monsters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania: Transformania",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania: Transformania",
+                "2022",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2020s",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Johnny",
+                "Character: Abraham Van Helsing",
+                "Transformations",
+                "Inventions"
+            ]
+        }
     },
     {
         "id": "film_15847",
@@ -373,8 +1014,48 @@ module.exports = [
             "Film: Hotel Transylvania: Transformania",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania:_Transformania"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania:_Transformania",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2020s",
+            "Animated feature films",
+            "Film sequels",
+            "Crystal",
+            "South America",
+            "Character: Abraham Van Helsing",
+            "Monsterfication Ray",
+            "Inventions",
+            "Transformations",
+            "Quests"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania: Transformania",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania: Transformania",
+                "2022",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2020s",
+                "Animated feature films",
+                "Film sequels",
+                "South America",
+                "Character: Abraham Van Helsing",
+                "Monsterfication Ray",
+                "Inventions",
+                "Transformations",
+                "Quests"
+            ]
+        }
     },
     {
         "id": "film_15848",
@@ -395,8 +1076,46 @@ module.exports = [
             "Film: Hotel Transylvania: Transformania",
             "2022",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania:_Transformania"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania:_Transformania",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2020s",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Count Dracula",
+            "Actor: Brian Hull",
+            "Actor: Adam Sandler",
+            "Vampires",
+            "Voice performances",
+            "Cast changes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania: Transformania",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania: Transformania",
+                "2022",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2020s",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Count Dracula",
+                "Actor: Adam Sandler",
+                "Vampires",
+                "Voice performances",
+                "Cast changes"
+            ]
+        }
     },
     {
         "id": "film_15849",
@@ -417,7 +1136,46 @@ module.exports = [
             "Film: Hotel Transylvania: Transformania",
             "2022",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania:_Transformania"
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania:_Transformania",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2020s",
+            "Animated feature films",
+            "Film sequels",
+            "Director: Derek Drymon",
+            "Director: Jennifer Kluska",
+            "Film direction",
+            "Animation direction",
+            "Co-directors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania: Transformania",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania: Transformania",
+                "2022",
+                "Production",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2020s",
+                "Animated feature films",
+                "Film sequels",
+                "Director: Jennifer Kluska",
+                "Film direction",
+                "Animation direction",
+                "Co-directors"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15986"
         ]
     },
     {
@@ -439,8 +1197,45 @@ module.exports = [
             "Film: Goodnight, Mr. Foot",
             "2012",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Goodnight_Mr._Foot"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Goodnight_Mr._Foot",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated short films",
+            "Character: Bigfoot",
+            "Witches",
+            "Hotel maids",
+            "Sleep",
+            "Hotels",
+            "Cryptids",
+            "Folklore"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Goodnight, Mr. Foot",
+                "Hotel Transylvania franchise",
+                "Film: Goodnight, Mr. Foot",
+                "2012",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated short films",
+                "Witches",
+                "Hotel maids",
+                "Sleep",
+                "Hotels",
+                "Folklore"
+            ]
+        }
     },
     {
         "id": "film_15851",
@@ -461,7 +1256,44 @@ module.exports = [
             "Film: Puppy!",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Puppy!"
+            "Source: https://en.wikipedia.org/wiki/Puppy!",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated short films",
+            "Character: Tinkles",
+            "Character: Dennis",
+            "Dogs",
+            "Pets",
+            "Giant animals"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Puppy!",
+                "Hotel Transylvania franchise",
+                "Film: Puppy!",
+                "2017",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated short films",
+                "Character: Dennis",
+                "Dogs",
+                "Pets",
+                "Giant animals"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15852"
         ]
     },
     {
@@ -483,7 +1315,45 @@ module.exports = [
             "Film: Monster Pets",
             "2021",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Monster_Pets"
+            "Source: https://en.wikipedia.org/wiki/Monster_Pets",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2020s",
+            "Animated short films",
+            "Character: Count Dracula",
+            "Character: Tinkles",
+            "Dogs",
+            "Pets",
+            "Animal companionship",
+            "Playmates"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Monster Pets",
+                "Hotel Transylvania franchise",
+                "Film: Monster Pets",
+                "2021",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2020s",
+                "Animated short films",
+                "Character: Count Dracula",
+                "Character: Tinkles",
+                "Dogs",
+                "Pets"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15851"
         ]
     },
     {
@@ -505,7 +1375,44 @@ module.exports = [
             "Film: Hotel Transylvania",
             "2012",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)"
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated feature films",
+            "Character: Quasimodo",
+            "Hotels",
+            "Chefs",
+            "Cooking",
+            "Occupations",
+            "Related work: The Hunchback of Notre-Dame"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania",
+                "2012",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated feature films",
+                "Character: Quasimodo",
+                "Hotels",
+                "Occupations"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15975"
         ]
     },
     {
@@ -527,8 +1434,40 @@ module.exports = [
             "Film: Hotel Transylvania",
             "2012",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated feature films",
+            "Character: Mavis",
+            "Actor: Selena Gomez",
+            "Vampires",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania",
+                "2012",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated feature films",
+                "Character: Mavis",
+                "Vampires",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15975",
@@ -549,7 +1488,41 @@ module.exports = [
             "Film: Hotel Transylvania",
             "2012",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)"
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated feature films",
+            "Character: Quasimodo",
+            "Actor: Jon Lovitz",
+            "Voice performances",
+            "Related work: The Hunchback of Notre-Dame"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania",
+                "2012",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated feature films",
+                "Character: Quasimodo",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15973"
         ]
     },
     {
@@ -571,8 +1544,43 @@ module.exports = [
             "Film: Hotel Transylvania",
             "2012",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated feature films",
+            "Character: Griffin",
+            "Character: Invisible Man",
+            "Actor: David Spade",
+            "Invisibility",
+            "Voice performances",
+            "Related work: The Invisible Man"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania",
+                "2012",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated feature films",
+                "Character: Griffin",
+                "Character: Invisible Man",
+                "Invisibility",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15977",
@@ -593,8 +1601,42 @@ module.exports = [
             "Film: Hotel Transylvania",
             "2012",
             "Awards",
-            "Source: https://goldenglobes.com/film/hotel-transylvania/"
-        ]
+            "Source: https://goldenglobes.com/film/hotel-transylvania/",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated feature films",
+            "Golden Globe Awards",
+            "2013",
+            "Best Animated Feature Film",
+            "Film awards",
+            "Animation awards",
+            "Award nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania",
+                "2012",
+                "Awards",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Golden Globe Awards",
+                "2013",
+                "Film awards",
+                "Award nominations"
+            ]
+        }
     },
     {
         "id": "film_15978",
@@ -615,7 +1657,47 @@ module.exports = [
             "Film: Hotel Transylvania 2",
             "2015",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_2"
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_2",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Wayne",
+            "Character: Winnie",
+            "Character: Dennis",
+            "Werewolves",
+            "Friendship",
+            "Father–daughter relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania 2",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania 2",
+                "2015",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Wayne",
+                "Character: Dennis",
+                "Werewolves",
+                "Friendship"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15838"
         ]
     },
     {
@@ -637,8 +1719,46 @@ module.exports = [
             "Film: Hotel Transylvania 2",
             "2015",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_2",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Bela",
+            "Character: Vlad",
+            "Actor: Rob Riggle",
+            "Bats",
+            "Voice performances",
+            "Servants"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania 2",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania 2",
+                "2015",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Bela",
+                "Character: Vlad",
+                "Bats",
+                "Voice performances",
+                "Servants"
+            ]
+        }
     },
     {
         "id": "film_15980",
@@ -659,7 +1779,51 @@ module.exports = [
             "Film: Hotel Transylvania 3: Summer Vacation",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_3:_Summer_Vacation"
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_3:_Summer_Vacation",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated feature films",
+            "Film sequels",
+            "UK title: Hotel Transylvania 3: A Monster Vacation",
+            "Source: https://www.itv.com/watch/hotel-transylvania-3-a-monster-vacation/7a0093",
+            "Character: Ericka Van Helsing",
+            "Character: Abraham Van Helsing",
+            "Family relationships",
+            "Great-grandparents",
+            "Great-granddaughters",
+            "Ship captains"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania 3: Summer Vacation",
+                "Hotel Transylvania 3: A Monster Vacation",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania 3: Summer Vacation",
+                "2018",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated feature films",
+                "Film sequels",
+                "UK title: Hotel Transylvania 3: A Monster Vacation",
+                "Character: Ericka Van Helsing",
+                "Character: Abraham Van Helsing",
+                "Family relationships",
+                "Ship captains"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15842"
         ]
     },
     {
@@ -681,7 +1845,57 @@ module.exports = [
             "Film: Hotel Transylvania 3: Summer Vacation",
             "2018",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_3:_Summer_Vacation"
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_3:_Summer_Vacation",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated feature films",
+            "Film sequels",
+            "UK title: Hotel Transylvania 3: A Monster Vacation",
+            "Source: https://www.itv.com/watch/hotel-transylvania-3-a-monster-vacation/7a0093",
+            "Character: Kraken",
+            "Actor: Joe Jonas",
+            "Singing",
+            "Sea monsters",
+            "Voice performances",
+            "Artist: Joe Jonas",
+            "Song: It's Party Time",
+            "Film music",
+            "Soundtracks",
+            "Source: https://filmmusic.com/movie/hotel-transylvania-3-summer-vacation/"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania 3: Summer Vacation",
+                "Hotel Transylvania 3: A Monster Vacation",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania 3: Summer Vacation",
+                "2018",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated feature films",
+                "Film sequels",
+                "UK title: Hotel Transylvania 3: A Monster Vacation",
+                "Character: Kraken",
+                "Singing",
+                "Sea monsters",
+                "Voice performances",
+                "Film music",
+                "Soundtracks"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15843"
         ]
     },
     {
@@ -703,8 +1917,45 @@ module.exports = [
             "Film: Hotel Transylvania: Transformania",
             "2022",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania:_Transformania"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania:_Transformania",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2020s",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Gigi",
+            "Character: Abraham Van Helsing",
+            "Guinea pigs",
+            "Pets",
+            "Rodents",
+            "Transformations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania: Transformania",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania: Transformania",
+                "2022",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2020s",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Gigi",
+                "Character: Abraham Van Helsing",
+                "Pets",
+                "Transformations"
+            ]
+        }
     },
     {
         "id": "film_15983",
@@ -725,8 +1976,45 @@ module.exports = [
             "Film: Hotel Transylvania: Transformania",
             "2022",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania:_Transformania"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania:_Transformania",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2020s",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Frankenstein",
+            "Actor: Brad Abrell",
+            "Actor: Kevin James",
+            "Voice performances",
+            "Cast changes",
+            "Related work: Frankenstein"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania: Transformania",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania: Transformania",
+                "2022",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2020s",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Frankenstein",
+                "Actor: Kevin James",
+                "Voice performances",
+                "Cast changes"
+            ]
+        }
     },
     {
         "id": "film_15984",
@@ -747,7 +2035,42 @@ module.exports = [
             "Film: Goodnight, Mr. Foot",
             "2012",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Goodnight_Mr._Foot"
+            "Source: https://en.wikipedia.org/wiki/Goodnight_Mr._Foot",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated short films",
+            "Director: Genndy Tartakovsky",
+            "Film direction",
+            "Animation direction",
+            "Theatrical shorts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Goodnight, Mr. Foot",
+                "Hotel Transylvania franchise",
+                "Film: Goodnight, Mr. Foot",
+                "2012",
+                "Production",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated short films",
+                "Film direction",
+                "Animation direction",
+                "Theatrical shorts"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15836"
         ]
     },
     {
@@ -769,8 +2092,40 @@ module.exports = [
             "Film: Puppy!",
             "2017",
             "Release",
-            "Source: https://en.wikipedia.org/wiki/Puppy!"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Puppy!",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated short films",
+            "Related film: The Emoji Movie",
+            "Theatrical releases",
+            "Companion screenings",
+            "Animated feature films"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Puppy!",
+                "Hotel Transylvania franchise",
+                "Film: Puppy!",
+                "2017",
+                "Release",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated short films",
+                "Theatrical releases",
+                "Companion screenings",
+                "Animated feature films"
+            ]
+        }
     },
     {
         "id": "film_15986",
@@ -791,7 +2146,301 @@ module.exports = [
             "Film: Monster Pets",
             "2021",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Monster_Pets"
+            "Source: https://en.wikipedia.org/wiki/Monster_Pets",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2020s",
+            "Animated short films",
+            "Director: Derek Drymon",
+            "Director: Jennifer Kluska",
+            "Film direction",
+            "Animation direction",
+            "Co-directors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Monster Pets",
+                "Hotel Transylvania franchise",
+                "Film: Monster Pets",
+                "2021",
+                "Production",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2020s",
+                "Animated short films",
+                "Director: Jennifer Kluska",
+                "Film direction",
+                "Animation direction",
+                "Co-directors"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15849"
+        ]
+    },
+    {
+        "id": "film_16401",
+        "question": "Who received an Annie nomination for production design on the original Hotel Transylvania?",
+        "answers": [
+            "Genndy Tartakovsky",
+            "Carlos Grangel",
+            "Carter Goodrich",
+            "Marcelo Vignali"
+        ],
+        "correctAnswer": "Marcelo Vignali",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania",
+            "2012",
+            "Awards",
+            "Source: https://sony.mediaroom.com/2012-12-04-Sony-Pictures-Animation-Sony-Pictures-Imageworks-Score-Studio-Record-16-Annie-Award-Nominations-On-Anniversary-Year",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated feature films",
+            "Production designer: Marcelo Vignali",
+            "Annie Awards",
+            "40th Annie Awards",
+            "2013",
+            "Film awards",
+            "Animation awards",
+            "Production design",
+            "Award nominations",
+            "Source: https://vignalistudio.com/production-design/"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania",
+                "2012",
+                "Awards",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated feature films",
+                "Annie Awards",
+                "40th Annie Awards",
+                "2013",
+                "Film awards",
+                "Animation awards",
+                "Production design",
+                "Award nominations"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16467"
+        ]
+    },
+    {
+        "id": "film_16402",
+        "question": "Who received the editorial Annie nomination for Hotel Transylvania?",
+        "answers": [
+            "Anne Lockhart",
+            "Sarah Smith",
+            "Catherine Apple",
+            "Kristen Anderson-Lopez"
+        ],
+        "correctAnswer": "Catherine Apple",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania",
+            "2012",
+            "Awards",
+            "Source: https://sony.mediaroom.com/2012-12-04-Sony-Pictures-Animation-Sony-Pictures-Imageworks-Score-Studio-Record-16-Annie-Award-Nominations-On-Anniversary-Year",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated feature films",
+            "Editor: Catherine Apple",
+            "Annie Awards",
+            "40th Annie Awards",
+            "2013",
+            "Film awards",
+            "Animation awards",
+            "Film editing",
+            "Award nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania",
+                "2012",
+                "Awards",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated feature films",
+                "Annie Awards",
+                "40th Annie Awards",
+                "2013",
+                "Film awards",
+                "Animation awards",
+                "Film editing",
+                "Award nominations"
+            ]
+        }
+    },
+    {
+        "id": "film_16403",
+        "question": "Which category nominated Goodnight, Mr. Foot at the 40th Annie Awards?",
+        "answers": [
+            "Best Animated Short Subject",
+            "Character Animation in a Feature Production",
+            "Music in a Feature Production",
+            "Best Animated Feature"
+        ],
+        "correctAnswer": "Best Animated Short Subject",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Goodnight, Mr. Foot",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Goodnight, Mr. Foot",
+            "2012",
+            "Awards",
+            "Source: https://sony.mediaroom.com/2012-12-04-Sony-Pictures-Animation-Sony-Pictures-Imageworks-Score-Studio-Record-16-Annie-Award-Nominations-On-Anniversary-Year",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated short films",
+            "Annie Awards",
+            "40th Annie Awards",
+            "2013",
+            "Best Animated Short Subject",
+            "Film awards",
+            "Animation awards",
+            "Award nominations",
+            "Source: https://animatedviews.com/2012/2012-annie-award-nominations-announced/"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Goodnight, Mr. Foot",
+                "Hotel Transylvania franchise",
+                "Film: Goodnight, Mr. Foot",
+                "2012",
+                "Awards",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Annie Awards",
+                "40th Annie Awards",
+                "2013",
+                "Film awards",
+                "Animation awards",
+                "Award nominations"
+            ]
+        }
+    },
+    {
+        "id": "film_16467",
+        "question": "Which craft earned Scott Wills an Annie Award nomination for Hotel Transylvania 3: Summer Vacation?",
+        "answers": [
+            "Voice acting",
+            "Character animation",
+            "Production design",
+            "Editing"
+        ],
+        "correctAnswer": "Production design",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania 3: Summer Vacation",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania 3: Summer Vacation",
+            "2018",
+            "Animation awards",
+            "Source: https://annieawards.org/static/file/46th-Annie-Awards-Program-final.pdf#page=17",
+            "Film",
+            "Animation",
+            "Family films",
+            "Comedy films",
+            "Fantasy films",
+            "Sony Pictures Animation",
+            "2010s",
+            "Animated feature films",
+            "Film sequels",
+            "UK title: Hotel Transylvania 3: A Monster Vacation",
+            "Source: https://www.itv.com/watch/hotel-transylvania-3-a-monster-vacation/7a0093",
+            "Production designer: Scott Wills",
+            "Annie Awards",
+            "46th Annie Awards",
+            "2019",
+            "Film awards",
+            "Production design",
+            "Award nominations",
+            "Source: https://www.cartoonbrew.com/awards/incredibles-2-ralph-breaks-the-internet-lead-annie-award-nominations-167347.html"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hotel Transylvania 3: Summer Vacation",
+                "Hotel Transylvania 3: A Monster Vacation",
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania 3: Summer Vacation",
+                "2018",
+                "Animation awards",
+                "Film",
+                "Animation",
+                "Family films",
+                "Comedy films",
+                "Fantasy films",
+                "Sony Pictures Animation",
+                "2010s",
+                "Animated feature films",
+                "Film sequels",
+                "UK title: Hotel Transylvania 3: A Monster Vacation",
+                "Annie Awards",
+                "46th Annie Awards",
+                "2019",
+                "Film awards",
+                "Award nominations"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16401"
         ]
     }
 ];
