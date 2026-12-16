@@ -14,15 +14,38 @@ module.exports = [
         "correctAnswer": "Sean S. Cunningham",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Friday the 13th",
+        "topic": "Friday the 13th (1980 film)",
         "category": "Film",
         "tags": [
             "Friday the 13th franchise",
-            "Film: Friday the 13th",
             "1980",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_(1980_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_(1980_film)",
+            "Film: Friday the 13th (1980 film)",
+            "Film",
+            "1980s",
+            "Horror films",
+            "Slasher films",
+            "Director: Sean S. Cunningham",
+            "Producer: Sean S. Cunningham",
+            "Direction",
+            "Film production"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th (1980 film)",
+                "Friday the 13th franchise",
+                "1980",
+                "Production",
+                "Film: Friday the 13th (1980 film)",
+                "Film",
+                "1980s",
+                "Horror films",
+                "Slasher films",
+                "Direction",
+                "Film production"
+            ]
+        }
     },
     {
         "id": "film_15099",
@@ -36,14 +59,42 @@ module.exports = [
         "correctAnswer": "Tom Savini",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Friday the 13th",
+        "topic": "Friday the 13th (1980 film)",
         "category": "Film",
         "tags": [
             "Friday the 13th franchise",
-            "Film: Friday the 13th",
             "1980",
             "Effects",
-            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_(1980_film)"
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_(1980_film)",
+            "Film: Friday the 13th (1980 film)",
+            "Film",
+            "1980s",
+            "Horror films",
+            "Slasher films",
+            "Effects artist: Tom Savini",
+            "Character: Jack",
+            "Special make-up effects",
+            "Practical effects"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th (1980 film)",
+                "Friday the 13th franchise",
+                "1980",
+                "Effects",
+                "Film: Friday the 13th (1980 film)",
+                "Film",
+                "1980s",
+                "Horror films",
+                "Slasher films",
+                "Character: Jack",
+                "Special make-up effects",
+                "Practical effects"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15106",
+            "film_15124"
         ]
     },
     {
@@ -58,15 +109,41 @@ module.exports = [
         "correctAnswer": "Camp No-Be-Bo-Sco",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Friday the 13th",
+        "topic": "Friday the 13th (1980 film)",
         "category": "Film",
         "tags": [
             "Friday the 13th franchise",
-            "Film: Friday the 13th",
             "1980",
             "Filming locations",
-            "Source: https://www.imdb.com/title/tt0080761/locations/"
-        ]
+            "Source: https://www.imdb.com/title/tt0080761/locations/",
+            "Film: Friday the 13th (1980 film)",
+            "Film",
+            "1980s",
+            "Horror films",
+            "Slasher films",
+            "Camp No-Be-Bo-Sco",
+            "Camp Crystal Lake",
+            "Scout camps",
+            "New Jersey",
+            "United States"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th (1980 film)",
+                "Friday the 13th franchise",
+                "1980",
+                "Filming locations",
+                "Film: Friday the 13th (1980 film)",
+                "Film",
+                "1980s",
+                "Horror films",
+                "Slasher films",
+                "Camp Crystal Lake",
+                "Scout camps",
+                "New Jersey",
+                "United States"
+            ]
+        }
     },
     {
         "id": "film_15101",
@@ -87,8 +164,35 @@ module.exports = [
             "Film: Friday the 13th Part 2",
             "1981",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_2",
+            "Film",
+            "1980s",
+            "Horror films",
+            "Slasher films",
+            "Character: Jason Voorhees",
+            "Character: Alice Hardy",
+            "Character: Pamela Voorhees",
+            "Refrigerators",
+            "Fictional deaths"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th Part 2",
+                "Friday the 13th franchise",
+                "Film: Friday the 13th Part 2",
+                "1981",
+                "Storyline",
+                "Film",
+                "1980s",
+                "Horror films",
+                "Slasher films",
+                "Character: Jason Voorhees",
+                "Character: Alice Hardy",
+                "Character: Pamela Voorhees",
+                "Refrigerators",
+                "Fictional deaths"
+            ]
+        }
     },
     {
         "id": "film_15102",
@@ -109,8 +213,34 @@ module.exports = [
             "Film: Friday the 13th Part 2",
             "1981",
             "Filming locations",
-            "Source: https://www.nepm.org/2023-10-13/remembering-that-time-friday-the-13th-took-a-slice-of-your-hometown-photo-essay"
-        ]
+            "Source: https://www.nepm.org/2023-10-13/remembering-that-time-friday-the-13th-took-a-slice-of-your-hometown-photo-essay",
+            "Film",
+            "1980s",
+            "Horror films",
+            "Slasher films",
+            "Connecticut",
+            "New England",
+            "Kent",
+            "New Preston",
+            "United States"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th Part 2",
+                "Friday the 13th franchise",
+                "Film: Friday the 13th Part 2",
+                "1981",
+                "Filming locations",
+                "Film",
+                "1980s",
+                "Horror films",
+                "Slasher films",
+                "New England",
+                "Kent",
+                "New Preston",
+                "United States"
+            ]
+        }
     },
     {
         "id": "film_15103",
@@ -131,8 +261,33 @@ module.exports = [
             "Film: Friday the 13th Part III",
             "1982",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_III"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_III",
+            "Film",
+            "1980s",
+            "Horror films",
+            "Slasher films",
+            "Character: Vera Sanchez",
+            "Character: Shelly",
+            "Wallets",
+            "Lakes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th Part III",
+                "Friday the 13th franchise",
+                "Film: Friday the 13th Part III",
+                "1982",
+                "Storyline",
+                "Film",
+                "1980s",
+                "Horror films",
+                "Slasher films",
+                "Character: Vera Sanchez",
+                "Character: Shelly",
+                "Wallets",
+                "Lakes"
+            ]
+        }
     },
     {
         "id": "film_15104",
@@ -153,8 +308,30 @@ module.exports = [
             "Film: Friday the 13th Part III",
             "1982",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_III"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_III",
+            "Film",
+            "1980s",
+            "Horror films",
+            "Slasher films",
+            "Director: Steve Miner",
+            "Direction",
+            "Returning directors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th Part III",
+                "Friday the 13th franchise",
+                "Film: Friday the 13th Part III",
+                "1982",
+                "Production",
+                "Film",
+                "1980s",
+                "Horror films",
+                "Slasher films",
+                "Direction",
+                "Returning directors"
+            ]
+        }
     },
     {
         "id": "film_15105",
@@ -175,8 +352,32 @@ module.exports = [
             "Film: Friday the 13th: The Final Chapter",
             "1984",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Friday_the_13th:_The_Final_Chapter"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th:_The_Final_Chapter",
+            "Film",
+            "1980s",
+            "Horror films",
+            "Slasher films",
+            "Animal character: Gordon",
+            "Dogs",
+            "Windows",
+            "Animal characters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th: The Final Chapter",
+                "Friday the 13th franchise",
+                "Film: Friday the 13th: The Final Chapter",
+                "1984",
+                "Storyline",
+                "Film",
+                "1980s",
+                "Horror films",
+                "Slasher films",
+                "Dogs",
+                "Windows",
+                "Animal characters"
+            ]
+        }
     },
     {
         "id": "film_15106",
@@ -197,7 +398,33 @@ module.exports = [
             "Film: Friday the 13th: The Final Chapter",
             "1984",
             "Effects",
-            "Source: https://en.wikipedia.org/wiki/Friday_the_13th:_The_Final_Chapter"
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th:_The_Final_Chapter",
+            "Film",
+            "1980s",
+            "Horror films",
+            "Slasher films",
+            "Effects artist: Tom Savini",
+            "Special make-up effects",
+            "Returning crew"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th: The Final Chapter",
+                "Friday the 13th franchise",
+                "Film: Friday the 13th: The Final Chapter",
+                "1984",
+                "Effects",
+                "Film",
+                "1980s",
+                "Horror films",
+                "Slasher films",
+                "Special make-up effects",
+                "Returning crew"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15099",
+            "film_15124"
         ]
     },
     {
@@ -219,8 +446,33 @@ module.exports = [
             "Film: Friday the 13th: A New Beginning",
             "1985",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Friday_the_13th:_A_New_Beginning"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th:_A_New_Beginning",
+            "Film",
+            "1980s",
+            "Horror films",
+            "Slasher films",
+            "Character: Reggie",
+            "Location: Pinehurst",
+            "Grandparents",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th: A New Beginning",
+                "Friday the 13th franchise",
+                "Film: Friday the 13th: A New Beginning",
+                "1985",
+                "Storyline",
+                "Film",
+                "1980s",
+                "Horror films",
+                "Slasher films",
+                "Character: Reggie",
+                "Location: Pinehurst",
+                "Grandparents",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_15108",
@@ -241,8 +493,33 @@ module.exports = [
             "Film: Friday the 13th: A New Beginning",
             "1985",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Friday_the_13th:_A_New_Beginning"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th:_A_New_Beginning",
+            "Film",
+            "1980s",
+            "Horror films",
+            "Slasher films",
+            "Character: Tommy Jarvis",
+            "Character: Pam",
+            "Hospitals",
+            "Endings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th: A New Beginning",
+                "Friday the 13th franchise",
+                "Film: Friday the 13th: A New Beginning",
+                "1985",
+                "Storyline",
+                "Film",
+                "1980s",
+                "Horror films",
+                "Slasher films",
+                "Character: Tommy Jarvis",
+                "Character: Pam",
+                "Hospitals",
+                "Endings"
+            ]
+        }
     },
     {
         "id": "film_15109",
@@ -263,8 +540,32 @@ module.exports = [
             "Film: Friday the 13th Part VI: Jason Lives",
             "1986",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VI:_Jason_Lives"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VI:_Jason_Lives",
+            "Film",
+            "1980s",
+            "Horror films",
+            "Slasher films",
+            "Character: Jason Voorhees",
+            "Paintball",
+            "Woodlands",
+            "Recreation"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th Part VI: Jason Lives",
+                "Friday the 13th franchise",
+                "Film: Friday the 13th Part VI: Jason Lives",
+                "1986",
+                "Storyline",
+                "Film",
+                "1980s",
+                "Horror films",
+                "Slasher films",
+                "Character: Jason Voorhees",
+                "Woodlands",
+                "Recreation"
+            ]
+        }
     },
     {
         "id": "film_15110",
@@ -285,8 +586,30 @@ module.exports = [
             "Film: Friday the 13th Part VI: Jason Lives",
             "1986",
             "Filming locations",
-            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VI:_Jason_Lives"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VI:_Jason_Lives",
+            "Film",
+            "1980s",
+            "Horror films",
+            "Slasher films",
+            "Camp Daniel Morgan",
+            "Georgia",
+            "United States"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th Part VI: Jason Lives",
+                "Friday the 13th franchise",
+                "Film: Friday the 13th Part VI: Jason Lives",
+                "1986",
+                "Filming locations",
+                "Film",
+                "1980s",
+                "Horror films",
+                "Slasher films",
+                "Camp Daniel Morgan",
+                "United States"
+            ]
+        }
     },
     {
         "id": "film_15111",
@@ -307,8 +630,33 @@ module.exports = [
             "Film: Friday the 13th Part VII: The New Blood",
             "1988",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VII:_The_New_Blood"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VII:_The_New_Blood",
+            "Film",
+            "1980s",
+            "Horror films",
+            "Slasher films",
+            "Character: Nick",
+            "Character: Tina Shepard",
+            "Birthday parties",
+            "Surprises"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th Part VII: The New Blood",
+                "Friday the 13th franchise",
+                "Film: Friday the 13th Part VII: The New Blood",
+                "1988",
+                "Storyline",
+                "Film",
+                "1980s",
+                "Horror films",
+                "Slasher films",
+                "Character: Nick",
+                "Character: Tina Shepard",
+                "Birthday parties",
+                "Surprises"
+            ]
+        }
     },
     {
         "id": "film_15112",
@@ -329,8 +677,30 @@ module.exports = [
             "Film: Friday the 13th Part VII: The New Blood",
             "1988",
             "Filming locations",
-            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VII:_The_New_Blood"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VII:_The_New_Blood",
+            "Film",
+            "1980s",
+            "Horror films",
+            "Slasher films",
+            "Alabama",
+            "Mobile",
+            "United States"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th Part VII: The New Blood",
+                "Friday the 13th franchise",
+                "Film: Friday the 13th Part VII: The New Blood",
+                "1988",
+                "Filming locations",
+                "Film",
+                "1980s",
+                "Horror films",
+                "Slasher films",
+                "Mobile",
+                "United States"
+            ]
+        }
     },
     {
         "id": "film_15113",
@@ -351,8 +721,33 @@ module.exports = [
             "Film: Friday the 13th Part VIII: Jason Takes Manhattan",
             "1989",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VIII:_Jason_Takes_Manhattan"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VIII:_Jason_Takes_Manhattan",
+            "Film",
+            "1980s",
+            "Horror films",
+            "Slasher films",
+            "Character: J.J.",
+            "Electric guitars",
+            "Musical instruments",
+            "Cruise ships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th Part VIII: Jason Takes Manhattan",
+                "Friday the 13th franchise",
+                "Film: Friday the 13th Part VIII: Jason Takes Manhattan",
+                "1989",
+                "Storyline",
+                "Film",
+                "1980s",
+                "Horror films",
+                "Slasher films",
+                "Character: J.J.",
+                "Electric guitars",
+                "Musical instruments",
+                "Cruise ships"
+            ]
+        }
     },
     {
         "id": "film_15114",
@@ -373,8 +768,32 @@ module.exports = [
             "Film: Friday the 13th Part VIII: Jason Takes Manhattan",
             "1989",
             "Filming locations",
-            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VIII:_Jason_Takes_Manhattan"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VIII:_Jason_Takes_Manhattan",
+            "Film",
+            "1980s",
+            "Horror films",
+            "Slasher films",
+            "Vancouver",
+            "British Columbia",
+            "Canada",
+            "New York"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th Part VIII: Jason Takes Manhattan",
+                "Friday the 13th franchise",
+                "Film: Friday the 13th Part VIII: Jason Takes Manhattan",
+                "1989",
+                "Filming locations",
+                "Film",
+                "1980s",
+                "Horror films",
+                "Slasher films",
+                "British Columbia",
+                "Canada",
+                "New York"
+            ]
+        }
     },
     {
         "id": "film_15115",
@@ -395,7 +814,35 @@ module.exports = [
             "Film: Jason Goes to Hell: The Final Friday",
             "1993",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jason_Goes_to_Hell:_The_Final_Friday"
+            "Source: https://en.wikipedia.org/wiki/Jason_Goes_to_Hell:_The_Final_Friday",
+            "Film",
+            "1990s",
+            "Horror films",
+            "Slasher films",
+            "Character: Diana Kimble",
+            "Character: Jason Voorhees",
+            "Half-siblings",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jason Goes to Hell: The Final Friday",
+                "Friday the 13th franchise",
+                "Film: Jason Goes to Hell: The Final Friday",
+                "1993",
+                "Storyline",
+                "Film",
+                "1990s",
+                "Horror films",
+                "Slasher films",
+                "Character: Diana Kimble",
+                "Character: Jason Voorhees",
+                "Half-siblings",
+                "Family"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15116"
         ]
     },
     {
@@ -417,7 +864,30 @@ module.exports = [
             "Film: Jason Goes to Hell: The Final Friday",
             "1993",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jason_Goes_to_Hell:_The_Final_Friday"
+            "Source: https://en.wikipedia.org/wiki/Jason_Goes_to_Hell:_The_Final_Friday",
+            "Film",
+            "1990s",
+            "Horror films",
+            "Slasher films",
+            "Character: Diana Kimble",
+            "Actor: Erin Gray"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jason Goes to Hell: The Final Friday",
+                "Friday the 13th franchise",
+                "Film: Jason Goes to Hell: The Final Friday",
+                "1993",
+                "Cast",
+                "Film",
+                "1990s",
+                "Horror films",
+                "Slasher films",
+                "Character: Diana Kimble"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15115"
         ]
     },
     {
@@ -439,8 +909,35 @@ module.exports = [
             "Film: Jason X",
             "2001",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jason_X"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jason_X",
+            "Film",
+            "2000s",
+            "Horror films",
+            "Slasher films",
+            "Science fiction horror",
+            "Character: Jason Voorhees",
+            "25th century",
+            "Future settings",
+            "Science fiction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jason X",
+                "Friday the 13th franchise",
+                "Film: Jason X",
+                "2001",
+                "Storyline",
+                "Film",
+                "2000s",
+                "Horror films",
+                "Slasher films",
+                "Science fiction horror",
+                "Character: Jason Voorhees",
+                "25th century",
+                "Future settings",
+                "Science fiction"
+            ]
+        }
     },
     {
         "id": "film_15118",
@@ -461,8 +958,30 @@ module.exports = [
             "Film: Jason X",
             "2001",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jason_X"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jason_X",
+            "Film",
+            "2000s",
+            "Horror films",
+            "Slasher films",
+            "Science fiction horror",
+            "Character: Professor Lowe",
+            "Actor: Jonathan Potts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jason X",
+                "Friday the 13th franchise",
+                "Film: Jason X",
+                "2001",
+                "Cast",
+                "Film",
+                "2000s",
+                "Horror films",
+                "Slasher films",
+                "Science fiction horror",
+                "Character: Professor Lowe"
+            ]
+        }
     },
     {
         "id": "film_15119",
@@ -483,8 +1002,37 @@ module.exports = [
             "Film: Freddy vs. Jason",
             "2003",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Freddy_vs._Jason"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Freddy_vs._Jason",
+            "Film",
+            "2000s",
+            "Horror films",
+            "Slasher films",
+            "Crossovers",
+            "A Nightmare on Elm Street franchise",
+            "Character: Will",
+            "Character: Mark",
+            "Psychiatric hospitals",
+            "Escape"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Freddy vs. Jason",
+                "Friday the 13th franchise",
+                "Film: Freddy vs. Jason",
+                "2003",
+                "Storyline",
+                "Film",
+                "2000s",
+                "Horror films",
+                "Slasher films",
+                "Crossovers",
+                "A Nightmare on Elm Street franchise",
+                "Character: Will",
+                "Character: Mark",
+                "Psychiatric hospitals",
+                "Escape"
+            ]
+        }
     },
     {
         "id": "film_15120",
@@ -505,8 +1053,36 @@ module.exports = [
             "Film: Freddy vs. Jason",
             "2003",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Freddy_vs._Jason"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Freddy_vs._Jason",
+            "Film",
+            "2000s",
+            "Horror films",
+            "Slasher films",
+            "Crossovers",
+            "A Nightmare on Elm Street franchise",
+            "Character: Gibb",
+            "Character: Lori",
+            "Actor: Katharine Isabelle",
+            "Friendship"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Freddy vs. Jason",
+                "Friday the 13th franchise",
+                "Film: Freddy vs. Jason",
+                "2003",
+                "Cast",
+                "Film",
+                "2000s",
+                "Horror films",
+                "Slasher films",
+                "Crossovers",
+                "A Nightmare on Elm Street franchise",
+                "Character: Gibb",
+                "Character: Lori",
+                "Friendship"
+            ]
+        }
     },
     {
         "id": "film_15121",
@@ -520,15 +1096,39 @@ module.exports = [
         "correctAnswer": "Aaron Yoo",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Friday the 13th",
+        "topic": "Friday the 13th (2009 film)",
         "category": "Film",
         "tags": [
             "Friday the 13th franchise",
-            "Film: Friday the 13th",
             "2009",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_(2009_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_(2009_film)",
+            "Film: Friday the 13th (2009 film)",
+            "Film",
+            "2000s",
+            "Horror films",
+            "Slasher films",
+            "Reboots",
+            "Character: Chewie",
+            "Actor: Aaron Yoo",
+            "Holiday houses"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th (2009 film)",
+                "Friday the 13th franchise",
+                "2009",
+                "Cast",
+                "Film: Friday the 13th (2009 film)",
+                "Film",
+                "2000s",
+                "Horror films",
+                "Slasher films",
+                "Reboots",
+                "Character: Chewie",
+                "Holiday houses"
+            ]
+        }
     },
     {
         "id": "film_15122",
@@ -542,15 +1142,41 @@ module.exports = [
         "correctAnswer": "Lake Bastrop",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Friday the 13th",
+        "topic": "Friday the 13th (2009 film)",
         "category": "Film",
         "tags": [
             "Friday the 13th franchise",
-            "Film: Friday the 13th",
             "2009",
             "Filming locations",
-            "Source: https://texascallsheet.com/filming-locations/lake-bastrop/"
-        ]
+            "Source: https://texascallsheet.com/filming-locations/lake-bastrop/",
+            "Film: Friday the 13th (2009 film)",
+            "Film",
+            "2000s",
+            "Horror films",
+            "Slasher films",
+            "Reboots",
+            "Lake Bastrop",
+            "Texas",
+            "United States",
+            "Camp Crystal Lake"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th (2009 film)",
+                "Friday the 13th franchise",
+                "2009",
+                "Filming locations",
+                "Film: Friday the 13th (2009 film)",
+                "Film",
+                "2000s",
+                "Horror films",
+                "Slasher films",
+                "Reboots",
+                "Texas",
+                "United States",
+                "Camp Crystal Lake"
+            ]
+        }
     },
     {
         "id": "film_15123",
@@ -571,8 +1197,34 @@ module.exports = [
             "Film: Jason Universe: Sweet Revenge",
             "2025",
             "Production",
-            "Source: https://bloody-disgusting.com/movie/3956904/jason-universe-brings-jason-voorhees-short-film-sweet-revenge-back-to-youtube/"
-        ]
+            "Source: https://bloody-disgusting.com/movie/3956904/jason-universe-brings-jason-voorhees-short-film-sweet-revenge-back-to-youtube/",
+            "Film",
+            "2020s",
+            "Horror films",
+            "Slasher films",
+            "Short films",
+            "Promotional shorts",
+            "Brand: Angry Orchard",
+            "Jason Universe",
+            "Brand partnerships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jason Universe: Sweet Revenge",
+                "Friday the 13th franchise",
+                "Film: Jason Universe: Sweet Revenge",
+                "2025",
+                "Production",
+                "Film",
+                "2020s",
+                "Horror films",
+                "Slasher films",
+                "Short films",
+                "Promotional shorts",
+                "Jason Universe",
+                "Brand partnerships"
+            ]
+        }
     },
     {
         "id": "film_15124",
@@ -589,11 +1241,36 @@ module.exports = [
         "topic": "His Name Was Jason: 30 Years of Friday the 13th",
         "category": "Film",
         "tags": [
-            "Friday the 13th franchise",
             "Film: His Name Was Jason: 30 Years of Friday the 13th",
             "2009",
             "Documentary",
-            "Source: https://en.wikipedia.org/wiki/His_Name_Was_Jason:_30_Years_of_Friday_the_13th"
+            "Source: https://en.wikipedia.org/wiki/His_Name_Was_Jason:_30_Years_of_Friday_the_13th",
+            "Film",
+            "2000s",
+            "Documentaries",
+            "Related franchise: Friday the 13th",
+            "Effects artist: Tom Savini",
+            "Documentary presenters",
+            "Film history",
+            "Special make-up effects"
+        ],
+        "quizSelection": {
+            "Film": [
+                "His Name Was Jason: 30 Years of Friday the 13th",
+                "Film: His Name Was Jason: 30 Years of Friday the 13th",
+                "2009",
+                "Documentary",
+                "Film",
+                "2000s",
+                "Documentaries",
+                "Documentary presenters",
+                "Film history",
+                "Special make-up effects"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15099",
+            "film_15106"
         ]
     },
     {
@@ -608,15 +1285,37 @@ module.exports = [
         "correctAnswer": "Laurie Bartram",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Friday the 13th",
+        "topic": "Friday the 13th (1980 film)",
         "category": "Film",
         "tags": [
             "Friday the 13th franchise",
-            "Film: Friday the 13th",
             "1980",
             "Cast",
-            "Source: https://www.imdb.com/title/tt0080761/fullcredits/"
-        ]
+            "Source: https://www.imdb.com/title/tt0080761/fullcredits/",
+            "Film: Friday the 13th (1980 film)",
+            "Film",
+            "1980s",
+            "Horror films",
+            "Slasher films",
+            "Character: Brenda",
+            "Actor: Laurie Bartram",
+            "Camp counsellors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th (1980 film)",
+                "Friday the 13th franchise",
+                "1980",
+                "Cast",
+                "Film: Friday the 13th (1980 film)",
+                "Film",
+                "1980s",
+                "Horror films",
+                "Slasher films",
+                "Character: Brenda",
+                "Camp counsellors"
+            ]
+        }
     },
     {
         "id": "film_15281",
@@ -630,15 +1329,39 @@ module.exports = [
         "correctAnswer": "Jeannine Taylor",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Friday the 13th",
+        "topic": "Friday the 13th (1980 film)",
         "category": "Film",
         "tags": [
             "Friday the 13th franchise",
-            "Film: Friday the 13th",
             "1980",
             "Cast",
-            "Source: https://www.imdb.com/title/tt0080761/fullcredits/"
-        ]
+            "Source: https://www.imdb.com/title/tt0080761/fullcredits/",
+            "Film: Friday the 13th (1980 film)",
+            "Film",
+            "1980s",
+            "Horror films",
+            "Slasher films",
+            "Character: Marcie",
+            "Character: Jack",
+            "Actor: Jeannine Taylor",
+            "Relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th (1980 film)",
+                "Friday the 13th franchise",
+                "1980",
+                "Cast",
+                "Film: Friday the 13th (1980 film)",
+                "Film",
+                "1980s",
+                "Horror films",
+                "Slasher films",
+                "Character: Marcie",
+                "Character: Jack",
+                "Relationships"
+            ]
+        }
     },
     {
         "id": "film_15282",
@@ -659,8 +1382,30 @@ module.exports = [
             "Film: Friday the 13th Part 2",
             "1981",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_2",
+            "Film",
+            "1980s",
+            "Horror films",
+            "Slasher films",
+            "Character: Terry",
+            "Actor: Kirsten Baker",
+            "Camp counsellors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th Part 2",
+                "Friday the 13th franchise",
+                "Film: Friday the 13th Part 2",
+                "1981",
+                "Cast",
+                "Film",
+                "1980s",
+                "Horror films",
+                "Slasher films",
+                "Character: Terry",
+                "Camp counsellors"
+            ]
+        }
     },
     {
         "id": "film_15283",
@@ -681,8 +1426,32 @@ module.exports = [
             "Film: Friday the 13th Part III",
             "1982",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_III"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_III",
+            "Film",
+            "1980s",
+            "Horror films",
+            "Slasher films",
+            "Character: Rick",
+            "Character: Chris",
+            "Actor: Paul Kratka",
+            "Relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th Part III",
+                "Friday the 13th franchise",
+                "Film: Friday the 13th Part III",
+                "1982",
+                "Cast",
+                "Film",
+                "1980s",
+                "Horror films",
+                "Slasher films",
+                "Character: Rick",
+                "Character: Chris",
+                "Relationships"
+            ]
+        }
     },
     {
         "id": "film_15284",
@@ -703,8 +1472,28 @@ module.exports = [
             "Film: Friday the 13th: The Final Chapter",
             "1984",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Friday_the_13th:_The_Final_Chapter"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th:_The_Final_Chapter",
+            "Film",
+            "1980s",
+            "Horror films",
+            "Slasher films",
+            "Character: Sara",
+            "Actor: Barbara Howard"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th: The Final Chapter",
+                "Friday the 13th franchise",
+                "Film: Friday the 13th: The Final Chapter",
+                "1984",
+                "Cast",
+                "Film",
+                "1980s",
+                "Horror films",
+                "Slasher films",
+                "Character: Sara"
+            ]
+        }
     },
     {
         "id": "film_15285",
@@ -725,8 +1514,32 @@ module.exports = [
             "Film: Friday the 13th: A New Beginning",
             "1985",
             "Cast",
-            "Source: https://fridaythe13thfilms.com/saga/cast_crew5/"
-        ]
+            "Source: https://fridaythe13thfilms.com/saga/cast_crew5/",
+            "Film",
+            "1980s",
+            "Horror films",
+            "Slasher films",
+            "Character: Ethel",
+            "Actor: Carol Locatell",
+            "Location: Pinehurst",
+            "Neighbours"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th: A New Beginning",
+                "Friday the 13th franchise",
+                "Film: Friday the 13th: A New Beginning",
+                "1985",
+                "Cast",
+                "Film",
+                "1980s",
+                "Horror films",
+                "Slasher films",
+                "Character: Ethel",
+                "Location: Pinehurst",
+                "Neighbours"
+            ]
+        }
     },
     {
         "id": "film_15286",
@@ -747,8 +1560,30 @@ module.exports = [
             "Film: Friday the 13th Part VI: Jason Lives",
             "1986",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VI:_Jason_Lives"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VI:_Jason_Lives",
+            "Film",
+            "1980s",
+            "Horror films",
+            "Slasher films",
+            "Character: Martin",
+            "Actor: Bob Larkin",
+            "Cemetery caretakers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th Part VI: Jason Lives",
+                "Friday the 13th franchise",
+                "Film: Friday the 13th Part VI: Jason Lives",
+                "1986",
+                "Cast",
+                "Film",
+                "1980s",
+                "Horror films",
+                "Slasher films",
+                "Character: Martin",
+                "Cemetery caretakers"
+            ]
+        }
     },
     {
         "id": "film_15287",
@@ -769,8 +1604,34 @@ module.exports = [
             "Film: Friday the 13th Part VII: The New Blood",
             "1988",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VII:_The_New_Blood"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VII:_The_New_Blood",
+            "Film",
+            "1980s",
+            "Horror films",
+            "Slasher films",
+            "Character: Melissa",
+            "Character: Tina Shepard",
+            "Character: Nick",
+            "Actor: Susan Jennifer Sullivan",
+            "Romantic rivals"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th Part VII: The New Blood",
+                "Friday the 13th franchise",
+                "Film: Friday the 13th Part VII: The New Blood",
+                "1988",
+                "Cast",
+                "Film",
+                "1980s",
+                "Horror films",
+                "Slasher films",
+                "Character: Melissa",
+                "Character: Tina Shepard",
+                "Character: Nick",
+                "Romantic rivals"
+            ]
+        }
     },
     {
         "id": "film_15288",
@@ -791,8 +1652,30 @@ module.exports = [
             "Film: Friday the 13th Part VIII: Jason Takes Manhattan",
             "1989",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VIII:_Jason_Takes_Manhattan"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VIII:_Jason_Takes_Manhattan",
+            "Film",
+            "1980s",
+            "Horror films",
+            "Slasher films",
+            "Character: Eva Watanabe",
+            "Actor: Kelly Hu",
+            "Students"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th Part VIII: Jason Takes Manhattan",
+                "Friday the 13th franchise",
+                "Film: Friday the 13th Part VIII: Jason Takes Manhattan",
+                "1989",
+                "Cast",
+                "Film",
+                "1980s",
+                "Horror films",
+                "Slasher films",
+                "Character: Eva Watanabe",
+                "Students"
+            ]
+        }
     },
     {
         "id": "film_15289",
@@ -813,8 +1696,30 @@ module.exports = [
             "Film: Jason Goes to Hell: The Final Friday",
             "1993",
             "Cast",
-            "Source: https://www.imdb.com/title/tt0107254/fullcredits/"
-        ]
+            "Source: https://www.imdb.com/title/tt0107254/fullcredits/",
+            "Film",
+            "1990s",
+            "Horror films",
+            "Slasher films",
+            "Character: Shelby",
+            "Actor: Leslie Jordan",
+            "Diner staff"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jason Goes to Hell: The Final Friday",
+                "Friday the 13th franchise",
+                "Film: Jason Goes to Hell: The Final Friday",
+                "1993",
+                "Cast",
+                "Film",
+                "1990s",
+                "Horror films",
+                "Slasher films",
+                "Character: Shelby",
+                "Diner staff"
+            ]
+        }
     },
     {
         "id": "film_15290",
@@ -835,8 +1740,30 @@ module.exports = [
             "Film: Jason X",
             "2001",
             "Cast",
-            "Source: https://fridaythe13thfilms.com/saga/cast_crewX/"
-        ]
+            "Source: https://fridaythe13thfilms.com/saga/cast_crewX/",
+            "Film",
+            "2000s",
+            "Horror films",
+            "Slasher films",
+            "Science fiction horror",
+            "Character: Janessa",
+            "Actor: Melyssa Ade"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jason X",
+                "Friday the 13th franchise",
+                "Film: Jason X",
+                "2001",
+                "Cast",
+                "Film",
+                "2000s",
+                "Horror films",
+                "Slasher films",
+                "Science fiction horror",
+                "Character: Janessa"
+            ]
+        }
     },
     {
         "id": "film_15291",
@@ -857,8 +1784,30 @@ module.exports = [
             "Film: Jason X",
             "2001",
             "Cast",
-            "Source: https://fridaythe13thfilms.com/saga/cast_crewX/"
-        ]
+            "Source: https://fridaythe13thfilms.com/saga/cast_crewX/",
+            "Film",
+            "2000s",
+            "Horror films",
+            "Slasher films",
+            "Science fiction horror",
+            "Character: Tsunaron",
+            "Actor: Chuck Campbell"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jason X",
+                "Friday the 13th franchise",
+                "Film: Jason X",
+                "2001",
+                "Cast",
+                "Film",
+                "2000s",
+                "Horror films",
+                "Slasher films",
+                "Science fiction horror",
+                "Character: Tsunaron"
+            ]
+        }
     },
     {
         "id": "film_15292",
@@ -879,8 +1828,32 @@ module.exports = [
             "Film: Freddy vs. Jason",
             "2003",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Freddy_vs._Jason"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Freddy_vs._Jason",
+            "Film",
+            "2000s",
+            "Horror films",
+            "Slasher films",
+            "Crossovers",
+            "A Nightmare on Elm Street franchise",
+            "Character: Freeburg",
+            "Actor: Kyle Labine"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Freddy vs. Jason",
+                "Friday the 13th franchise",
+                "Film: Freddy vs. Jason",
+                "2003",
+                "Cast",
+                "Film",
+                "2000s",
+                "Horror films",
+                "Slasher films",
+                "Crossovers",
+                "A Nightmare on Elm Street franchise",
+                "Character: Freeburg"
+            ]
+        }
     },
     {
         "id": "film_15293",
@@ -894,15 +1867,41 @@ module.exports = [
         "correctAnswer": "Julianna Guill",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Friday the 13th",
+        "topic": "Friday the 13th (2009 film)",
         "category": "Film",
         "tags": [
             "Friday the 13th franchise",
-            "Film: Friday the 13th",
             "2009",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_(2009_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_(2009_film)",
+            "Film: Friday the 13th (2009 film)",
+            "Film",
+            "2000s",
+            "Horror films",
+            "Slasher films",
+            "Reboots",
+            "Character: Bree",
+            "Character: Trent",
+            "Actor: Julianna Guill",
+            "Holiday houses"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th (2009 film)",
+                "Friday the 13th franchise",
+                "2009",
+                "Cast",
+                "Film: Friday the 13th (2009 film)",
+                "Film",
+                "2000s",
+                "Horror films",
+                "Slasher films",
+                "Reboots",
+                "Character: Bree",
+                "Character: Trent",
+                "Holiday houses"
+            ]
+        }
     },
     {
         "id": "film_15294",
@@ -923,8 +1922,32 @@ module.exports = [
             "Film: Jason Universe: Sweet Revenge",
             "2025",
             "Cast",
-            "Source: https://www.imdb.com/title/tt37467910/fullcredits/"
-        ]
+            "Source: https://www.imdb.com/title/tt37467910/fullcredits/",
+            "Film",
+            "2020s",
+            "Horror films",
+            "Slasher films",
+            "Short films",
+            "Promotional shorts",
+            "Character: Kyle",
+            "Actor: Toussaint Morrison"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jason Universe: Sweet Revenge",
+                "Friday the 13th franchise",
+                "Film: Jason Universe: Sweet Revenge",
+                "2025",
+                "Cast",
+                "Film",
+                "2020s",
+                "Horror films",
+                "Slasher films",
+                "Short films",
+                "Promotional shorts",
+                "Character: Kyle"
+            ]
+        }
     },
     {
         "id": "film_15295",
@@ -945,8 +1968,32 @@ module.exports = [
             "Film: Jason Universe: Sweet Revenge",
             "2025",
             "Cast",
-            "Source: https://www.imdb.com/title/tt37467910/fullcredits/"
-        ]
+            "Source: https://www.imdb.com/title/tt37467910/fullcredits/",
+            "Film",
+            "2020s",
+            "Horror films",
+            "Slasher films",
+            "Short films",
+            "Promotional shorts",
+            "Character: Dana",
+            "Actor: Natassia Wakey"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jason Universe: Sweet Revenge",
+                "Friday the 13th franchise",
+                "Film: Jason Universe: Sweet Revenge",
+                "2025",
+                "Cast",
+                "Film",
+                "2020s",
+                "Horror films",
+                "Slasher films",
+                "Short films",
+                "Promotional shorts",
+                "Character: Dana"
+            ]
+        }
     },
     {
         "id": "film_15296",
@@ -960,15 +2007,41 @@ module.exports = [
         "correctAnswer": "Cannabis plants",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Friday the 13th",
+        "topic": "Friday the 13th (2009 film)",
         "category": "Film",
         "tags": [
             "Friday the 13th franchise",
-            "Film: Friday the 13th",
             "2009",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_(2009_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_(2009_film)",
+            "Film: Friday the 13th (2009 film)",
+            "Film",
+            "2000s",
+            "Horror films",
+            "Slasher films",
+            "Reboots",
+            "Character: Wade",
+            "Cannabis plants",
+            "Woodlands",
+            "Prologues"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th (2009 film)",
+                "Friday the 13th franchise",
+                "2009",
+                "Storyline",
+                "Film: Friday the 13th (2009 film)",
+                "Film",
+                "2000s",
+                "Horror films",
+                "Slasher films",
+                "Reboots",
+                "Character: Wade",
+                "Woodlands",
+                "Prologues"
+            ]
+        }
     },
     {
         "id": "film_15297",
@@ -989,8 +2062,34 @@ module.exports = [
             "Film: Jason X",
             "2001",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jason_X"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jason_X",
+            "Film",
+            "2000s",
+            "Horror films",
+            "Slasher films",
+            "Science fiction horror",
+            "Character: Jason Voorhees",
+            "Character: Adrienne",
+            "Liquid nitrogen",
+            "Fictional deaths"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jason X",
+                "Friday the 13th franchise",
+                "Film: Jason X",
+                "2001",
+                "Storyline",
+                "Film",
+                "2000s",
+                "Horror films",
+                "Slasher films",
+                "Science fiction horror",
+                "Character: Jason Voorhees",
+                "Character: Adrienne",
+                "Fictional deaths"
+            ]
+        }
     },
     {
         "id": "film_15298",
@@ -1011,8 +2110,34 @@ module.exports = [
             "Film: Jason Goes to Hell: The Final Friday",
             "1993",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jason_Goes_to_Hell:_The_Final_Friday"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jason_Goes_to_Hell:_The_Final_Friday",
+            "Film",
+            "1990s",
+            "Horror films",
+            "Slasher films",
+            "Location: Voorhees house",
+            "Necronomicon",
+            "Related franchise: Evil Dead",
+            "Film props",
+            "Easter eggs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jason Goes to Hell: The Final Friday",
+                "Friday the 13th franchise",
+                "Film: Jason Goes to Hell: The Final Friday",
+                "1993",
+                "Storyline",
+                "Film",
+                "1990s",
+                "Horror films",
+                "Slasher films",
+                "Location: Voorhees house",
+                "Necronomicon",
+                "Film props",
+                "Easter eggs"
+            ]
+        }
     },
     {
         "id": "film_15299",
@@ -1033,7 +2158,40 @@ module.exports = [
             "Film: Friday the 13th Part VI: Jason Lives",
             "1986",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VI:_Jason_Lives"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VI:_Jason_Lives",
+            "Film",
+            "1980s",
+            "Horror films",
+            "Slasher films",
+            "Artist: Alice Cooper",
+            "Song: Teenage Frankenstein",
+            "Song: He's Back (The Man Behind the Mask)",
+            "Soundtracks",
+            "Film songs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Friday the 13th Part VI: Jason Lives",
+                "Friday the 13th franchise",
+                "Film: Friday the 13th Part VI: Jason Lives",
+                "1986",
+                "Music",
+                "Film",
+                "1980s",
+                "Horror films",
+                "Slasher films",
+                "Artist: Alice Cooper",
+                "Song: He's Back (The Man Behind the Mask)",
+                "Soundtracks",
+                "Film songs"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "1980s",
+                "Artist: Alice Cooper",
+                "Song: He's Back (The Man Behind the Mask)"
+            ]
+        }
     }
 ];
