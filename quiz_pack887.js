@@ -21,8 +21,34 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs",
             "2009",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2000s",
+            "Location: Swallow Falls",
+            "Sardines",
+            "Fishing industry",
+            "Food supplies"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs",
+                "2009",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2000s",
+                "Location: Swallow Falls",
+                "Fishing industry",
+                "Food supplies"
+            ]
+        }
     },
     {
         "id": "film_13859",
@@ -43,7 +69,38 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs",
             "2009",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)"
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2000s",
+            "Character: Flint Lockwood",
+            "Inventions",
+            "Spray-on shoes",
+            "Shoelaces",
+            "Childhood"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs",
+                "2009",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2000s",
+                "Character: Flint Lockwood",
+                "Inventions",
+                "Shoelaces",
+                "Childhood"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_13865"
         ]
     },
     {
@@ -65,8 +122,34 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs",
             "2009",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2000s",
+            "Character: Flint Lockwood",
+            "Food machine",
+            "Water",
+            "Fictional inventions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs",
+                "2009",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2000s",
+                "Character: Flint Lockwood",
+                "Food machine",
+                "Fictional inventions"
+            ]
+        }
     },
     {
         "id": "film_13861",
@@ -87,8 +170,34 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs",
             "2009",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2000s",
+            "Food machine",
+            "Cheeseburgers",
+            "Food weather",
+            "First inventions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs",
+                "2009",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2000s",
+                "Food machine",
+                "Food weather",
+                "First inventions"
+            ]
+        }
     },
     {
         "id": "film_13862",
@@ -109,8 +218,35 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs",
             "2009",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2000s",
+            "Character: Sam Sparks",
+            "Location: Swallow Falls",
+            "Weather reporting",
+            "Internships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs",
+                "2009",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2000s",
+                "Character: Sam Sparks",
+                "Location: Swallow Falls",
+                "Weather reporting",
+                "Internships"
+            ]
+        }
     },
     {
         "id": "film_13863",
@@ -131,7 +267,34 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs",
             "2009",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)"
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2000s",
+            "Character: Earl Devereaux",
+            "Location: Swallow Falls",
+            "Police officers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs",
+                "2009",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2000s",
+                "Location: Swallow Falls",
+                "Police officers"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_13885"
         ]
     },
     {
@@ -153,8 +316,34 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs",
             "2009",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2000s",
+            "Character: Sam Sparks",
+            "Peanuts",
+            "Food allergies",
+            "Giant meatball"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs",
+                "2009",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2000s",
+                "Character: Sam Sparks",
+                "Food allergies",
+                "Giant meatball"
+            ]
+        }
     },
     {
         "id": "film_13865",
@@ -175,7 +364,39 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs",
             "2009",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)"
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2000s",
+            "Character: Flint Lockwood",
+            "Food machine",
+            "Spray-on shoes",
+            "Shutdown code",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs",
+                "2009",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2000s",
+                "Character: Flint Lockwood",
+                "Food machine",
+                "Spray-on shoes",
+                "Shutdown code",
+                "Climax"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_13859"
         ]
     },
     {
@@ -196,9 +417,31 @@ module.exports = [
             "Cloudy with a Chance of Meatballs franchise",
             "Film: Cloudy with a Chance of Meatballs",
             "2009",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)",
+            "Voice cast",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2000s",
+            "Character: Flint Lockwood",
+            "Actor: Bill Hader"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs",
+                "2009",
+                "Voice cast",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2000s",
+                "Character: Flint Lockwood"
+            ]
+        }
     },
     {
         "id": "film_13867",
@@ -218,9 +461,35 @@ module.exports = [
             "Cloudy with a Chance of Meatballs franchise",
             "Film: Cloudy with a Chance of Meatballs",
             "2009",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)",
+            "Voice cast",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2000s",
+            "Character: Tim Lockwood",
+            "Character: Flint Lockwood",
+            "Actor: James Caan",
+            "Family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs",
+                "2009",
+                "Voice cast",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2000s",
+                "Character: Tim Lockwood",
+                "Character: Flint Lockwood",
+                "Family"
+            ]
+        }
     },
     {
         "id": "film_13868",
@@ -240,9 +509,33 @@ module.exports = [
             "Cloudy with a Chance of Meatballs franchise",
             "Film: Cloudy with a Chance of Meatballs",
             "2009",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)",
+            "Voice cast",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2000s",
+            "Character: Mayor Shelbourne",
+            "Actor: Bruce Campbell",
+            "Mayors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs",
+                "2009",
+                "Voice cast",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2000s",
+                "Character: Mayor Shelbourne",
+                "Mayors"
+            ]
+        }
     },
     {
         "id": "film_13869",
@@ -263,8 +556,35 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs",
             "2009",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2000s",
+            "Director: Phil Lord",
+            "Director: Christopher Miller",
+            "Co-directors",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs",
+                "2009",
+                "Production",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2000s",
+                "Director: Phil Lord",
+                "Director: Christopher Miller",
+                "Co-directors",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_13870",
@@ -285,8 +605,37 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs",
             "2009",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2000s",
+            "Composer: Mark Mothersbaugh",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs",
+                "2009",
+                "Music",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2000s",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_13871",
@@ -307,8 +656,32 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs",
             "2009",
             "Awards",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2000s",
+            "Golden Globe Awards",
+            "Best Animated Feature Film",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs",
+                "2009",
+                "Awards",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2000s",
+                "Golden Globe Awards",
+                "Nominations"
+            ]
+        }
     },
     {
         "id": "film_13872",
@@ -329,8 +702,30 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs 2",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2010s",
+            "Character: Chester V",
+            "Company: Live Corp"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs 2",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2010s",
+                "Character: Chester V"
+            ]
+        }
     },
     {
         "id": "film_13873",
@@ -351,8 +746,34 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs 2",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2010s",
+            "Character: Flint Lockwood",
+            "Food machine",
+            "Foodimals",
+            "Fictional creatures"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs 2",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2010s",
+                "Character: Flint Lockwood",
+                "Food machine",
+                "Fictional creatures"
+            ]
+        }
     },
     {
         "id": "film_13874",
@@ -373,8 +794,35 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs 2",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2010s",
+            "Character: Barry",
+            "Foodimals",
+            "Strawberries",
+            "Fruit"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs 2",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2010s",
+                "Character: Barry",
+                "Foodimals",
+                "Strawberries",
+                "Fruit"
+            ]
+        }
     },
     {
         "id": "film_13875",
@@ -395,8 +843,35 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs 2",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2010s",
+            "BS-USB",
+            "Character: Flint Lockwood",
+            "Food machine",
+            "Reprogramming"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs 2",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2010s",
+                "BS-USB",
+                "Character: Flint Lockwood",
+                "Food machine",
+                "Reprogramming"
+            ]
+        }
     },
     {
         "id": "film_13876",
@@ -417,8 +892,36 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs 2",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2010s",
+            "Character: Flint Lockwood",
+            "Character: Sam Sparks",
+            "Foodimals",
+            "Marshmallows",
+            "Friendship"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs 2",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2010s",
+                "Character: Flint Lockwood",
+                "Character: Sam Sparks",
+                "Foodimals",
+                "Friendship"
+            ]
+        }
     },
     {
         "id": "film_13877",
@@ -439,8 +942,35 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs 2",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2010s",
+            "Character: Chester V",
+            "Foodimals",
+            "Food bars",
+            "Villains"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs 2",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2010s",
+                "Character: Chester V",
+                "Foodimals",
+                "Food bars",
+                "Villains"
+            ]
+        }
     },
     {
         "id": "film_13878",
@@ -461,8 +991,36 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs 2",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2010s",
+            "Character: Chester V",
+            "Character: Barb",
+            "Cheespider",
+            "Foodimals",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs 2",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2010s",
+                "Character: Chester V",
+                "Character: Barb",
+                "Foodimals",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_13879",
@@ -482,9 +1040,31 @@ module.exports = [
             "Cloudy with a Chance of Meatballs franchise",
             "Film: Cloudy with a Chance of Meatballs 2",
             "2013",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2",
+            "Voice cast",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2010s",
+            "Character: Chester V",
+            "Actor: Will Forte"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs 2",
+                "2013",
+                "Voice cast",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2010s",
+                "Character: Chester V"
+            ]
+        }
     },
     {
         "id": "film_13880",
@@ -504,9 +1084,37 @@ module.exports = [
             "Cloudy with a Chance of Meatballs franchise",
             "Film: Cloudy with a Chance of Meatballs 2",
             "2013",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2",
+            "Voice cast",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2010s",
+            "Character: Barb",
+            "Character: Chester V",
+            "Actor: Kristen Schaal",
+            "Orangutans",
+            "Assistants"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs 2",
+                "2013",
+                "Voice cast",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2010s",
+                "Character: Barb",
+                "Character: Chester V",
+                "Orangutans",
+                "Assistants"
+            ]
+        }
     },
     {
         "id": "film_13881",
@@ -526,9 +1134,33 @@ module.exports = [
             "Cloudy with a Chance of Meatballs franchise",
             "Film: Cloudy with a Chance of Meatballs 2",
             "2013",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2",
+            "Voice cast",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2010s",
+            "Character: Earl Devereaux",
+            "Actor: Terry Crews",
+            "Recasting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs 2",
+                "2013",
+                "Voice cast",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2010s",
+                "Character: Earl Devereaux",
+                "Recasting"
+            ]
+        }
     },
     {
         "id": "film_13882",
@@ -549,8 +1181,35 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs 2",
             "2013",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2010s",
+            "Director: Cody Cameron",
+            "Director: Kris Pearn",
+            "Co-directors",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs 2",
+                "2013",
+                "Production",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2010s",
+                "Director: Cody Cameron",
+                "Director: Kris Pearn",
+                "Co-directors",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_13883",
@@ -570,9 +1229,41 @@ module.exports = [
             "Cloudy with a Chance of Meatballs franchise",
             "Film: Cloudy with a Chance of Meatballs 2",
             "2013",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2",
+            "Music",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2010s",
+            "Artist: Cody Simpson",
+            "Song: La Da Dee",
+            "Film songs",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs 2",
+                "2013",
+                "Music",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2010s",
+                "Song: La Da Dee",
+                "Film songs",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s",
+                "Song: La Da Dee"
+            ]
+        }
     },
     {
         "id": "film_13884",
@@ -592,9 +1283,40 @@ module.exports = [
             "Cloudy with a Chance of Meatballs franchise",
             "Film: Super Manny",
             "2013",
-            "Production",
-            "Source: https://100films.co.uk/2014/08/"
-        ]
+            "Source: https://100films.co.uk/2014/08/",
+            "Storyline",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2010s",
+            "Short films",
+            "Character: Manny",
+            "Kittens",
+            "Rescues",
+            "Journeys",
+            "Television studios"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Super Manny",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2010s",
+                "Short films",
+                "Character: Manny",
+                "Kittens",
+                "Rescues",
+                "Journeys",
+                "Television studios"
+            ]
+        }
     },
     {
         "id": "film_13885",
@@ -615,7 +1337,38 @@ module.exports = [
             "Film: Earl Scouts",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(franchise)"
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(franchise)",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2010s",
+            "Short films",
+            "Character: Earl Devereaux",
+            "Location: Swallow Falls",
+            "Scouting",
+            "Police officers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Earl Scouts",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2010s",
+                "Short films",
+                "Location: Swallow Falls",
+                "Scouting",
+                "Police officers"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_13863"
         ]
     },
     {
@@ -637,8 +1390,41 @@ module.exports = [
             "Film: Steve’s First Bath",
             "2014",
             "Storyline",
-            "Source: https://100films.co.uk/tag/attack-of-the-50-foot-gummi-bear/"
-        ]
+            "Source: https://100films.co.uk/tag/attack-of-the-50-foot-gummi-bear/",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2010s",
+            "Short films",
+            "Character: Flint Lockwood",
+            "Character: Sam Sparks",
+            "Character: Steve",
+            "Bathing",
+            "Restaurants",
+            "Pickles"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Steve’s First Bath",
+                "2014",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2010s",
+                "Short films",
+                "Character: Flint Lockwood",
+                "Character: Sam Sparks",
+                "Character: Steve",
+                "Bathing",
+                "Restaurants",
+                "Pickles"
+            ]
+        }
     },
     {
         "id": "film_13887",
@@ -659,8 +1445,38 @@ module.exports = [
             "Film: Attack of the 50-Foot Gummi Bear",
             "2014",
             "Storyline",
-            "Source: https://www.etonline.com/movies/142910_Exclusive_Cloudy_with_a_Chance_of_Meatballs_2_Blu_ray_Mini_Movie"
-        ]
+            "Source: https://www.etonline.com/movies/142910_Exclusive_Cloudy_with_a_Chance_of_Meatballs_2_Blu_ray_Mini_Movie",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2010s",
+            "Short films",
+            "Character: Steve",
+            "Character: Flint Lockwood",
+            "Giant sweets",
+            "Chases",
+            "Laboratories"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Attack of the 50-Foot Gummi Bear",
+                "2014",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2010s",
+                "Short films",
+                "Character: Flint Lockwood",
+                "Giant sweets",
+                "Chases",
+                "Laboratories"
+            ]
+        }
     },
     {
         "id": "film_13888",
@@ -681,8 +1497,36 @@ module.exports = [
             "Film: Attack of the 50-Foot Gummi Bear",
             "2014",
             "Production",
-            "Source: https://www.etonline.com/movies/142910_Exclusive_Cloudy_with_a_Chance_of_Meatballs_2_Blu_ray_Mini_Movie"
-        ]
+            "Source: https://www.etonline.com/movies/142910_Exclusive_Cloudy_with_a_Chance_of_Meatballs_2_Blu_ray_Mini_Movie",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2010s",
+            "Short films",
+            "Director: David Feiss",
+            "Blu-ray",
+            "Home video",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Attack of the 50-Foot Gummi Bear",
+                "2014",
+                "Production",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2010s",
+                "Short films",
+                "Blu-ray",
+                "Home video",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_14569",
@@ -703,8 +1547,36 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs",
             "2009",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2000s",
+            "Location: Swallow Falls",
+            "Location: Chewandswallow",
+            "Town renaming",
+            "Tourism",
+            "Food weather"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs",
+                "2009",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2000s",
+                "Location: Swallow Falls",
+                "Town renaming",
+                "Tourism",
+                "Food weather"
+            ]
+        }
     },
     {
         "id": "film_14570",
@@ -725,8 +1597,38 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs",
             "2009",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2000s",
+            "Character: Flint Lockwood",
+            "Character: Sam Sparks",
+            "Jelly",
+            "Desserts",
+            "Domes",
+            "Relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs",
+                "2009",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2000s",
+                "Character: Flint Lockwood",
+                "Character: Sam Sparks",
+                "Desserts",
+                "Domes",
+                "Relationships"
+            ]
+        }
     },
     {
         "id": "film_14571",
@@ -747,8 +1649,37 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs",
             "2009",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2000s",
+            "Character: Tim Lockwood",
+            "Character: Flint Lockwood",
+            "Computers",
+            "Shutdown code",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs",
+                "2009",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2000s",
+                "Character: Tim Lockwood",
+                "Character: Flint Lockwood",
+                "Computers",
+                "Shutdown code",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_14572",
@@ -769,8 +1700,35 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs",
             "2009",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2000s",
+            "Character: Brent",
+            "Roast chicken",
+            "Food weather",
+            "Costumes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs",
+                "2009",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2000s",
+                "Character: Brent",
+                "Roast chicken",
+                "Food weather",
+                "Costumes"
+            ]
+        }
     },
     {
         "id": "film_14573",
@@ -791,8 +1749,32 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs",
             "2009",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2000s",
+            "Character: Sam Sparks",
+            "Actor: Anna Faris",
+            "Weather reporting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs",
+                "2009",
+                "Voice cast",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2000s",
+                "Character: Sam Sparks",
+                "Weather reporting"
+            ]
+        }
     },
     {
         "id": "film_14574",
@@ -813,8 +1795,32 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs",
             "2009",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2000s",
+            "Character: Manny",
+            "Actor: Benjamin Bratt",
+            "Camera operators"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs",
+                "2009",
+                "Voice cast",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2000s",
+                "Character: Manny",
+                "Camera operators"
+            ]
+        }
     },
     {
         "id": "film_14575",
@@ -835,8 +1841,30 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs",
             "2009",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2000s",
+            "Character: Baby Brent",
+            "Actor: Andy Samberg"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs",
+                "2009",
+                "Voice cast",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2000s",
+                "Character: Baby Brent"
+            ]
+        }
     },
     {
         "id": "film_14576",
@@ -857,8 +1885,30 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs",
             "2009",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2000s",
+            "Character: Earl Devereaux",
+            "Actor: Mr. T"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs",
+                "2009",
+                "Voice cast",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2000s",
+                "Character: Earl Devereaux"
+            ]
+        }
     },
     {
         "id": "film_14577",
@@ -879,8 +1929,40 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs",
             "2009",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2000s",
+            "Author: Judi Barrett",
+            "Book: Cloudy with a Chance of Meatballs",
+            "Picture books",
+            "Literary adaptations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs",
+                "2009",
+                "Production",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2000s",
+                "Book: Cloudy with a Chance of Meatballs",
+                "Picture books",
+                "Literary adaptations"
+            ],
+            "Literature": [
+                "Picture books",
+                "Children’s literature",
+                "Literary adaptations",
+                "Book: Cloudy with a Chance of Meatballs"
+            ]
+        }
     },
     {
         "id": "film_14578",
@@ -901,8 +1983,40 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs",
             "2009",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2000s",
+            "Artist: Miranda Cosgrove",
+            "Song: Raining Sunshine",
+            "Film songs",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs",
+                "2009",
+                "Music",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2000s",
+                "Song: Raining Sunshine",
+                "Film songs",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s",
+                "Song: Raining Sunshine"
+            ]
+        }
     },
     {
         "id": "film_14579",
@@ -923,8 +2037,32 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs",
             "2009",
             "Awards",
-            "Source: https://www.cartoonbrew.com/2009-annie-award"
-        ]
+            "Source: https://www.cartoonbrew.com/2009-annie-award",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2000s",
+            "Annie Awards",
+            "Best Animated Feature",
+            "Nominations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs",
+                "2009",
+                "Awards",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2000s",
+                "Best Animated Feature",
+                "Nominations"
+            ]
+        }
     },
     {
         "id": "film_14580",
@@ -945,8 +2083,38 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs 2",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2010s",
+            "Location: San Franjose",
+            "Location: Swallow Falls",
+            "California",
+            "Fictional cities",
+            "Company: Live Corp",
+            "Relocation"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs 2",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2010s",
+                "Location: Swallow Falls",
+                "California",
+                "Fictional cities",
+                "Company: Live Corp",
+                "Relocation"
+            ]
+        }
     },
     {
         "id": "film_14581",
@@ -967,8 +2135,34 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs 2",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2010s",
+            "Character: Tim Lockwood",
+            "Foodimals",
+            "Pickles",
+            "Fishing"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs 2",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2010s",
+                "Character: Tim Lockwood",
+                "Foodimals",
+                "Pickles"
+            ]
+        }
     },
     {
         "id": "film_14582",
@@ -989,8 +2183,35 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs 2",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2010s",
+            "Character: Flint Lockwood",
+            "Company: Live Corp",
+            "Factories",
+            "Rescues"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs 2",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2010s",
+                "Character: Flint Lockwood",
+                "Company: Live Corp",
+                "Factories",
+                "Rescues"
+            ]
+        }
     },
     {
         "id": "film_14583",
@@ -1011,8 +2232,30 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs 2",
             "2013",
             "Production",
-            "Source: https://www.youtube.com/watch?v=VMS3RXjwUqU"
-        ]
+            "Source: https://www.youtube.com/watch?v=VMS3RXjwUqU",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2010s",
+            "Production designer: Justin K. Thompson",
+            "Production design"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs 2",
+                "2013",
+                "Production",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2010s",
+                "Production design"
+            ]
+        }
     },
     {
         "id": "film_14584",
@@ -1033,8 +2276,40 @@ module.exports = [
             "Film: Cloudy with a Chance of Meatballs 2",
             "2013",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_2",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2010s",
+            "Artist: Paul McCartney",
+            "Song: New",
+            "Film songs",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Cloudy with a Chance of Meatballs 2",
+                "2013",
+                "Music",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2010s",
+                "Artist: Paul McCartney",
+                "Film songs",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s",
+                "Artist: Paul McCartney"
+            ]
+        }
     },
     {
         "id": "film_14585",
@@ -1055,8 +2330,35 @@ module.exports = [
             "Film: Earl Scouts",
             "2013",
             "Storyline",
-            "Source: https://www.viewlogue.com/film/earl-scouts"
-        ]
+            "Source: https://www.viewlogue.com/film/earl-scouts",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2010s",
+            "Short films",
+            "Character: Earl Devereaux",
+            "Foodimals",
+            "Scouting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Earl Scouts",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2010s",
+                "Short films",
+                "Character: Earl Devereaux",
+                "Foodimals",
+                "Scouting"
+            ]
+        }
     },
     {
         "id": "film_14586",
@@ -1077,8 +2379,39 @@ module.exports = [
             "Film: Steve’s First Bath",
             "2014",
             "Storyline",
-            "Source: https://www.flickchart.com/movie/steves-first-bath-short"
-        ]
+            "Source: https://www.flickchart.com/movie/steves-first-bath-short",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2010s",
+            "Short films",
+            "Character: Flint Lockwood",
+            "Character: Sam Sparks",
+            "Inventions",
+            "Dates",
+            "Relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Steve’s First Bath",
+                "2014",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2010s",
+                "Short films",
+                "Character: Flint Lockwood",
+                "Character: Sam Sparks",
+                "Inventions",
+                "Dates",
+                "Relationships"
+            ]
+        }
     },
     {
         "id": "film_14587",
@@ -1099,8 +2432,32 @@ module.exports = [
             "Film: Attack of the 50-Foot Gummi Bear",
             "2014",
             "Voice cast",
-            "Source: https://www.etonline.com/movies/142910_Exclusive_Cloudy_with_a_Chance_of_Meatballs_2_Blu_ray_Mini_Movie"
-        ]
+            "Source: https://www.etonline.com/movies/142910_Exclusive_Cloudy_with_a_Chance_of_Meatballs_2_Blu_ray_Mini_Movie",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2010s",
+            "Short films",
+            "Character: Steve",
+            "Actor: Neil Patrick Harris"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Attack of the 50-Foot Gummi Bear",
+                "2014",
+                "Voice cast",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2010s",
+                "Short films",
+                "Character: Steve"
+            ]
+        }
     },
     {
         "id": "film_14588",
@@ -1121,8 +2478,38 @@ module.exports = [
             "Film: Attack of the 50-Foot Gummi Bear",
             "2014",
             "Storyline",
-            "Source: https://www.etonline.com/movies/142910_Exclusive_Cloudy_with_a_Chance_of_Meatballs_2_Blu_ray_Mini_Movie"
-        ]
+            "Source: https://www.etonline.com/movies/142910_Exclusive_Cloudy_with_a_Chance_of_Meatballs_2_Blu_ray_Mini_Movie",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2010s",
+            "Short films",
+            "Character: Steve",
+            "Giant sweets",
+            "Roller skating",
+            "Disco",
+            "Climax"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Attack of the 50-Foot Gummi Bear",
+                "2014",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2010s",
+                "Short films",
+                "Character: Steve",
+                "Giant sweets",
+                "Disco",
+                "Climax"
+            ]
+        }
     },
     {
         "id": "film_14589",
@@ -1143,7 +2530,36 @@ module.exports = [
             "Film: Super Manny",
             "2013",
             "Storyline",
-            "Source: https://www.youtube.com/watch?v=XyOpG8QN0Q8"
-        ]
+            "Source: https://www.youtube.com/watch?v=XyOpG8QN0Q8",
+            "Film",
+            "Animated films",
+            "Animation",
+            "Sony Pictures Animation",
+            "2010s",
+            "Short films",
+            "Character: Manny",
+            "Television studios",
+            "Journeys",
+            "Rescues"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Cloudy with a Chance of Meatballs",
+                "Cloudy with a Chance of Meatballs franchise",
+                "Film: Super Manny",
+                "2013",
+                "Storyline",
+                "Film",
+                "Animated films",
+                "Animation",
+                "Sony Pictures Animation",
+                "2010s",
+                "Short films",
+                "Character: Manny",
+                "Television studios",
+                "Journeys",
+                "Rescues"
+            ]
+        }
     }
 ];
