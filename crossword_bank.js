@@ -84,12 +84,18 @@ function getDailyPuzzle() {
             86400000
         );
 
-    const index =
-        ((dayNumber % crosswordPuzzles.length) +
-            crosswordPuzzles.length) %
-        crosswordPuzzles.length;
+    // Preserve all daily selections through 17 December 2026.
+    // From 18 December, rotate through the larger grids only.
+    // Keep the original bank intact for continuous practice.
+    const largerGridStartDay = Date.UTC(2026, 11, 18) / 86400000;
+    const useLargerGrids = dayNumber >= largerGridStartDay;
+    const pool = useLargerGrids
+        ? crosswordPuzzles.filter(puzzle => puzzle.solution.length >= 7)
+        : crosswordPuzzles;
+    const offset = useLargerGrids ? dayNumber - largerGridStartDay : dayNumber;
+    const index = ((offset % pool.length) + pool.length) % pool.length;
 
-    return crosswordPuzzles[index];
+    return pool[index];
 }
 
 function getRandomPuzzle(
