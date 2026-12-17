@@ -21,8 +21,47 @@ module.exports = [
             "Film: The Incredible Hulk",
             "1977",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(1977_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(1977_film)",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "1970s",
+            "Television films",
+            "Live-action films",
+            "TV: The Incredible Hulk",
+            "Film: The Incredible Hulk (1977)",
+            "Character: David Banner",
+            "Actor: Bill Bixby",
+            "Scientists",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredible Hulk (1977)",
+                "Hulk franchise",
+                "1977",
+                "Cast",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "1970s",
+                "Television films",
+                "Live-action films",
+                "Film: The Incredible Hulk (1977)",
+                "Character: David Banner",
+                "Scientists",
+                "Screen performances"
+            ],
+            "Television": [
+                "Television films",
+                "TV: The Incredible Hulk",
+                "1970s",
+                "1977",
+                "Character: David Banner"
+            ]
+        }
     },
     {
         "id": "film_15879",
@@ -43,8 +82,50 @@ module.exports = [
             "Film: The Incredible Hulk",
             "1977",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(1977_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(1977_film)",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "1970s",
+            "Television films",
+            "Live-action films",
+            "TV: The Incredible Hulk",
+            "Film: The Incredible Hulk (1977)",
+            "Character: David Banner",
+            "Character: Hulk",
+            "Actor: Lou Ferrigno",
+            "Transformations",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredible Hulk (1977)",
+                "Hulk franchise",
+                "1977",
+                "Cast",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "1970s",
+                "Television films",
+                "Live-action films",
+                "Film: The Incredible Hulk (1977)",
+                "Character: David Banner",
+                "Character: Hulk",
+                "Transformations",
+                "Screen performances"
+            ],
+            "Television": [
+                "Television films",
+                "TV: The Incredible Hulk",
+                "1970s",
+                "1977",
+                "Character: David Banner",
+                "Character: Hulk"
+            ]
+        }
     },
     {
         "id": "film_15880",
@@ -65,8 +146,44 @@ module.exports = [
             "Film: The Return of the Incredible Hulk",
             "1977",
             "Release",
-            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(1978_TV_series)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(1978_TV_series)",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "1970s",
+            "Television films",
+            "Live-action films",
+            "TV: The Incredible Hulk",
+            "Alternative title: Death in the Family",
+            "Television pilots",
+            "Alternative titles"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Return of the Incredible Hulk",
+                "Hulk franchise",
+                "Film: The Return of the Incredible Hulk",
+                "1977",
+                "Release",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "1970s",
+                "Television films",
+                "Live-action films",
+                "Television pilots",
+                "Alternative titles"
+            ],
+            "Television": [
+                "Television films",
+                "TV: The Incredible Hulk",
+                "1970s",
+                "1977",
+                "Television pilots"
+            ]
+        }
     },
     {
         "id": "film_15881",
@@ -87,7 +204,48 @@ module.exports = [
             "Film: The Incredible Hulk Returns",
             "1988",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_Returns"
+            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_Returns",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "1980s",
+            "Television films",
+            "Live-action films",
+            "TV: The Incredible Hulk",
+            "Character: Thor",
+            "Character: Donald Blake",
+            "Asgard",
+            "Superhero crossovers",
+            "Norse mythology"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredible Hulk Returns",
+                "Hulk franchise",
+                "Film: The Incredible Hulk Returns",
+                "1988",
+                "Storyline",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "1980s",
+                "Television films",
+                "Live-action films",
+                "Character: Donald Blake",
+                "Superhero crossovers"
+            ],
+            "Television": [
+                "Television films",
+                "TV: The Incredible Hulk",
+                "1980s",
+                "1988",
+                "Character: Donald Blake"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15882"
         ]
     },
     {
@@ -109,7 +267,50 @@ module.exports = [
             "Film: The Incredible Hulk Returns",
             "1988",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_Returns"
+            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_Returns",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "1980s",
+            "Television films",
+            "Live-action films",
+            "TV: The Incredible Hulk",
+            "Character: Thor",
+            "Actor: Eric Allan Kramer",
+            "Asgard",
+            "Superhero crossovers",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredible Hulk Returns",
+                "Hulk franchise",
+                "Film: The Incredible Hulk Returns",
+                "1988",
+                "Cast",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "1980s",
+                "Television films",
+                "Live-action films",
+                "Character: Thor",
+                "Asgard",
+                "Superhero crossovers",
+                "Screen performances"
+            ],
+            "Television": [
+                "Television films",
+                "TV: The Incredible Hulk",
+                "1980s",
+                "1988",
+                "Character: Thor"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15881"
         ]
     },
     {
@@ -131,8 +332,51 @@ module.exports = [
             "Film: The Trial of the Incredible Hulk",
             "1989",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Trial_of_the_Incredible_Hulk"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Trial_of_the_Incredible_Hulk",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "1980s",
+            "Television films",
+            "Live-action films",
+            "TV: The Incredible Hulk",
+            "Character: Matt Murdock",
+            "Alias: Daredevil",
+            "Character: David Banner",
+            "Lawyers",
+            "Blind characters",
+            "Legal defence",
+            "Superhero crossovers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Trial of the Incredible Hulk",
+                "Hulk franchise",
+                "Film: The Trial of the Incredible Hulk",
+                "1989",
+                "Storyline",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "1980s",
+                "Television films",
+                "Live-action films",
+                "Character: David Banner",
+                "Lawyers",
+                "Blind characters",
+                "Legal defence",
+                "Superhero crossovers"
+            ],
+            "Television": [
+                "Television films",
+                "TV: The Incredible Hulk",
+                "1980s",
+                "1989",
+                "Character: David Banner"
+            ]
+        }
     },
     {
         "id": "film_15884",
@@ -153,8 +397,48 @@ module.exports = [
             "Film: The Trial of the Incredible Hulk",
             "1989",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Trial_of_the_Incredible_Hulk"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Trial_of_the_Incredible_Hulk",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "1980s",
+            "Television films",
+            "Live-action films",
+            "TV: The Incredible Hulk",
+            "Character: Wilson Fisk",
+            "Alias: Kingpin",
+            "Actor: John Rhys-Davies",
+            "Villains",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Trial of the Incredible Hulk",
+                "Hulk franchise",
+                "Film: The Trial of the Incredible Hulk",
+                "1989",
+                "Cast",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "1980s",
+                "Television films",
+                "Live-action films",
+                "Character: Wilson Fisk",
+                "Alias: Kingpin",
+                "Villains",
+                "Screen performances"
+            ],
+            "Television": [
+                "Television films",
+                "TV: The Incredible Hulk",
+                "1980s",
+                "1989",
+                "Character: Wilson Fisk"
+            ]
+        }
     },
     {
         "id": "film_15885",
@@ -175,8 +459,46 @@ module.exports = [
             "Film: The Death of the Incredible Hulk",
             "1990",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Death_of_the_Incredible_Hulk"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Death_of_the_Incredible_Hulk",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "1990s",
+            "Television films",
+            "Live-action films",
+            "TV: The Incredible Hulk",
+            "Character: Ronald Pratt",
+            "Actor: Philip Sterling",
+            "Scientists",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Death of the Incredible Hulk",
+                "Hulk franchise",
+                "Film: The Death of the Incredible Hulk",
+                "1990",
+                "Cast",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "1990s",
+                "Television films",
+                "Live-action films",
+                "Character: Ronald Pratt",
+                "Scientists",
+                "Screen performances"
+            ],
+            "Television": [
+                "Television films",
+                "TV: The Incredible Hulk",
+                "1990s",
+                "1990",
+                "Character: Ronald Pratt"
+            ]
+        }
     },
     {
         "id": "film_15886",
@@ -197,8 +519,47 @@ module.exports = [
             "Film: The Death of the Incredible Hulk",
             "1990",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Death_of_the_Incredible_Hulk"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Death_of_the_Incredible_Hulk",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "1990s",
+            "Television films",
+            "Live-action films",
+            "TV: The Incredible Hulk",
+            "Character: Hulk",
+            "Aeroplanes",
+            "Aircraft",
+            "Falls",
+            "Character deaths"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Death of the Incredible Hulk",
+                "Hulk franchise",
+                "Film: The Death of the Incredible Hulk",
+                "1990",
+                "Storyline",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "1990s",
+                "Television films",
+                "Live-action films",
+                "Character: Hulk",
+                "Falls",
+                "Character deaths"
+            ],
+            "Television": [
+                "Television films",
+                "TV: The Incredible Hulk",
+                "1990s",
+                "1990",
+                "Character: Hulk"
+            ]
+        }
     },
     {
         "id": "film_15887",
@@ -219,7 +580,41 @@ module.exports = [
             "Film: Hulk",
             "2003",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hulk_(film)"
+            "Source: https://en.wikipedia.org/wiki/Hulk_(film)",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "2000s",
+            "Live-action films",
+            "Theatrical films",
+            "Character: David Banner (2003)",
+            "Character: Bruce Banner",
+            "Father–son relationships",
+            "Family relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hulk",
+                "Hulk franchise",
+                "Film: Hulk",
+                "2003",
+                "Storyline",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "2000s",
+                "Live-action films",
+                "Theatrical films",
+                "Character: Bruce Banner",
+                "Father–son relationships",
+                "Family relationships"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15888",
+            "film_15891"
         ]
     },
     {
@@ -241,7 +636,40 @@ module.exports = [
             "Film: Hulk",
             "2003",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hulk_(film)"
+            "Source: https://en.wikipedia.org/wiki/Hulk_(film)",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "2000s",
+            "Live-action films",
+            "Theatrical films",
+            "Character: David Banner (2003)",
+            "Character: Betty Ross",
+            "Dogs",
+            "Animal mutations",
+            "Mutated dogs"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hulk",
+                "Hulk franchise",
+                "Film: Hulk",
+                "2003",
+                "Storyline",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "2000s",
+                "Live-action films",
+                "Theatrical films",
+                "Character: David Banner (2003)",
+                "Character: Betty Ross"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15887"
         ]
     },
     {
@@ -263,8 +691,40 @@ module.exports = [
             "Film: Hulk",
             "2003",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Hulk_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hulk_(film)",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "2000s",
+            "Live-action films",
+            "Theatrical films",
+            "Character: Bruce Banner",
+            "Actor: Eric Bana",
+            "Director: Ang Lee",
+            "Screen performances",
+            "Scientists"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hulk",
+                "Hulk franchise",
+                "Film: Hulk",
+                "2003",
+                "Cast",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "2000s",
+                "Live-action films",
+                "Theatrical films",
+                "Character: Bruce Banner",
+                "Director: Ang Lee",
+                "Screen performances",
+                "Scientists"
+            ]
+        }
     },
     {
         "id": "film_15890",
@@ -285,8 +745,36 @@ module.exports = [
             "Film: Hulk",
             "2003",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Hulk_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hulk_(film)",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "2000s",
+            "Live-action films",
+            "Theatrical films",
+            "Character: Betty Ross",
+            "Actor: Jennifer Connelly",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hulk",
+                "Hulk franchise",
+                "Film: Hulk",
+                "2003",
+                "Cast",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "2000s",
+                "Live-action films",
+                "Theatrical films",
+                "Character: Betty Ross",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_15891",
@@ -307,7 +795,40 @@ module.exports = [
             "Film: Hulk",
             "2003",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Hulk_(film)"
+            "Source: https://en.wikipedia.org/wiki/Hulk_(film)",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "2000s",
+            "Live-action films",
+            "Theatrical films",
+            "Character: David Banner (2003)",
+            "Actor: Nick Nolte",
+            "Father–son relationships",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hulk",
+                "Hulk franchise",
+                "Film: Hulk",
+                "2003",
+                "Cast",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "2000s",
+                "Live-action films",
+                "Theatrical films",
+                "Character: David Banner (2003)",
+                "Father–son relationships",
+                "Screen performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15887"
         ]
     },
     {
@@ -329,7 +850,47 @@ module.exports = [
             "Film: Hulk",
             "2003",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Hulk_(film)"
+            "Source: https://en.wikipedia.org/wiki/Hulk_(film)",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "2000s",
+            "Live-action films",
+            "Theatrical films",
+            "Composer: Danny Elfman",
+            "Film scores",
+            "Film music",
+            "Soundtracks",
+            "Related artist: Oingo Boingo"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hulk",
+                "Hulk franchise",
+                "Film: Hulk",
+                "2003",
+                "Music",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "2000s",
+                "Live-action films",
+                "Theatrical films",
+                "Film scores",
+                "Film music",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "2000s"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16470"
         ]
     },
     {
@@ -351,8 +912,48 @@ module.exports = [
             "Film: The Incredible Hulk",
             "2008",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "2000s",
+            "Live-action films",
+            "Theatrical films",
+            "Marvel Cinematic Universe",
+            "MCU Phase One",
+            "Marvel Studios",
+            "Film: The Incredible Hulk (2008)",
+            "Brazil",
+            "South America",
+            "Character: Bruce Banner",
+            "Bottling factories",
+            "Film settings",
+            "Fugitives"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredible Hulk (2008)",
+                "Hulk franchise",
+                "2008",
+                "Storyline",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "2000s",
+                "Live-action films",
+                "Theatrical films",
+                "Marvel Cinematic Universe",
+                "MCU Phase One",
+                "Marvel Studios",
+                "Film: The Incredible Hulk (2008)",
+                "Character: Bruce Banner",
+                "Bottling factories",
+                "Film settings",
+                "Fugitives"
+            ]
+        }
     },
     {
         "id": "film_15894",
@@ -373,8 +974,49 @@ module.exports = [
             "Film: The Incredible Hulk",
             "2008",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "2000s",
+            "Live-action films",
+            "Theatrical films",
+            "Marvel Cinematic Universe",
+            "MCU Phase One",
+            "Marvel Studios",
+            "Film: The Incredible Hulk (2008)",
+            "Character: Bruce Banner",
+            "Alias: Mr Green",
+            "Character: Samuel Sterns",
+            "Alias: Mr Blue",
+            "Pseudonyms",
+            "Correspondence"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredible Hulk (2008)",
+                "Hulk franchise",
+                "2008",
+                "Storyline",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "2000s",
+                "Live-action films",
+                "Theatrical films",
+                "Marvel Cinematic Universe",
+                "MCU Phase One",
+                "Marvel Studios",
+                "Film: The Incredible Hulk (2008)",
+                "Character: Bruce Banner",
+                "Character: Samuel Sterns",
+                "Alias: Mr Blue",
+                "Pseudonyms",
+                "Correspondence"
+            ]
+        }
     },
     {
         "id": "film_15895",
@@ -395,7 +1037,49 @@ module.exports = [
             "Film: The Incredible Hulk",
             "2008",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)"
+            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "2000s",
+            "Live-action films",
+            "Theatrical films",
+            "Marvel Cinematic Universe",
+            "MCU Phase One",
+            "Marvel Studios",
+            "Film: The Incredible Hulk (2008)",
+            "Character: Emil Blonsky",
+            "Alias: Abomination",
+            "Soldiers",
+            "Transformations",
+            "Villains"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredible Hulk (2008)",
+                "Hulk franchise",
+                "2008",
+                "Storyline",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "2000s",
+                "Live-action films",
+                "Theatrical films",
+                "Marvel Cinematic Universe",
+                "MCU Phase One",
+                "Marvel Studios",
+                "Film: The Incredible Hulk (2008)",
+                "Alias: Abomination",
+                "Soldiers",
+                "Transformations",
+                "Villains"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15995"
         ]
     },
     {
@@ -417,8 +1101,43 @@ module.exports = [
             "Film: The Incredible Hulk",
             "2008",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "2000s",
+            "Live-action films",
+            "Theatrical films",
+            "Marvel Cinematic Universe",
+            "MCU Phase One",
+            "Marvel Studios",
+            "Film: The Incredible Hulk (2008)",
+            "Character: Betty Ross",
+            "Actor: Liv Tyler",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredible Hulk (2008)",
+                "Hulk franchise",
+                "2008",
+                "Cast",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "2000s",
+                "Live-action films",
+                "Theatrical films",
+                "Marvel Cinematic Universe",
+                "MCU Phase One",
+                "Marvel Studios",
+                "Film: The Incredible Hulk (2008)",
+                "Character: Betty Ross",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_15897",
@@ -439,8 +1158,43 @@ module.exports = [
             "Film: The Incredible Hulk",
             "2008",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "2000s",
+            "Live-action films",
+            "Theatrical films",
+            "Marvel Cinematic Universe",
+            "MCU Phase One",
+            "Marvel Studios",
+            "Film: The Incredible Hulk (2008)",
+            "Director: Louis Leterrier",
+            "Film direction",
+            "Filmmakers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredible Hulk (2008)",
+                "Hulk franchise",
+                "2008",
+                "Production",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "2000s",
+                "Live-action films",
+                "Theatrical films",
+                "Marvel Cinematic Universe",
+                "MCU Phase One",
+                "Marvel Studios",
+                "Film: The Incredible Hulk (2008)",
+                "Film direction",
+                "Filmmakers"
+            ]
+        }
     },
     {
         "id": "film_15898",
@@ -461,8 +1215,51 @@ module.exports = [
             "Film: The Incredible Hulk",
             "2008",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "2000s",
+            "Live-action films",
+            "Theatrical films",
+            "Marvel Cinematic Universe",
+            "MCU Phase One",
+            "Marvel Studios",
+            "Film: The Incredible Hulk (2008)",
+            "Composer: Craig Armstrong",
+            "Film scores",
+            "Film music",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredible Hulk (2008)",
+                "Hulk franchise",
+                "2008",
+                "Music",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "2000s",
+                "Live-action films",
+                "Theatrical films",
+                "Marvel Cinematic Universe",
+                "MCU Phase One",
+                "Marvel Studios",
+                "Film: The Incredible Hulk (2008)",
+                "Film scores",
+                "Film music",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_15899",
@@ -483,8 +1280,42 @@ module.exports = [
             "Film: Hulk vs. Wolverine",
             "2009",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hulk_Versus"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hulk_Versus",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Direct-to-video films",
+            "Character: Hulk",
+            "Character: Wolverine",
+            "Programme: Weapon X",
+            "Superhero crossovers",
+            "Film: Hulk Vs."
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hulk vs. Wolverine",
+                "Hulk franchise",
+                "Film: Hulk vs. Wolverine",
+                "2009",
+                "Storyline",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Direct-to-video films",
+                "Character: Hulk",
+                "Character: Wolverine",
+                "Superhero crossovers",
+                "Film: Hulk Vs."
+            ]
+        }
     },
     {
         "id": "film_15900",
@@ -505,8 +1336,46 @@ module.exports = [
             "Film: Hulk vs. Thor",
             "2009",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hulk_Versus"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hulk_Versus",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Direct-to-video films",
+            "Character: Loki",
+            "Character: Enchantress",
+            "Character: Bruce Banner",
+            "Character: Hulk",
+            "Magic",
+            "Superhero crossovers",
+            "Film: Hulk Vs."
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hulk vs. Thor",
+                "Hulk franchise",
+                "Film: Hulk vs. Thor",
+                "2009",
+                "Storyline",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Direct-to-video films",
+                "Character: Enchantress",
+                "Character: Bruce Banner",
+                "Character: Hulk",
+                "Magic",
+                "Superhero crossovers",
+                "Film: Hulk Vs."
+            ]
+        }
     },
     {
         "id": "film_15901",
@@ -527,8 +1396,42 @@ module.exports = [
             "Film: Planet Hulk",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Planet_Hulk_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Planet_Hulk_(film)",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "2010s",
+            "Animation",
+            "Animated films",
+            "Direct-to-video films",
+            "Sakaar",
+            "Fictional planets",
+            "Gladiators",
+            "Space",
+            "Character: Hulk"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Planet Hulk",
+                "Hulk franchise",
+                "Film: Planet Hulk",
+                "2010",
+                "Storyline",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "2010s",
+                "Animation",
+                "Animated films",
+                "Direct-to-video films",
+                "Fictional planets",
+                "Gladiators",
+                "Space",
+                "Character: Hulk"
+            ]
+        }
     },
     {
         "id": "film_15902",
@@ -549,8 +1452,38 @@ module.exports = [
             "Film: Planet Hulk",
             "2010",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Planet_Hulk_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Planet_Hulk_(film)",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "2010s",
+            "Animation",
+            "Animated films",
+            "Direct-to-video films",
+            "Character: Hulk",
+            "Actor: Rick D. Wasserman",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Planet Hulk",
+                "Hulk franchise",
+                "Film: Planet Hulk",
+                "2010",
+                "Cast",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "2010s",
+                "Animation",
+                "Animated films",
+                "Direct-to-video films",
+                "Character: Hulk",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15903",
@@ -571,8 +1504,44 @@ module.exports = [
             "Film: Iron Man & Hulk: Heroes United",
             "2013",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Heroes_United"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Heroes_United",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "2010s",
+            "Animation",
+            "Animated films",
+            "Direct-to-video films",
+            "Character: Zzzax",
+            "Character: Hulk",
+            "Character: Iron Man",
+            "Energy beings",
+            "Superhero crossovers",
+            "Villains"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Iron Man & Hulk: Heroes United",
+                "Hulk franchise",
+                "Film: Iron Man & Hulk: Heroes United",
+                "2013",
+                "Storyline",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "2010s",
+                "Animation",
+                "Animated films",
+                "Direct-to-video films",
+                "Character: Hulk",
+                "Character: Iron Man",
+                "Energy beings",
+                "Superhero crossovers",
+                "Villains"
+            ]
+        }
     },
     {
         "id": "film_15904",
@@ -593,7 +1562,46 @@ module.exports = [
             "Film: Hulk: Where Monsters Dwell",
             "2016",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hulk:_Where_Monsters_Dwell"
+            "Source: https://en.wikipedia.org/wiki/Hulk:_Where_Monsters_Dwell",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "2010s",
+            "Animation",
+            "Animated films",
+            "Direct-to-video films",
+            "Character: Doctor Strange",
+            "Character: Hulk",
+            "Character: Nightmare",
+            "Magic",
+            "Superhero crossovers",
+            "Halloween"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hulk: Where Monsters Dwell",
+                "Hulk franchise",
+                "Film: Hulk: Where Monsters Dwell",
+                "2016",
+                "Storyline",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "2010s",
+                "Animation",
+                "Animated films",
+                "Direct-to-video films",
+                "Character: Hulk",
+                "Character: Nightmare",
+                "Magic",
+                "Superhero crossovers",
+                "Halloween"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16000"
         ]
     },
     {
@@ -615,8 +1623,50 @@ module.exports = [
             "Film: The Incredible Hulk",
             "1977",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(1977_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(1977_film)",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "1970s",
+            "Television films",
+            "Live-action films",
+            "TV: The Incredible Hulk",
+            "Film: The Incredible Hulk (1977)",
+            "Character: Elaina Marks",
+            "Actor: Susan Sullivan",
+            "Character: David Banner",
+            "Scientists",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredible Hulk (1977)",
+                "Hulk franchise",
+                "1977",
+                "Cast",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "1970s",
+                "Television films",
+                "Live-action films",
+                "Film: The Incredible Hulk (1977)",
+                "Character: Elaina Marks",
+                "Character: David Banner",
+                "Scientists",
+                "Screen performances"
+            ],
+            "Television": [
+                "Television films",
+                "TV: The Incredible Hulk",
+                "1970s",
+                "1977",
+                "Character: Elaina Marks",
+                "Character: David Banner"
+            ]
+        }
     },
     {
         "id": "film_15988",
@@ -637,8 +1687,47 @@ module.exports = [
             "Film: The Incredible Hulk",
             "1977",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(1977_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(1977_film)",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "1970s",
+            "Television films",
+            "Live-action films",
+            "TV: The Incredible Hulk",
+            "Film: The Incredible Hulk (1977)",
+            "Character: Jack McGee",
+            "Actor: Jack Colvin",
+            "Journalists",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredible Hulk (1977)",
+                "Hulk franchise",
+                "1977",
+                "Cast",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "1970s",
+                "Television films",
+                "Live-action films",
+                "Film: The Incredible Hulk (1977)",
+                "Character: Jack McGee",
+                "Journalists",
+                "Screen performances"
+            ],
+            "Television": [
+                "Television films",
+                "TV: The Incredible Hulk",
+                "1970s",
+                "1977",
+                "Character: Jack McGee"
+            ]
+        }
     },
     {
         "id": "film_15989",
@@ -659,8 +1748,46 @@ module.exports = [
             "Film: The Incredible Hulk Returns",
             "1988",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_Returns"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_Returns",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "1980s",
+            "Television films",
+            "Live-action films",
+            "TV: The Incredible Hulk",
+            "Character: Donald Blake",
+            "Actor: Steve Levitt",
+            "Screen performances",
+            "Superhero crossovers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredible Hulk Returns",
+                "Hulk franchise",
+                "Film: The Incredible Hulk Returns",
+                "1988",
+                "Cast",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "1980s",
+                "Television films",
+                "Live-action films",
+                "Character: Donald Blake",
+                "Screen performances",
+                "Superhero crossovers"
+            ],
+            "Television": [
+                "Television films",
+                "TV: The Incredible Hulk",
+                "1980s",
+                "1988",
+                "Character: Donald Blake"
+            ]
+        }
     },
     {
         "id": "film_15990",
@@ -681,8 +1808,48 @@ module.exports = [
             "Film: The Trial of the Incredible Hulk",
             "1989",
             "Cameos",
-            "Source: https://en.wikipedia.org/wiki/The_Trial_of_the_Incredible_Hulk"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Trial_of_the_Incredible_Hulk",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "1980s",
+            "Television films",
+            "Live-action films",
+            "TV: The Incredible Hulk",
+            "Stan Lee",
+            "Comic book creators",
+            "Cameo appearances",
+            "Juries",
+            "Courtrooms"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Trial of the Incredible Hulk",
+                "Hulk franchise",
+                "Film: The Trial of the Incredible Hulk",
+                "1989",
+                "Cameos",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "1980s",
+                "Television films",
+                "Live-action films",
+                "Comic book creators",
+                "Cameo appearances",
+                "Juries",
+                "Courtrooms"
+            ],
+            "Television": [
+                "Television films",
+                "TV: The Incredible Hulk",
+                "1980s",
+                "1989",
+                "Cameo appearances"
+            ]
+        }
     },
     {
         "id": "film_15991",
@@ -703,8 +1870,46 @@ module.exports = [
             "Film: The Death of the Incredible Hulk",
             "1990",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Death_of_the_Incredible_Hulk"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Death_of_the_Incredible_Hulk",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "1990s",
+            "Television films",
+            "Live-action films",
+            "TV: The Incredible Hulk",
+            "Character: Jasmin",
+            "Actor: Elizabeth Gracen",
+            "Spies",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Death of the Incredible Hulk",
+                "Hulk franchise",
+                "Film: The Death of the Incredible Hulk",
+                "1990",
+                "Cast",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "1990s",
+                "Television films",
+                "Live-action films",
+                "Character: Jasmin",
+                "Spies",
+                "Screen performances"
+            ],
+            "Television": [
+                "Television films",
+                "TV: The Incredible Hulk",
+                "1990s",
+                "1990",
+                "Character: Jasmin"
+            ]
+        }
     },
     {
         "id": "film_15992",
@@ -725,8 +1930,38 @@ module.exports = [
             "Film: Hulk",
             "2003",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Hulk_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hulk_(film)",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "2000s",
+            "Live-action films",
+            "Theatrical films",
+            "Character: General Ross",
+            "Actor: Sam Elliott",
+            "Military officers",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hulk",
+                "Hulk franchise",
+                "Film: Hulk",
+                "2003",
+                "Cast",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "2000s",
+                "Live-action films",
+                "Theatrical films",
+                "Character: General Ross",
+                "Military officers",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_15993",
@@ -747,8 +1982,38 @@ module.exports = [
             "Film: Hulk",
             "2003",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Hulk_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hulk_(film)",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "2000s",
+            "Live-action films",
+            "Theatrical films",
+            "Character: Glenn Talbot",
+            "Actor: Josh Lucas",
+            "Screen performances",
+            "Scientists"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hulk",
+                "Hulk franchise",
+                "Film: Hulk",
+                "2003",
+                "Cast",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "2000s",
+                "Live-action films",
+                "Theatrical films",
+                "Character: Glenn Talbot",
+                "Screen performances",
+                "Scientists"
+            ]
+        }
     },
     {
         "id": "film_15994",
@@ -769,8 +2034,42 @@ module.exports = [
             "Film: Hulk",
             "2003",
             "Filming locations",
-            "Source: https://www.imdb.com/title/tt0286716/locations/"
-        ]
+            "Source: https://www.imdb.com/title/tt0286716/locations/",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "2000s",
+            "Live-action films",
+            "Theatrical films",
+            "San Francisco",
+            "North Beach",
+            "California",
+            "United States",
+            "Location shooting",
+            "American filming locations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hulk",
+                "Hulk franchise",
+                "Film: Hulk",
+                "2003",
+                "Filming locations",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "2000s",
+                "Live-action films",
+                "Theatrical films",
+                "North Beach",
+                "California",
+                "United States",
+                "Location shooting",
+                "American filming locations"
+            ]
+        }
     },
     {
         "id": "film_15995",
@@ -791,7 +2090,49 @@ module.exports = [
             "Film: The Incredible Hulk",
             "2008",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)"
+            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "2000s",
+            "Live-action films",
+            "Theatrical films",
+            "Marvel Cinematic Universe",
+            "MCU Phase One",
+            "Marvel Studios",
+            "Film: The Incredible Hulk (2008)",
+            "Character: Emil Blonsky",
+            "Alias: Abomination",
+            "Actor: Tim Roth",
+            "Screen performances",
+            "Villains"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredible Hulk (2008)",
+                "Hulk franchise",
+                "2008",
+                "Cast",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "2000s",
+                "Live-action films",
+                "Theatrical films",
+                "Marvel Cinematic Universe",
+                "MCU Phase One",
+                "Marvel Studios",
+                "Film: The Incredible Hulk (2008)",
+                "Character: Emil Blonsky",
+                "Alias: Abomination",
+                "Screen performances",
+                "Villains"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15895"
         ]
     },
     {
@@ -813,8 +2154,47 @@ module.exports = [
             "Film: The Incredible Hulk",
             "2008",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "2000s",
+            "Live-action films",
+            "Theatrical films",
+            "Marvel Cinematic Universe",
+            "MCU Phase One",
+            "Marvel Studios",
+            "Film: The Incredible Hulk (2008)",
+            "Character: Leonard Samson",
+            "Character: Betty Ross",
+            "Actor: Ty Burrell",
+            "Screen performances",
+            "Romantic relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredible Hulk (2008)",
+                "Hulk franchise",
+                "2008",
+                "Cast",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "2000s",
+                "Live-action films",
+                "Theatrical films",
+                "Marvel Cinematic Universe",
+                "MCU Phase One",
+                "Marvel Studios",
+                "Film: The Incredible Hulk (2008)",
+                "Character: Leonard Samson",
+                "Character: Betty Ross",
+                "Screen performances",
+                "Romantic relationships"
+            ]
+        }
     },
     {
         "id": "film_15997",
@@ -835,8 +2215,53 @@ module.exports = [
             "Film: The Incredible Hulk",
             "2008",
             "Filming locations",
-            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "2000s",
+            "Live-action films",
+            "Theatrical films",
+            "Marvel Cinematic Universe",
+            "MCU Phase One",
+            "Marvel Studios",
+            "Film: The Incredible Hulk (2008)",
+            "Toronto",
+            "Ontario",
+            "Canada",
+            "Harlem",
+            "New York City",
+            "Canadian filming locations",
+            "Location shooting",
+            "Setting versus filming location"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredible Hulk (2008)",
+                "Hulk franchise",
+                "2008",
+                "Filming locations",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "2000s",
+                "Live-action films",
+                "Theatrical films",
+                "Marvel Cinematic Universe",
+                "MCU Phase One",
+                "Marvel Studios",
+                "Film: The Incredible Hulk (2008)",
+                "Ontario",
+                "Canada",
+                "Harlem",
+                "New York City",
+                "Canadian filming locations",
+                "Location shooting",
+                "Setting versus filming location"
+            ]
+        }
     },
     {
         "id": "film_15998",
@@ -857,8 +2282,42 @@ module.exports = [
             "Film: Hulk vs. Wolverine",
             "2009",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Hulk_Versus"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hulk_Versus",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "2000s",
+            "Animation",
+            "Animated films",
+            "Direct-to-video films",
+            "Character: Deadpool",
+            "Actor: Nolan North",
+            "Voice performances",
+            "Superhero crossovers",
+            "Film: Hulk Vs."
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hulk vs. Wolverine",
+                "Hulk franchise",
+                "Film: Hulk vs. Wolverine",
+                "2009",
+                "Voice cast",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "2000s",
+                "Animation",
+                "Animated films",
+                "Direct-to-video films",
+                "Character: Deadpool",
+                "Voice performances",
+                "Superhero crossovers",
+                "Film: Hulk Vs."
+            ]
+        }
     },
     {
         "id": "film_15999",
@@ -879,8 +2338,43 @@ module.exports = [
             "Film: Planet Hulk",
             "2010",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Planet_Hulk_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Planet_Hulk_(film)",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "2010s",
+            "Animation",
+            "Animated films",
+            "Direct-to-video films",
+            "Character: Beta Ray Bill",
+            "Related character: Silver Surfer",
+            "Character: Hulk",
+            "Gladiators",
+            "Aliens",
+            "Adaptation differences"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Planet Hulk",
+                "Hulk franchise",
+                "Film: Planet Hulk",
+                "2010",
+                "Storyline",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "2010s",
+                "Animation",
+                "Animated films",
+                "Direct-to-video films",
+                "Character: Hulk",
+                "Gladiators",
+                "Aliens",
+                "Adaptation differences"
+            ]
+        }
     },
     {
         "id": "film_16000",
@@ -901,7 +2395,300 @@ module.exports = [
             "Film: Hulk: Where Monsters Dwell",
             "2016",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Hulk:_Where_Monsters_Dwell"
+            "Source: https://en.wikipedia.org/wiki/Hulk:_Where_Monsters_Dwell",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "2010s",
+            "Animation",
+            "Animated films",
+            "Direct-to-video films",
+            "Character: Doctor Strange",
+            "Actor: Liam O’Brien",
+            "Voice performances",
+            "Superhero crossovers",
+            "Magic"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hulk: Where Monsters Dwell",
+                "Hulk franchise",
+                "Film: Hulk: Where Monsters Dwell",
+                "2016",
+                "Voice cast",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "2010s",
+                "Animation",
+                "Animated films",
+                "Direct-to-video films",
+                "Character: Doctor Strange",
+                "Voice performances",
+                "Superhero crossovers",
+                "Magic"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15904"
+        ]
+    },
+    {
+        "id": "film_16408",
+        "question": "Who played Julie Griffith in the 1977 television film The Return of the Incredible Hulk?",
+        "answers": [
+            "Mariette Hartley",
+            "Susan Sullivan",
+            "Elizabeth Gracen",
+            "Laurie Prange"
+        ],
+        "correctAnswer": "Laurie Prange",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Return of the Incredible Hulk",
+        "category": "Film",
+        "tags": [
+            "Hulk franchise",
+            "Film: The Return of the Incredible Hulk",
+            "1977",
+            "Supporting cast",
+            "Source: https://www.paleycenter.org/collection/item?item=B%3A33421",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "1970s",
+            "Television films",
+            "Live-action films",
+            "TV: The Incredible Hulk",
+            "Character: Julie Griffith",
+            "Actor: Laurie Prange",
+            "Television pilots"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Return of the Incredible Hulk",
+                "Hulk franchise",
+                "Film: The Return of the Incredible Hulk",
+                "1977",
+                "Supporting cast",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "1970s",
+                "Television films",
+                "Live-action films",
+                "Character: Julie Griffith",
+                "Television pilots"
+            ],
+            "Television": [
+                "Television films",
+                "TV: The Incredible Hulk",
+                "1970s",
+                "1977",
+                "Character: Julie Griffith",
+                "Television pilots"
+            ]
+        }
+    },
+    {
+        "id": "film_16409",
+        "question": "Who played Dr Bonifant in the 1977 television film The Return of the Incredible Hulk?",
+        "answers": [
+            "Gerald McRaney",
+            "William Daniels",
+            "Jack Colvin",
+            "John McLiam"
+        ],
+        "correctAnswer": "William Daniels",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Return of the Incredible Hulk",
+        "category": "Film",
+        "tags": [
+            "Hulk franchise",
+            "Film: The Return of the Incredible Hulk",
+            "1977",
+            "Supporting cast",
+            "Source: https://www.paleycenter.org/collection/item?item=B%3A33421",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "1970s",
+            "Television films",
+            "Live-action films",
+            "TV: The Incredible Hulk",
+            "Character: Dr John Bonifant",
+            "Actor: William Daniels",
+            "Doctors",
+            "Television pilots"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Return of the Incredible Hulk",
+                "Hulk franchise",
+                "Film: The Return of the Incredible Hulk",
+                "1977",
+                "Supporting cast",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "1970s",
+                "Television films",
+                "Live-action films",
+                "Character: Dr John Bonifant",
+                "Doctors",
+                "Television pilots"
+            ],
+            "Television": [
+                "Television films",
+                "TV: The Incredible Hulk",
+                "1970s",
+                "1977",
+                "Character: Dr John Bonifant",
+                "Television pilots"
+            ]
+        }
+    },
+    {
+        "id": "film_16410",
+        "question": "On which US network did The Return of the Incredible Hulk first air in November 1977?",
+        "answers": [
+            "NBC",
+            "ABC",
+            "CBS",
+            "PBS"
+        ],
+        "correctAnswer": "CBS",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Return of the Incredible Hulk",
+        "category": "Film",
+        "tags": [
+            "Hulk franchise",
+            "Film: The Return of the Incredible Hulk",
+            "1977",
+            "Broadcast",
+            "Source: https://www.paleycenter.org/collection/item?item=B%3A33421",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "1970s",
+            "Television films",
+            "Live-action films",
+            "TV: The Incredible Hulk",
+            "CBS",
+            "November 1977",
+            "US television networks",
+            "Television broadcasts",
+            "Television pilots"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Return of the Incredible Hulk",
+                "Hulk franchise",
+                "Film: The Return of the Incredible Hulk",
+                "1977",
+                "Broadcast",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "1970s",
+                "Television films",
+                "Live-action films",
+                "November 1977",
+                "US television networks",
+                "Television broadcasts",
+                "Television pilots"
+            ],
+            "Television": [
+                "Television films",
+                "TV: The Incredible Hulk",
+                "1970s",
+                "1977",
+                "US television networks",
+                "Television broadcasts",
+                "Television pilots"
+            ]
+        }
+    },
+    {
+        "id": "film_16470",
+        "question": "Which organisation honoured Danny Elfman for his Hulk score at its 2004 Film and Television Awards?",
+        "answers": [
+            "BAFTA",
+            "The Recording Academy",
+            "ASCAP",
+            "BMI"
+        ],
+        "correctAnswer": "BMI",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Hulk",
+        "category": "Film",
+        "tags": [
+            "Hulk franchise",
+            "Film: Hulk",
+            "2003",
+            "Music awards",
+            "Source: https://www.bmi.com/news/2004_bmi_film_tv_awards",
+            "Film",
+            "Marvel Comics",
+            "Superhero films",
+            "Comic book adaptations",
+            "2000s",
+            "Live-action films",
+            "Theatrical films",
+            "Composer: Danny Elfman",
+            "BMI",
+            "Broadcast Music Inc.",
+            "2004",
+            "BMI Film & TV Awards",
+            "Film music",
+            "Film scores",
+            "Soundtracks",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hulk",
+                "Hulk franchise",
+                "Film: Hulk",
+                "2003",
+                "Music awards",
+                "Film",
+                "Marvel Comics",
+                "Superhero films",
+                "Comic book adaptations",
+                "2000s",
+                "Live-action films",
+                "Theatrical films",
+                "Composer: Danny Elfman",
+                "2004",
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "Award winners"
+            ],
+            "Music": [
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "2000s",
+                "Composer: Danny Elfman",
+                "Music awards",
+                "2004"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15892"
         ]
     }
 ];
