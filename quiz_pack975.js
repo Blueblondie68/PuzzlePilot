@@ -21,7 +21,49 @@ module.exports = [
             "Film: The Incredibles",
             "2004",
             "Storyline",
-            "Source: https://www.pixar.com/the-incredibles"
+            "Source: https://www.pixar.com/the-incredibles",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2000s",
+            "Animated feature films",
+            "Character: Buddy Pine",
+            "Alias: Syndrome",
+            "Alias: IncrediBoy",
+            "Villains",
+            "Secret identities"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredibles",
+                "The Incredibles franchise",
+                "Film: The Incredibles",
+                "2004",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2000s",
+                "Animated feature films",
+                "Character: Buddy Pine",
+                "Alias: IncrediBoy",
+                "Villains",
+                "Secret identities"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16309",
+            "film_16065"
         ]
     },
     {
@@ -43,8 +85,48 @@ module.exports = [
             "Film: The Incredibles",
             "2004",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Incredibles"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Incredibles",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2000s",
+            "Animated feature films",
+            "Character: Bob Parr",
+            "Alias: Mr Incredible",
+            "Insurance",
+            "Claims adjusters",
+            "Occupations",
+            "Superhero retirement",
+            "Insuricare"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredibles",
+                "The Incredibles franchise",
+                "Film: The Incredibles",
+                "2004",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2000s",
+                "Animated feature films",
+                "Character: Bob Parr",
+                "Alias: Mr Incredible",
+                "Occupations",
+                "Superhero retirement"
+            ]
+        }
     },
     {
         "id": "film_16064",
@@ -65,12 +147,54 @@ module.exports = [
             "Film: The Incredibles",
             "2004",
             "Storyline",
-            "Source: https://www.pixar.com/the-incredibles"
+            "Source: https://www.pixar.com/the-incredibles",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2000s",
+            "Animated feature films",
+            "Character: Edna Mode",
+            "Fashion designers",
+            "Costume design",
+            "Superhero costumes",
+            "Capes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredibles",
+                "The Incredibles franchise",
+                "Film: The Incredibles",
+                "2004",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2000s",
+                "Animated feature films",
+                "Fashion designers",
+                "Costume design",
+                "Superhero costumes",
+                "Capes"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16069",
+            "film_16082"
         ]
     },
     {
         "id": "film_16065",
-        "question": "What is the name of Syndrome’s secret computer programme in The Incredibles?",
+        "question": "What password does Bob use to access Syndrome’s secret computer in The Incredibles?",
         "answers": [
             "Project Dash",
             "Operation Incredible",
@@ -87,7 +211,51 @@ module.exports = [
             "Film: The Incredibles",
             "2004",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Incredibles"
+            "Source: https://en.wikipedia.org/wiki/The_Incredibles",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2000s",
+            "Animated feature films",
+            "Character: Syndrome",
+            "Project Kronos",
+            "Computer programmes",
+            "Omnidroid",
+            "Secret projects",
+            "Passwords",
+            "Source: https://pixar.fandom.com/wiki/Syndrome%27s_Computer"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredibles",
+                "The Incredibles franchise",
+                "Film: The Incredibles",
+                "2004",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2000s",
+                "Animated feature films",
+                "Character: Syndrome",
+                "Computer programmes",
+                "Omnidroid",
+                "Secret projects",
+                "Passwords"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16062"
         ]
     },
     {
@@ -109,8 +277,46 @@ module.exports = [
             "Film: The Incredibles",
             "2004",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Incredibles"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Incredibles",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2000s",
+            "Animated feature films",
+            "Character: Violet Parr",
+            "Character: Dash Parr",
+            "Force fields",
+            "Superpowers",
+            "Sibling relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredibles",
+                "The Incredibles franchise",
+                "Film: The Incredibles",
+                "2004",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2000s",
+                "Animated feature films",
+                "Character: Violet Parr",
+                "Character: Dash Parr",
+                "Superpowers",
+                "Sibling relationships"
+            ]
+        }
     },
     {
         "id": "film_16067",
@@ -131,7 +337,48 @@ module.exports = [
             "Film: The Incredibles",
             "2004",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/The_Incredibles"
+            "Source: https://en.wikipedia.org/wiki/The_Incredibles",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2000s",
+            "Animated feature films",
+            "Character: Helen Parr",
+            "Alias: Elastigirl",
+            "Actor: Holly Hunter",
+            "Voice performances",
+            "Parr family"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredibles",
+                "The Incredibles franchise",
+                "Film: The Incredibles",
+                "2004",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2000s",
+                "Animated feature films",
+                "Character: Helen Parr",
+                "Alias: Elastigirl",
+                "Voice performances",
+                "Parr family"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16072"
         ]
     },
     {
@@ -153,7 +400,48 @@ module.exports = [
             "Film: The Incredibles",
             "2004",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/The_Incredibles"
+            "Source: https://en.wikipedia.org/wiki/The_Incredibles",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2000s",
+            "Animated feature films",
+            "Character: Lucius Best",
+            "Alias: Frozone",
+            "Actor: Samuel L. Jackson",
+            "Voice performances",
+            "Superheroes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredibles",
+                "The Incredibles franchise",
+                "Film: The Incredibles",
+                "2004",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2000s",
+                "Animated feature films",
+                "Character: Lucius Best",
+                "Alias: Frozone",
+                "Voice performances",
+                "Superheroes"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16301"
         ]
     },
     {
@@ -175,7 +463,48 @@ module.exports = [
             "Film: The Incredibles",
             "2004",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/The_Incredibles"
+            "Source: https://en.wikipedia.org/wiki/The_Incredibles",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2000s",
+            "Animated feature films",
+            "Character: Edna Mode",
+            "Actor: Brad Bird",
+            "Director: Brad Bird",
+            "Screenwriter: Brad Bird",
+            "Voice performances",
+            "Director cameos"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredibles",
+                "The Incredibles franchise",
+                "Film: The Incredibles",
+                "2004",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2000s",
+                "Animated feature films",
+                "Character: Edna Mode",
+                "Voice performances",
+                "Director cameos"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16064"
         ]
     },
     {
@@ -197,8 +526,53 @@ module.exports = [
             "Film: The Incredibles",
             "2004",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/The_Incredibles"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Incredibles",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2000s",
+            "Animated feature films",
+            "Composer: Michael Giacchino",
+            "Film scores",
+            "Orchestral music",
+            "Film music",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredibles",
+                "The Incredibles franchise",
+                "Film: The Incredibles",
+                "2004",
+                "Music",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2000s",
+                "Animated feature films",
+                "Film scores",
+                "Orchestral music",
+                "Film music",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "Orchestral music",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_16071",
@@ -219,8 +593,50 @@ module.exports = [
             "Film: The Incredibles",
             "2004",
             "Awards",
-            "Source: https://www.oscars.org/oscars/ceremonies/2005"
-        ]
+            "Source: https://www.oscars.org/oscars/ceremonies/2005",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2000s",
+            "Animated feature films",
+            "Academy Awards",
+            "77th Academy Awards",
+            "2005",
+            "Sound Editing",
+            "Film awards",
+            "Award winners",
+            "Animated Feature Film"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredibles",
+                "The Incredibles franchise",
+                "Film: The Incredibles",
+                "2004",
+                "Awards",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2000s",
+                "Animated feature films",
+                "Academy Awards",
+                "77th Academy Awards",
+                "2005",
+                "Film awards",
+                "Award winners",
+                "Animated Feature Film"
+            ]
+        }
     },
     {
         "id": "film_16072",
@@ -241,7 +657,51 @@ module.exports = [
             "Film: Incredibles 2",
             "2018",
             "Storyline",
-            "Source: https://www.pixar.com/incredibles-2"
+            "Source: https://www.pixar.com/incredibles-2",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Helen Parr",
+            "Alias: Elastigirl",
+            "Character: Winston Deavor",
+            "Parr family",
+            "Publicity campaigns",
+            "Superhero legalisation"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Incredibles 2",
+                "The Incredibles franchise",
+                "Film: Incredibles 2",
+                "2018",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Winston Deavor",
+                "Parr family",
+                "Publicity campaigns",
+                "Superhero legalisation"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16067"
         ]
     },
     {
@@ -263,7 +723,52 @@ module.exports = [
             "Film: Incredibles 2",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Incredibles_2"
+            "Source: https://en.wikipedia.org/wiki/Incredibles_2",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Evelyn Deavor",
+            "Character: Winston Deavor",
+            "Alias: Screenslaver",
+            "Villains",
+            "Secret identities",
+            "Sibling relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Incredibles 2",
+                "The Incredibles franchise",
+                "Film: Incredibles 2",
+                "2018",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Winston Deavor",
+                "Alias: Screenslaver",
+                "Villains",
+                "Secret identities",
+                "Sibling relationships"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16077"
         ]
     },
     {
@@ -285,8 +790,47 @@ module.exports = [
             "Film: Incredibles 2",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Incredibles_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Incredibles_2",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Jack-Jack Parr",
+            "Raccoons",
+            "Mammals",
+            "Superpowers",
+            "Animal encounters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Incredibles 2",
+                "The Incredibles franchise",
+                "Film: Incredibles 2",
+                "2018",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Jack-Jack Parr",
+                "Superpowers",
+                "Animal encounters"
+            ]
+        }
     },
     {
         "id": "film_16075",
@@ -307,7 +851,48 @@ module.exports = [
             "Film: Incredibles 2",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Incredibles_2"
+            "Source: https://en.wikipedia.org/wiki/Incredibles_2",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Voyd",
+            "Portals",
+            "Superpowers",
+            "Superheroes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Incredibles 2",
+                "The Incredibles franchise",
+                "Film: Incredibles 2",
+                "2018",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Film sequels",
+                "Portals",
+                "Superpowers",
+                "Superheroes"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16078"
         ]
     },
     {
@@ -329,8 +914,46 @@ module.exports = [
             "Film: Incredibles 2",
             "2018",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Incredibles_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Incredibles_2",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Winston Deavor",
+            "Actor: Bob Odenkirk",
+            "Voice performances",
+            "Businesspeople"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Incredibles 2",
+                "The Incredibles franchise",
+                "Film: Incredibles 2",
+                "2018",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Winston Deavor",
+                "Voice performances",
+                "Businesspeople"
+            ]
+        }
     },
     {
         "id": "film_16077",
@@ -351,7 +974,48 @@ module.exports = [
             "Film: Incredibles 2",
             "2018",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Incredibles_2"
+            "Source: https://en.wikipedia.org/wiki/Incredibles_2",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Evelyn Deavor",
+            "Actor: Catherine Keener",
+            "Voice performances",
+            "Villains"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Incredibles 2",
+                "The Incredibles franchise",
+                "Film: Incredibles 2",
+                "2018",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Evelyn Deavor",
+                "Voice performances",
+                "Villains"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16073"
         ]
     },
     {
@@ -373,7 +1037,48 @@ module.exports = [
             "Film: Incredibles 2",
             "2018",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Incredibles_2"
+            "Source: https://en.wikipedia.org/wiki/Incredibles_2",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Voyd",
+            "Actor: Sophia Bush",
+            "Voice performances",
+            "Superheroes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Incredibles 2",
+                "The Incredibles franchise",
+                "Film: Incredibles 2",
+                "2018",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Voyd",
+                "Voice performances",
+                "Superheroes"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16075"
         ]
     },
     {
@@ -395,7 +1100,49 @@ module.exports = [
             "Film: Jack-Jack Attack",
             "2005",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jack-Jack_Attack"
+            "Source: https://en.wikipedia.org/wiki/Jack-Jack_Attack",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2000s",
+            "Animated short films",
+            "Character: Kari McKeen",
+            "Character: Jack-Jack Parr",
+            "Babysitting",
+            "Childcare",
+            "Superpowers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack-Jack Attack",
+                "The Incredibles franchise",
+                "Film: Jack-Jack Attack",
+                "2005",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2000s",
+                "Animated short films",
+                "Character: Jack-Jack Parr",
+                "Babysitting",
+                "Childcare",
+                "Superpowers"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16080",
+            "film_16309"
         ]
     },
     {
@@ -417,7 +1164,49 @@ module.exports = [
             "Film: Jack-Jack Attack",
             "2005",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jack-Jack_Attack"
+            "Source: https://en.wikipedia.org/wiki/Jack-Jack_Attack",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2000s",
+            "Animated short films",
+            "Character: Rick Dicker",
+            "Character: Kari McKeen",
+            "Government agents",
+            "Interviews",
+            "Memory alteration"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack-Jack Attack",
+                "The Incredibles franchise",
+                "Film: Jack-Jack Attack",
+                "2005",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2000s",
+                "Animated short films",
+                "Character: Kari McKeen",
+                "Government agents",
+                "Interviews",
+                "Memory alteration"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16079",
+            "film_16307"
         ]
     },
     {
@@ -439,8 +1228,46 @@ module.exports = [
             "Film: Mr. Incredible and Pals",
             "2005",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Mr._Incredible_and_Pals"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Mr._Incredible_and_Pals",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2000s",
+            "Animated short films",
+            "Character: Lady Lightbug",
+            "Character: Mr Incredible",
+            "Bridges",
+            "Villains",
+            "Parody cartoons"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Mr. Incredible and Pals",
+                "The Incredibles franchise",
+                "Film: Mr. Incredible and Pals",
+                "2005",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2000s",
+                "Animated short films",
+                "Character: Mr Incredible",
+                "Bridges",
+                "Villains",
+                "Parody cartoons"
+            ]
+        }
     },
     {
         "id": "film_16082",
@@ -461,7 +1288,47 @@ module.exports = [
             "Film: Auntie Edna",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Auntie_Edna"
+            "Source: https://en.wikipedia.org/wiki/Auntie_Edna",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2010s",
+            "Animated short films",
+            "Character: Edna Mode",
+            "Character: Jack-Jack Parr",
+            "Babysitting",
+            "Childcare",
+            "Superpowers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredibles franchise",
+                "2018",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2010s",
+                "Animated short films",
+                "Character: Jack-Jack Parr",
+                "Babysitting",
+                "Childcare",
+                "Superpowers"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16064",
+            "film_16083"
         ]
     },
     {
@@ -483,7 +1350,49 @@ module.exports = [
             "Film: Auntie Edna",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Auntie_Edna"
+            "Source: https://en.wikipedia.org/wiki/Auntie_Edna",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2010s",
+            "Animated short films",
+            "Character: Edna Mode",
+            "Character: Jack-Jack Parr",
+            "Costume design",
+            "Superhero costumes",
+            "Superpowers",
+            "Inventions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Auntie Edna",
+                "The Incredibles franchise",
+                "Film: Auntie Edna",
+                "2018",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2010s",
+                "Animated short films",
+                "Character: Edna Mode",
+                "Character: Jack-Jack Parr",
+                "Superpowers",
+                "Inventions"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16082"
         ]
     },
     {
@@ -505,7 +1414,51 @@ module.exports = [
             "Film: The Incredibles",
             "2004",
             "Storyline",
-            "Source: https://www.pixar.com/the-incredibles"
+            "Source: https://www.pixar.com/the-incredibles",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2000s",
+            "Animated feature films",
+            "Character: Bob Parr",
+            "Alias: Mr Incredible",
+            "Character: Lucius Best",
+            "Alias: Frozone",
+            "Bowling",
+            "Friendship",
+            "Superhero retirement"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredibles",
+                "The Incredibles franchise",
+                "Film: The Incredibles",
+                "2004",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2000s",
+                "Animated feature films",
+                "Character: Bob Parr",
+                "Alias: Mr Incredible",
+                "Bowling",
+                "Friendship",
+                "Superhero retirement"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16068"
         ]
     },
     {
@@ -527,8 +1480,50 @@ module.exports = [
             "Film: The Incredibles",
             "2004",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Incredibles"
-        ]
+            "Source: https://en.wikipedia.org/wiki/The_Incredibles",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2000s",
+            "Animated feature films",
+            "Character: Bob Parr",
+            "Alias: Mr Incredible",
+            "Character: Gazerbeam",
+            "Character: Syndrome",
+            "Caves",
+            "Islands",
+            "Superheroes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredibles",
+                "The Incredibles franchise",
+                "Film: The Incredibles",
+                "2004",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2000s",
+                "Animated feature films",
+                "Character: Bob Parr",
+                "Alias: Mr Incredible",
+                "Character: Syndrome",
+                "Caves",
+                "Islands",
+                "Superheroes"
+            ]
+        }
     },
     {
         "id": "film_16303",
@@ -549,7 +1544,50 @@ module.exports = [
             "Film: The Incredibles",
             "2004",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/The_Incredibles"
+            "Source: https://en.wikipedia.org/wiki/The_Incredibles",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2000s",
+            "Animated feature films",
+            "Character: Mirage",
+            "Character: Bob Parr",
+            "Alias: Mr Incredible",
+            "Omnidroid",
+            "Robots",
+            "Secret missions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredibles",
+                "The Incredibles franchise",
+                "Film: The Incredibles",
+                "2004",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2000s",
+                "Animated feature films",
+                "Character: Bob Parr",
+                "Alias: Mr Incredible",
+                "Omnidroid",
+                "Robots",
+                "Secret missions"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16304"
         ]
     },
     {
@@ -571,7 +1609,44 @@ module.exports = [
             "Film: The Incredibles",
             "2004",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/The_Incredibles"
+            "Source: https://en.wikipedia.org/wiki/The_Incredibles",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2000s",
+            "Animated feature films",
+            "Character: Mirage",
+            "Actor: Elizabeth Peña",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "The Incredibles",
+                "The Incredibles franchise",
+                "Film: The Incredibles",
+                "2004",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2000s",
+                "Animated feature films",
+                "Character: Mirage",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16303"
         ]
     },
     {
@@ -593,8 +1668,48 @@ module.exports = [
             "Film: Incredibles 2",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Incredibles_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Incredibles_2",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Rick Dicker",
+            "Character: Violet Parr",
+            "Character: Tony Rydinger",
+            "Memory alteration",
+            "Secret identities"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Incredibles 2",
+                "The Incredibles franchise",
+                "Film: Incredibles 2",
+                "2018",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Rick Dicker",
+                "Character: Violet Parr",
+                "Character: Tony Rydinger",
+                "Secret identities"
+            ]
+        }
     },
     {
         "id": "film_16306",
@@ -615,8 +1730,45 @@ module.exports = [
             "Film: Incredibles 2",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Incredibles_2"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Incredibles_2",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Film sequels",
+            "Yachts",
+            "Boats",
+            "Signing ceremonies",
+            "Superhero legalisation"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Incredibles 2",
+                "The Incredibles franchise",
+                "Film: Incredibles 2",
+                "2018",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Film sequels",
+                "Signing ceremonies",
+                "Superhero legalisation"
+            ]
+        }
     },
     {
         "id": "film_16307",
@@ -637,7 +1789,50 @@ module.exports = [
             "Film: Incredibles 2",
             "2018",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Incredibles_2"
+            "Source: https://en.wikipedia.org/wiki/Incredibles_2",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Film sequels",
+            "Character: Rick Dicker",
+            "Actor: Jonathan Banks",
+            "Voice performances",
+            "Cast changes",
+            "Government agents"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Incredibles 2",
+                "The Incredibles franchise",
+                "Film: Incredibles 2",
+                "2018",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Film sequels",
+                "Character: Rick Dicker",
+                "Voice performances",
+                "Cast changes",
+                "Government agents"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16080"
         ]
     },
     {
@@ -659,8 +1854,52 @@ module.exports = [
             "Film: Incredibles 2",
             "2018",
             "Awards",
-            "Source: https://www.oscars.org/oscars/ceremonies/2019"
-        ]
+            "Source: https://www.oscars.org/oscars/ceremonies/2019",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Film sequels",
+            "Academy Awards",
+            "91st Academy Awards",
+            "2019",
+            "Animated Feature Film",
+            "Film awards",
+            "Award nominations",
+            "Related film: Spider-Man: Into the Spider-Verse"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Incredibles 2",
+                "The Incredibles franchise",
+                "Film: Incredibles 2",
+                "2018",
+                "Awards",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Film sequels",
+                "Academy Awards",
+                "91st Academy Awards",
+                "2019",
+                "Animated Feature Film",
+                "Film awards",
+                "Award nominations"
+            ]
+        }
     },
     {
         "id": "film_16309",
@@ -681,7 +1920,50 @@ module.exports = [
             "Film: Jack-Jack Attack",
             "2005",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jack-Jack_Attack"
+            "Source: https://en.wikipedia.org/wiki/Jack-Jack_Attack",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2000s",
+            "Animated short films",
+            "Character: Kari McKeen",
+            "Character: Jack-Jack Parr",
+            "Character: Buddy Pine",
+            "Alias: Syndrome",
+            "Babysitting",
+            "Villains"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jack-Jack Attack",
+                "The Incredibles franchise",
+                "Film: Jack-Jack Attack",
+                "2005",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2000s",
+                "Animated short films",
+                "Character: Kari McKeen",
+                "Character: Jack-Jack Parr",
+                "Babysitting",
+                "Villains"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16062",
+            "film_16079"
         ]
     },
     {
@@ -703,7 +1985,164 @@ module.exports = [
             "Film: Mr. Incredible and Pals",
             "2005",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Mr._Incredible_and_Pals"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Mr._Incredible_and_Pals",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2000s",
+            "Animated short films",
+            "Character: Mr Skipperdoo",
+            "Rabbits",
+            "Animal sidekicks",
+            "Parody cartoons"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Mr. Incredible and Pals",
+                "The Incredibles franchise",
+                "Film: Mr. Incredible and Pals",
+                "2005",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2000s",
+                "Animated short films",
+                "Character: Mr Skipperdoo",
+                "Animal sidekicks",
+                "Parody cartoons"
+            ]
+        }
+    },
+    {
+        "id": "film_16480",
+        "question": "Who directed Pixar’s short Auntie Edna?",
+        "answers": [
+            "Ted Mathot",
+            "Mark Andrews",
+            "Brad Bird",
+            "Ronnie del Carmen"
+        ],
+        "correctAnswer": "Ted Mathot",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Auntie Edna",
+        "category": "Film",
+        "tags": [
+            "The Incredibles franchise",
+            "Film: Auntie Edna",
+            "2018",
+            "Directors",
+            "Source: https://www.pixar.com/aunty-edna",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2010s",
+            "Animated short films",
+            "Director: Ted Mathot",
+            "Film direction",
+            "Animation direction",
+            "Pixar shorts"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Auntie Edna",
+                "The Incredibles franchise",
+                "Film: Auntie Edna",
+                "2018",
+                "Directors",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2010s",
+                "Animated short films",
+                "Film direction",
+                "Animation direction",
+                "Pixar shorts"
+            ]
+        }
+    },
+    {
+        "id": "film_16481",
+        "question": "Which craft earned Dean Kelly an Annie Award for Incredibles 2?",
+        "answers": [
+            "Production design",
+            "Storyboarding",
+            "Editing",
+            "Character animation"
+        ],
+        "correctAnswer": "Storyboarding",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Incredibles 2",
+        "category": "Film",
+        "tags": [
+            "The Incredibles franchise",
+            "Film: Incredibles 2",
+            "2018",
+            "Animation awards",
+            "Source: https://pixarpost.com/2019/02/incredibles-2-wins-at-46th-annual-annie.html",
+            "Film",
+            "Animation",
+            "Family films",
+            "Superhero films",
+            "Comedy films",
+            "Adventure films",
+            "Pixar Animation Studios",
+            "Disney",
+            "2010s",
+            "Animated feature films",
+            "Film sequels",
+            "Storyboard artist: Dean Kelly",
+            "Annie Awards",
+            "46th Annie Awards",
+            "2019",
+            "Storyboarding",
+            "Award winners"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Incredibles 2",
+                "The Incredibles franchise",
+                "Film: Incredibles 2",
+                "2018",
+                "Animation awards",
+                "Film",
+                "Animation",
+                "Family films",
+                "Superhero films",
+                "Comedy films",
+                "Adventure films",
+                "Pixar Animation Studios",
+                "Disney",
+                "2010s",
+                "Animated feature films",
+                "Film sequels",
+                "Annie Awards",
+                "46th Annie Awards",
+                "2019",
+                "Award winners"
+            ]
+        }
     }
 ];
