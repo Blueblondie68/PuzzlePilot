@@ -75,7 +75,7 @@ module.exports = [
             'Orange'
         ],
         clues: [
-            'Ruby did not choose the apple.',
+            'Ruby did not choose the orange.',
             'Oscar chose neither the banana nor the orange.'
         ],
         solution: {
@@ -102,7 +102,7 @@ module.exports = [
             'Science'
         ],
         clues: [
-            'Grace did not choose history.',
+            'Grace did not choose science.',
             'Henry chose neither maths nor science.'
         ],
         solution: {
@@ -186,7 +186,7 @@ module.exports = [
             'Daisy'
         ],
         clues: [
-            'George did not plant roses.',
+            'George did not plant tulips.',
             'Nina planted neither tulips nor daisies.'
         ],
         solution: {
@@ -213,7 +213,7 @@ module.exports = [
             'Sweets'
         ],
         clues: [
-            'Sophie did not buy popcorn.',
+            'Sophie did not buy nachos.',
             'Ethan bought neither nachos nor sweets.'
         ],
         solution: {
@@ -240,7 +240,7 @@ module.exports = [
             'Cinema'
         ],
         clues: [
-            'Daniel does not work at the cafe.',
+            'Daniel does not work at the shop.',
             'Finn works neither in the shop nor the cinema.'
         ],
         solution: {
@@ -267,7 +267,7 @@ module.exports = [
             'Green'
         ],
         clues: [
-            'Luke did not choose green.',
+            'Luke did not choose blue.',
             'Molly chose neither red nor blue.'
         ],
         solution: {
@@ -294,7 +294,7 @@ module.exports = [
             'Porridge'
         ],
         clues: [
-            'Sarah did not eat toast.',
+            'Sarah did not eat cereal.',
             'Ben ate neither cereal nor porridge.'
         ],
         solution: {
@@ -348,7 +348,7 @@ module.exports = [
             'Strawberry'
         ],
         clues: [
-            'Emily did not choose vanilla.',
+            'Emily did not choose chocolate.',
             'Harry chose neither chocolate nor strawberry.'
         ],
         solution: {
@@ -375,7 +375,7 @@ module.exports = [
             'Drums'
         ],
         clues: [
-            'James does not play piano.',
+            'James does not play guitar.',
             'Theo plays neither guitar nor drums.'
         ],
         solution: {
@@ -402,7 +402,7 @@ module.exports = [
             'Soup'
         ],
         clues: [
-            'Mark did not choose soup.',
+            'Mark did not choose salad.',
             'Anna chose neither the sandwich nor salad.'
         ],
         solution: {
@@ -429,7 +429,7 @@ module.exports = [
             'Italy'
         ],
         clues: [
-            'Beth did not visit Spain.',
+            'Beth did not visit France.',
             'Callum visited neither France nor Italy.'
         ],
         solution: {
@@ -456,7 +456,7 @@ module.exports = [
             'Swimming'
         ],
         clues: [
-            'Josh does not play football.',
+            'Josh does not play tennis.',
             'Lewis plays neither tennis nor swimming.'
         ],
         solution: {
@@ -483,7 +483,7 @@ module.exports = [
             'Dog'
         ],
         clues: [
-            'Peter did not bring the rabbit.',
+            'Peter did not bring the cat.',
             'Daisy brought neither the cat nor dog.'
         ],
         solution: {
@@ -1337,7 +1337,7 @@ module.exports = [
         rows: ['Dylan', 'Maisie', 'Harvey'],
         columns: ['Cornflakes', 'Muesli', 'Porridge'],
         clues: [
-            'Maisie did not choose cornflakes.',
+            'Maisie did not choose muesli.',
             'Harvey chose neither muesli nor porridge.'
         ],
         solution: {
@@ -1533,7 +1533,7 @@ module.exports = [
         rows: ['Alice', 'Darren', 'Suki'],
         columns: ['Robin', 'Blackbird', 'Sparrow'],
         clues: [
-            'Darren did not see the robin.',
+            'Darren did not see the blackbird.',
             'Suki saw neither the blackbird nor sparrow.'
         ],
         solution: {
@@ -1552,7 +1552,7 @@ module.exports = [
         rows: ['Poppy', 'Jamie', 'Rohan'],
         columns: ['Orange', 'Cola', 'Lime'],
         clues: [
-            'Jamie did not choose orange.',
+            'Jamie did not choose cola.',
             'Poppy chose neither cola nor lime.'
         ],
         solution: {
@@ -1651,7 +1651,7 @@ module.exports = [
         rows: ['Toby', 'Megan', 'Arlo'],
         columns: ['Black', 'Red', 'Blue'],
         clues: [
-            'Megan did not wear black.',
+            'Megan did not wear red.',
             'Arlo wore neither red nor blue.'
         ],
         solution: {
