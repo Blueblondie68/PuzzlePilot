@@ -21,8 +21,41 @@ module.exports = [
             "Film: I Know What You Did Last Summer",
             "1997",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer",
+            "Film",
+            "Horror films",
+            "Slasher films",
+            "American films",
+            "Mystery films",
+            "1990s",
+            "Theatrical films",
+            "Film: I Know What You Did Last Summer (1997)",
+            "Southport",
+            "North Carolina",
+            "United States",
+            "Coastal towns",
+            "Film settings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I Know What You Did Last Summer (1997)",
+                "I Know What You Did Last Summer franchise",
+                "1997",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Slasher films",
+                "American films",
+                "Mystery films",
+                "1990s",
+                "Theatrical films",
+                "Film: I Know What You Did Last Summer (1997)",
+                "North Carolina",
+                "United States",
+                "Coastal towns",
+                "Film settings"
+            ]
+        }
     },
     {
         "id": "film_16044",
@@ -43,8 +76,41 @@ module.exports = [
             "Film: I Know What You Did Last Summer",
             "1997",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer",
+            "Film",
+            "Horror films",
+            "Slasher films",
+            "American films",
+            "Mystery films",
+            "1990s",
+            "Theatrical films",
+            "Film: I Know What You Did Last Summer (1997)",
+            "Character: Ben Willis",
+            "Fishermen",
+            "Road accidents",
+            "Secrets",
+            "Villains"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I Know What You Did Last Summer (1997)",
+                "I Know What You Did Last Summer franchise",
+                "1997",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Slasher films",
+                "American films",
+                "Mystery films",
+                "1990s",
+                "Theatrical films",
+                "Film: I Know What You Did Last Summer (1997)",
+                "Fishermen",
+                "Road accidents",
+                "Secrets",
+                "Villains"
+            ]
+        }
     },
     {
         "id": "film_16045",
@@ -65,7 +131,41 @@ module.exports = [
             "Film: I Know What You Did Last Summer",
             "1997",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer"
+            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer",
+            "Film",
+            "Horror films",
+            "Slasher films",
+            "American films",
+            "Mystery films",
+            "1990s",
+            "Theatrical films",
+            "Film: I Know What You Did Last Summer (1997)",
+            "Character: Helen Shivers",
+            "Croaker Queen",
+            "Beauty pageants",
+            "Competitions"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I Know What You Did Last Summer (1997)",
+                "I Know What You Did Last Summer franchise",
+                "1997",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Slasher films",
+                "American films",
+                "Mystery films",
+                "1990s",
+                "Theatrical films",
+                "Film: I Know What You Did Last Summer (1997)",
+                "Croaker Queen",
+                "Beauty pageants",
+                "Competitions"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16047"
         ]
     },
     {
@@ -87,8 +187,37 @@ module.exports = [
             "Film: I Know What You Did Last Summer",
             "1997",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer",
+            "Film",
+            "Horror films",
+            "Slasher films",
+            "American films",
+            "Mystery films",
+            "1990s",
+            "Theatrical films",
+            "Film: I Know What You Did Last Summer (1997)",
+            "Character: Julie James",
+            "Actor: Jennifer Love Hewitt",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I Know What You Did Last Summer (1997)",
+                "I Know What You Did Last Summer franchise",
+                "1997",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Slasher films",
+                "American films",
+                "Mystery films",
+                "1990s",
+                "Theatrical films",
+                "Film: I Know What You Did Last Summer (1997)",
+                "Character: Julie James",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16047",
@@ -109,7 +238,39 @@ module.exports = [
             "Film: I Know What You Did Last Summer",
             "1997",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer"
+            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer",
+            "Film",
+            "Horror films",
+            "Slasher films",
+            "American films",
+            "Mystery films",
+            "1990s",
+            "Theatrical films",
+            "Film: I Know What You Did Last Summer (1997)",
+            "Character: Helen Shivers",
+            "Actor: Sarah Michelle Gellar",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I Know What You Did Last Summer (1997)",
+                "I Know What You Did Last Summer franchise",
+                "1997",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Slasher films",
+                "American films",
+                "Mystery films",
+                "1990s",
+                "Theatrical films",
+                "Film: I Know What You Did Last Summer (1997)",
+                "Character: Helen Shivers",
+                "Screen performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16045"
         ]
     },
     {
@@ -131,8 +292,37 @@ module.exports = [
             "Film: I Know What You Did Last Summer",
             "1997",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer",
+            "Film",
+            "Horror films",
+            "Slasher films",
+            "American films",
+            "Mystery films",
+            "1990s",
+            "Theatrical films",
+            "Film: I Know What You Did Last Summer (1997)",
+            "Character: Ray Bronson",
+            "Actor: Freddie Prinze Jr.",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I Know What You Did Last Summer (1997)",
+                "I Know What You Did Last Summer franchise",
+                "1997",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Slasher films",
+                "American films",
+                "Mystery films",
+                "1990s",
+                "Theatrical films",
+                "Film: I Know What You Did Last Summer (1997)",
+                "Character: Ray Bronson",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16049",
@@ -153,8 +343,49 @@ module.exports = [
             "Film: I Know What You Did Last Summer",
             "1997",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer",
+            "Film",
+            "Horror films",
+            "Slasher films",
+            "American films",
+            "Mystery films",
+            "1990s",
+            "Theatrical films",
+            "Film: I Know What You Did Last Summer (1997)",
+            "Author: Lois Duncan",
+            "1973",
+            "Novel adaptations",
+            "Young adult fiction",
+            "Literature",
+            "Book-to-film adaptations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I Know What You Did Last Summer (1997)",
+                "I Know What You Did Last Summer franchise",
+                "1997",
+                "Production",
+                "Film",
+                "Horror films",
+                "Slasher films",
+                "American films",
+                "Mystery films",
+                "1990s",
+                "Theatrical films",
+                "Film: I Know What You Did Last Summer (1997)",
+                "1973",
+                "Novel adaptations",
+                "Young adult fiction",
+                "Literature",
+                "Book-to-film adaptations"
+            ],
+            "Literature": [
+                "Novel adaptations",
+                "Young adult fiction",
+                "Book-to-film adaptations",
+                "1973"
+            ]
+        }
     },
     {
         "id": "film_16050",
@@ -175,8 +406,39 @@ module.exports = [
             "Film: I Know What You Did Last Summer",
             "1997",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer",
+            "Film",
+            "Horror films",
+            "Slasher films",
+            "American films",
+            "Mystery films",
+            "1990s",
+            "Theatrical films",
+            "Film: I Know What You Did Last Summer (1997)",
+            "Screenwriter: Kevin Williamson",
+            "Screenwriting",
+            "Novel adaptations",
+            "Film production"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I Know What You Did Last Summer (1997)",
+                "I Know What You Did Last Summer franchise",
+                "1997",
+                "Production",
+                "Film",
+                "Horror films",
+                "Slasher films",
+                "American films",
+                "Mystery films",
+                "1990s",
+                "Theatrical films",
+                "Film: I Know What You Did Last Summer (1997)",
+                "Screenwriting",
+                "Novel adaptations",
+                "Film production"
+            ]
+        }
     },
     {
         "id": "film_16051",
@@ -197,7 +459,47 @@ module.exports = [
             "Film: I Still Know What You Did Last Summer",
             "1998",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/I_Still_Know_What_You_Did_Last_Summer"
+            "Source: https://en.wikipedia.org/wiki/I_Still_Know_What_You_Did_Last_Summer",
+            "Film",
+            "Horror films",
+            "Slasher films",
+            "American films",
+            "Mystery films",
+            "1990s",
+            "Theatrical films",
+            "Film sequels",
+            "Character: Julie James",
+            "Character: Karla Wilson",
+            "The Bahamas",
+            "Radio competitions",
+            "Competition prizes",
+            "Holidays",
+            "Film settings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I Still Know What You Did Last Summer",
+                "I Know What You Did Last Summer franchise",
+                "Film: I Still Know What You Did Last Summer",
+                "1998",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Slasher films",
+                "American films",
+                "Mystery films",
+                "1990s",
+                "Theatrical films",
+                "Film sequels",
+                "Character: Julie James",
+                "Character: Karla Wilson",
+                "Radio competitions",
+                "Competition prizes",
+                "Film settings"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16313"
         ]
     },
     {
@@ -219,8 +521,43 @@ module.exports = [
             "Film: I Still Know What You Did Last Summer",
             "1998",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/I_Still_Know_What_You_Did_Last_Summer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/I_Still_Know_What_You_Did_Last_Summer",
+            "Film",
+            "Horror films",
+            "Slasher films",
+            "American films",
+            "Mystery films",
+            "1990s",
+            "Theatrical films",
+            "Film sequels",
+            "Character: Karla Wilson",
+            "Character: Julie James",
+            "Actor: Brandy Norwood",
+            "Artist: Brandy",
+            "Screen performances",
+            "Friendship"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I Still Know What You Did Last Summer",
+                "I Know What You Did Last Summer franchise",
+                "Film: I Still Know What You Did Last Summer",
+                "1998",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Slasher films",
+                "American films",
+                "Mystery films",
+                "1990s",
+                "Theatrical films",
+                "Film sequels",
+                "Character: Karla Wilson",
+                "Character: Julie James",
+                "Screen performances",
+                "Friendship"
+            ]
+        }
     },
     {
         "id": "film_16053",
@@ -241,8 +578,42 @@ module.exports = [
             "Film: I Still Know What You Did Last Summer",
             "1998",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/I_Still_Know_What_You_Did_Last_Summer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/I_Still_Know_What_You_Did_Last_Summer",
+            "Film",
+            "Horror films",
+            "Slasher films",
+            "American films",
+            "Mystery films",
+            "1990s",
+            "Theatrical films",
+            "Film sequels",
+            "Character: Mr Brooks",
+            "Actor: Jeffrey Combs",
+            "Hotel managers",
+            "Occupations",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I Still Know What You Did Last Summer",
+                "I Know What You Did Last Summer franchise",
+                "Film: I Still Know What You Did Last Summer",
+                "1998",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Slasher films",
+                "American films",
+                "Mystery films",
+                "1990s",
+                "Theatrical films",
+                "Film sequels",
+                "Character: Mr Brooks",
+                "Hotel managers",
+                "Occupations",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16054",
@@ -263,8 +634,38 @@ module.exports = [
             "Film: I Still Know What You Did Last Summer",
             "1998",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/I_Still_Know_What_You_Did_Last_Summer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/I_Still_Know_What_You_Did_Last_Summer",
+            "Film",
+            "Horror films",
+            "Slasher films",
+            "American films",
+            "Mystery films",
+            "1990s",
+            "Theatrical films",
+            "Film sequels",
+            "Director: Danny Cannon",
+            "Film direction",
+            "Filmmakers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I Still Know What You Did Last Summer",
+                "I Know What You Did Last Summer franchise",
+                "Film: I Still Know What You Did Last Summer",
+                "1998",
+                "Production",
+                "Film",
+                "Horror films",
+                "Slasher films",
+                "American films",
+                "Mystery films",
+                "1990s",
+                "Theatrical films",
+                "Film sequels",
+                "Film direction",
+                "Filmmakers"
+            ]
+        }
     },
     {
         "id": "film_16055",
@@ -285,7 +686,48 @@ module.exports = [
             "Film: I’ll Always Know What You Did Last Summer",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/I%27ll_Always_Know_What_You_Did_Last_Summer"
+            "Source: https://en.wikipedia.org/wiki/I%27ll_Always_Know_What_You_Did_Last_Summer",
+            "Film",
+            "Horror films",
+            "Slasher films",
+            "American films",
+            "Mystery films",
+            "2000s",
+            "Direct-to-video films",
+            "Film sequels",
+            "Colorado",
+            "Broken Ridge",
+            "United States",
+            "Fictional towns",
+            "Film settings",
+            "Pranks",
+            "Independence Day"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I’ll Always Know What You Did Last Summer",
+                "I Know What You Did Last Summer franchise",
+                "Film: I’ll Always Know What You Did Last Summer",
+                "2006",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Slasher films",
+                "American films",
+                "Mystery films",
+                "2000s",
+                "Direct-to-video films",
+                "Film sequels",
+                "Broken Ridge",
+                "United States",
+                "Fictional towns",
+                "Film settings",
+                "Pranks",
+                "Independence Day"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16414"
         ]
     },
     {
@@ -307,7 +749,46 @@ module.exports = [
             "Film: I’ll Always Know What You Did Last Summer",
             "2006",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/I%27ll_Always_Know_What_You_Did_Last_Summer"
+            "Source: https://en.wikipedia.org/wiki/I%27ll_Always_Know_What_You_Did_Last_Summer",
+            "Film",
+            "Horror films",
+            "Slasher films",
+            "American films",
+            "Mystery films",
+            "2000s",
+            "Direct-to-video films",
+            "Film sequels",
+            "Character: P.J.",
+            "Friendship",
+            "Secrets",
+            "Accidental deaths",
+            "Pranks",
+            "Independence Day"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I’ll Always Know What You Did Last Summer",
+                "I Know What You Did Last Summer franchise",
+                "Film: I’ll Always Know What You Did Last Summer",
+                "2006",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Slasher films",
+                "American films",
+                "Mystery films",
+                "2000s",
+                "Direct-to-video films",
+                "Film sequels",
+                "Friendship",
+                "Secrets",
+                "Accidental deaths",
+                "Pranks",
+                "Independence Day"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16414"
         ]
     },
     {
@@ -329,8 +810,38 @@ module.exports = [
             "Film: I’ll Always Know What You Did Last Summer",
             "2006",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/I%27ll_Always_Know_What_You_Did_Last_Summer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/I%27ll_Always_Know_What_You_Did_Last_Summer",
+            "Film",
+            "Horror films",
+            "Slasher films",
+            "American films",
+            "Mystery films",
+            "2000s",
+            "Direct-to-video films",
+            "Film sequels",
+            "Character: Amber Williams",
+            "Actor: Brooke Nevin",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I’ll Always Know What You Did Last Summer",
+                "I Know What You Did Last Summer franchise",
+                "Film: I’ll Always Know What You Did Last Summer",
+                "2006",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Slasher films",
+                "American films",
+                "Mystery films",
+                "2000s",
+                "Direct-to-video films",
+                "Film sequels",
+                "Character: Amber Williams",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16058",
@@ -351,8 +862,38 @@ module.exports = [
             "Film: I’ll Always Know What You Did Last Summer",
             "2006",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/I%27ll_Always_Know_What_You_Did_Last_Summer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/I%27ll_Always_Know_What_You_Did_Last_Summer",
+            "Film",
+            "Horror films",
+            "Slasher films",
+            "American films",
+            "Mystery films",
+            "2000s",
+            "Direct-to-video films",
+            "Film sequels",
+            "Director: Sylvain White",
+            "Film direction",
+            "Filmmakers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I’ll Always Know What You Did Last Summer",
+                "I Know What You Did Last Summer franchise",
+                "Film: I’ll Always Know What You Did Last Summer",
+                "2006",
+                "Production",
+                "Film",
+                "Horror films",
+                "Slasher films",
+                "American films",
+                "Mystery films",
+                "2000s",
+                "Direct-to-video films",
+                "Film sequels",
+                "Film direction",
+                "Filmmakers"
+            ]
+        }
     },
     {
         "id": "film_16059",
@@ -373,8 +914,39 @@ module.exports = [
             "Film: I Know What You Did Last Summer",
             "2025",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer_(2025_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer_(2025_film)",
+            "Film",
+            "Horror films",
+            "Slasher films",
+            "American films",
+            "Mystery films",
+            "2020s",
+            "Theatrical films",
+            "Film sequels",
+            "Film: I Know What You Did Last Summer (2025)",
+            "Character: Ava Brucks",
+            "Actor: Chase Sui Wonders",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I Know What You Did Last Summer (2025)",
+                "I Know What You Did Last Summer franchise",
+                "2025",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Slasher films",
+                "American films",
+                "Mystery films",
+                "2020s",
+                "Theatrical films",
+                "Film sequels",
+                "Film: I Know What You Did Last Summer (2025)",
+                "Character: Ava Brucks",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16060",
@@ -395,8 +967,39 @@ module.exports = [
             "Film: I Know What You Did Last Summer",
             "2025",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer_(2025_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer_(2025_film)",
+            "Film",
+            "Horror films",
+            "Slasher films",
+            "American films",
+            "Mystery films",
+            "2020s",
+            "Theatrical films",
+            "Film sequels",
+            "Film: I Know What You Did Last Summer (2025)",
+            "Character: Danica Richards",
+            "Actor: Madelyn Cline",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I Know What You Did Last Summer (2025)",
+                "I Know What You Did Last Summer franchise",
+                "2025",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Slasher films",
+                "American films",
+                "Mystery films",
+                "2020s",
+                "Theatrical films",
+                "Film sequels",
+                "Film: I Know What You Did Last Summer (2025)",
+                "Character: Danica Richards",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16061",
@@ -417,7 +1020,42 @@ module.exports = [
             "Film: I Know What You Did Last Summer",
             "2025",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer_(2025_film)"
+            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer_(2025_film)",
+            "Film",
+            "Horror films",
+            "Slasher films",
+            "American films",
+            "Mystery films",
+            "2020s",
+            "Theatrical films",
+            "Film sequels",
+            "Film: I Know What You Did Last Summer (2025)",
+            "Director: Jennifer Kaytin Robinson",
+            "Screenwriter: Jennifer Kaytin Robinson",
+            "Film direction",
+            "Screenwriting"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I Know What You Did Last Summer (2025)",
+                "I Know What You Did Last Summer franchise",
+                "2025",
+                "Production",
+                "Film",
+                "Horror films",
+                "Slasher films",
+                "American films",
+                "Mystery films",
+                "2020s",
+                "Theatrical films",
+                "Film sequels",
+                "Film: I Know What You Did Last Summer (2025)",
+                "Film direction",
+                "Screenwriting"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16472"
         ]
     },
     {
@@ -439,8 +1077,41 @@ module.exports = [
             "Film: I Know What You Did Last Summer",
             "1997",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer",
+            "Film",
+            "Horror films",
+            "Slasher films",
+            "American films",
+            "Mystery films",
+            "1990s",
+            "Theatrical films",
+            "Film: I Know What You Did Last Summer (1997)",
+            "Character: Barry Cox",
+            "Character: Helen Shivers",
+            "Actor: Ryan Phillippe",
+            "Screen performances",
+            "Romantic relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I Know What You Did Last Summer (1997)",
+                "I Know What You Did Last Summer franchise",
+                "1997",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Slasher films",
+                "American films",
+                "Mystery films",
+                "1990s",
+                "Theatrical films",
+                "Film: I Know What You Did Last Summer (1997)",
+                "Character: Barry Cox",
+                "Character: Helen Shivers",
+                "Screen performances",
+                "Romantic relationships"
+            ]
+        }
     },
     {
         "id": "film_16312",
@@ -461,8 +1132,41 @@ module.exports = [
             "Film: I Know What You Did Last Summer",
             "1997",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer",
+            "Film",
+            "Horror films",
+            "Slasher films",
+            "American films",
+            "Mystery films",
+            "1990s",
+            "Theatrical films",
+            "Film: I Know What You Did Last Summer (1997)",
+            "Character: Elsa Shivers",
+            "Character: Helen Shivers",
+            "Actor: Bridgette Wilson",
+            "Screen performances",
+            "Sibling relationships"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I Know What You Did Last Summer (1997)",
+                "I Know What You Did Last Summer franchise",
+                "1997",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Slasher films",
+                "American films",
+                "Mystery films",
+                "1990s",
+                "Theatrical films",
+                "Film: I Know What You Did Last Summer (1997)",
+                "Character: Elsa Shivers",
+                "Character: Helen Shivers",
+                "Screen performances",
+                "Sibling relationships"
+            ]
+        }
     },
     {
         "id": "film_16313",
@@ -483,7 +1187,46 @@ module.exports = [
             "Film: I Still Know What You Did Last Summer",
             "1998",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/I_Still_Know_What_You_Did_Last_Summer"
+            "Source: https://en.wikipedia.org/wiki/I_Still_Know_What_You_Did_Last_Summer",
+            "Film",
+            "Horror films",
+            "Slasher films",
+            "American films",
+            "Mystery films",
+            "1990s",
+            "Theatrical films",
+            "Film sequels",
+            "Brazil",
+            "Brasília",
+            "Rio de Janeiro",
+            "Radio competitions",
+            "Capital cities",
+            "Deliberately incorrect answers",
+            "Plot clues",
+            "Source: https://www.springfieldspringfield.co.uk/movie_script.php?movie=i-still-know-what-you-did-last-summer"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I Still Know What You Did Last Summer",
+                "I Know What You Did Last Summer franchise",
+                "Film: I Still Know What You Did Last Summer",
+                "1998",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Slasher films",
+                "American films",
+                "Mystery films",
+                "1990s",
+                "Theatrical films",
+                "Film sequels",
+                "Radio competitions",
+                "Deliberately incorrect answers",
+                "Plot clues"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16051"
         ]
     },
     {
@@ -505,8 +1248,46 @@ module.exports = [
             "Film: I Still Know What You Did Last Summer",
             "1998",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/I_Still_Know_What_You_Did_Last_Summer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/I_Still_Know_What_You_Did_Last_Summer",
+            "Film",
+            "Horror films",
+            "Slasher films",
+            "American films",
+            "Mystery films",
+            "1990s",
+            "Theatrical films",
+            "Film sequels",
+            "Composer: John Frizzell",
+            "Film music",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I Still Know What You Did Last Summer",
+                "I Know What You Did Last Summer franchise",
+                "Film: I Still Know What You Did Last Summer",
+                "1998",
+                "Music",
+                "Film",
+                "Horror films",
+                "Slasher films",
+                "American films",
+                "Mystery films",
+                "1990s",
+                "Theatrical films",
+                "Film sequels",
+                "Film music",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "1990s"
+            ]
+        }
     },
     {
         "id": "film_16315",
@@ -527,8 +1308,38 @@ module.exports = [
             "Film: I’ll Always Know What You Did Last Summer",
             "2006",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/I%27ll_Always_Know_What_You_Did_Last_Summer"
-        ]
+            "Source: https://en.wikipedia.org/wiki/I%27ll_Always_Know_What_You_Did_Last_Summer",
+            "Film",
+            "Horror films",
+            "Slasher films",
+            "American films",
+            "Mystery films",
+            "2000s",
+            "Direct-to-video films",
+            "Film sequels",
+            "Character: Zoe",
+            "Actor: Torrey DeVitto",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I’ll Always Know What You Did Last Summer",
+                "I Know What You Did Last Summer franchise",
+                "Film: I’ll Always Know What You Did Last Summer",
+                "2006",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Slasher films",
+                "American films",
+                "Mystery films",
+                "2000s",
+                "Direct-to-video films",
+                "Film sequels",
+                "Character: Zoe",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16316",
@@ -549,8 +1360,39 @@ module.exports = [
             "Film: I Know What You Did Last Summer",
             "2025",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer_(2025_film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer_(2025_film)",
+            "Film",
+            "Horror films",
+            "Slasher films",
+            "American films",
+            "Mystery films",
+            "2020s",
+            "Theatrical films",
+            "Film sequels",
+            "Film: I Know What You Did Last Summer (2025)",
+            "Character: Milo Griffin",
+            "Actor: Jonah Hauer-King",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I Know What You Did Last Summer (2025)",
+                "I Know What You Did Last Summer franchise",
+                "2025",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Slasher films",
+                "American films",
+                "Mystery films",
+                "2020s",
+                "Theatrical films",
+                "Film sequels",
+                "Film: I Know What You Did Last Summer (2025)",
+                "Character: Milo Griffin",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16317",
@@ -571,7 +1413,217 @@ module.exports = [
             "Film: I Know What You Did Last Summer",
             "2025",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer_(2025_film)"
+            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer_(2025_film)",
+            "Film",
+            "Horror films",
+            "Slasher films",
+            "American films",
+            "Mystery films",
+            "2020s",
+            "Theatrical films",
+            "Film sequels",
+            "Film: I Know What You Did Last Summer (2025)",
+            "Character: Teddy Spencer",
+            "Actor: Tyriq Withers",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I Know What You Did Last Summer (2025)",
+                "I Know What You Did Last Summer franchise",
+                "2025",
+                "Cast",
+                "Film",
+                "Horror films",
+                "Slasher films",
+                "American films",
+                "Mystery films",
+                "2020s",
+                "Theatrical films",
+                "Film sequels",
+                "Film: I Know What You Did Last Summer (2025)",
+                "Character: Teddy Spencer",
+                "Screen performances"
+            ]
+        }
+    },
+    {
+        "id": "film_16414",
+        "question": "What is the name of the Colorado town where the friends stage their Fisherman prank in I’ll Always Know What You Did Last Summer?",
+        "answers": [
+            "Crystal Lake",
+            "Southport",
+            "Woodsboro",
+            "Broken Ridge"
+        ],
+        "correctAnswer": "Broken Ridge",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "I’ll Always Know What You Did Last Summer",
+        "category": "Film",
+        "tags": [
+            "I Know What You Did Last Summer franchise",
+            "Film: I’ll Always Know What You Did Last Summer",
+            "2006",
+            "Storyline",
+            "Source: https://www.yahoo.com/entertainment/article/i-know-what-you-did-last-summer-movies-recap-082100839.html",
+            "Film",
+            "Horror films",
+            "Slasher films",
+            "American films",
+            "Mystery films",
+            "2000s",
+            "Direct-to-video films",
+            "Film sequels",
+            "Broken Ridge",
+            "Colorado",
+            "United States",
+            "Fictional towns",
+            "Film settings",
+            "Carnivals",
+            "Pranks",
+            "Independence Day",
+            "Source: https://en.wikipedia.org/wiki/I%27ll_Always_Know_What_You_Did_Last_Summer"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I’ll Always Know What You Did Last Summer",
+                "I Know What You Did Last Summer franchise",
+                "Film: I’ll Always Know What You Did Last Summer",
+                "2006",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Slasher films",
+                "American films",
+                "Mystery films",
+                "2000s",
+                "Direct-to-video films",
+                "Film sequels",
+                "Colorado",
+                "United States",
+                "Fictional towns",
+                "Film settings",
+                "Carnivals",
+                "Pranks",
+                "Independence Day"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16055",
+            "film_16056"
+        ]
+    },
+    {
+        "id": "film_16415",
+        "question": "Where is Amber attacked while suspended above the ground in I’ll Always Know What You Did Last Summer?",
+        "answers": [
+            "On a Ferris wheel",
+            "On a ski lift",
+            "On a suspension bridge",
+            "On a rooftop scaffold"
+        ],
+        "correctAnswer": "On a ski lift",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "I’ll Always Know What You Did Last Summer",
+        "category": "Film",
+        "tags": [
+            "I Know What You Did Last Summer franchise",
+            "Film: I’ll Always Know What You Did Last Summer",
+            "2006",
+            "Storyline",
+            "Source: https://www.yahoo.com/entertainment/article/i-know-what-you-did-last-summer-movies-recap-082100839.html",
+            "Film",
+            "Horror films",
+            "Slasher films",
+            "American films",
+            "Mystery films",
+            "2000s",
+            "Direct-to-video films",
+            "Film sequels",
+            "Character: Amber Williams",
+            "Ski lifts",
+            "Mountain resorts",
+            "Film settings",
+            "Source: https://en.wikipedia.org/wiki/I%27ll_Always_Know_What_You_Did_Last_Summer"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I’ll Always Know What You Did Last Summer",
+                "I Know What You Did Last Summer franchise",
+                "Film: I’ll Always Know What You Did Last Summer",
+                "2006",
+                "Storyline",
+                "Film",
+                "Horror films",
+                "Slasher films",
+                "American films",
+                "Mystery films",
+                "2000s",
+                "Direct-to-video films",
+                "Film sequels",
+                "Character: Amber Williams",
+                "Film settings"
+            ]
+        }
+    },
+    {
+        "id": "film_16472",
+        "question": "According to Sony Pictures UK's credits, who shares the screenplay credit with Jennifer Kaytin Robinson on the 2025 I Know What You Did Last Summer?",
+        "answers": [
+            "Kevin Williamson",
+            "Jim Gillespie",
+            "Neal H. Moritz",
+            "Sam Lansky"
+        ],
+        "correctAnswer": "Sam Lansky",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "I Know What You Did Last Summer",
+        "category": "Film",
+        "tags": [
+            "I Know What You Did Last Summer franchise",
+            "Film: I Know What You Did Last Summer",
+            "2025",
+            "Screenwriting",
+            "Source: https://www.sonypictures.co.uk/movies/i-know-what-you-did-last-summer",
+            "Film",
+            "Horror films",
+            "Slasher films",
+            "American films",
+            "Mystery films",
+            "2020s",
+            "Theatrical films",
+            "Film sequels",
+            "Film: I Know What You Did Last Summer (2025)",
+            "Screenwriter: Sam Lansky",
+            "Screenwriter: Jennifer Kaytin Robinson",
+            "Co-writers",
+            "Film production"
+        ],
+        "quizSelection": {
+            "Film": [
+                "I Know What You Did Last Summer (2025)",
+                "I Know What You Did Last Summer franchise",
+                "2025",
+                "Screenwriting",
+                "Film",
+                "Horror films",
+                "Slasher films",
+                "American films",
+                "Mystery films",
+                "2020s",
+                "Theatrical films",
+                "Film sequels",
+                "Film: I Know What You Did Last Summer (2025)",
+                "Screenwriter: Jennifer Kaytin Robinson",
+                "Co-writers",
+                "Film production"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16061"
         ]
     }
 ];
