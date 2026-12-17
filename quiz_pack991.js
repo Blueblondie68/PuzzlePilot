@@ -21,7 +21,47 @@ module.exports = [
             "Film: Jumanji",
             "1995",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jumanji_(film)"
+            "Source: https://en.wikipedia.org/wiki/Jumanji_(film)",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "1990s",
+            "Fantasy films",
+            "Literary adaptations",
+            "Character: Alan Parrish",
+            "Board games",
+            "1969",
+            "Childhood",
+            "Magical games",
+            "Time displacement"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji",
+                "Jumanji franchise",
+                "Film: Jumanji",
+                "1995",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "1990s",
+                "Fantasy films",
+                "Literary adaptations",
+                "Board games",
+                "1969",
+                "Childhood",
+                "Magical games",
+                "Time displacement"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16226",
+            "film_16227"
         ]
     },
     {
@@ -43,8 +83,41 @@ module.exports = [
             "Film: Jumanji",
             "1995",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jumanji_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jumanji_(film)",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "1990s",
+            "Fantasy films",
+            "Literary adaptations",
+            "Character: Peter Shepherd",
+            "Monkeys",
+            "Animal transformations",
+            "Cheating",
+            "Board games"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji",
+                "Jumanji franchise",
+                "Film: Jumanji",
+                "1995",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "1990s",
+                "Fantasy films",
+                "Literary adaptations",
+                "Character: Peter Shepherd",
+                "Cheating",
+                "Board games"
+            ]
+        }
     },
     {
         "id": "film_16226",
@@ -65,7 +138,45 @@ module.exports = [
             "Film: Jumanji",
             "1995",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jumanji_(film)"
+            "Source: https://en.wikipedia.org/wiki/Jumanji_(film)",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "1990s",
+            "Fantasy films",
+            "Literary adaptations",
+            "Character: Alan Parrish",
+            "Board games",
+            "Time travel",
+            "Timeline restoration",
+            "Film endings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji",
+                "Jumanji franchise",
+                "Film: Jumanji",
+                "1995",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "1990s",
+                "Fantasy films",
+                "Literary adaptations",
+                "Board games",
+                "Time travel",
+                "Timeline restoration",
+                "Film endings"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16224",
+            "film_16227"
         ]
     },
     {
@@ -87,7 +198,47 @@ module.exports = [
             "Film: Jumanji",
             "1995",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jumanji_(film)"
+            "Source: https://en.wikipedia.org/wiki/Jumanji_(film)",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "1990s",
+            "Fantasy films",
+            "Literary adaptations",
+            "Character: Sam Parrish",
+            "Character: Van Pelt (1995)",
+            "Character: Alan Parrish",
+            "Actor: Jonathan Hyde",
+            "Dual roles",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji",
+                "Jumanji franchise",
+                "Film: Jumanji",
+                "1995",
+                "Cast",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "1990s",
+                "Fantasy films",
+                "Literary adaptations",
+                "Character: Sam Parrish",
+                "Character: Van Pelt (1995)",
+                "Character: Alan Parrish",
+                "Dual roles",
+                "Screen performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16224",
+            "film_16226"
         ]
     },
     {
@@ -109,8 +260,40 @@ module.exports = [
             "Film: Jumanji",
             "1995",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jumanji_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jumanji_(film)",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "1990s",
+            "Fantasy films",
+            "Literary adaptations",
+            "Character: Judy Shepherd",
+            "Actor: Kirsten Dunst",
+            "Screen performances",
+            "Child characters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji",
+                "Jumanji franchise",
+                "Film: Jumanji",
+                "1995",
+                "Cast",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "1990s",
+                "Fantasy films",
+                "Literary adaptations",
+                "Character: Judy Shepherd",
+                "Screen performances",
+                "Child characters"
+            ]
+        }
     },
     {
         "id": "film_16229",
@@ -131,8 +314,42 @@ module.exports = [
             "Film: Jumanji",
             "1995",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Jumanji_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jumanji_(film)",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "1990s",
+            "Fantasy films",
+            "Literary adaptations",
+            "Author: Chris Van Allsburg",
+            "Book: Jumanji",
+            "1981",
+            "Picture books",
+            "Children's literature"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji",
+                "Jumanji franchise",
+                "Film: Jumanji",
+                "1995",
+                "Production",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "1990s",
+                "Fantasy films",
+                "Literary adaptations",
+                "Book: Jumanji",
+                "1981",
+                "Picture books",
+                "Children's literature"
+            ]
+        }
     },
     {
         "id": "film_16230",
@@ -153,8 +370,38 @@ module.exports = [
             "Film: Jumanji",
             "1995",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Jumanji_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jumanji_(film)",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "1990s",
+            "Fantasy films",
+            "Literary adaptations",
+            "Director: Joe Johnston",
+            "Film direction",
+            "Filmmakers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji",
+                "Jumanji franchise",
+                "Film: Jumanji",
+                "1995",
+                "Production",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "1990s",
+                "Fantasy films",
+                "Literary adaptations",
+                "Film direction",
+                "Filmmakers"
+            ]
+        }
     },
     {
         "id": "film_16231",
@@ -175,8 +422,46 @@ module.exports = [
             "Film: Jumanji",
             "1995",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Jumanji_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jumanji_(film)",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "1990s",
+            "Fantasy films",
+            "Literary adaptations",
+            "Composer: James Horner",
+            "Film scores",
+            "Film music",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji",
+                "Jumanji franchise",
+                "Film: Jumanji",
+                "1995",
+                "Music",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "1990s",
+                "Fantasy films",
+                "Literary adaptations",
+                "Film scores",
+                "Film music",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "1990s"
+            ]
+        }
     },
     {
         "id": "film_16232",
@@ -197,8 +482,44 @@ module.exports = [
             "Film: Zathura: A Space Adventure",
             "2005",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Zathura:_A_Space_Adventure"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Zathura:_A_Space_Adventure",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "2000s",
+            "Science fiction films",
+            "Literary adaptations",
+            "Related film series: Jumanji",
+            "Author: Chris Van Allsburg",
+            "Zorgons",
+            "Reptilian aliens",
+            "Extraterrestrials",
+            "Space adventures",
+            "Science fiction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Zathura: A Space Adventure",
+                "Film: Zathura: A Space Adventure",
+                "2005",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "2000s",
+                "Science fiction films",
+                "Literary adaptations",
+                "Author: Chris Van Allsburg",
+                "Reptilian aliens",
+                "Extraterrestrials",
+                "Space adventures",
+                "Science fiction"
+            ]
+        }
     },
     {
         "id": "film_16233",
@@ -219,7 +540,45 @@ module.exports = [
             "Film: Zathura: A Space Adventure",
             "2005",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Zathura:_A_Space_Adventure"
+            "Source: https://en.wikipedia.org/wiki/Zathura:_A_Space_Adventure",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "2000s",
+            "Science fiction films",
+            "Literary adaptations",
+            "Related film series: Jumanji",
+            "Author: Chris Van Allsburg",
+            "Character: Walter Budwing",
+            "Character: Astronaut",
+            "Time travel",
+            "Older selves",
+            "Identity revelations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Zathura: A Space Adventure",
+                "Film: Zathura: A Space Adventure",
+                "2005",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "2000s",
+                "Science fiction films",
+                "Literary adaptations",
+                "Author: Chris Van Allsburg",
+                "Character: Astronaut",
+                "Time travel",
+                "Identity revelations"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16294"
         ]
     },
     {
@@ -241,8 +600,42 @@ module.exports = [
             "Film: Zathura: A Space Adventure",
             "2005",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Zathura:_A_Space_Adventure"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Zathura:_A_Space_Adventure",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "2000s",
+            "Science fiction films",
+            "Literary adaptations",
+            "Related film series: Jumanji",
+            "Author: Chris Van Allsburg",
+            "Character: Lisa Budwing",
+            "Actor: Kristen Stewart",
+            "Sibling relationships",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Zathura: A Space Adventure",
+                "Film: Zathura: A Space Adventure",
+                "2005",
+                "Cast",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "2000s",
+                "Science fiction films",
+                "Literary adaptations",
+                "Author: Chris Van Allsburg",
+                "Character: Lisa Budwing",
+                "Sibling relationships",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16235",
@@ -263,7 +656,42 @@ module.exports = [
             "Film: Zathura: A Space Adventure",
             "2005",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Zathura:_A_Space_Adventure"
+            "Source: https://en.wikipedia.org/wiki/Zathura:_A_Space_Adventure",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "2000s",
+            "Science fiction films",
+            "Literary adaptations",
+            "Related film series: Jumanji",
+            "Author: Chris Van Allsburg",
+            "Director: Jon Favreau",
+            "Film direction",
+            "Filmmakers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Zathura: A Space Adventure",
+                "Film: Zathura: A Space Adventure",
+                "2005",
+                "Production",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "2000s",
+                "Science fiction films",
+                "Literary adaptations",
+                "Author: Chris Van Allsburg",
+                "Film direction",
+                "Filmmakers"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16476"
         ]
     },
     {
@@ -285,8 +713,43 @@ module.exports = [
             "Film: Jumanji: Welcome to the Jungle",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jumanji:_Welcome_to_the_Jungle"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jumanji:_Welcome_to_the_Jungle",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "2010s",
+            "Fantasy films",
+            "Film sequels",
+            "Video game-themed films",
+            "Video games",
+            "Board games",
+            "Magical games",
+            "Schools",
+            "Game transformations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji: Welcome to the Jungle",
+                "Jumanji franchise",
+                "Film: Jumanji: Welcome to the Jungle",
+                "2017",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "2010s",
+                "Fantasy films",
+                "Film sequels",
+                "Video game-themed films",
+                "Board games",
+                "Magical games",
+                "Schools"
+            ]
+        }
     },
     {
         "id": "film_16237",
@@ -307,8 +770,42 @@ module.exports = [
             "Film: Jumanji: Welcome to the Jungle",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jumanji:_Welcome_to_the_Jungle"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jumanji:_Welcome_to_the_Jungle",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "2010s",
+            "Fantasy films",
+            "Film sequels",
+            "Video game-themed films",
+            "Character: Martha",
+            "Avatar: Ruby Roundhouse",
+            "Video game avatars",
+            "Game characters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji: Welcome to the Jungle",
+                "Jumanji franchise",
+                "Film: Jumanji: Welcome to the Jungle",
+                "2017",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "2010s",
+                "Fantasy films",
+                "Film sequels",
+                "Video game-themed films",
+                "Character: Martha",
+                "Video game avatars",
+                "Game characters"
+            ]
+        }
     },
     {
         "id": "film_16238",
@@ -329,8 +826,43 @@ module.exports = [
             "Film: Jumanji: Welcome to the Jungle",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jumanji:_Welcome_to_the_Jungle"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jumanji:_Welcome_to_the_Jungle",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "2010s",
+            "Fantasy films",
+            "Film sequels",
+            "Video game-themed films",
+            "Jaguar statue",
+            "Jaguar's Eye",
+            "Jewels",
+            "Quests",
+            "Video games"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji: Welcome to the Jungle",
+                "Jumanji franchise",
+                "Film: Jumanji: Welcome to the Jungle",
+                "2017",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "2010s",
+                "Fantasy films",
+                "Film sequels",
+                "Video game-themed films",
+                "Jaguar statue",
+                "Quests",
+                "Video games"
+            ]
+        }
     },
     {
         "id": "film_16239",
@@ -351,8 +883,43 @@ module.exports = [
             "Film: Jumanji: Welcome to the Jungle",
             "2017",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jumanji:_Welcome_to_the_Jungle"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jumanji:_Welcome_to_the_Jungle",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "2010s",
+            "Fantasy films",
+            "Film sequels",
+            "Video game-themed films",
+            "Avatar: Professor Shelly Oberon",
+            "Actor: Jack Black",
+            "Video game avatars",
+            "Screen performances",
+            "Related career: Music"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji: Welcome to the Jungle",
+                "Jumanji franchise",
+                "Film: Jumanji: Welcome to the Jungle",
+                "2017",
+                "Cast",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "2010s",
+                "Fantasy films",
+                "Film sequels",
+                "Video game-themed films",
+                "Avatar: Professor Shelly Oberon",
+                "Video game avatars",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16240",
@@ -373,8 +940,45 @@ module.exports = [
             "Film: Jumanji: Welcome to the Jungle",
             "2017",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jumanji:_Welcome_to_the_Jungle"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jumanji:_Welcome_to_the_Jungle",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "2010s",
+            "Fantasy films",
+            "Film sequels",
+            "Video game-themed films",
+            "Avatar: Jefferson McDonough",
+            "Alias: Seaplane",
+            "Actor: Nick Jonas",
+            "Video game avatars",
+            "Screen performances",
+            "Related career: Music"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji: Welcome to the Jungle",
+                "Jumanji franchise",
+                "Film: Jumanji: Welcome to the Jungle",
+                "2017",
+                "Cast",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "2010s",
+                "Fantasy films",
+                "Film sequels",
+                "Video game-themed films",
+                "Avatar: Jefferson McDonough",
+                "Alias: Seaplane",
+                "Video game avatars",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16241",
@@ -395,8 +999,46 @@ module.exports = [
             "Film: Jumanji: Welcome to the Jungle",
             "2017",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Jumanji:_Welcome_to_the_Jungle"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jumanji:_Welcome_to_the_Jungle",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "2010s",
+            "Fantasy films",
+            "Film sequels",
+            "Video game-themed films",
+            "Director: Jake Kasdan",
+            "Film direction",
+            "Returning directors",
+            "Film: Jumanji: The Next Level",
+            "Jumanji: The Next Level",
+            "2019"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji: Welcome to the Jungle",
+                "Jumanji franchise",
+                "Film: Jumanji: Welcome to the Jungle",
+                "2017",
+                "Production",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "2010s",
+                "Fantasy films",
+                "Film sequels",
+                "Video game-themed films",
+                "Film direction",
+                "Returning directors",
+                "Jumanji: The Next Level",
+                "Film: Jumanji: The Next Level",
+                "2019"
+            ]
+        }
     },
     {
         "id": "film_16242",
@@ -417,8 +1059,43 @@ module.exports = [
             "Film: Jumanji: The Next Level",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jumanji:_The_Next_Level"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jumanji:_The_Next_Level",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "2010s",
+            "Fantasy films",
+            "Film sequels",
+            "Video game-themed films",
+            "Character: Milo Walker",
+            "Avatar: Cyclone",
+            "Horses",
+            "Animal avatars",
+            "Video games"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji: The Next Level",
+                "Jumanji franchise",
+                "Film: Jumanji: The Next Level",
+                "2019",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "2010s",
+                "Fantasy films",
+                "Film sequels",
+                "Video game-themed films",
+                "Character: Milo Walker",
+                "Animal avatars",
+                "Video games"
+            ]
+        }
     },
     {
         "id": "film_16243",
@@ -439,7 +1116,44 @@ module.exports = [
             "Film: Jumanji: The Next Level",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jumanji:_The_Next_Level"
+            "Source: https://en.wikipedia.org/wiki/Jumanji:_The_Next_Level",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "2010s",
+            "Fantasy films",
+            "Film sequels",
+            "Video game-themed films",
+            "Character: Spencer",
+            "Avatar: Ming Fleetfoot",
+            "Video game avatars",
+            "Game characters"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji: The Next Level",
+                "Jumanji franchise",
+                "Film: Jumanji: The Next Level",
+                "2019",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "2010s",
+                "Fantasy films",
+                "Film sequels",
+                "Video game-themed films",
+                "Character: Spencer",
+                "Video game avatars",
+                "Game characters"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16246"
         ]
     },
     {
@@ -461,7 +1175,46 @@ module.exports = [
             "Film: Jumanji: The Next Level",
             "2019",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jumanji:_The_Next_Level"
+            "Source: https://en.wikipedia.org/wiki/Jumanji:_The_Next_Level",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "2010s",
+            "Fantasy films",
+            "Film sequels",
+            "Video game-themed films",
+            "Character: Jurgen the Brutal",
+            "Falcon Jewel",
+            "Fictional villains",
+            "Video games",
+            "Quests"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji: The Next Level",
+                "Jumanji franchise",
+                "Film: Jumanji: The Next Level",
+                "2019",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "2010s",
+                "Fantasy films",
+                "Film sequels",
+                "Video game-themed films",
+                "Falcon Jewel",
+                "Fictional villains",
+                "Video games",
+                "Quests"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16300"
         ]
     },
     {
@@ -483,8 +1236,44 @@ module.exports = [
             "Film: Jumanji: The Next Level",
             "2019",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jumanji:_The_Next_Level"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jumanji:_The_Next_Level",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "2010s",
+            "Fantasy films",
+            "Film sequels",
+            "Video game-themed films",
+            "Character: Eddie Gilpin",
+            "Character: Spencer",
+            "Actor: Danny DeVito",
+            "Grandparent–grandchild relationships",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji: The Next Level",
+                "Jumanji franchise",
+                "Film: Jumanji: The Next Level",
+                "2019",
+                "Cast",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "2010s",
+                "Fantasy films",
+                "Film sequels",
+                "Video game-themed films",
+                "Character: Eddie Gilpin",
+                "Character: Spencer",
+                "Grandparent–grandchild relationships",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16246",
@@ -505,7 +1294,45 @@ module.exports = [
             "Film: Jumanji: The Next Level",
             "2019",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jumanji:_The_Next_Level"
+            "Source: https://en.wikipedia.org/wiki/Jumanji:_The_Next_Level",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "2010s",
+            "Fantasy films",
+            "Film sequels",
+            "Video game-themed films",
+            "Avatar: Ming Fleetfoot",
+            "Actor: Awkwafina",
+            "Video game avatars",
+            "Screen performances",
+            "Related career: Music"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji: The Next Level",
+                "Jumanji franchise",
+                "Film: Jumanji: The Next Level",
+                "2019",
+                "Cast",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "2010s",
+                "Fantasy films",
+                "Film sequels",
+                "Video game-themed films",
+                "Avatar: Ming Fleetfoot",
+                "Video game avatars",
+                "Screen performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16243"
         ]
     },
     {
@@ -527,8 +1354,48 @@ module.exports = [
             "Film: Jumanji: The Next Level",
             "2019",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Jumanji:_The_Next_Level"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jumanji:_The_Next_Level",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "2010s",
+            "Fantasy films",
+            "Film sequels",
+            "Video game-themed films",
+            "Composer: Henry Jackman",
+            "Film music",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji: The Next Level",
+                "Jumanji franchise",
+                "Film: Jumanji: The Next Level",
+                "2019",
+                "Music",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "2010s",
+                "Fantasy films",
+                "Film sequels",
+                "Video game-themed films",
+                "Film music",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
     },
     {
         "id": "film_16289",
@@ -549,7 +1416,42 @@ module.exports = [
             "Film: Jumanji",
             "1995",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jumanji_(film)"
+            "Source: https://en.wikipedia.org/wiki/Jumanji_(film)",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "1990s",
+            "Fantasy films",
+            "Literary adaptations",
+            "Character: Sarah Whittle",
+            "Actor: Bonnie Hunt",
+            "Adult characters",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji",
+                "Jumanji franchise",
+                "Film: Jumanji",
+                "1995",
+                "Cast",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "1990s",
+                "Fantasy films",
+                "Literary adaptations",
+                "Character: Sarah Whittle",
+                "Adult characters",
+                "Screen performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16440"
         ]
     },
     {
@@ -571,8 +1473,40 @@ module.exports = [
             "Film: Jumanji",
             "1995",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jumanji_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jumanji_(film)",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "1990s",
+            "Fantasy films",
+            "Literary adaptations",
+            "Character: Carl Bentley",
+            "Actor: David Alan Grier",
+            "Police officers",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji",
+                "Jumanji franchise",
+                "Film: Jumanji",
+                "1995",
+                "Cast",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "1990s",
+                "Fantasy films",
+                "Literary adaptations",
+                "Character: Carl Bentley",
+                "Police officers",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16291",
@@ -593,8 +1527,46 @@ module.exports = [
             "Film: Jumanji",
             "1995",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jumanji_(film)"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jumanji_(film)",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "1990s",
+            "Fantasy films",
+            "Literary adaptations",
+            "Character: Nora Shepherd",
+            "Character: Judy Shepherd",
+            "Character: Peter Shepherd",
+            "Actor: Bebe Neuwirth",
+            "Aunts",
+            "Family relationships",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji",
+                "Jumanji franchise",
+                "Film: Jumanji",
+                "1995",
+                "Cast",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "1990s",
+                "Fantasy films",
+                "Literary adaptations",
+                "Character: Nora Shepherd",
+                "Character: Judy Shepherd",
+                "Character: Peter Shepherd",
+                "Aunts",
+                "Family relationships",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16292",
@@ -615,8 +1587,44 @@ module.exports = [
             "Film: Jumanji",
             "1995",
             "Filming locations",
-            "Source: https://www.imdb.com/title/tt0113497/locations/"
-        ]
+            "Source: https://www.imdb.com/title/tt0113497/locations/",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "1990s",
+            "Fantasy films",
+            "Literary adaptations",
+            "Keene",
+            "New Hampshire",
+            "United States",
+            "American filming locations",
+            "Location shooting",
+            "Fictional town: Brantford"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji",
+                "Jumanji franchise",
+                "Film: Jumanji",
+                "1995",
+                "Filming locations",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "1990s",
+                "Fantasy films",
+                "Literary adaptations",
+                "New Hampshire",
+                "United States",
+                "American filming locations",
+                "Location shooting",
+                "Fictional town: Brantford"
+            ]
+        }
     },
     {
         "id": "film_16293",
@@ -637,8 +1645,46 @@ module.exports = [
             "Film: Zathura: A Space Adventure",
             "2005",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Zathura:_A_Space_Adventure"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Zathura:_A_Space_Adventure",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "2000s",
+            "Science fiction films",
+            "Literary adaptations",
+            "Related film series: Jumanji",
+            "Author: Chris Van Allsburg",
+            "Character: Danny Budwing",
+            "Board games",
+            "Outer space",
+            "Houses",
+            "Science fiction",
+            "Magical games"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Zathura: A Space Adventure",
+                "Film: Zathura: A Space Adventure",
+                "2005",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "2000s",
+                "Science fiction films",
+                "Literary adaptations",
+                "Author: Chris Van Allsburg",
+                "Character: Danny Budwing",
+                "Board games",
+                "Houses",
+                "Science fiction",
+                "Magical games"
+            ]
+        }
     },
     {
         "id": "film_16294",
@@ -659,7 +1705,45 @@ module.exports = [
             "Film: Zathura: A Space Adventure",
             "2005",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Zathura:_A_Space_Adventure"
+            "Source: https://en.wikipedia.org/wiki/Zathura:_A_Space_Adventure",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "2000s",
+            "Science fiction films",
+            "Literary adaptations",
+            "Related film series: Jumanji",
+            "Author: Chris Van Allsburg",
+            "Character: Walter Budwing",
+            "Actor: Josh Hutcherson",
+            "Child characters",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Zathura: A Space Adventure",
+                "Film: Zathura: A Space Adventure",
+                "2005",
+                "Cast",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "2000s",
+                "Science fiction films",
+                "Literary adaptations",
+                "Author: Chris Van Allsburg",
+                "Character: Walter Budwing",
+                "Child characters",
+                "Screen performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16233",
+            "film_16477"
         ]
     },
     {
@@ -681,8 +1765,48 @@ module.exports = [
             "Film: Zathura: A Space Adventure",
             "2005",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Zathura:_A_Space_Adventure"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Zathura:_A_Space_Adventure",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "2000s",
+            "Science fiction films",
+            "Literary adaptations",
+            "Related film series: Jumanji",
+            "Author: Chris Van Allsburg",
+            "Composer: John Debney",
+            "Film music",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Zathura: A Space Adventure",
+                "Film: Zathura: A Space Adventure",
+                "2005",
+                "Music",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "2000s",
+                "Science fiction films",
+                "Literary adaptations",
+                "Author: Chris Van Allsburg",
+                "Film music",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Film scores",
+                "Soundtracks",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_16296",
@@ -703,8 +1827,43 @@ module.exports = [
             "Film: Jumanji: Welcome to the Jungle",
             "2017",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Jumanji:_Welcome_to_the_Jungle"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jumanji:_Welcome_to_the_Jungle",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "2010s",
+            "Fantasy films",
+            "Film sequels",
+            "Video game-themed films",
+            "Character: Bethany",
+            "Character: Alex Vreeke",
+            "Video game lives",
+            "Sacrifice",
+            "Friendship"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji: Welcome to the Jungle",
+                "Jumanji franchise",
+                "Film: Jumanji: Welcome to the Jungle",
+                "2017",
+                "Storyline",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "2010s",
+                "Fantasy films",
+                "Film sequels",
+                "Video game-themed films",
+                "Character: Bethany",
+                "Character: Alex Vreeke",
+                "Friendship"
+            ]
+        }
     },
     {
         "id": "film_16297",
@@ -725,8 +1884,42 @@ module.exports = [
             "Film: Jumanji: Welcome to the Jungle",
             "2017",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jumanji:_Welcome_to_the_Jungle"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jumanji:_Welcome_to_the_Jungle",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "2010s",
+            "Fantasy films",
+            "Film sequels",
+            "Video game-themed films",
+            "Character: Van Pelt (2017)",
+            "Actor: Bobby Cannavale",
+            "Fictional villains",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji: Welcome to the Jungle",
+                "Jumanji franchise",
+                "Film: Jumanji: Welcome to the Jungle",
+                "2017",
+                "Cast",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "2010s",
+                "Fantasy films",
+                "Film sequels",
+                "Video game-themed films",
+                "Character: Van Pelt (2017)",
+                "Fictional villains",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16298",
@@ -747,8 +1940,44 @@ module.exports = [
             "Film: Jumanji: Welcome to the Jungle",
             "2017",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jumanji:_Welcome_to_the_Jungle"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jumanji:_Welcome_to_the_Jungle",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "2010s",
+            "Fantasy films",
+            "Film sequels",
+            "Video game-themed films",
+            "Character: Nigel Billingsley",
+            "Actor: Rhys Darby",
+            "Non-player characters",
+            "Game guides",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji: Welcome to the Jungle",
+                "Jumanji franchise",
+                "Film: Jumanji: Welcome to the Jungle",
+                "2017",
+                "Cast",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "2010s",
+                "Fantasy films",
+                "Film sequels",
+                "Video game-themed films",
+                "Character: Nigel Billingsley",
+                "Non-player characters",
+                "Game guides",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16299",
@@ -769,8 +1998,44 @@ module.exports = [
             "Film: Jumanji: The Next Level",
             "2019",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jumanji:_The_Next_Level"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Jumanji:_The_Next_Level",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "2010s",
+            "Fantasy films",
+            "Film sequels",
+            "Video game-themed films",
+            "Character: Milo Walker",
+            "Character: Eddie Gilpin",
+            "Actor: Danny Glover",
+            "Business partners",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji: The Next Level",
+                "Jumanji franchise",
+                "Film: Jumanji: The Next Level",
+                "2019",
+                "Cast",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "2010s",
+                "Fantasy films",
+                "Film sequels",
+                "Video game-themed films",
+                "Character: Milo Walker",
+                "Character: Eddie Gilpin",
+                "Business partners",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16300",
@@ -791,7 +2056,360 @@ module.exports = [
             "Film: Jumanji: The Next Level",
             "2019",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Jumanji:_The_Next_Level"
+            "Source: https://en.wikipedia.org/wiki/Jumanji:_The_Next_Level",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "2010s",
+            "Fantasy films",
+            "Film sequels",
+            "Video game-themed films",
+            "Character: Jurgen the Brutal",
+            "Actor: Rory McCann",
+            "Fictional villains",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji: The Next Level",
+                "Jumanji franchise",
+                "Film: Jumanji: The Next Level",
+                "2019",
+                "Cast",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "2010s",
+                "Fantasy films",
+                "Film sequels",
+                "Video game-themed films",
+                "Character: Jurgen the Brutal",
+                "Fictional villains",
+                "Screen performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16244"
+        ]
+    },
+    {
+        "id": "film_16440",
+        "question": "Who won the Best Supporting Actress Saturn Award for Jumanji (1995)?",
+        "answers": [
+            "Kirsten Dunst",
+            "Bebe Neuwirth",
+            "Bonnie Hunt",
+            "Patricia Clarkson"
+        ],
+        "correctAnswer": "Bonnie Hunt",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Jumanji",
+        "category": "Film",
+        "tags": [
+            "Jumanji franchise",
+            "Film: Jumanji",
+            "1995",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt0113497/awards/",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "1990s",
+            "Fantasy films",
+            "Literary adaptations",
+            "Actor: Bonnie Hunt",
+            "Character: Sarah Whittle",
+            "Saturn Awards",
+            "22nd Saturn Awards",
+            "1996",
+            "Best Supporting Actress",
+            "Film awards",
+            "Award winners",
+            "Source: https://www.upi.com/Archives/1996/06/25/Monkeys-wins-three-Saturns/4144835675200/"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji",
+                "Jumanji franchise",
+                "Film: Jumanji",
+                "1995",
+                "Awards",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "1990s",
+                "Fantasy films",
+                "Literary adaptations",
+                "Saturn Awards",
+                "22nd Saturn Awards",
+                "1996",
+                "Best Supporting Actress",
+                "Film awards",
+                "Award winners"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16289"
+        ]
+    },
+    {
+        "id": "film_16441",
+        "question": "Which Jumanji film won Favourite Movie at the 2018 Nickelodeon Kids’ Choice Awards?",
+        "answers": [
+            "Jumanji: The Next Level",
+            "Jumanji: Welcome to the Jungle",
+            "Zathura: A Space Adventure",
+            "Jumanji (1995)"
+        ],
+        "correctAnswer": "Jumanji: Welcome to the Jungle",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Jumanji: Welcome to the Jungle",
+        "category": "Film",
+        "tags": [
+            "Jumanji franchise",
+            "Film: Jumanji: Welcome to the Jungle",
+            "2017",
+            "Awards",
+            "Source: https://ir.paramount.com/news-releases/news-release-details/dwayne-johnson-demi-lovato-ed-sheeran-camila-cabello-zendaya-0",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "2010s",
+            "Fantasy films",
+            "Film sequels",
+            "Video game-themed films",
+            "Nickelodeon Kids' Choice Awards",
+            "2018",
+            "Favourite Movie",
+            "Film awards",
+            "Award winners",
+            "Source: https://www.upi.com/Stranger-Things-Jumanji-top-Kids-Choice-Awards/8651521944627/"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji franchise",
+                "Awards",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "2010s",
+                "Fantasy films",
+                "Film sequels",
+                "Video game-themed films",
+                "Nickelodeon Kids' Choice Awards",
+                "2018",
+                "Favourite Movie",
+                "Film awards",
+                "Award winners"
+            ]
+        }
+    },
+    {
+        "id": "film_16442",
+        "question": "Which category did Jumanji: The Next Level win at the 46th Saturn Awards, presented in 2021?",
+        "answers": [
+            "Best Science Fiction Film",
+            "Best Animated Film",
+            "Best Fantasy Film",
+            "Best Horror Film"
+        ],
+        "correctAnswer": "Best Fantasy Film",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Jumanji: The Next Level",
+        "category": "Film",
+        "tags": [
+            "Jumanji franchise",
+            "Film: Jumanji: The Next Level",
+            "2019",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt7975244/awards/",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "2010s",
+            "Fantasy films",
+            "Film sequels",
+            "Video game-themed films",
+            "Saturn Awards",
+            "46th Saturn Awards",
+            "2021",
+            "Best Fantasy Film",
+            "Best Fantasy Film Release",
+            "Film awards",
+            "Source: https://www.beautifulballad.org/2021/03/04/the-46th-annual-saturn-awards-nominations-announced/",
+            "Award winners",
+            "Source: https://www.saturnawards.org/The-Saturn-Awards-Past-Winners.php?action=search"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Jumanji: The Next Level",
+                "Jumanji franchise",
+                "Film: Jumanji: The Next Level",
+                "2019",
+                "Awards",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "2010s",
+                "Film sequels",
+                "Video game-themed films",
+                "Saturn Awards",
+                "46th Saturn Awards",
+                "2021",
+                "Film awards",
+                "Award winners"
+            ]
+        }
+    },
+    {
+        "id": "film_16476",
+        "question": "Which effects studio worked with Jon Favreau and Joe Bauer on the star fields surrounding the house in Zathura?",
+        "answers": [
+            "Double Negative",
+            "Weta Digital",
+            "Framestore",
+            "Digital Dimension"
+        ],
+        "correctAnswer": "Digital Dimension",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Zathura: A Space Adventure",
+        "category": "Film",
+        "tags": [
+            "Jumanji franchise",
+            "Film: Zathura: A Space Adventure",
+            "2005",
+            "Visual effects",
+            "Source: https://www.postmagazine.com/press-center/animation/2005/digital-dimension-makes-space-for-zathura/",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "2000s",
+            "Science fiction films",
+            "Literary adaptations",
+            "Related film series: Jumanji",
+            "Author: Chris Van Allsburg",
+            "Visual effects studio: Digital Dimension",
+            "Director: Jon Favreau",
+            "Visual effects supervisor: Joe Bauer",
+            "Star fields",
+            "Compositing",
+            "Practical miniatures",
+            "Source: https://www.awn.com/vfxworld/imageworks-goes-retro-sci-fi-zathura",
+            "Source: https://www.awn.com/news/digital-dimension-makes-space-zathura"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Zathura: A Space Adventure",
+                "Film: Zathura: A Space Adventure",
+                "2005",
+                "Visual effects",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "2000s",
+                "Science fiction films",
+                "Literary adaptations",
+                "Author: Chris Van Allsburg",
+                "Director: Jon Favreau",
+                "Visual effects supervisor: Joe Bauer",
+                "Star fields",
+                "Compositing",
+                "Practical miniatures"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16235"
+        ]
+    },
+    {
+        "id": "film_16477",
+        "question": "Which young performer received a Saturn Award nomination for Zathura: A Space Adventure?",
+        "answers": [
+            "Kristen Stewart",
+            "Jonah Bobo",
+            "Dax Shepard",
+            "Josh Hutcherson"
+        ],
+        "correctAnswer": "Josh Hutcherson",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Zathura: A Space Adventure",
+        "category": "Film",
+        "tags": [
+            "Jumanji franchise",
+            "Film: Zathura: A Space Adventure",
+            "2005",
+            "Acting awards",
+            "Source: https://www.encyclopedia.com/education/news-wires-white-papers-and-books/hutcherson-josh-1992",
+            "Film",
+            "Family films",
+            "Adventure films",
+            "American films",
+            "Theatrical films",
+            "2000s",
+            "Science fiction films",
+            "Literary adaptations",
+            "Related film series: Jumanji",
+            "Author: Chris Van Allsburg",
+            "Actor: Josh Hutcherson",
+            "Character: Walter Budwing",
+            "Saturn Awards",
+            "32nd Saturn Awards",
+            "2006",
+            "Best Performance by a Younger Actor",
+            "Film awards",
+            "Award nominations",
+            "Source: https://www.imdb.com/name/nm1242688/awards/"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Zathura: A Space Adventure",
+                "Film: Zathura: A Space Adventure",
+                "2005",
+                "Acting awards",
+                "Film",
+                "Family films",
+                "Adventure films",
+                "American films",
+                "Theatrical films",
+                "2000s",
+                "Science fiction films",
+                "Literary adaptations",
+                "Author: Chris Van Allsburg",
+                "Saturn Awards",
+                "32nd Saturn Awards",
+                "2006",
+                "Best Performance by a Younger Actor",
+                "Film awards",
+                "Award nominations"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16294"
         ]
     }
 ];
