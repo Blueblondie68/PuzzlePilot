@@ -21,7 +21,41 @@ module.exports = [
             "Film: Johnny English",
             "2003",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Johnny_English"
+            "Source: https://en.wikipedia.org/wiki/Johnny_English",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2000s",
+            "Character: Pascal Sauvage",
+            "Crown Jewels",
+            "British monarchy",
+            "Theft",
+            "Royal regalia"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English",
+                "Johnny English franchise",
+                "Film: Johnny English",
+                "2003",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2000s",
+                "Character: Pascal Sauvage",
+                "British monarchy",
+                "Theft"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16338"
         ]
     },
     {
@@ -43,7 +77,42 @@ module.exports = [
             "Film: Johnny English",
             "2003",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Johnny_English"
+            "Source: https://en.wikipedia.org/wiki/Johnny_English",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2000s",
+            "Character: Pascal Sauvage",
+            "British monarchy",
+            "Prisons",
+            "Fictional villains",
+            "United Kingdom"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English",
+                "Johnny English franchise",
+                "Film: Johnny English",
+                "2003",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2000s",
+                "Character: Pascal Sauvage",
+                "British monarchy",
+                "Fictional villains",
+                "United Kingdom"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16338"
         ]
     },
     {
@@ -65,8 +134,40 @@ module.exports = [
             "Film: Johnny English",
             "2003",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Johnny_English"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Johnny_English",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2000s",
+            "Character: Bough",
+            "Character: Johnny English",
+            "Actor: Ben Miller",
+            "Screen performances",
+            "Intelligence agents"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English",
+                "Johnny English franchise",
+                "Film: Johnny English",
+                "2003",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2000s",
+                "Character: Bough",
+                "Character: Johnny English",
+                "Screen performances",
+                "Intelligence agents"
+            ]
+        }
     },
     {
         "id": "film_16210",
@@ -87,8 +188,38 @@ module.exports = [
             "Film: Johnny English",
             "2003",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Johnny_English"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Johnny_English",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2000s",
+            "Character: Pascal Sauvage",
+            "Actor: John Malkovich",
+            "Fictional villains",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English",
+                "Johnny English franchise",
+                "Film: Johnny English",
+                "2003",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2000s",
+                "Character: Pascal Sauvage",
+                "Fictional villains",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16211",
@@ -109,8 +240,39 @@ module.exports = [
             "Film: Johnny English",
             "2003",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Johnny_English"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Johnny_English",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2000s",
+            "Character: Lorna Campbell",
+            "Actor: Natalie Imbruglia",
+            "Interpol",
+            "Screen performances",
+            "Related career: Music"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English",
+                "Johnny English franchise",
+                "Film: Johnny English",
+                "2003",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2000s",
+                "Character: Lorna Campbell",
+                "Interpol",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16212",
@@ -131,8 +293,36 @@ module.exports = [
             "Film: Johnny English",
             "2003",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Johnny_English"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Johnny_English",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2000s",
+            "Director: Peter Howitt",
+            "Film direction",
+            "Filmmakers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English",
+                "Johnny English franchise",
+                "Film: Johnny English",
+                "2003",
+                "Production",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2000s",
+                "Film direction",
+                "Filmmakers"
+            ]
+        }
     },
     {
         "id": "film_16213",
@@ -153,8 +343,44 @@ module.exports = [
             "Film: Johnny English",
             "2003",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Johnny_English"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Johnny_English",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2000s",
+            "Composer: Edward Shearmur",
+            "Film music",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English",
+                "Johnny English franchise",
+                "Film: Johnny English",
+                "2003",
+                "Music",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2000s",
+                "Film music",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s",
+                "Film scores"
+            ]
+        }
     },
     {
         "id": "film_16214",
@@ -175,8 +401,40 @@ module.exports = [
             "Film: Johnny English Reborn",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Johnny_English_Reborn"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Johnny_English_Reborn",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2010s",
+            "Film sequels",
+            "Organisation: Vortex",
+            "Fictional organisations",
+            "MI7",
+            "Espionage"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English Reborn",
+                "Johnny English franchise",
+                "Film: Johnny English Reborn",
+                "2011",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2010s",
+                "Film sequels",
+                "Fictional organisations",
+                "MI7",
+                "Espionage"
+            ]
+        }
     },
     {
         "id": "film_16215",
@@ -197,8 +455,41 @@ module.exports = [
             "Film: Johnny English Reborn",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Johnny_English_Reborn"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Johnny_English_Reborn",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2010s",
+            "Film sequels",
+            "Chinese premier",
+            "China",
+            "Fictional political leaders",
+            "Espionage",
+            "Character: Johnny English"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English Reborn",
+                "Johnny English franchise",
+                "Film: Johnny English Reborn",
+                "2011",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2010s",
+                "Film sequels",
+                "Fictional political leaders",
+                "Espionage",
+                "Character: Johnny English"
+            ]
+        }
     },
     {
         "id": "film_16216",
@@ -219,8 +510,42 @@ module.exports = [
             "Film: Johnny English Reborn",
             "2011",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Johnny_English_Reborn"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Johnny_English_Reborn",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2010s",
+            "Film sequels",
+            "Character: Agent Tucker",
+            "Actor: Daniel Kaluuya",
+            "MI7",
+            "Intelligence agents",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English Reborn",
+                "Johnny English franchise",
+                "Film: Johnny English Reborn",
+                "2011",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2010s",
+                "Film sequels",
+                "Character: Agent Tucker",
+                "MI7",
+                "Intelligence agents",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16217",
@@ -241,8 +566,42 @@ module.exports = [
             "Film: Johnny English Reborn",
             "2011",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Johnny_English_Reborn"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Johnny_English_Reborn",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2010s",
+            "Film sequels",
+            "Character: Pamela Thornton",
+            "Alias: Pegasus",
+            "Actor: Gillian Anderson",
+            "MI7",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English Reborn",
+                "Johnny English franchise",
+                "Film: Johnny English Reborn",
+                "2011",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2010s",
+                "Film sequels",
+                "Character: Pamela Thornton",
+                "Alias: Pegasus",
+                "MI7",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16218",
@@ -263,8 +622,38 @@ module.exports = [
             "Film: Johnny English Reborn",
             "2011",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Johnny_English_Reborn"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Johnny_English_Reborn",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2010s",
+            "Film sequels",
+            "Director: Oliver Parker",
+            "Film direction",
+            "Filmmakers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English Reborn",
+                "Johnny English franchise",
+                "Film: Johnny English Reborn",
+                "2011",
+                "Production",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2010s",
+                "Film sequels",
+                "Film direction",
+                "Filmmakers"
+            ]
+        }
     },
     {
         "id": "film_16219",
@@ -285,8 +674,41 @@ module.exports = [
             "Film: Johnny English Strikes Again",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Johnny_English_Strikes_Again"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Johnny_English_Strikes_Again",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2010s",
+            "Film sequels",
+            "MI7",
+            "Cyberattacks",
+            "Secret identities",
+            "Retired intelligence agents",
+            "Espionage"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English Strikes Again",
+                "Johnny English franchise",
+                "Film: Johnny English Strikes Again",
+                "2018",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2010s",
+                "Film sequels",
+                "MI7",
+                "Retired intelligence agents",
+                "Espionage"
+            ]
+        }
     },
     {
         "id": "film_16220",
@@ -307,7 +729,42 @@ module.exports = [
             "Film: Johnny English Strikes Again",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Johnny_English_Strikes_Again"
+            "Source: https://en.wikipedia.org/wiki/Johnny_English_Strikes_Again",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2010s",
+            "Film sequels",
+            "Character: Jason Volta",
+            "Technology industry",
+            "Businesspeople",
+            "Fictional villains"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English Strikes Again",
+                "Johnny English franchise",
+                "Film: Johnny English Strikes Again",
+                "2018",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2010s",
+                "Film sequels",
+                "Character: Jason Volta",
+                "Businesspeople",
+                "Fictional villains"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16343"
         ]
     },
     {
@@ -329,8 +786,40 @@ module.exports = [
             "Film: Johnny English Strikes Again",
             "2018",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Johnny_English_Strikes_Again"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Johnny_English_Strikes_Again",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2010s",
+            "Film sequels",
+            "Character: British prime minister",
+            "Actor: Emma Thompson",
+            "Fictional political leaders",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English Strikes Again",
+                "Johnny English franchise",
+                "Film: Johnny English Strikes Again",
+                "2018",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2010s",
+                "Film sequels",
+                "Character: British prime minister",
+                "Fictional political leaders",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16222",
@@ -351,8 +840,40 @@ module.exports = [
             "Film: Johnny English Strikes Again",
             "2018",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Johnny_English_Strikes_Again"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Johnny_English_Strikes_Again",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2010s",
+            "Film sequels",
+            "Character: Ophelia Bhuletova",
+            "Actor: Olga Kurylenko",
+            "Russian intelligence",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English Strikes Again",
+                "Johnny English franchise",
+                "Film: Johnny English Strikes Again",
+                "2018",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2010s",
+                "Film sequels",
+                "Character: Ophelia Bhuletova",
+                "Russian intelligence",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16223",
@@ -373,8 +894,38 @@ module.exports = [
             "Film: Johnny English Strikes Again",
             "2018",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Johnny_English_Strikes_Again"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Johnny_English_Strikes_Again",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2010s",
+            "Film sequels",
+            "Director: David Kerr",
+            "Film direction",
+            "Filmmakers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English Strikes Again",
+                "Johnny English franchise",
+                "Film: Johnny English Strikes Again",
+                "2018",
+                "Production",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2010s",
+                "Film sequels",
+                "Film direction",
+                "Filmmakers"
+            ]
+        }
     },
     {
         "id": "film_16337",
@@ -395,12 +946,55 @@ module.exports = [
             "Film: Johnny English",
             "2003",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Johnny_English"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Johnny_English",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2000s",
+            "Artist: Robbie Williams",
+            "Song: A Man for All Seasons",
+            "Theme songs",
+            "Film music",
+            "Soundtracks",
+            "Pop music"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English",
+                "Johnny English franchise",
+                "Film: Johnny English",
+                "2003",
+                "Music",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2000s",
+                "Song: A Man for All Seasons",
+                "Theme songs",
+                "Film music",
+                "Soundtracks",
+                "Pop music"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s",
+                "Theme songs",
+                "Song: A Man for All Seasons",
+                "Pop music",
+                "2003"
+            ]
+        }
     },
     {
         "id": "film_16338",
-        "question": "Who is accidentally crowned instead of Sauvage in Johnny English (2003)?",
+        "question": "Who is accidentally crowned instead of Sauvage in the first film of the spy comedy trilogy starring Rowan Atkinson?",
         "answers": [
             "Johnny English",
             "Pegasus",
@@ -417,7 +1011,40 @@ module.exports = [
             "Film: Johnny English",
             "2003",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Johnny_English"
+            "Source: https://en.wikipedia.org/wiki/Johnny_English",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2000s",
+            "Character: Johnny English",
+            "Character: Pascal Sauvage",
+            "Coronations",
+            "British monarchy",
+            "Mistaken identities"
+        ],
+        "quizSelection": {
+            "Film": [
+                "2003",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2000s",
+                "Character: Pascal Sauvage",
+                "Coronations",
+                "British monarchy",
+                "Mistaken identities"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16207",
+            "film_16208"
         ]
     },
     {
@@ -439,8 +1066,42 @@ module.exports = [
             "Film: Johnny English Reborn",
             "2011",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Johnny_English_Reborn"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Johnny_English_Reborn",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2010s",
+            "Film sequels",
+            "Character: Kate Sumner",
+            "Actor: Rosamund Pike",
+            "Psychologists",
+            "MI7",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English Reborn",
+                "Johnny English franchise",
+                "Film: Johnny English Reborn",
+                "2011",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2010s",
+                "Film sequels",
+                "Character: Kate Sumner",
+                "Psychologists",
+                "MI7",
+                "Screen performances"
+            ]
+        }
     },
     {
         "id": "film_16340",
@@ -461,7 +1122,44 @@ module.exports = [
             "Film: Johnny English Reborn",
             "2011",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Johnny_English_Reborn"
+            "Source: https://en.wikipedia.org/wiki/Johnny_English_Reborn",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2010s",
+            "Film sequels",
+            "Character: Simon Ambrose",
+            "Actor: Dominic West",
+            "MI7",
+            "Intelligence agents",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English Reborn",
+                "Johnny English franchise",
+                "Film: Johnny English Reborn",
+                "2011",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2010s",
+                "Film sequels",
+                "Character: Simon Ambrose",
+                "MI7",
+                "Intelligence agents",
+                "Screen performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16438"
         ]
     },
     {
@@ -483,8 +1181,46 @@ module.exports = [
             "Film: Johnny English Reborn",
             "2011",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Johnny_English_Reborn"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Johnny_English_Reborn",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2010s",
+            "Film sequels",
+            "Composer: Ilan Eshkeri",
+            "Film music",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English Reborn",
+                "Johnny English franchise",
+                "Film: Johnny English Reborn",
+                "2011",
+                "Music",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2010s",
+                "Film sequels",
+                "Film music",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s",
+                "Film scores"
+            ]
+        }
     },
     {
         "id": "film_16342",
@@ -505,8 +1241,45 @@ module.exports = [
             "Film: Johnny English Strikes Again",
             "2018",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Johnny_English_Strikes_Again"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Johnny_English_Strikes_Again",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2010s",
+            "Film sequels",
+            "Character: Johnny English",
+            "London",
+            "England",
+            "Virtual reality",
+            "Headsets",
+            "Training equipment",
+            "Film settings"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English Strikes Again",
+                "Johnny English franchise",
+                "Film: Johnny English Strikes Again",
+                "2018",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2010s",
+                "Film sequels",
+                "Character: Johnny English",
+                "London",
+                "England",
+                "Training equipment",
+                "Film settings"
+            ]
+        }
     },
     {
         "id": "film_16343",
@@ -527,7 +1300,44 @@ module.exports = [
             "Film: Johnny English Strikes Again",
             "2018",
             "Cast",
-            "Source: https://en.wikipedia.org/wiki/Johnny_English_Strikes_Again"
+            "Source: https://en.wikipedia.org/wiki/Johnny_English_Strikes_Again",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2010s",
+            "Film sequels",
+            "Character: Jason Volta",
+            "Actor: Jake Lacy",
+            "Technology industry",
+            "Businesspeople",
+            "Screen performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English Strikes Again",
+                "Johnny English franchise",
+                "Film: Johnny English Strikes Again",
+                "2018",
+                "Cast",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2010s",
+                "Film sequels",
+                "Character: Jason Volta",
+                "Technology industry",
+                "Businesspeople",
+                "Screen performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16220"
         ]
     },
     {
@@ -549,7 +1359,525 @@ module.exports = [
             "Film: Johnny English Strikes Again",
             "2018",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Johnny_English_Strikes_Again"
+            "Source: https://en.wikipedia.org/wiki/Johnny_English_Strikes_Again",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2010s",
+            "Film sequels",
+            "Composer: Howard Goodall",
+            "Film music",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English Strikes Again",
+                "Johnny English franchise",
+                "Film: Johnny English Strikes Again",
+                "2018",
+                "Music",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2010s",
+                "Film sequels",
+                "Film music",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s",
+                "Film scores"
+            ]
+        }
+    },
+    {
+        "id": "film_16432",
+        "question": "Which cathedral doubled for the interior of Westminster Abbey during the coronation in Johnny English?",
+        "answers": [
+            "Ely Cathedral",
+            "Wells Cathedral",
+            "Canterbury Cathedral",
+            "St Albans Cathedral"
+        ],
+        "correctAnswer": "St Albans Cathedral",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Johnny English",
+        "category": "Film",
+        "tags": [
+            "Johnny English franchise",
+            "Film: Johnny English",
+            "2003",
+            "Filming locations",
+            "Source: https://www.imdb.com/title/tt0274166/locations/",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2000s",
+            "St Albans Cathedral",
+            "St Albans",
+            "Hertfordshire",
+            "England",
+            "United Kingdom",
+            "Westminster Abbey",
+            "Coronations",
+            "UK filming locations",
+            "Setting versus filming location",
+            "Source: https://www.stalbanscathedral.org/filming",
+            "Source: https://stalbanstimes.co.uk/feature/discover-our-cinematic-city-of-st-albans-on-film-and-tv/"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English",
+                "Johnny English franchise",
+                "Film: Johnny English",
+                "2003",
+                "Filming locations",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2000s",
+                "England",
+                "United Kingdom",
+                "Westminster Abbey",
+                "Coronations",
+                "UK filming locations",
+                "Setting versus filming location"
+            ]
+        }
+    },
+    {
+        "id": "film_16433",
+        "question": "In which category was Johnny English nominated at the 2004 Empire Awards?",
+        "answers": [
+            "Best Director",
+            "Best Debut",
+            "Best Actor",
+            "Best British Film"
+        ],
+        "correctAnswer": "Best British Film",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Johnny English",
+        "category": "Film",
+        "tags": [
+            "Johnny English franchise",
+            "Film: Johnny English",
+            "2003",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt0274166/awards/",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2000s",
+            "Empire Awards",
+            "9th Empire Awards",
+            "2004",
+            "Best British Film",
+            "Film awards",
+            "Award nominations",
+            "Source: https://www.imdb.com/event/ev0000786/2004/"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English",
+                "Johnny English franchise",
+                "Film: Johnny English",
+                "2003",
+                "Awards",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "Theatrical films",
+                "2000s",
+                "Empire Awards",
+                "9th Empire Awards",
+                "2004",
+                "Film awards",
+                "Award nominations"
+            ]
+        }
+    },
+    {
+        "id": "film_16434",
+        "question": "Which London studio was used for Johnny English Reborn?",
+        "answers": [
+            "Elstree Studios",
+            "Pinewood Studios",
+            "Ealing Studios",
+            "Shepperton Studios"
+        ],
+        "correctAnswer": "Ealing Studios",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Johnny English Reborn",
+        "category": "Film",
+        "tags": [
+            "Johnny English franchise",
+            "Film: Johnny English Reborn",
+            "2011",
+            "Production",
+            "Source: https://www.comedy.co.uk/film/johnny_english_reborn/",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2010s",
+            "Film sequels",
+            "Ealing Studios",
+            "Ealing",
+            "London",
+            "England",
+            "United Kingdom",
+            "Film studios",
+            "UK filming locations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English Reborn",
+                "Johnny English franchise",
+                "Film: Johnny English Reborn",
+                "2011",
+                "Production",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2010s",
+                "Film sequels",
+                "London",
+                "England",
+                "United Kingdom",
+                "Film studios",
+                "UK filming locations"
+            ]
+        }
+    },
+    {
+        "id": "film_16435",
+        "question": "In which category was Johnny English Reborn nominated at the 2012 Evening Standard British Film Awards?",
+        "answers": [
+            "Blockbuster of the Year",
+            "Most Promising Newcomer",
+            "Best Screenplay",
+            "Best Film"
+        ],
+        "correctAnswer": "Blockbuster of the Year",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Johnny English Reborn",
+        "category": "Film",
+        "tags": [
+            "Johnny English franchise",
+            "Film: Johnny English Reborn",
+            "2011",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt1634122/awards/",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2010s",
+            "Film sequels",
+            "Evening Standard British Film Awards",
+            "2012",
+            "Blockbuster of the Year",
+            "People’s Choice Award",
+            "Film awards",
+            "Award nominations",
+            "Source: https://www.chinokino.com/2012/01/london-evening-standard-british-film.html",
+            "Source: https://www.standard.co.uk/culture/film/evening-standard-british-film-awards-for-2011-shortlist-revealed-7308590.html"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English Reborn",
+                "Johnny English franchise",
+                "Film: Johnny English Reborn",
+                "2011",
+                "Awards",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2010s",
+                "Film sequels",
+                "Evening Standard British Film Awards",
+                "2012",
+                "Film awards",
+                "Award nominations"
+            ]
+        }
+    },
+    {
+        "id": "film_16436",
+        "question": "Which Gloucestershire castle provided the G12 summit setting in Johnny English Strikes Again?",
+        "answers": [
+            "Sudeley Castle",
+            "St Briavels Castle",
+            "Thornbury Castle",
+            "Berkeley Castle"
+        ],
+        "correctAnswer": "Berkeley Castle",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Johnny English Strikes Again",
+        "category": "Film",
+        "tags": [
+            "Johnny English franchise",
+            "Film: Johnny English Strikes Again",
+            "2018",
+            "Filming locations",
+            "Source: https://www.comedy.co.uk/film/johnny_english_3/",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2010s",
+            "Film sequels",
+            "Berkeley Castle",
+            "Gloucestershire",
+            "England",
+            "United Kingdom",
+            "Garroch Castle",
+            "G12 summit",
+            "UK filming locations",
+            "Setting versus filming location",
+            "Source: https://www.comedy.co.uk/film/johnny_english_3/filming/",
+            "Source: https://www.artofvfx.com/johnny-english-strikes-again-angela-barson-vfx-supervisor-bluebolt/"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English Strikes Again",
+                "Johnny English franchise",
+                "Film: Johnny English Strikes Again",
+                "2018",
+                "Filming locations",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2010s",
+                "Film sequels",
+                "Gloucestershire",
+                "England",
+                "United Kingdom",
+                "Garroch Castle",
+                "G12 summit",
+                "UK filming locations",
+                "Setting versus filming location"
+            ]
+        }
+    },
+    {
+        "id": "film_16437",
+        "question": "Who was the production designer honoured by the British Film Designers Guild for Johnny English Strikes Again?",
+        "answers": [
+            "Mark Tildesley",
+            "Ben Collins",
+            "Liz Griffiths",
+            "Simon Bowles"
+        ],
+        "correctAnswer": "Simon Bowles",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Johnny English Strikes Again",
+        "category": "Film",
+        "tags": [
+            "Johnny English franchise",
+            "Film: Johnny English Strikes Again",
+            "2018",
+            "Awards",
+            "Source: https://britishfilmdesigners.com/press-article/winners-announced-for-the-british-film-designers-guild-awards-2018/",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2010s",
+            "Film sequels",
+            "Production designer: Simon Bowles",
+            "British Film Designers Guild",
+            "2018 BFDG Awards",
+            "2019",
+            "Production design",
+            "Film awards",
+            "Award winners",
+            "Source: https://britishfilmdesigners.com/member/671912b8bfbc5b000848c90a/"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English Strikes Again",
+                "Johnny English franchise",
+                "Film: Johnny English Strikes Again",
+                "2018",
+                "Awards",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2010s",
+                "Film sequels",
+                "British Film Designers Guild",
+                "2018 BFDG Awards",
+                "2019",
+                "Production design",
+                "Film awards",
+                "Award winners"
+            ]
+        }
+    },
+    {
+        "id": "film_16438",
+        "question": "Which disguised gadget does English use during his final confrontation with Ambrose on a cable car in Johnny English Reborn?",
+        "answers": [
+            "A briefcase",
+            "A walking stick",
+            "A fountain pen",
+            "An umbrella"
+        ],
+        "correctAnswer": "An umbrella",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Johnny English Reborn",
+        "category": "Film",
+        "tags": [
+            "Johnny English franchise",
+            "Film: Johnny English Reborn",
+            "2011",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Johnny_English_Reborn",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2010s",
+            "Film sequels",
+            "Character: Johnny English",
+            "Character: Simon Ambrose",
+            "Spy gadgets",
+            "Umbrellas",
+            "Cable cars",
+            "Film climaxes"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English Reborn",
+                "Johnny English franchise",
+                "Film: Johnny English Reborn",
+                "2011",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2010s",
+                "Film sequels",
+                "Character: Johnny English",
+                "Character: Simon Ambrose",
+                "Spy gadgets",
+                "Cable cars",
+                "Film climaxes"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16340"
         ]
+    },
+    {
+        "id": "film_16439",
+        "question": "What does English use to smash Volta’s phone and stop the cyberattack at the summit in Johnny English Strikes Again?",
+        "answers": [
+            "A shield",
+            "A sword",
+            "A candlestick",
+            "A suit of armour"
+        ],
+        "correctAnswer": "A sword",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Johnny English Strikes Again",
+        "category": "Film",
+        "tags": [
+            "Johnny English franchise",
+            "Film: Johnny English Strikes Again",
+            "2018",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Johnny_English_Strikes_Again",
+            "Film",
+            "Comedy films",
+            "Spy films",
+            "Spy spoofs",
+            "British films",
+            "Theatrical films",
+            "2010s",
+            "Film sequels",
+            "Character: Johnny English",
+            "Character: Jason Volta",
+            "G12 summit",
+            "Film climaxes",
+            "Swords",
+            "Cyberattacks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Johnny English Strikes Again",
+                "Johnny English franchise",
+                "Film: Johnny English Strikes Again",
+                "2018",
+                "Storyline",
+                "Film",
+                "Comedy films",
+                "Spy films",
+                "Spy spoofs",
+                "British films",
+                "Theatrical films",
+                "2010s",
+                "Film sequels",
+                "Character: Johnny English",
+                "Character: Jason Volta",
+                "G12 summit",
+                "Film climaxes",
+                "Cyberattacks"
+            ]
+        }
     }
 ];
