@@ -21,7 +21,46 @@ module.exports = [
             "Film: Hoodwinked!",
             "2005",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hoodwinked!"
+            "Source: https://en.wikipedia.org/wiki/Hoodwinked!",
+            "Film",
+            "Animation",
+            "Animated feature films",
+            "Family films",
+            "Comedy films",
+            "Fairy tale adaptations",
+            "2000s",
+            "Little Red Riding Hood",
+            "Character: Nicky Flippers",
+            "Character: Granny",
+            "Frogs",
+            "Detectives",
+            "Suspect interviews",
+            "Cottages"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hoodwinked!",
+                "Hoodwinked franchise",
+                "Film: Hoodwinked!",
+                "2005",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated feature films",
+                "Family films",
+                "Comedy films",
+                "Fairy tale adaptations",
+                "2000s",
+                "Little Red Riding Hood",
+                "Character: Granny",
+                "Frogs",
+                "Detectives",
+                "Suspect interviews",
+                "Cottages"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16018"
         ]
     },
     {
@@ -43,8 +82,38 @@ module.exports = [
             "Film: Hoodwinked!",
             "2005",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hoodwinked!"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hoodwinked!",
+            "Film",
+            "Animation",
+            "Animated feature films",
+            "Family films",
+            "Comedy films",
+            "Fairy tale adaptations",
+            "2000s",
+            "Little Red Riding Hood",
+            "Character: Wolf",
+            "Investigative journalism",
+            "Occupations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hoodwinked!",
+                "Hoodwinked franchise",
+                "Film: Hoodwinked!",
+                "2005",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated feature films",
+                "Family films",
+                "Comedy films",
+                "Fairy tale adaptations",
+                "2000s",
+                "Little Red Riding Hood",
+                "Character: Wolf",
+                "Occupations"
+            ]
+        }
     },
     {
         "id": "film_15767",
@@ -65,8 +134,40 @@ module.exports = [
             "Film: Hoodwinked!",
             "2005",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hoodwinked!"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hoodwinked!",
+            "Film",
+            "Animation",
+            "Animated feature films",
+            "Family films",
+            "Comedy films",
+            "Fairy tale adaptations",
+            "2000s",
+            "Little Red Riding Hood",
+            "Character: Kirk the Woodsman",
+            "Schnitzel",
+            "Food",
+            "Food vendors"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hoodwinked!",
+                "Hoodwinked franchise",
+                "Film: Hoodwinked!",
+                "2005",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated feature films",
+                "Family films",
+                "Comedy films",
+                "Fairy tale adaptations",
+                "2000s",
+                "Little Red Riding Hood",
+                "Character: Kirk the Woodsman",
+                "Food",
+                "Food vendors"
+            ]
+        }
     },
     {
         "id": "film_15768",
@@ -87,8 +188,42 @@ module.exports = [
             "Film: Hoodwinked!",
             "2005",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hoodwinked!"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hoodwinked!",
+            "Film",
+            "Animation",
+            "Animated feature films",
+            "Family films",
+            "Comedy films",
+            "Fairy tale adaptations",
+            "2000s",
+            "Little Red Riding Hood",
+            "Character: Granny",
+            "Skiing",
+            "Extreme sports",
+            "Retellings",
+            "Flashbacks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hoodwinked!",
+                "Hoodwinked franchise",
+                "Film: Hoodwinked!",
+                "2005",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated feature films",
+                "Family films",
+                "Comedy films",
+                "Fairy tale adaptations",
+                "2000s",
+                "Little Red Riding Hood",
+                "Character: Granny",
+                "Extreme sports",
+                "Retellings",
+                "Flashbacks"
+            ]
+        }
     },
     {
         "id": "film_15769",
@@ -109,7 +244,42 @@ module.exports = [
             "Film: Hoodwinked!",
             "2005",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hoodwinked!"
+            "Source: https://en.wikipedia.org/wiki/Hoodwinked!",
+            "Film",
+            "Animation",
+            "Animated feature films",
+            "Family films",
+            "Comedy films",
+            "Fairy tale adaptations",
+            "2000s",
+            "Little Red Riding Hood",
+            "Character: Boingo",
+            "Alias: Goodie Bandit",
+            "Villains",
+            "Identity revelations"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hoodwinked!",
+                "Hoodwinked franchise",
+                "Film: Hoodwinked!",
+                "2005",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated feature films",
+                "Family films",
+                "Comedy films",
+                "Fairy tale adaptations",
+                "2000s",
+                "Little Red Riding Hood",
+                "Alias: Goodie Bandit",
+                "Villains",
+                "Identity revelations"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15773"
         ]
     },
     {
@@ -131,8 +301,38 @@ module.exports = [
             "Film: Hoodwinked!",
             "2005",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Hoodwinked!"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hoodwinked!",
+            "Film",
+            "Animation",
+            "Animated feature films",
+            "Family films",
+            "Comedy films",
+            "Fairy tale adaptations",
+            "2000s",
+            "Little Red Riding Hood",
+            "Character: Red",
+            "Actor: Anne Hathaway",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hoodwinked!",
+                "Hoodwinked franchise",
+                "Film: Hoodwinked!",
+                "2005",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated feature films",
+                "Family films",
+                "Comedy films",
+                "Fairy tale adaptations",
+                "2000s",
+                "Little Red Riding Hood",
+                "Character: Red",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15771",
@@ -153,8 +353,38 @@ module.exports = [
             "Film: Hoodwinked!",
             "2005",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Hoodwinked!"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hoodwinked!",
+            "Film",
+            "Animation",
+            "Animated feature films",
+            "Family films",
+            "Comedy films",
+            "Fairy tale adaptations",
+            "2000s",
+            "Little Red Riding Hood",
+            "Character: Wolf",
+            "Actor: Patrick Warburton",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hoodwinked!",
+                "Hoodwinked franchise",
+                "Film: Hoodwinked!",
+                "2005",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated feature films",
+                "Family films",
+                "Comedy films",
+                "Fairy tale adaptations",
+                "2000s",
+                "Little Red Riding Hood",
+                "Character: Wolf",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15772",
@@ -175,8 +405,38 @@ module.exports = [
             "Film: Hoodwinked!",
             "2005",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Hoodwinked!"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hoodwinked!",
+            "Film",
+            "Animation",
+            "Animated feature films",
+            "Family films",
+            "Comedy films",
+            "Fairy tale adaptations",
+            "2000s",
+            "Little Red Riding Hood",
+            "Character: Granny",
+            "Actor: Glenn Close",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hoodwinked!",
+                "Hoodwinked franchise",
+                "Film: Hoodwinked!",
+                "2005",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated feature films",
+                "Family films",
+                "Comedy films",
+                "Fairy tale adaptations",
+                "2000s",
+                "Little Red Riding Hood",
+                "Character: Granny",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15773",
@@ -197,7 +457,42 @@ module.exports = [
             "Film: Hoodwinked!",
             "2005",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Hoodwinked!"
+            "Source: https://en.wikipedia.org/wiki/Hoodwinked!",
+            "Film",
+            "Animation",
+            "Animated feature films",
+            "Family films",
+            "Comedy films",
+            "Fairy tale adaptations",
+            "2000s",
+            "Little Red Riding Hood",
+            "Character: Boingo",
+            "Actor: Andy Dick",
+            "Rabbits",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hoodwinked!",
+                "Hoodwinked franchise",
+                "Film: Hoodwinked!",
+                "2005",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated feature films",
+                "Family films",
+                "Comedy films",
+                "Fairy tale adaptations",
+                "2000s",
+                "Little Red Riding Hood",
+                "Character: Boingo",
+                "Rabbits",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15769"
         ]
     },
     {
@@ -219,8 +514,43 @@ module.exports = [
             "Film: Hoodwinked!",
             "2005",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Hoodwinked!"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hoodwinked!",
+            "Film",
+            "Animation",
+            "Animated feature films",
+            "Family films",
+            "Comedy films",
+            "Fairy tale adaptations",
+            "2000s",
+            "Little Red Riding Hood",
+            "Composer: John Mark Painter",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hoodwinked!",
+                "Hoodwinked franchise",
+                "Film: Hoodwinked!",
+                "2005",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated feature films",
+                "Family films",
+                "Comedy films",
+                "Fairy tale adaptations",
+                "2000s",
+                "Little Red Riding Hood",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2000s"
+            ]
+        }
     },
     {
         "id": "film_15775",
@@ -241,8 +571,40 @@ module.exports = [
             "Film: Hoodwinked Too! Hood vs. Evil",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hoodwinked_Too!_Hood_vs._Evil"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hoodwinked_Too!_Hood_vs._Evil",
+            "Film",
+            "Animation",
+            "Animated feature films",
+            "Family films",
+            "Comedy films",
+            "Fairy tale adaptations",
+            "2010s",
+            "Fairy tale crossovers",
+            "Character: Red",
+            "Organisation: Sisters of the Hood",
+            "Secret societies",
+            "Training"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hoodwinked Too! Hood vs. Evil",
+                "Hoodwinked franchise",
+                "Film: Hoodwinked Too! Hood vs. Evil",
+                "2011",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated feature films",
+                "Family films",
+                "Comedy films",
+                "Fairy tale adaptations",
+                "2010s",
+                "Fairy tale crossovers",
+                "Character: Red",
+                "Secret societies",
+                "Training"
+            ]
+        }
     },
     {
         "id": "film_15776",
@@ -263,7 +625,43 @@ module.exports = [
             "Film: Hoodwinked Too! Hood vs. Evil",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hoodwinked_Too!_Hood_vs._Evil"
+            "Source: https://en.wikipedia.org/wiki/Hoodwinked_Too!_Hood_vs._Evil",
+            "Film",
+            "Animation",
+            "Animated feature films",
+            "Family films",
+            "Comedy films",
+            "Fairy tale adaptations",
+            "2010s",
+            "Fairy tale crossovers",
+            "Character: Hansel",
+            "Character: Gretel",
+            "Witches",
+            "Fairy tale characters",
+            "Kidnapping"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hoodwinked Too! Hood vs. Evil",
+                "Hoodwinked franchise",
+                "Film: Hoodwinked Too! Hood vs. Evil",
+                "2011",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated feature films",
+                "Family films",
+                "Comedy films",
+                "Fairy tale adaptations",
+                "2010s",
+                "Fairy tale crossovers",
+                "Witches",
+                "Fairy tale characters",
+                "Kidnapping"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15777"
         ]
     },
     {
@@ -285,7 +683,44 @@ module.exports = [
             "Film: Hoodwinked Too! Hood vs. Evil",
             "2011",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Hoodwinked_Too!_Hood_vs._Evil"
+            "Source: https://en.wikipedia.org/wiki/Hoodwinked_Too!_Hood_vs._Evil",
+            "Film",
+            "Animation",
+            "Animated feature films",
+            "Family films",
+            "Comedy films",
+            "Fairy tale adaptations",
+            "2010s",
+            "Fairy tale crossovers",
+            "Character: Hansel",
+            "Character: Gretel",
+            "Magical truffles",
+            "Food",
+            "Supernatural powers"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hoodwinked Too! Hood vs. Evil",
+                "Hoodwinked franchise",
+                "Film: Hoodwinked Too! Hood vs. Evil",
+                "2011",
+                "Storyline",
+                "Film",
+                "Animation",
+                "Animated feature films",
+                "Family films",
+                "Comedy films",
+                "Fairy tale adaptations",
+                "2010s",
+                "Fairy tale crossovers",
+                "Character: Hansel",
+                "Character: Gretel",
+                "Food",
+                "Supernatural powers"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15776"
         ]
     },
     {
@@ -307,8 +742,40 @@ module.exports = [
             "Film: Hoodwinked Too! Hood vs. Evil",
             "2011",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Hoodwinked_Too!_Hood_vs._Evil"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hoodwinked_Too!_Hood_vs._Evil",
+            "Film",
+            "Animation",
+            "Animated feature films",
+            "Family films",
+            "Comedy films",
+            "Fairy tale adaptations",
+            "2010s",
+            "Fairy tale crossovers",
+            "Character: Red",
+            "Actor: Hayden Panettiere",
+            "Recasting",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hoodwinked Too! Hood vs. Evil",
+                "Hoodwinked franchise",
+                "Film: Hoodwinked Too! Hood vs. Evil",
+                "2011",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated feature films",
+                "Family films",
+                "Comedy films",
+                "Fairy tale adaptations",
+                "2010s",
+                "Fairy tale crossovers",
+                "Character: Red",
+                "Recasting",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15779",
@@ -329,8 +796,40 @@ module.exports = [
             "Film: Hoodwinked Too! Hood vs. Evil",
             "2011",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Hoodwinked_Too!_Hood_vs._Evil"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hoodwinked_Too!_Hood_vs._Evil",
+            "Film",
+            "Animation",
+            "Animated feature films",
+            "Family films",
+            "Comedy films",
+            "Fairy tale adaptations",
+            "2010s",
+            "Fairy tale crossovers",
+            "Character: Verushka",
+            "Actor: Joan Cusack",
+            "Witches",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hoodwinked Too! Hood vs. Evil",
+                "Hoodwinked franchise",
+                "Film: Hoodwinked Too! Hood vs. Evil",
+                "2011",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated feature films",
+                "Family films",
+                "Comedy films",
+                "Fairy tale adaptations",
+                "2010s",
+                "Fairy tale crossovers",
+                "Character: Verushka",
+                "Witches",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15780",
@@ -351,8 +850,38 @@ module.exports = [
             "Film: Hoodwinked Too! Hood vs. Evil",
             "2011",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Hoodwinked_Too!_Hood_vs._Evil"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hoodwinked_Too!_Hood_vs._Evil",
+            "Film",
+            "Animation",
+            "Animated feature films",
+            "Family films",
+            "Comedy films",
+            "Fairy tale adaptations",
+            "2010s",
+            "Fairy tale crossovers",
+            "Character: Gretel",
+            "Actor: Amy Poehler",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hoodwinked Too! Hood vs. Evil",
+                "Hoodwinked franchise",
+                "Film: Hoodwinked Too! Hood vs. Evil",
+                "2011",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated feature films",
+                "Family films",
+                "Comedy films",
+                "Fairy tale adaptations",
+                "2010s",
+                "Fairy tale crossovers",
+                "Character: Gretel",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_15781",
@@ -373,8 +902,36 @@ module.exports = [
             "Film: Hoodwinked Too! Hood vs. Evil",
             "2011",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Hoodwinked_Too!_Hood_vs._Evil"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hoodwinked_Too!_Hood_vs._Evil",
+            "Film",
+            "Animation",
+            "Animated feature films",
+            "Family films",
+            "Comedy films",
+            "Fairy tale adaptations",
+            "2010s",
+            "Fairy tale crossovers",
+            "Director: Mike Disa",
+            "Direction"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hoodwinked Too! Hood vs. Evil",
+                "Hoodwinked franchise",
+                "Film: Hoodwinked Too! Hood vs. Evil",
+                "2011",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated feature films",
+                "Family films",
+                "Comedy films",
+                "Fairy tale adaptations",
+                "2010s",
+                "Fairy tale crossovers",
+                "Direction"
+            ]
+        }
     },
     {
         "id": "film_16018",
@@ -395,7 +952,44 @@ module.exports = [
             "Film: Hoodwinked!",
             "2005",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Hoodwinked!"
+            "Source: https://en.wikipedia.org/wiki/Hoodwinked!",
+            "Film",
+            "Animation",
+            "Animated feature films",
+            "Family films",
+            "Comedy films",
+            "Fairy tale adaptations",
+            "2000s",
+            "Little Red Riding Hood",
+            "Character: Nicky Flippers",
+            "Actor: David Ogden Stiers",
+            "Frogs",
+            "Detectives",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hoodwinked!",
+                "Hoodwinked franchise",
+                "Film: Hoodwinked!",
+                "2005",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated feature films",
+                "Family films",
+                "Comedy films",
+                "Fairy tale adaptations",
+                "2000s",
+                "Little Red Riding Hood",
+                "Character: Nicky Flippers",
+                "Frogs",
+                "Detectives",
+                "Voice performances"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_15765"
         ]
     },
     {
@@ -417,8 +1011,41 @@ module.exports = [
             "Film: Hoodwinked!",
             "2005",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Hoodwinked!"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hoodwinked!",
+            "Film",
+            "Animation",
+            "Animated feature films",
+            "Family films",
+            "Comedy films",
+            "Fairy tale adaptations",
+            "2000s",
+            "Little Red Riding Hood",
+            "Character: Twitchy",
+            "Actor: Cory Edwards",
+            "Director: Cory Edwards",
+            "Squirrels",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hoodwinked!",
+                "Hoodwinked franchise",
+                "Film: Hoodwinked!",
+                "2005",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated feature films",
+                "Family films",
+                "Comedy films",
+                "Fairy tale adaptations",
+                "2000s",
+                "Little Red Riding Hood",
+                "Character: Twitchy",
+                "Squirrels",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_16020",
@@ -439,8 +1066,42 @@ module.exports = [
             "Film: Hoodwinked!",
             "2005",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Hoodwinked!"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hoodwinked!",
+            "Film",
+            "Animation",
+            "Animated feature films",
+            "Family films",
+            "Comedy films",
+            "Fairy tale adaptations",
+            "2000s",
+            "Little Red Riding Hood",
+            "Character: Japeth",
+            "Actor: Benjy Gaither",
+            "Mountain goats",
+            "Singing",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hoodwinked!",
+                "Hoodwinked franchise",
+                "Film: Hoodwinked!",
+                "2005",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated feature films",
+                "Family films",
+                "Comedy films",
+                "Fairy tale adaptations",
+                "2000s",
+                "Little Red Riding Hood",
+                "Character: Japeth",
+                "Mountain goats",
+                "Singing",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_16021",
@@ -461,8 +1122,38 @@ module.exports = [
             "Film: Hoodwinked!",
             "2005",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/Hoodwinked!"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hoodwinked!",
+            "Film",
+            "Animation",
+            "Animated feature films",
+            "Family films",
+            "Comedy films",
+            "Fairy tale adaptations",
+            "2000s",
+            "Little Red Riding Hood",
+            "Philippines",
+            "Animation studios",
+            "Animation production"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hoodwinked!",
+                "Hoodwinked franchise",
+                "Film: Hoodwinked!",
+                "2005",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated feature films",
+                "Family films",
+                "Comedy films",
+                "Fairy tale adaptations",
+                "2000s",
+                "Little Red Riding Hood",
+                "Animation studios",
+                "Animation production"
+            ]
+        }
     },
     {
         "id": "film_16022",
@@ -483,8 +1174,38 @@ module.exports = [
             "Film: Hoodwinked Too! Hood vs. Evil",
             "2011",
             "Voice cast",
-            "Source: https://en.wikipedia.org/wiki/Hoodwinked_Too!_Hood_vs._Evil"
-        ]
+            "Source: https://en.wikipedia.org/wiki/Hoodwinked_Too!_Hood_vs._Evil",
+            "Film",
+            "Animation",
+            "Animated feature films",
+            "Family films",
+            "Comedy films",
+            "Fairy tale adaptations",
+            "2010s",
+            "Fairy tale crossovers",
+            "Character: Hansel",
+            "Actor: Bill Hader",
+            "Voice performances"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hoodwinked Too! Hood vs. Evil",
+                "Hoodwinked franchise",
+                "Film: Hoodwinked Too! Hood vs. Evil",
+                "2011",
+                "Voice cast",
+                "Film",
+                "Animation",
+                "Animated feature films",
+                "Family films",
+                "Comedy films",
+                "Fairy tale adaptations",
+                "2010s",
+                "Fairy tale crossovers",
+                "Character: Hansel",
+                "Voice performances"
+            ]
+        }
     },
     {
         "id": "film_16023",
@@ -505,7 +1226,204 @@ module.exports = [
             "Film: Hoodwinked Too! Hood vs. Evil",
             "2011",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/Hoodwinked_Too!_Hood_vs._Evil"
+            "Source: https://en.wikipedia.org/wiki/Hoodwinked_Too!_Hood_vs._Evil",
+            "Film",
+            "Animation",
+            "Animated feature films",
+            "Family films",
+            "Comedy films",
+            "Fairy tale adaptations",
+            "2010s",
+            "Fairy tale crossovers",
+            "Composer: Murray Gold",
+            "Film scores",
+            "Soundtracks"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hoodwinked Too! Hood vs. Evil",
+                "Hoodwinked franchise",
+                "Film: Hoodwinked Too! Hood vs. Evil",
+                "2011",
+                "Music",
+                "Film",
+                "Animation",
+                "Animated feature films",
+                "Family films",
+                "Comedy films",
+                "Fairy tale adaptations",
+                "2010s",
+                "Fairy tale crossovers",
+                "Film scores",
+                "Soundtracks"
+            ],
+            "Music": [
+                "Film music",
+                "Soundtracks",
+                "2010s"
+            ]
+        }
+    },
+    {
+        "id": "film_16389",
+        "question": "Which production company is credited by the AFI catalogue for the original Hoodwinked!?",
+        "answers": [
+            "DNA Productions",
+            "Blue Sky Studios",
+            "Kanbar Entertainment",
+            "Aardman Animations"
+        ],
+        "correctAnswer": "Kanbar Entertainment",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Hoodwinked!",
+        "category": "Film",
+        "tags": [
+            "Hoodwinked franchise",
+            "Film: Hoodwinked!",
+            "2005",
+            "Production",
+            "Source: https://catalog.afi.com/Film/63456-HOODWINKED",
+            "Film",
+            "Animation",
+            "Animated feature films",
+            "Family films",
+            "Comedy films",
+            "Fairy tale adaptations",
+            "2000s",
+            "Little Red Riding Hood",
+            "Production company: Kanbar Entertainment",
+            "American Film Institute catalogue",
+            "Production credits"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hoodwinked!",
+                "Hoodwinked franchise",
+                "Film: Hoodwinked!",
+                "2005",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated feature films",
+                "Family films",
+                "Comedy films",
+                "Fairy tale adaptations",
+                "2000s",
+                "Little Red Riding Hood",
+                "American Film Institute catalogue",
+                "Production credits"
+            ]
+        }
+    },
+    {
+        "id": "film_16390",
+        "question": "Which studio, formerly known as Starz Animation Toronto, animated Hoodwinked Too! Hood vs. Evil?",
+        "answers": [
+            "Arc Productions",
+            "Bardel Entertainment",
+            "Mainframe Entertainment",
+            "Cinesite"
+        ],
+        "correctAnswer": "Arc Productions",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Hoodwinked Too! Hood vs. Evil",
+        "category": "Film",
+        "tags": [
+            "Hoodwinked franchise",
+            "Film: Hoodwinked Too! Hood vs. Evil",
+            "2011",
+            "Production",
+            "Source: https://www.awn.com/animationworld/more-animated-hoodwinked-too",
+            "Film",
+            "Animation",
+            "Animated feature films",
+            "Family films",
+            "Comedy films",
+            "Fairy tale adaptations",
+            "2010s",
+            "Fairy tale crossovers",
+            "Animation studio: Arc Productions",
+            "Former name: Starz Animation Toronto",
+            "Animation production"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hoodwinked Too! Hood vs. Evil",
+                "Hoodwinked franchise",
+                "Film: Hoodwinked Too! Hood vs. Evil",
+                "2011",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated feature films",
+                "Family films",
+                "Comedy films",
+                "Fairy tale adaptations",
+                "2010s",
+                "Fairy tale crossovers",
+                "Former name: Starz Animation Toronto",
+                "Animation production"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16391"
+        ]
+    },
+    {
+        "id": "film_16391",
+        "question": "Who supervised the animation on Hoodwinked Too! Hood vs. Evil at Arc Productions?",
+        "answers": [
+            "Preston Stutzman",
+            "Paul Kohout",
+            "David K. Lovegren",
+            "Matthew Teevan"
+        ],
+        "correctAnswer": "Paul Kohout",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Hoodwinked Too! Hood vs. Evil",
+        "category": "Film",
+        "tags": [
+            "Hoodwinked franchise",
+            "Film: Hoodwinked Too! Hood vs. Evil",
+            "2011",
+            "Production",
+            "Source: https://www.awn.com/animationworld/more-animated-hoodwinked-too",
+            "Film",
+            "Animation",
+            "Animated feature films",
+            "Family films",
+            "Comedy films",
+            "Fairy tale adaptations",
+            "2010s",
+            "Fairy tale crossovers",
+            "Animation supervisor: Paul Kohout",
+            "Animation studio: Arc Productions",
+            "Animation supervision"
+        ],
+        "quizSelection": {
+            "Film": [
+                "Hoodwinked Too! Hood vs. Evil",
+                "Hoodwinked franchise",
+                "Film: Hoodwinked Too! Hood vs. Evil",
+                "2011",
+                "Production",
+                "Film",
+                "Animation",
+                "Animated feature films",
+                "Family films",
+                "Comedy films",
+                "Fairy tale adaptations",
+                "2010s",
+                "Fairy tale crossovers",
+                "Animation studio: Arc Productions",
+                "Animation supervision"
+            ]
+        },
+        "quizSelectionConflicts": [
+            "film_16390"
         ]
     }
 ];
