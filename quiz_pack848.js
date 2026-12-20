@@ -2079,3 +2079,6 @@ const questions = [
 ];
 
 module.exports = questions;
+
+// Adamski Pack 2017 audit: selection eligibility only; preserve existing question and ID.
+module.exports.find(q => q.id === "musicpic_00057").quizSelection = {"Music":["Picture identification","Artists"]};

@@ -381,3 +381,6 @@ const quizPack92 = songs.map(
 );
 
 module.exports = quizPack92;
+
+// Adamski Pack 2017 audit: selection eligibility only; preserve existing question and ID.
+module.exports.find(q => q.id === "music_7284").quizSelection = {"Music":["1990s","Dance music","Electronic music","Songs","Artists"]};
