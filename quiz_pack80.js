@@ -265,4 +265,8 @@ const quizPack80 = [
     makeQuestion("music_6166", "Which group recorded 'One for Sorrow'?", ["Steps", "Five", "S Club 7", "B*Witched"], "Steps", "Easy"),
 ];
 
+// Explicit specialist eligibility for the Alex Party artist-answer question.
+const alexPartyLegacy = quizPack80.find(q => q.id === "music_6158");
+Object.assign(alexPartyLegacy, {"quizSelection": {"Music": ["Dance music", "Songs", "1990s", "1995", "Italian music", "Eurodance"]}, "quizSelectionConflicts": ["music_25024", "music_25029", "music_25031", "music_25037", "music_25038", "music_25039", "music_25045", "music_25054", "music_25055", "music_25061", "music_25062", "music_25063", "music_25068", "music_27326", "music_27327", "music_27328", "music_27329", "music_27336", "music_27337", "music_27338", "music_27339", "music_27341", "music_27343"]});
+
 module.exports = quizPack80;
