@@ -109,6 +109,22 @@ function rankCategoryQuestions(questions, history) {
     return shuffled;
 }
 
+// Stored pair restrictions are symmetric even when only one record declares them.
+function answerKey(value) {
+    return String(value ?? '').normalize('NFKC').trim().toLowerCase()
+        .replace(/[‘’]/g, "'").replace(/\s+/g, ' ');
+}
+
+function compatibleDailyQuestion(candidate, selected) {
+    const key = answerKey(candidate.correctAnswer);
+    if (!candidate.id || !key) return false;
+    const conflicts = Array.isArray(candidate.quizSelectionConflicts) ? candidate.quizSelectionConflicts : [];
+    return selected.every(prior => candidate.id !== prior.id &&
+        answerKey(prior.correctAnswer) !== key &&
+        !conflicts.includes(prior.id) &&
+        !(Array.isArray(prior.quizSelectionConflicts) && prior.quizSelectionConflicts.includes(candidate.id)));
+}
+
 async function selectDailyQuestions(client, dateKey) {
     const eligible = getEligibleDailyQuestions();
 
@@ -141,8 +157,19 @@ async function selectDailyQuestions(client, dateKey) {
         );
     }
 
-    const selected = rankCategoryQuestions(music, history)
-        .slice(0, DAILY_MUSIC_COUNT);
+    const rankedMusic = rankCategoryQuestions(music, history);
+    const selected = [];
+    // Preserve ranked order; if the first eligible music question has no
+    // compatible partner, try the next ranked candidate.
+    for (let i = 0; i < rankedMusic.length && selected.length === 0; i++) {
+        const first = rankedMusic[i];
+        if (!compatibleDailyQuestion(first, [])) continue;
+        const second = rankedMusic.slice(i + 1).find(q => compatibleDailyQuestion(q, [first]));
+        if (second) selected.push(first, second);
+    }
+    if (selected.length !== DAILY_MUSIC_COUNT) {
+        throw new Error('Not enough compatible Music questions for the Daily Quiz.');
+    }
 
     const otherCategories = shuffleArray(
         [...groups.keys()].filter(category => category !== 'Music')
@@ -169,15 +196,16 @@ async function selectDailyQuestions(client, dateKey) {
 
             const questions = rankedByCategory.get(category);
 
-            if (questions.length > 0) {
-                selected.push(questions.shift());
+            const index = questions.findIndex(question => compatibleDailyQuestion(question, selected));
+            if (index !== -1) {
+                selected.push(questions.splice(index, 1)[0]);
                 addedThisRound++;
             }
         }
 
         if (addedThisRound === 0) {
             throw new Error(
-                'Not enough non-Music questions for the Daily Quiz.'
+                'Not enough compatible non-Music questions for the Daily Quiz.'
             );
         }
     }
