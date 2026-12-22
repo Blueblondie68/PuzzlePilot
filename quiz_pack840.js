@@ -15592,3 +15592,6 @@ module.exports = questions;
 
 // Cliff Richard Pack 2002: verified candidate eligibility and pair restrictions.
 Object.assign(module.exports.find(q => q.id === "music_21832"), {"quizSelection": {"Music": ["Music", "Artist: Cliff Richard", "Cliff Richard", "Artist: Elton John", "Elton John", "Song: Slow Rivers", "Pop/Rock"]}, "quizSelectionConflicts": []});
+
+// Tom Jones Pack 2000: candidate eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "music_22176"), {"quizSelection": {"Music": ["Music", "Song: Delilah", "Artist: Tom Jones", "Tom Jones", "Artist: Elton John", "Elton John", "Pop/Rock"]}, "quizSelectionConflicts": ["music_23513", "music_0381", "music_0382", "music_0967", "music_0968", "film_0569", "music_23544", "music_23547", "music_23548", "music_23549", "music_23550", "music_23551", "music_23553", "music_23888"]});
