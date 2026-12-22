@@ -828,3 +828,18 @@ const alessandraMeleEligibility = {
   }
 };
 for (const q of module.exports) if (alessandraMeleEligibility[q.id]) Object.assign(q, alessandraMeleEligibility[q.id]);
+
+// Dasha Pack 2001: candidate eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "music_11915"), {"quizSelection": {"Music": ["Music", "Song: Austin", "2020s", "2023", "recordings", "American music", "country pop"]}, "quizSelectionConflicts": ["music_23921", "music_23922", "music_23923", "music_23924", "music_23925", "music_23926", "music_23928", "music_23961", "music_23964", "music_23967", "music_23968", "music_23978", "music_23979", "music_23980", "music_23981"]});
+
+// Dasha Pack 2001: candidate eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "music_11916"), {"quizSelection": {"Music": ["Music", "Song: Didn't I", "2020s", "2024", "recordings", "American music", "country pop"]}, "quizSelectionConflicts": []});
+
+// Dasha Pack 2001: candidate eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "music_11917"), {"quizSelection": {"Music": ["Music", "Song: Bye Bye Bye", "2020s", "2024", "recordings", "American music", "country pop"]}, "quizSelectionConflicts": []});
+
+// Dasha Pack 2001: candidate eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "music_11918"), {"quizSelection": {"Music": ["Music", "Song: Not At This Party", "2020s", "2025", "recordings", "American music", "country pop"]}, "quizSelectionConflicts": ["music_23958", "music_23972"]});
+
+// Dasha Pack 2001: candidate eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "music_11919"), {"quizSelection": {"Music": ["Music", "Song: Heartbreaker from Tennessee", "2020s", "2024", "recordings", "American music", "country pop"]}, "quizSelectionConflicts": []});
