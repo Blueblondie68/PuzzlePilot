@@ -5661,3 +5661,775 @@ module.exports = [
     ]
   }
 ];
+
+// Verified source-hold recovery: reciprocal selection restrictions.
+Object.assign(module.exports.find(q => q.id === "music_24842"), {"quizSelectionConflicts": ["music_24843", "music_24844", "music_24933", "music_24934", "music_24938", "music_24949", "music_11434", "music_11435", "music_11436", "music_11437", "music_11438", "music_11439", "music_11440", "music_11567", "music_11568", "music_12868", "music_24885", "music_24886"]});
+
+// Verified source-hold recovery: reciprocal selection restrictions.
+Object.assign(module.exports.find(q => q.id === "music_24848"), {"quizSelectionConflicts": ["music_24877", "music_24878", "music_24949", "music_24953", "music_11434", "music_11435", "music_11436", "music_11437", "music_11438", "music_11439", "music_11440", "music_11567", "music_11568", "music_12868", "music_24943"]});
+
+// Verified source-hold recovery: reciprocal selection restrictions.
+Object.assign(module.exports.find(q => q.id === "music_24864"), {"quizSelectionConflicts": ["music_24846", "music_24859", "music_24949", "music_11434", "music_11435", "music_11436", "music_11437", "music_11438", "music_11439", "music_11440", "music_11567", "music_11568", "music_12868", "music_24912"]});
+
+// Verified source-hold recovery: reciprocal selection restrictions.
+Object.assign(module.exports.find(q => q.id === "music_24867"), {"quizSelectionConflicts": ["music_24881", "music_24926", "music_24949", "music_11434", "music_11435", "music_11436", "music_11437", "music_11438", "music_11439", "music_11440", "music_11567", "music_11568", "music_12868", "music_24944"]});
+
+// Verified source-hold recovery: reciprocal selection restrictions.
+Object.assign(module.exports.find(q => q.id === "music_24870"), {"quizSelectionConflicts": ["music_24899", "music_24918", "music_24920", "music_24921", "music_24922", "music_24923", "music_24941", "music_24949", "music_11434", "music_11435", "music_11436", "music_11437", "music_11438", "music_11439", "music_11440", "music_11567", "music_11568", "music_12868", "music_24914"]});
+
+// Verified source-hold recovery: reciprocal selection restrictions.
+Object.assign(module.exports.find(q => q.id === "music_24873"), {"quizSelectionConflicts": ["music_24824", "music_24865", "music_24917", "music_24940", "music_24947", "music_24948", "music_24949", "music_24954", "music_11434", "music_11435", "music_11436", "music_11437", "music_11438", "music_11439", "music_11440", "music_11567", "music_11568", "music_12868", "music_24911"]});
+
+// Verified source-hold recovery: reciprocal selection restrictions.
+Object.assign(module.exports.find(q => q.id === "music_24876"), {"quizSelectionConflicts": ["music_24899", "music_24918", "music_24920", "music_24921", "music_24922", "music_24923", "music_24941", "music_24949", "music_11434", "music_11435", "music_11436", "music_11437", "music_11438", "music_11439", "music_11440", "music_11567", "music_11568", "music_12868", "music_24914"]});
+
+// Verified source-hold recovery: reciprocal selection restrictions.
+Object.assign(module.exports.find(q => q.id === "music_24877"), {"quizSelectionConflicts": ["music_24848", "music_24878", "music_24949", "music_24952", "music_11434", "music_11435", "music_11436", "music_11437", "music_11438", "music_11439", "music_11440", "music_11567", "music_11568", "music_12868", "music_24943"]});
+
+// Verified source-hold recovery: reciprocal selection restrictions.
+Object.assign(module.exports.find(q => q.id === "music_24894"), {"quizSelectionConflicts": ["music_24815", "music_24949", "music_11434", "music_11435", "music_11436", "music_11437", "music_11438", "music_11439", "music_11440", "music_11567", "music_11568", "music_12868", "music_24895"]});
+
+// Verified source-hold recovery: reciprocal selection restrictions.
+Object.assign(module.exports.find(q => q.id === "music_24909"), {"quizSelectionConflicts": ["music_24651", "music_24652", "music_24653", "music_24654", "music_24655", "music_24656", "music_24657", "music_24658", "music_24659", "music_24660", "music_24661", "music_24662", "music_24663", "music_24664", "music_24665", "music_24666", "music_24667", "music_24668", "music_24669", "music_24670", "music_24671", "music_24672", "music_24673", "music_24674", "music_24675", "music_24676", "music_24677", "music_24678", "music_24679", "music_24680", "music_24681", "music_24682", "music_24683", "music_24684", "music_24685", "music_24686", "music_24687", "music_24688", "music_24689", "music_24690", "music_24691", "music_24692", "music_24693", "music_24694", "music_24695", "music_24696", "music_24697", "music_24698", "music_24699", "music_24700", "music_24701", "music_24702", "music_24703", "music_24704", "music_24705", "music_24706", "music_24707", "music_24708", "music_24709", "music_24710", "music_24711", "music_24712", "music_24713", "music_24714", "music_24718", "music_24719", "music_24720", "music_24721", "music_24722", "music_24723", "music_24724", "music_24725", "music_24726", "music_24727", "music_24728", "music_24729", "music_24730", "music_24731", "music_24732", "music_24733", "music_24734", "music_24735", "music_24736", "music_24737", "music_24738", "music_24739", "music_24740", "music_24741", "music_24742", "music_24743", "music_24903", "music_24949", "music_11434", "music_11435", "music_11436", "music_11437", "music_11438", "music_11439", "music_11440", "music_11567", "music_11568", "music_12868", "music_24715", "music_24716", "music_24717"]});
+
+// Verified source-hold recovery: reciprocal selection restrictions.
+Object.assign(module.exports.find(q => q.id === "music_24936"), {"quizSelectionConflicts": ["music_24935", "music_24949", "music_11434", "music_11435", "music_11436", "music_11437", "music_11438", "music_11439", "music_11440", "music_11567", "music_11568", "music_12868", "music_24885"]});
+
+// Verified source-hold recovery: reciprocal selection restrictions.
+Object.assign(module.exports.find(q => q.id === "music_24949"), {"quizSelectionConflicts": ["music_24837", "music_24838", "music_24839", "music_24840", "music_24841", "music_24842", "music_24843", "music_24844", "music_24845", "music_24846", "music_24847", "music_24848", "music_24850", "music_24851", "music_24852", "music_24853", "music_24854", "music_24855", "music_24856", "music_24857", "music_24858", "music_24859", "music_24860", "music_24861", "music_24862", "music_24863", "music_24864", "music_24865", "music_24866", "music_24867", "music_24868", "music_24869", "music_24870", "music_24871", "music_24872", "music_24873", "music_24874", "music_24875", "music_24876", "music_24877", "music_24878", "music_24879", "music_24880", "music_24881", "music_24882", "music_24883", "music_24884", "music_24887", "music_24888", "music_24889", "music_24890", "music_24891", "music_24892", "music_24893", "music_24894", "music_24897", "music_24898", "music_24899", "music_24900", "music_24901", "music_24902", "music_24903", "music_24904", "music_24905", "music_24906", "music_24907", "music_24908", "music_24909", "music_24916", "music_24917", "music_24918", "music_24919", "music_24920", "music_24921", "music_24922", "music_24923", "music_24924", "music_24925", "music_24926", "music_24927", "music_24928", "music_24929", "music_24931", "music_24932", "music_24933", "music_24934", "music_24935", "music_24936", "music_24937", "music_24938", "music_24939", "music_24940", "music_24941", "music_24945", "music_24946", "music_24947", "music_24948", "music_24950", "music_24951", "music_24952", "music_24953", "music_24954", "music_24849", "music_24885", "music_24886", "music_24895", "music_24910", "music_24911", "music_24912", "music_24913", "music_24914", "music_24915", "music_24930", "music_24943", "music_24944"]});
+
+// Source holds independently verified December 22.
+module.exports.push(...[
+  {
+    "id": "music_24849",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which US late-night host's show marked Chappell Roan's late-night debut in February 2024?",
+    "answers": [
+      "Stephen Colbert",
+      "Jimmy Fallon",
+      "Seth Meyers",
+      "Jimmy Kimmel"
+    ],
+    "correctAnswer": "Stephen Colbert",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Television",
+      "US music",
+      "2024",
+      "2020s",
+      "US television",
+      "Music television",
+      "TV programme: The Late Show with Stephen Colbert",
+      "Presenter: Stephen Colbert",
+      "Source: https://www.biography.com/musicians/a62335057/chappell-roan",
+      "Source: https://www.biography.com/musicians/a61100342/how-did-chappell-roan-get-famous",
+      "Source: https://stereogum.com/2252148/watch-chappell-roan-make-her-ultra-theatrical-tv-debut-singing-red-wine-supernova-on-colbert/news"
+    ],
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Artist: Chappell Roan",
+        "Chappell Roan",
+        "Pop",
+        "US music",
+        "2024",
+        "2020s"
+      ],
+      "Television": [
+        "Television"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_24949",
+      "music_11434",
+      "music_11435",
+      "music_11436",
+      "music_11437",
+      "music_11438",
+      "music_11439",
+      "music_11440",
+      "music_11567",
+      "music_11568",
+      "music_12868",
+      "music_24944"
+    ]
+  },
+  {
+    "id": "music_24885",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which of these early Chappell Roan songs had a music video associated with the 2017 School Nights EP?",
+    "answers": [
+      "Good Hurt",
+      "The Subway",
+      "Coffee",
+      "After Midnight"
+    ],
+    "correctAnswer": "Good Hurt",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "EPs",
+      "US music",
+      "2017",
+      "2010s",
+      "EP: School Nights",
+      "Music videos",
+      "Song: Good Hurt",
+      "Source: https://music.apple.com/us/album/school-nights-ep/1285415885",
+      "Source: https://www.youtube.com/watch?v=bmEWNgO0F9k"
+    ],
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Artist: Chappell Roan",
+        "Chappell Roan",
+        "Pop",
+        "US music",
+        "2017",
+        "2010s",
+        "EP: School Nights",
+        "Music videos"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_24842",
+      "music_24936",
+      "music_24949",
+      "music_11434",
+      "music_11435",
+      "music_11436",
+      "music_11437",
+      "music_11438",
+      "music_11439",
+      "music_11440",
+      "music_11567",
+      "music_11568",
+      "music_12868"
+    ]
+  },
+  {
+    "id": "music_24886",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "In which year did Chappell Roan release the standalone single School Nights through Atlantic?",
+    "answers": [
+      "2022",
+      "2018",
+      "2016",
+      "2020"
+    ],
+    "correctAnswer": "2018",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Singles",
+      "US music",
+      "2018",
+      "2010s",
+      "Song: School Nights",
+      "Atlantic Records",
+      "Release dates",
+      "Source: https://music.apple.com/us/album/school-nights-single/1357335912",
+      "Source: https://www.youtube.com/watch?v=IdM38ePUMM4"
+    ],
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Artist: Chappell Roan",
+        "Chappell Roan",
+        "Pop",
+        "US music",
+        "2010s",
+        "Song: School Nights"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_24842",
+      "music_24949",
+      "music_11434",
+      "music_11435",
+      "music_11436",
+      "music_11437",
+      "music_11438",
+      "music_11439",
+      "music_11440",
+      "music_11567",
+      "music_11568",
+      "music_12868"
+    ]
+  },
+  {
+    "id": "music_24895",
+    "category": "Music",
+    "topic": "Music",
+    "question": "Who hosted the Saturday Night Live episode on which Chappell Roan made her musical guest debut?",
+    "answers": [
+      "Steve Martin",
+      "Adam Driver",
+      "John Mulaney",
+      "Pete Davidson"
+    ],
+    "correctAnswer": "John Mulaney",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Television",
+      "US music",
+      "TV programme: Saturday Night Live",
+      "Guest hosts",
+      "Music television",
+      "Related person: John Mulaney",
+      "Source: https://people.com/chappell-roan-performs-new-song-the-giver-during-first-snl-appearance-featuring-elaborate-sets-and-costumes-8732375",
+      "Source: https://www.peacocktv.com/watch-online/tv/saturday-night-live/8885992813767211112/seasons/50/episodes/john-mulaney-november-2-2024-episode-5/81310a99-06c2-3b90-b1ac-68faae54a53c"
+    ],
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Pop",
+        "US music"
+      ],
+      "Television": [
+        "Television",
+        "Programme: Saturday Night Live"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_24894",
+      "music_24949",
+      "music_11434",
+      "music_11435",
+      "music_11436",
+      "music_11437",
+      "music_11438",
+      "music_11439",
+      "music_11440",
+      "music_11567",
+      "music_11568",
+      "music_12868"
+    ]
+  },
+  {
+    "id": "music_24910",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Chappell Roan: What was the peak position of The Rise and Fall of a Midwest Princess on the US Billboard 200?",
+    "answers": [
+      "1",
+      "3",
+      "5",
+      "2"
+    ],
+    "correctAnswer": "2",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "US charts",
+      "US music",
+      "Album: The Rise and Fall of a Midwest Princess",
+      "Billboard 200",
+      "Chart positions",
+      "Source: https://www.chartvault.fm/artist/11160/chappell-roan",
+      "Source: https://musicchartsarchive.com/artists/chappell-roan",
+      "Source: https://www.yahoo.com/entertainment/chappell-roan-billboard-top-artist-144809772.html",
+      "Source: https://www.chartvault.fm/album/38741/the-rise-and-fall-of-a-midwest-princess-chappell-roan"
+    ],
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Artist: Chappell Roan",
+        "Chappell Roan",
+        "Pop",
+        "US music",
+        "Album: The Rise and Fall of a Midwest Princess",
+        "Chart positions"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_24949",
+      "music_11434",
+      "music_11435",
+      "music_11436",
+      "music_11437",
+      "music_11438",
+      "music_11439",
+      "music_11440",
+      "music_11567",
+      "music_11568",
+      "music_12868"
+    ]
+  },
+  {
+    "id": "music_24911",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Chappell Roan: What position did Good Luck, Babe! reach on the US Billboard Hot 100?",
+    "answers": [
+      "2",
+      "8",
+      "4",
+      "1"
+    ],
+    "correctAnswer": "4",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "US charts",
+      "US music",
+      "Song: Good Luck, Babe!",
+      "Billboard Hot 100",
+      "Chart positions",
+      "Source: https://www.chartvault.fm/artist/11160/chappell-roan",
+      "Source: https://musicchartsarchive.com/artists/chappell-roan",
+      "Source: https://www.chartlinehits.com/artist/chappell-roan",
+      "Source: https://www.yahoo.com/entertainment/chappell-roan-billboard-top-artist-144809772.html"
+    ],
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Artist: Chappell Roan",
+        "Chappell Roan",
+        "Pop",
+        "US music",
+        "Song: Good Luck, Babe!",
+        "Chart positions"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_24873",
+      "music_24949",
+      "music_11434",
+      "music_11435",
+      "music_11436",
+      "music_11437",
+      "music_11438",
+      "music_11439",
+      "music_11440",
+      "music_11567",
+      "music_11568",
+      "music_12868"
+    ]
+  },
+  {
+    "id": "music_24912",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Chappell Roan: What position did Pink Pony Club reach on the US Billboard Hot 100?",
+    "answers": [
+      "10",
+      "4",
+      "1",
+      "6"
+    ],
+    "correctAnswer": "4",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "US charts",
+      "US music",
+      "Song: Pink Pony Club",
+      "Billboard Hot 100",
+      "Chart positions",
+      "Source: https://www.chartvault.fm/artist/11160/chappell-roan",
+      "Source: https://musicchartsarchive.com/artists/chappell-roan",
+      "Source: https://www.chartlinehits.com/artist/chappell-roan",
+      "Source: https://ca.billboard.com/charts/hot-100/2025-05-03",
+      "Source: https://ca.billboard.com/charts/hot-100/2025-08-23"
+    ],
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Artist: Chappell Roan",
+        "Chappell Roan",
+        "Pop",
+        "US music",
+        "Song: Pink Pony Club",
+        "Chart positions"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_24864",
+      "music_24949",
+      "music_11434",
+      "music_11435",
+      "music_11436",
+      "music_11437",
+      "music_11438",
+      "music_11439",
+      "music_11440",
+      "music_11567",
+      "music_11568",
+      "music_12868"
+    ]
+  },
+  {
+    "id": "music_24913",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Chappell Roan: What was the US Billboard Hot 100 peak of The Giver?",
+    "answers": [
+      "5",
+      "1",
+      "2",
+      "9"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "US charts",
+      "US music",
+      "Song: The Giver",
+      "Billboard Hot 100",
+      "Chart positions",
+      "Source: https://www.chartvault.fm/artist/11160/chappell-roan",
+      "Source: https://musicchartsarchive.com/artists/chappell-roan",
+      "Source: https://www.chartlinehits.com/artist/chappell-roan",
+      "Source: https://ca.billboard.com/charts/hot-100/2025-03-29"
+    ],
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Artist: Chappell Roan",
+        "Chappell Roan",
+        "Pop",
+        "US music",
+        "Song: The Giver",
+        "Chart positions"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_24949",
+      "music_11434",
+      "music_11435",
+      "music_11436",
+      "music_11437",
+      "music_11438",
+      "music_11439",
+      "music_11440",
+      "music_11567",
+      "music_11568",
+      "music_12868"
+    ]
+  },
+  {
+    "id": "music_24914",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Chappell Roan: What was the US Billboard Hot 100 peak of The Subway?",
+    "answers": [
+      "1",
+      "5",
+      "7",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "US charts",
+      "US music",
+      "Song: The Subway",
+      "Billboard Hot 100",
+      "Chart positions",
+      "Source: https://www.chartvault.fm/artist/11160/chappell-roan",
+      "Source: https://musicchartsarchive.com/artists/chappell-roan",
+      "Source: https://www.chartlinehits.com/artist/chappell-roan",
+      "Source: https://ca.billboard.com/charts/hot-100/2025-08-23"
+    ],
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Artist: Chappell Roan",
+        "Chappell Roan",
+        "Pop",
+        "US music",
+        "Song: The Subway",
+        "Chart positions"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_24870",
+      "music_24876",
+      "music_24949",
+      "music_11434",
+      "music_11435",
+      "music_11436",
+      "music_11437",
+      "music_11438",
+      "music_11439",
+      "music_11440",
+      "music_11567",
+      "music_11568",
+      "music_12868"
+    ]
+  },
+  {
+    "id": "music_24915",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Chappell Roan: What was the US Billboard Hot 100 peak of HOT TO GO!?",
+    "answers": [
+      "25",
+      "35",
+      "15",
+      "5"
+    ],
+    "correctAnswer": "15",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "US charts",
+      "US music",
+      "Song: HOT TO GO!",
+      "Billboard Hot 100",
+      "Chart positions",
+      "Source: https://www.chartvault.fm/artist/11160/chappell-roan",
+      "Source: https://musicchartsarchive.com/artists/chappell-roan",
+      "Source: https://www.chartlinehits.com/artist/chappell-roan",
+      "Source: https://ca.billboard.com/charts/hot-100/2024-11-16"
+    ],
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Artist: Chappell Roan",
+        "Chappell Roan",
+        "Pop",
+        "US music",
+        "Song: HOT TO GO!",
+        "Chart positions"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_24949",
+      "music_11434",
+      "music_11435",
+      "music_11436",
+      "music_11437",
+      "music_11438",
+      "music_11439",
+      "music_11440",
+      "music_11567",
+      "music_11568",
+      "music_12868"
+    ]
+  },
+  {
+    "id": "music_24930",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which type of story inspired the gothic castle and storybook imagery of Chappell Roan's 2025 Reading Festival headline set?",
+    "answers": [
+      "Outer space",
+      "Underwater adventure",
+      "Wild West",
+      "Fairytale"
+    ],
+    "correctAnswer": "Fairytale",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Festivals",
+      "US music",
+      "2025",
+      "2020s",
+      "Reading Festival",
+      "Headline performances",
+      "Stage design",
+      "Fairytales",
+      "Source: https://www.harpersbazaar.com/celebrity/latest/a65877758/chappell-roan-2025-reading-festival-outfits-bat-fascinator/",
+      "Source: https://www.theguardian.com/music/2025/aug/25/reading-and-leeds-festival-review-chappell-roan-bring-me-the-horizon"
+    ],
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Artist: Chappell Roan",
+        "Chappell Roan",
+        "Pop",
+        "Festivals",
+        "US music",
+        "2025",
+        "2020s"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_24949",
+      "music_11434",
+      "music_11435",
+      "music_11436",
+      "music_11437",
+      "music_11438",
+      "music_11439",
+      "music_11440",
+      "music_11567",
+      "music_11568",
+      "music_12868"
+    ]
+  },
+  {
+    "id": "music_24943",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "As of 28 November 2026, what was the US Billboard Hot 100 peak of the Olivia Rodrigo and Chappell Roan collaboration Expectations?",
+    "answers": [
+      "5",
+      "7",
+      "3",
+      "1"
+    ],
+    "correctAnswer": "3",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "US charts",
+      "US music",
+      "Song: Expectations",
+      "Co-subject: Olivia Rodrigo",
+      "Billboard Hot 100",
+      "Chart positions",
+      "Source: https://musicchartsarchive.com/artists/chappell-roan",
+      "Source: https://www.chartlinehits.com/artist/chappell-roan",
+      "Source: https://ca.billboard.com/charts/hot-100/2026-11-28"
+    ],
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Artist: Chappell Roan",
+        "Chappell Roan",
+        "Pop",
+        "US music",
+        "Song: Expectations",
+        "Artist: Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Chart positions"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_24848",
+      "music_24877",
+      "music_24949",
+      "music_11434",
+      "music_11435",
+      "music_11436",
+      "music_11437",
+      "music_11438",
+      "music_11439",
+      "music_11440",
+      "music_11567",
+      "music_11568",
+      "music_12868"
+    ]
+  },
+  {
+    "id": "music_24944",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which song did Chappell Roan perform on The Late Show with Stephen Colbert in February 2024?",
+    "answers": [
+      "Pink Pony Club",
+      "Red Wine Supernova",
+      "HOT TO GO!",
+      "Casual"
+    ],
+    "correctAnswer": "Red Wine Supernova",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Television",
+      "US music",
+      "2024",
+      "2020s",
+      "TV programme: The Late Show with Stephen Colbert",
+      "Music television",
+      "Song: Red Wine Supernova",
+      "Live performances",
+      "Source: https://www.biography.com/musicians/a61100342/how-did-chappell-roan-get-famous",
+      "Source: https://stereogum.com/2252148/watch-chappell-roan-make-her-ultra-theatrical-tv-debut-singing-red-wine-supernova-on-colbert/news"
+    ],
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Artist: Chappell Roan",
+        "Chappell Roan",
+        "Pop",
+        "US music",
+        "2024",
+        "2020s",
+        "Live performances"
+      ],
+      "Television": [
+        "Television",
+        "Programme: The Late Show with Stephen Colbert"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_24849",
+      "music_24867",
+      "music_24949",
+      "music_11434",
+      "music_11435",
+      "music_11436",
+      "music_11437",
+      "music_11438",
+      "music_11439",
+      "music_11440",
+      "music_11567",
+      "music_11568",
+      "music_12868"
+    ]
+  }
+]);

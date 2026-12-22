@@ -4276,3 +4276,272 @@ module.exports = [
     ]
   }
 ];
+
+// Verified source-hold recovery: reciprocal selection restrictions.
+Object.assign(module.exports.find(q => q.id === "music_24779"), {"quizSelectionConflicts": ["music_24825", "music_24826", "music_24828", "music_11421", "music_11422", "music_11423", "music_11424", "music_11425", "music_11426", "music_11427", "musicpic_00119", "music_24820"]});
+
+// Verified source-hold recovery: reciprocal selection restrictions.
+Object.assign(module.exports.find(q => q.id === "music_24819"), {"quizSelectionConflicts": ["music_24759", "music_24760", "music_24761", "music_24767", "music_24769", "music_24817", "music_24821", "music_24824", "music_11421", "music_11422", "music_11423", "music_11424", "music_11425", "music_11426", "music_11427", "musicpic_00119", "music_24816"]});
+
+// Verified source-hold recovery: reciprocal selection restrictions.
+Object.assign(module.exports.find(q => q.id === "music_24830"), {"quizSelectionConflicts": ["music_24759", "music_24760", "music_24761", "music_24767", "music_24769", "music_24817", "music_24821", "music_24824", "music_11421", "music_11422", "music_11423", "music_11424", "music_11425", "music_11426", "music_11427", "musicpic_00119", "music_24816"]});
+
+// Verified source-hold recovery: reciprocal selection restrictions.
+Object.assign(module.exports.find(q => q.id === "music_24835"), {"quizSelectionConflicts": ["music_11421", "music_11422", "music_11423", "music_11424", "music_11425", "music_11426", "music_11427", "musicpic_00119", "music_24775"]});
+
+// Source holds independently verified December 22.
+module.exports.push(...[
+  {
+    "id": "music_24775",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which song on American Heart was inspired by Benson Boone's admiration for his father?",
+    "answers": [
+      "Momma Song",
+      "Mystical Magical",
+      "Mr Electric Blue",
+      "Young American Heart"
+    ],
+    "correctAnswer": "Mr Electric Blue",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Album tracks",
+      "US music",
+      "Album: American Heart",
+      "Song: Mr Electric Blue",
+      "Song inspiration",
+      "Family",
+      "Source: https://music.apple.com/us/album/american-heart/1807490612",
+      "Source: https://www.iheart.com/content/2025-06-20-benson-boone-pokes-fun-at-critics-in-electric-new-video/"
+    ],
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Artist: Benson Boone",
+        "Benson Boone",
+        "US music",
+        "Album: American Heart"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_24835",
+      "music_11421",
+      "music_11422",
+      "music_11423",
+      "music_11424",
+      "music_11425",
+      "music_11426",
+      "music_11427",
+      "musicpic_00119",
+      "music_24818",
+      "music_24823"
+    ]
+  },
+  {
+    "id": "music_24816",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Benson Boone: Which director made the music video for Beautiful Things?",
+    "answers": [
+      "Matt Eastin",
+      "Dave Meyers",
+      "Joseph Kahn",
+      "Colin Tilley"
+    ],
+    "correctAnswer": "Matt Eastin",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Music videos",
+      "US music",
+      "Song: Beautiful Things",
+      "Music video directors",
+      "Director: Matt Eastin",
+      "Source: https://matteastin.squarespace.com/beautiful-things/",
+      "Source: https://www.youtube.com/watch?v=Oa_RSwwpPaA"
+    ],
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Artist: Benson Boone",
+        "Benson Boone",
+        "Music videos",
+        "US music",
+        "Song: Beautiful Things"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_24819",
+      "music_24830",
+      "music_11421",
+      "music_11422",
+      "music_11423",
+      "music_11424",
+      "music_11425",
+      "music_11426",
+      "music_11427",
+      "musicpic_00119"
+    ]
+  },
+  {
+    "id": "music_24818",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Benson Boone: Which American film festival included the Mr Electric Blue music video in its 2026 programme?",
+    "answers": [
+      "Sundance Film Festival",
+      "Telluride Film Festival",
+      "Tribeca Festival",
+      "SXSW Film Festival"
+    ],
+    "correctAnswer": "Tribeca Festival",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Music videos",
+      "US music",
+      "2026",
+      "2020s",
+      "Song: Mr Electric Blue",
+      "Tribeca Festival",
+      "Film festivals",
+      "Source: https://tribecafilm.com/festival/archive/mr-electric-blue-benson-boone-2026",
+      "Source: https://tribecafilm.com/films/mr-electric-blue-benson-boone-2026"
+    ],
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Artist: Benson Boone",
+        "Benson Boone",
+        "Music videos",
+        "US music",
+        "2026",
+        "2020s",
+        "Song: Mr Electric Blue"
+      ],
+      "Film": [
+        "Film"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_24775",
+      "music_11421",
+      "music_11422",
+      "music_11423",
+      "music_11424",
+      "music_11425",
+      "music_11426",
+      "music_11427",
+      "musicpic_00119"
+    ]
+  },
+  {
+    "id": "music_24820",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which tour earned Benson Boone Pop Tour of the Year at the 2026 Pollstar Awards?",
+    "answers": [
+      "American Heart World Tour",
+      "Wanted Man Tour",
+      "Fireworks & Rollerblades World Tour",
+      "PULSE Tour"
+    ],
+    "correctAnswer": "American Heart World Tour",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Awards",
+      "US music",
+      "2026",
+      "2020s",
+      "Tour: American Heart World Tour",
+      "Pollstar Awards",
+      "Award winners",
+      "Pop Tour of the Year",
+      "Source: https://news.pollstar.com/2026/04/15/oasis-caa-metallica-olivia-dean-eagles-bad-bunny-among-2026-pollstar-award-winners/"
+    ],
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Artist: Benson Boone",
+        "Benson Boone",
+        "US music",
+        "2026",
+        "2020s"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_24779",
+      "music_11421",
+      "music_11422",
+      "music_11423",
+      "music_11424",
+      "music_11425",
+      "music_11426",
+      "music_11427",
+      "musicpic_00119"
+    ]
+  },
+  {
+    "id": "music_24823",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which job does Benson Boone perform in the Mr Electric Blue music video, alongside walking dogs?",
+    "answers": [
+      "Delivering pizzas",
+      "Landscaping",
+      "Washing windows",
+      "Painting houses"
+    ],
+    "correctAnswer": "Landscaping",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Music videos",
+      "Song: Mr Electric Blue",
+      "Music video storylines",
+      "Source: https://keyt.com/news/2025/06/20/benson-boone-still-rocking-that-skintight-jumpsuit-drops-new-mr-electric-blue-music-video/",
+      "Source: https://digital.abcaudio.com/node/96858"
+    ],
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Artist: Benson Boone",
+        "Benson Boone",
+        "Music videos",
+        "Song: Mr Electric Blue"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_24775",
+      "music_11421",
+      "music_11422",
+      "music_11423",
+      "music_11424",
+      "music_11425",
+      "music_11426",
+      "music_11427",
+      "musicpic_00119"
+    ]
+  }
+]);

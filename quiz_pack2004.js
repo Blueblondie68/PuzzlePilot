@@ -4348,3 +4348,161 @@ module.exports = [
     ]
   }
 ];
+
+// Source holds independently verified December 22.
+module.exports.push(...[
+  {
+    "id": "music_24715",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which Wham! song did Lola Young record for her 2020 Apple Music Home Session?",
+    "answers": [
+      "Last Christmas",
+      "Everything She Wants",
+      "Freedom",
+      "Wake Me Up Before You Go-Go"
+    ],
+    "correctAnswer": "Last Christmas",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Cover versions",
+      "UK music",
+      "2020",
+      "2020s",
+      "Apple Music Home Session",
+      "Song: Last Christmas",
+      "Related act: Wham!",
+      "Christmas music",
+      "Source: https://music.apple.com/us/album/apple-music-home-session-lola-young/1541135960",
+      "Source: https://singers.beyouth.me/artist/lola-young",
+      "Source: https://music.apple.com/gb/playlist/acoustic-christmas/pl.6f77eb276e274b2d93cc4d38d17ca6b3"
+    ],
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Artist: Lola Young",
+        "Lola Young",
+        "Cover versions",
+        "UK music",
+        "2020",
+        "2020s"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_24909",
+      "music_11431",
+      "music_11432",
+      "music_11433",
+      "music_11581",
+      "music_11868",
+      "music_11869"
+    ]
+  },
+  {
+    "id": "music_24716",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which rapper collaborated with Lola Young on Who Woulda Thought?",
+    "answers": [
+      "Aitch",
+      "Dave",
+      "Central Cee",
+      "ArrDee"
+    ],
+    "correctAnswer": "ArrDee",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Collaborations",
+      "UK music",
+      "Song: Who Woulda Thought",
+      "Co-subject: ArrDee",
+      "Rap",
+      "Source: https://www.qobuz.com/gb-en/album/pier-pressure-arrdee/nufxjrr6ntawc",
+      "Source: https://music.apple.com/us/song/1608054735",
+      "Source: https://www.youtube.com/watch?v=WFvHZBmBtFQ"
+    ],
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Artist: Lola Young",
+        "Lola Young",
+        "Collaborations",
+        "UK music",
+        "Song: Who Woulda Thought",
+        "Rap"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_24909",
+      "music_11431",
+      "music_11432",
+      "music_11433",
+      "music_11581",
+      "music_11868",
+      "music_11869",
+      "music_24717"
+    ]
+  },
+  {
+    "id": "music_24717",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "On which 2022 ArrDee mixtape does his collaboration with Lola Young, Who Woulda Thought, appear?",
+    "answers": [
+      "Close to Home",
+      "Psychodrama",
+      "Pier Pressure",
+      "Wild West"
+    ],
+    "correctAnswer": "Pier Pressure",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Studio albums",
+      "2022",
+      "2020s",
+      "Song: Who Woulda Thought",
+      "Co-subject: ArrDee",
+      "Related mixtape: Pier Pressure",
+      "Source: https://www.qobuz.com/gb-en/album/pier-pressure-arrdee/nufxjrr6ntawc",
+      "Source: https://music.apple.com/us/song/1608054735",
+      "Source: https://www.youtube.com/watch?v=WFvHZBmBtFQ"
+    ],
+    "dailyEligible": true,
+    "quizSelection": {
+      "Music": [
+        "Music",
+        "Artist: Lola Young",
+        "Lola Young",
+        "2022",
+        "2020s",
+        "Song: Who Woulda Thought",
+        "Artist: ArrDee",
+        "ArrDee"
+      ]
+    },
+    "quizSelectionConflicts": [
+      "music_24716",
+      "music_24909",
+      "music_11431",
+      "music_11432",
+      "music_11433",
+      "music_11581",
+      "music_11868",
+      "music_11869"
+    ]
+  }
+]);
