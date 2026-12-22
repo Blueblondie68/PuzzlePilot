@@ -477,3 +477,6 @@ module.exports = questions;
     matches[0].quizSelection = selection;
   }
 }
+
+// Amy Grant Pack 2022: validated legacy eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "music_13840"), {"answers": ["Freddie Mercury", "Bill Medley", "Michael McDonald", "Peter Cetera"], "tags": ["Duets & Collaborations", "1980s", "Identify Collaborator", "Music", "music trivia", "collaborations", "recorded collaborations", "artist partnerships", "recordings", "collaborator identification", "1986", "The Next Time I Fall", "Peter Cetera", "Amy Grant", "pop ballads", "soft rock", "adult contemporary", "1980s pop", "Artist: Amy Grant", "Artist: Peter Cetera", "Co-subject artist: Peter Cetera", "Song: The Next Time I Fall", "American music", "Duets"], "quizSelection": {"Music": ["Music", "Artist: Amy Grant", "Amy Grant", "1980s", "1986", "Song: The Next Time I Fall", "Duets", "American music", "adult contemporary", "pop ballads", "soft rock"]}, "quizSelectionConflicts": ["music_27620", "music_27702", "music_27792", "music_27793", "music_27794", "music_27795", "music_27796", "music_27797", "music_27798", "music_27799", "music_27800", "music_27801", "music_27807", "musicpic_00076"]});
