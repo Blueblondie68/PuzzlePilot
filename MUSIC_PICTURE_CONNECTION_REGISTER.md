@@ -95,6 +95,8 @@ Incremental register started 7 December 2026; earlier connected pictures must be
 | Brad Wilk | 848 | musicpic_00158 | pp_142070d5581a.jpg | Written audit not certified complete |
 | Brandon Boyd | 848 | musicpic_00142 | pp_a6369e6317c3.jpg | Written audit not certified complete |
 
+| Cliff Richard | 848 | musicpic_00231 | pp_d37b549039e4.jpg | Pack 2002 validated candidate; further coverage reviews remain open |
+
 ## Held candidates
 
 - ABC (`musicpic_00047`): possible existing allocation; reconcile before connecting.
@@ -135,3 +137,5 @@ Blondie, Blossoms and B.o.B: independently checked Commons licence and caption m
 Bon Iver, Bonnie Tyler and Bowling for Soup: independently checked Commons licence and caption metadata. Bon Iver source carries a personality-rights notice for wider pre-launch rights review. Checked 1,058 ZIP pack files and nine post-ZIP changed master packs for literal IDs and filenames; checked matching artist answers for picture-identification overlap, plus Activity credits. JPEG markers and dimensions checked and published asset Git blob hashes verified. Activity asset and credit commit `43ce774d59e0b760d20d399ba43fe8b952fe304a`. Full bank semantic review and actual display testing not certified. Render approval pending; expected total after synchronisation 105,007.
 
 Boy George, Boyz II Men, Brad Wilk and Brandon Boyd: original Commons licence versions independently checked; literal IDs and filenames checked against all 1,058 ZIP packs and nine changed master packs. Matching correct answers tested unrelated facts rather than picture identification. Activity credits checked, JPEG markers and dimensions validated and published asset Git blob hashes matched. Activity commit `31c37d2971b0bdae566ae799c33fc9869edced90`. Full semantic review and actual display testing not certified. Render approval pending; expected total 105,011.
+
+22 December 2026 — Cliff Richard picture: original source and CC BY 2.0 attribution verified; image blob `661c2449a74b8a1b1e3540c238b3b10a798ff00f` verified on Activity commit `4c9a76b6cb28bf3723ff7493192b36e8cac52c64`. Isolated PostgreSQL gate 51157037918 passed. Actual live display and Render deployment remain to be confirmed.

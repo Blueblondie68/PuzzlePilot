@@ -15589,3 +15589,6 @@ const questions = [
   }
 ];
 module.exports = questions;
+
+// Cliff Richard Pack 2002: verified candidate eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "music_21832"), {"quizSelection": {"Music": ["Music", "Artist: Cliff Richard", "Cliff Richard", "Artist: Elton John", "Elton John", "Song: Slow Rivers", "Pop/Rock"]}, "quizSelectionConflicts": []});

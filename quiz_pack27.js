@@ -307,3 +307,9 @@ const questions = [
 ];
 
 module.exports = questions;
+
+// Cliff Richard Pack 2002: verified candidate eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "music_0773"), {"quizSelection": {"Music": ["Music", "Song: The Young Ones", "1960s", "pop", "british", "film soundtracks"]}, "quizSelectionConflicts": ["music_24024", "music_24077", "music_24078", "music_24079", "music_24080", "music_24496"]});
+
+// Cliff Richard Pack 2002: verified candidate eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "music_0774"), {"quizSelection": {"Music": ["Music", "Song: Summer Holiday", "1960s", "pop", "british", "film soundtracks"]}, "quizSelectionConflicts": ["music_24026", "music_24027", "music_24081", "music_24082", "music_24083", "music_24496"]});

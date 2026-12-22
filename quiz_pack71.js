@@ -281,3 +281,18 @@ const quizPack71 = [
 ];
 
 module.exports = quizPack71;
+
+// Cliff Richard Pack 2002: verified candidate eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "music_5241"), {"quizSelection": {"Music": ["Music", "Song: Dreamin'", "recordings", "1980s", "british", "pop rock", "male singers", "solo artists", "uk chart hits"]}, "quizSelectionConflicts": ["music_24211", "music_24216"]});
+
+// Cliff Richard Pack 2002: verified candidate eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "music_5242"), {"quizSelection": {"Music": ["Music", "Song: A Little in Love", "recordings", "1980s", "british", "pop rock", "male singers", "solo artists", "uk chart hits"]}, "quizSelectionConflicts": []});
+
+// Cliff Richard Pack 2002: verified candidate eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "music_5243"), {"quizSelection": {"Music": ["Music", "Song: Wired for Sound", "recordings", "1980s", "british", "pop rock", "male singers", "solo artists", "uk chart hits"]}, "quizSelectionConflicts": ["music_24219", "music_24220", "music_24221", "music_24222", "music_24223", "music_24524", "music_24527", "music_24528", "music_24529", "music_24530", "music_24531", "music_24532", "music_24534"]});
+
+// Cliff Richard Pack 2002: verified candidate eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "music_5244"), {"quizSelection": {"Music": ["Music", "Song: The Only Way Out", "recordings", "1980s", "british", "pop rock", "male singers", "solo artists", "uk chart hits"]}, "quizSelectionConflicts": ["music_24224", "music_24230"]});
+
+// Cliff Richard Pack 2002: verified candidate eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "music_5245"), {"quizSelection": {"Music": ["Music", "Song: Please Don't Fall in Love", "recordings", "1980s", "british", "pop rock", "male singers", "solo artists", "uk chart hits"]}, "quizSelectionConflicts": ["music_24236", "music_24239"]});

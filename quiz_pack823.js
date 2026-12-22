@@ -5028,3 +5028,12 @@ for (const q of questions) {
   ids.add(q.id); texts.add(key);
 }
 module.exports = questions;
+
+// Cliff Richard Pack 2002: verified candidate eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "music_14549"), {"quizSelection": {"Music": ["Music", "Artist: Cilla Black", "Cilla Black", "Song: You're My World", "British music", "Pop", "Solo artists", "2018", "Duets"]}, "quizSelectionConflicts": []});
+
+// Cliff Richard Pack 2002: verified candidate eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "music_14553"), {"quizSelection": {"Music": ["Music", "Artist: Cilla Black", "Cilla Black", "British music", "Pop", "Solo artists", "2023"]}, "quizSelectionConflicts": []});
+
+// Cliff Richard Pack 2002: verified candidate eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "music_14569"), {"quizSelection": {"Music": ["Music", "Artist: Cilla Black", "Cilla Black", "Song: That's What Friends Are For", "British music", "Pop", "Solo artists", "1993", "Duets"]}, "quizSelectionConflicts": []});

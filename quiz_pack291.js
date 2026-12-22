@@ -1063,3 +1063,12 @@ if(questions.length !== 92 ||
  throw Error('Pack 291 audit validation failed');
 
  module.exports = questions;
+
+// Cliff Richard Pack 2002: verified candidate eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "tv_12198"), {"quizSelection": {"Music": ["Music", "Song: Living Doll", "1980s"], "Television": ["Television", "Programme: The Young Ones"]}, "quizSelectionConflicts": ["music_24006", "music_24007", "music_24496", "tv_12199", "tv_35595"]});
+
+// Cliff Richard Pack 2002: verified candidate eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "tv_12199"), {"quizSelection": {"Music": ["Music", "Artist: Cliff Richard", "Cliff Richard", "Song: Living Doll", "1980s", "1986"], "Television": ["Television", "Programme: The Young Ones"]}, "quizSelectionConflicts": ["music_24006", "music_24007", "music_24496", "tv_12198", "tv_35595"]});
+
+// Cliff Richard Pack 2002: verified candidate eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "tv_35595"), {"quizSelection": {"Music": ["Music", "Artist: Cliff Richard", "Cliff Richard", "Song: Living Doll", "1980s"], "Television": ["Television", "Programme: The Young Ones"]}, "quizSelectionConflicts": ["music_24006", "music_24007", "music_24496", "tv_12198", "tv_12199"]});

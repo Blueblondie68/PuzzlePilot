@@ -442,3 +442,6 @@ module.exports = questions;
     matches[0].quizSelection = selection;
   }
 }
+
+// Cliff Richard Pack 2002: verified candidate eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "music_13919"), {"quizSelection": {"Music": ["Music", "Artist: Olivia Newton-John", "Olivia Newton-John", "Song: Suddenly", "1980s", "duets", "collaborations", "1980", "film soundtracks"], "Film": ["Film", "Film: Xanadu"]}, "quizSelectionConflicts": ["music_24215", "music_24447", "music_24497"]});
