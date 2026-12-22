@@ -265,3 +265,33 @@ const questions =
 module.exports =
     questions;
 
+
+// Staged artist batch: question selection eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "music_8406"), {"quizSelection": {"Music": ["Music", "2000s", "recordings", "UK music", "indie rock", "Song: Scratch Your Name"]}, "quizSelectionConflicts": ["music_25196", "music_25218"]});
+
+// Staged artist batch: question selection eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "music_8407"), {"quizSelection": {"Music": ["Music", "2000s", "recordings", "UK music", "indie rock", "Song: Don't Give Up"]}, "quizSelectionConflicts": ["music_25140", "music_25148", "music_25231"]});
+
+// Staged artist batch: question selection eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "music_8408"), {"quizSelection": {"Music": ["Music", "2000s", "recordings", "UK music", "indie rock", "Song: Sister Rosetta (Capture the Spirit)"]}, "quizSelectionConflicts": ["music_25149", "music_25169", "music_25200"]});
+
+// Staged artist batch: question selection eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "music_8409"), {"quizSelection": {"Music": ["Music", "2000s", "recordings", "UK music", "indie rock", "Song: The Count of Monte Christo"]}, "quizSelectionConflicts": ["music_25136", "music_25145", "music_25199"]});
+
+// Staged artist batch: question selection eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "music_8410"), {"quizSelection": {"Music": ["Music", "2000s", "recordings", "UK music", "indie rock", "Song: Wild Young Hearts"]}, "quizSelectionConflicts": ["music_25144", "music_25151", "music_25152", "music_25155", "music_25157", "music_25158", "music_25159", "music_25160", "music_25161", "music_25162", "music_25198", "music_25207", "music_25235"]});
+
+// Staged artist batch: question selection eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "music_8411"), {"quizSelection": {"Music": ["Music", "2000s", "recordings", "UK music", "indie rock", "Song: Never Forget You"]}, "quizSelectionConflicts": ["music_25154", "music_25161", "music_25186", "music_25187", "music_25205", "music_25206", "music_25219", "music_25225"]});
+
+// Staged artist batch: question selection eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "music_8412"), {"quizSelection": {"Music": ["Music", "2000s", "recordings", "UK music", "indie rock", "Song: Don't Upset the Rhythm"]}, "quizSelectionConflicts": ["music_25153", "music_25156", "music_25163", "music_25164", "music_25166", "music_25204"]});
+
+// Staged artist batch: question selection eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "music_8413"), {"quizSelection": {"Music": ["Music", "2000s", "recordings", "UK music", "indie rock", "Song: Every Now and Then"]}, "quizSelectionConflicts": []});
+
+// Staged artist batch: question selection eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "music_8414"), {"quizSelection": {"Music": ["Music", "2000s", "recordings", "UK music", "indie rock", "Song: 24 Hours"]}, "quizSelectionConflicts": []});
+
+// Staged artist batch: question selection eligibility and pair restrictions.
+Object.assign(module.exports.find(q => q.id === "music_8415"), {"quizSelection": {"Music": ["Music", "2000s", "recordings", "UK music", "indie rock", "Song: Saturday Night"]}, "quizSelectionConflicts": ["music_25161"]});
