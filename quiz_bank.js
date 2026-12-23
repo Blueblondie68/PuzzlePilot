@@ -80,12 +80,36 @@ if (new Set(APPROVED_QUIZ_PACKS).size !== APPROVED_QUIZ_PACKS.length) {
 // LOAD QUIZ PACKS
 // =====================================================
 
+// Each pack is a self-contained CommonJS data module. Evaluate in an isolated
+// short-lived context and copy only its JSON data into the bot heap. This
+// avoids retaining thousands of compiled pack modules and duplicate strings.
 const quizPacks = [];
-
+const fs = require('node:fs');
+const vm = require('node:vm');
+const shared = new Map();
+function canonical(value, key) {
+    if (typeof value === 'string' && key !== 'id' && key !== 'question') {
+        const previous = shared.get(value);
+        if (previous !== undefined) return previous;
+        shared.set(value,value); return value;
+    }
+    if (Array.isArray(value)) {
+        for (let i=0;i<value.length;i++)value[i]=canonical(value[i],key);
+    } else if(value && typeof value==='object') {
+        for (const k of Object.keys(value)) value[k]=canonical(value[k],k);
+    }
+    return value;
+}
 for (const packNumber of APPROVED_QUIZ_PACKS) {
-    const pack = require(
-        './quiz_pack' + packNumber + '.js'
+    const filename = './quiz_pack' + packNumber + '.js';
+    const source = fs.readFileSync(require.resolve(filename),'utf8');
+    const json = vm.runInNewContext(
+        '(function(){ const module={exports:{}}; let exports=module.exports; ' +
+        source + '\n; return JSON.stringify(module.exports); })()',
+        {},
+        { filename, timeout: 10000 }
     );
+    const pack = canonical(JSON.parse(json));
 
     if (!Array.isArray(pack)) {
         throw new Error(
@@ -102,6 +126,9 @@ for (const packNumber of APPROVED_QUIZ_PACKS) {
 // =====================================================
 
 const questionBank = quizPacks.flat();
+const connectedPackCount = quizPacks.length;
+quizPacks.length = 0;
+shared.clear();
 
 // Protect the entire bank, not only IDs within individual packs.
 // A duplicate in separate packs must stop startup before syncing to Neon.
@@ -114,6 +141,8 @@ for (const question of questionBank) {
     seenQuestionIds.add(question.id);
 }
 
+seenQuestionIds.clear();
+
 console.log(
     `Quiz question bank loaded: ` +
     `${questionBank.length} questions`
@@ -121,7 +150,7 @@ console.log(
 
 console.log(
     `Quiz packs connected: ` +
-    `${quizPacks.length}`
+    `${connectedPackCount}`
 );
 
 // =====================================================
