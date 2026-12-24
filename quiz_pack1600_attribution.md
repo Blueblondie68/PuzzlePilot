@@ -1,0 +1,2 @@
+# Casualty cast data
+This separate cast-question collection adapts cast-credit data from TVmaze, https://www.tvmaze.com/shows/729/casualty/cast and https://api.tvmaze.com/shows/729/cast (CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/). Changes include question wording, corrected aliases, distractor selection, deduplication, difficulty, tags and quiz-conflict metadata. Individual records include independent corroboration sources. Attribution and licence apply to this separate cast collection only.
