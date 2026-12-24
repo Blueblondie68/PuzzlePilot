@@ -1,0 +1,2 @@
+# Home and Away cast data
+This separate cast-question collection adapts cast-credit data from TVmaze, https://www.tvmaze.com/shows/5419/home-and-away/cast and https://api.tvmaze.com/shows/5419/cast (CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/). Changes include editorial question wording, corrected aliases, distractor selection, deduplication, difficulty, tags and quiz-conflict metadata. Individual records contain independent corroboration URLs. Attribution and licence apply to this cast collection only.
