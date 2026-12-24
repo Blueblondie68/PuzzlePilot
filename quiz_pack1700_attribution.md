@@ -1,0 +1,172 @@
+# The Bill — cast starter (Television Pack 1700)
+
+312 original four-choice questions based on 156 regular cast pairings. IDs tv_79192–tv_79503. Practice-only; this is not a comprehensive programme audit.
+
+Initial roster: [List of The Bill characters](https://en.wikipedia.org/wiki/List_of_The_Bill_characters) (CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/). Changes include original question wording, distinct distractors, name and credit corrections, tagging, eligibility, and selection conflict links. Corroborating credits listed below were consulted as factual references; their separate content and licences are not represented as Wikipedia content. No images or recordings included.
+
+Programme timeline, episode counts, guest credits and plot coverage remain for the full audit. Roster years and episode counts were not used as questions or eligibility tags.
+
+## Individual corroboration
+
+- Cyril Nri — Adam Okaro: <https://www.thetvdb.com/series/the-bill>
+- Peter Ellis — Charles Brownlow: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Simon Rouse — Jack Meadows: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Carolyn Pickles — Kim Reid: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Daniel Flynn — John Heaton: <https://www.thetvdb.com/series/the-bill>
+- Steven Hartley — Tom Chandler: <https://www.thetvdb.com/series/the-bill>
+- Ben Roberts — Derek Conway: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Philip Whitchurch — Philip Cato: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://www.thetvdb.com/series/the-bill>
+- Christopher Ellison — Frank Burnside: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Andrew Lancel — Neil Manson: <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Lisa Maxwell — Samantha Nixon: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://www.thetvdb.com/series/the-bill>
+- Shaun Scott — Chris Deakin: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://www.thetvdb.com/series/the-bill>
+- Libby Davison — Liz Rawton: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://www.thetvdb.com/series/the-bill>
+- Ged Simmons — Alex Cullen: <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Jaye Griffiths — Sally Johnson: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://www.thetvdb.com/series/the-bill>
+- John Salthouse — Roy Galloway: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Clara Salaman — Claire Stanton: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://www.thetvdb.com/series/the-bill>
+- Alex Walkinshaw — Dale "Smithy" Smith: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Colin Tarrant — Andrew Monroe: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Roberta Taylor — Gina Gold: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://www.thetvdb.com/series/the-bill>
+- Barbara Thorn — Christine Frazer: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Claire Goose — Rachel Weston: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Trudie Goodwin — June Ackland: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Sally Rogers — Jo Masters: <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Sam Callis — Callum Stone: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Eric Richard — Bob Cryer: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Tony O'Callaghan — Matt Boyden: <https://watch.plex.tv/en-GB/show/the-bill/credits>
+- Larry Dann — Alec Peters: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Roger Leach — Tom Penny: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Robert Perkins — Ray Steele: <https://www.thetvdb.com/series/the-bill>
+- Hywel Simons — Craig Gilmore: <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Sam Miller — John Maitland: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Gillian Taylforth — Nikki Wright: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Roland Oliver — Joseph Corrie: <https://www.tvmaze.com/shows/5983/the-bill/cast>
+- Kaye Wragg — Diane Noble: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Bernie Nolan — Sheelagh Murphy: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://www.thetvdb.com/series/the-bill>
+- Michele Austin — Yvonne Hemmingway: <https://www.thetvdb.com/series/the-bill>
+- Christopher Fox — Max Carter: <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Caroline Catz — Rosie Fox: <https://www.thetvdb.com/series/the-bill>
+- Andrew Mackintosh — Alistair Greig: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>
+- Lucy Speed — Stevie Moss: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Scott Maslen — Phil Hunter: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://www.thetvdb.com/series/the-bill>
+- Tony Scannell — Ted Roach: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Natalie Roles — Debbie McAllister: <https://www.thetvdb.com/series/the-bill>
+- Billy Murray — Don Beech: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://www.thetvdb.com/series/the-bill>
+- Jon Iles — Mike Dashwood: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Russell Boulter — John Boulton: <https://www.tvmaze.com/shows/5983/the-bill/cast>
+- Ray Ashcroft — Geoff Daly: <https://www.thetvdb.com/series/the-bill>
+- Martin Marquez — Danny Pearce: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://www.thetvdb.com/series/the-bill>
+- Mary Jo Randle — Jo Morgan: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://www.thetvdb.com/series/the-bill>
+- Raji James — Vik Singh: <https://www.thetvdb.com/series/the-bill>
+- Doug Rao — Stuart Turner: <https://www.thetvdb.com/series/the-bill>
+- Thusitha Jayasundera — Ramani De Costa: <https://thebill.roundel.net/cgi-bin/character.pl?copper=5179> (roster variant: Thusitha Jayasundera — Ramani DeCosta)
+- Mark Wingett — Jim Carver: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Robert Hudson — Tony "Yorkie" Smith: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>
+- Nula Conwell — Viv Martella: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Kevin Lloyd — Alfred "Tosh" Lines: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>
+- Tom Cotcher — Alan Woods: <https://www.thetvdb.com/series/the-bill>
+- Kerry Peers — Suzi Croft: <https://www.thetvdb.com/series/the-bill>
+- Iain Fletcher — Rod Skase: <https://www.thetvdb.com/series/the-bill>
+- Greg Donaldson — Tom Proctor: <https://www.imdb.com/title/tt0525870/fullcredits/> (roster variant: Gregory Donaldson — Tom Proctor)
+- Joy Brook — Kerry Holmes: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://www.thetvdb.com/series/the-bill>
+- George Rossi — Duncan Lennox: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://www.thetvdb.com/series/the-bill>
+- Karl Collins — Danny Glaze: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://www.thetvdb.com/series/the-bill>
+- Gary Grant — Paul Riley: <https://www.thetvdb.com/series/the-bill>
+- Tania Emery — Kate Spears: <https://www.thetvdb.com/series/the-bill>; <https://tv.apple.com/gb/person/tania-emery/umc.cpc.3yectcc5qzgjy0o5c9trmorgx>
+- Chris Simmons — Mickey Webb: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Pal Aron — Brandon Kane: <https://www.imdb.com/title/tt0084987/characters/nm0036889/>
+- Diane Parish — Eva Sharpe: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>
+- Russell Floyd — Ken Drummond: <https://www.thetvdb.com/series/the-bill>
+- Ciarán Griffiths — Gary Best: <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Rae Baker — Juliet Becker: <https://www.thetvdb.com/series/the-bill>
+- Brian Bovell — Rob Thatcher: <https://www.thetvdb.com/series/the-bill>
+- Bruce Byron — Terry Perkins: <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Wendy Kweh — Suzie Sim: <https://www.thetvdb.com/series/the-bill>
+- TJ Ramini — Zain Nadir: <https://www.thetvdb.com/series/the-bill>
+- Gary Lucy — Will Fletcher: <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Cat Simmons — Kezia Walker: <https://www.thetvdb.com/series/the-bill>
+- Amita Dhiri — Grace Dasari: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Patrick Robinson — Jacob "Banksy" Banks: <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Micah Balfour — Benjamin Gayle: <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Gary Olsen — Dave Litten: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- John Bowler — Roger Valentine: <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Dominic Power — Leon Taylor: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Sarah Manners — Kirsty Knight: <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.whattowatch.com/news/ex-casualty-star-sarah-manners-joins-the-bill-213168>
+- Rhea Bailey — Mel Ryder: <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Jeff Stewart — Reg Hollis: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Lisa Geoghan — Polly Page: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Chris Jarvis — Dan Casper: <https://www.thetvdb.com/series/the-bill>
+- Colin Blumenau — Francis "Taffy" Edwards: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>
+- Connie Hyde — Cathy Bradford: <https://www.thetvdb.com/series/the-bill>
+- Ben Richards — Nate Roberts: <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Lolita Chakrabarti — Jamilla Blake: <https://www.broadwayworld.com/people/Lolita-Chakrabarti/>; <https://thebill.roundel.net/cgi-bin/multi_actor.pl> (roster variant: Lolita Chakrabarti — Jamila Blake)
+- Ali Bastian — Sally Armstrong: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Holly Davidson — Roz Clarke: <https://www.thetvdb.com/series/the-bill>
+- Ashley Gunstock — Robin Frank: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Mark Haddigan — Timothy Able: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>
+- Nicola Alexis — Ruby Buxton: <https://waringmckenna.com/wp-content/uploads/2022/01/Nicola-Alexis-CV-4.pdf#page=3>
+- Carl Brincat — Adam Bostock: <https://www.imdb.com/title/tt0857599/trivia/>
+- Seeta Indrani — Norika Datta: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Kelly Lawrence — Claire Brind: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Natalie J. Robb — Andrea Dunbar: <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Vikki Gee-Dare — Suzanne Ford: <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.imdb.com/title/tt0837275/characters/nm0311582/>; <https://watch.plex.tv/en-GB/show/the-bill/season/4/episode/23/credits>; <https://thebillaton.com/wpc-suzanne-ford/> (roster variant: Vicky Gee-Dare — Suzanne Ford)
+- Clare Foster — Millie Brown: <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Natasha Williams — Delia French: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Huw Higginson — George Garfield: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Louisa Lytton — Beth Green: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Beth Cordingly — Kerry Young: <https://www.thetvdb.com/series/the-bill>
+- Graham Cole — Tony Stamp: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://www.thetvdb.com/series/the-bill>
+- Daniel MacPherson — Cameron Tait: <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Scott Neal — Luke Ashton: <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Todd Carty — Gabriel Kent: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://www.thetvdb.com/series/the-bill>
+- Kim Tiddy — Honey Harman: <https://www.thetvdb.com/series/the-bill>
+- Melanie Gutteridge — Emma Keane: <https://www.thetvdb.com/series/the-bill>
+- Abhin Galeya — Arun Ghir: <https://thebillaton.com/pc-arun-ghir/>
+- Aml Ameen — Lewis Hardy: <https://www.thetvdb.com/series/the-bill>
+- James Lloyd — Steve Hunter: <https://www.thetvdb.com/series/the-bill>
+- Ofo Uhiara — Lance Powell: <https://www.thetvdb.com/series/the-bill>
+- Samantha Robson — Vicky Hagen: <https://www.tvmaze.com/shows/5983/the-bill/cast>
+- Matthew Crompton — Sam Harker: <https://www.thetvdb.com/series/the-bill>
+- Louise Harrison — Donna Harris: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Eamonn Walker — Malcolm Haynes: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Ben Peyton — Ben Hayward: <https://www.thetvdb.com/series/the-bill>
+- Andrew Paul — Dave Quinnan: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Seema Bowri — Leela Kapoor: <https://www.thetvdb.com/series/the-bill>
+- Stephen Beckett — Mike Jarvis: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://www.thetvdb.com/series/the-bill>
+- Andrea Mason — Debbie Keane: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://www.thetvdb.com/series/the-bill>
+- René Zagger — Nick Klein: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://www.thetvdb.com/series/the-bill>
+- Tom Butcher — Steve Loxton: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Melanie Kilburn — Laura Bryant: <https://www.thetvdb.com/series/the-bill>
+- Myfanwy Waring — Amber Johannsen: <https://www.thetvdb.com/series/the-bill>
+- Lynne Miller — Cathy Marshall: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Clive Wedderburn — Gary McCann: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://www.thetvdb.com/series/the-bill>
+- Mark Powley — Ken Melvin: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>
+- Jane Danson — Gemma Osbourne: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Nick Reding — Pete Ramsey: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Suzanne Maddock — Cass Rickman: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://www.thetvdb.com/series/the-bill>
+- Michael Higgs — Eddie Santini: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://www.thetvdb.com/series/the-bill>
+- Alan Westaway — Nick Slater: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://www.thetvdb.com/series/the-bill>
+- Nick Stringer — Ron Smollett: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Paul Usher — Des Taviner: <https://www.thetvdb.com/series/the-bill>
+- Jonathan Dow — Barry Stringer: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Jane Wall — Di Worrell: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Chris Humphreys — Richard Turnham: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Arin Alldridge — Phil Young: <https://www.tvmaze.com/shows/5983/the-bill/cast>; <https://watch.plex.tv/en-GB/show/the-bill/credits>; <https://www.thetvdb.com/series/the-bill>
+- Jason Barnett — Eddie Olosunje: <https://watch.plex.tv/en-GB/show/the-bill/credits>
+- Mark Dexter — Matt Hinckley: <https://www.imdb.com/title/tt0963402/fullcredits/>
+- Larry Lamb — Jonathan Fox: <https://thetvdb.com/people/273968-larry-lamb>
+- Moya Brady — Roberta Cryer: <https://www.imdb.com/title/tt0084987/characters/nm0103696/>
+- Vickie Gates — Marilyn Chambers: <https://www.imdb.com/title/tt0524926/characters/nm0309634/>
+- Nick Patrick — Julian Tavell: <https://thebill.roundel.net/cgi-bin/cast.pl?episode=94&season=21>
+- Susan Majolier — Marion Layland: <https://watch.plex.tv/en-GB/show/the-bill/credits>
+- Luke Hamill — Dean McVerry: <https://louisejameson.com/project/the-bill/>
+- Jo-Anne Knowles — Mia Perry: <https://thebill.roundel.net/cgi-bin/character.pl?c=Mia+Perry> (roster variant: Jo Anne Knowles — Mia Perry)
+- Anna Acton — Rochelle Barratt: <https://www.imdb.com/title/tt0524999/>; <https://www.digitalspy.com/soaps/a20907/ex-family-affairs-actress-joins-the-bill/> (roster variant: Anna Acton — Rochelle Barrett)
+- Annabelle Apsion — Margaret Barnes: <https://www.unitedagents.co.uk/client/annabelle-apsion/cv/acting/?token=2335ff8d0585#page=2>
+
+## Validation
+
+All 312 questions have four unique options, exactly one correct option, practice-only eligibility and answer-safe selection tags. Internal reverse conflicts and existing live-bank cross-answer conflicts were remapped and checked. 2,000 offline five/ten-question rounds passed. The four television staging branches were scanned (135 packs; 11,316 records). Dot confirmed the pack number and all 312 IDs unused across master, staging and accessible offline files.
+
+Final read-only PostgreSQL JSONB validation against the live mirror: 312 records, 312 unique IDs, zero invalid records, zero existing IDs, zero exact live question duplicates, zero missing conflict targets, zero asymmetric internal links, 543 total links. Final pack loaded using the same isolated VM mechanism as quiz_bank.js. An additional 2,000 rounds through the current practice selector passed at 10, 20, 30, 50 and 100 questions, including previous-question exclusion. Correct-option positions are balanced at 78 each. No production import or gameplay result is claimed by these rehearsals.
